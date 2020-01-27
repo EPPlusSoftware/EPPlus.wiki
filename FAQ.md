@@ -30,21 +30,11 @@ EPPlus supports .Net Framwork 3.5 or higher and .Net Core 2.0 and higher.
 * Conditional formatting 
 * VBA
 * Themes
-## What is NOT supported by the library (these are the most obvious features)? 
-* Drawing objects 
-* Lines, smart art 
-* Charts Radar-, Stock- and Surface charts. 
-* Embedded Objects
-* Handling of External links (you can reference an external workbook using formulas) 
-* Slice / Timeline
-* Win/Loss
-* Chart & Macro worksheets 
-* Form & ActiveX controls
 ## How do I install this library
 Use Nuget, either from Visual studio or from the console. 
 
 ## How do I get started?
-Download the sample project and explore the different samples in the console application. The samples show most things you can use the library for. 
+_Clone or Download_ the sample project and explore the different samples in the console application. The samples show most things you can use the library for. 
 The sample project is created in Visual Studio 2019.
 
 ## How do I address a range?
@@ -67,12 +57,12 @@ worksheet.Cells.Style.Fill.PatternType = ExcelFillStyle.Solid;
 worksheet.Cells.Style.Fill.BackgroundColor.SetColor(Color.LightGreen);	
 ```
 ## My number formats does not work
-If you add numeric data as strings (like the original Excelpackage do), Excel will treat the data as a string and it will not be formated. Do not use the ToString method when setting numeric values.
+Make sure you add your numeric data using numeric datatypes.
 ```C#
 string s="1000"
 int i=1000;
-worksheet.Cells["A1"].Value=s; //Will not be formated
-worksheet.Cells["A2"].Value=i; //Will be formated
+worksheet.Cells["A1"].Value=s; //Will not be formatted
+worksheet.Cells["A2"].Value=i; //Will be formatted
 worksheet.Cells["A1:A2"].Style.NumberFormat.Format="#,##0";
 ```
 ## I get an error that Excel has found unreadable content when I open my generated document?
