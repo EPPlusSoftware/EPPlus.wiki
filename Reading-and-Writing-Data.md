@@ -1,13 +1,15 @@
 You can read and write data from your spreadsheet in a few different ways. The most obvious is to use the _Cells_ property of the ExcelWorksheet class, shown in the samples above. There are also a few other ways to access the data...
 
 **From the Cells property (ExcelRange) you can access these methods to load data from various sources:**
-* `LoadFromText`- Read a csv test file.
-* `LoadFromDataReader` - Loads data from a DataReader
+* `LoadFromText` and `LoadFromTextAsync`- Read a csv test file.
+* `LoadFromDataReader` and `LoadFromDataReaderAsync` - Loads data from a DataReader
 * `LoadFromDataTable` - Loads data from a DatatTable
 * `LoadFromCollection` - Loads data from an IEnumerable using reflection.
 * `LoadFromArrays` - Loads data from arrays
-
-You can optionally specify a parameter to create an ExcelTable when you use these methods. For more detailed examples, have a look at [Sample 9](/JanKallman/EPPlus/blob/master/SampleApp/Sample9.cs) and [Sample 13](/JanKallman/EPPlus/blob/master/SampleApp/Sample13.cs)
+You can optionally specify a parameter to create an ExcelTable when you use these methods. For more detailed examples, have a look at sample 4 & 5 the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
+**From the Cells property (ExcelRange) you can access these methods to write:**
+* `ToText` and `ToTextAsync` - Writes a range to a csv text.
+* `SaveToText` and `SaveToTextAsync` - Writes a range to a csv file.
 
 * `GetValue<T>` - Gets a value, with the option to specify a datatype
 * `Value` - Gets or sets the value of the range.

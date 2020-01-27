@@ -1,4 +1,4 @@
-Cell styling is accessed by the Style property. You can easily style your spreadsheets by using the indexer of the Cells property decribed above.
+Cell styling is accessed by the Style property of a range. You can easily style your spreadsheets by using the indexer of the Cells property decribed above.
 Lets say you want to set the numberformat of a range...
 
 `worksheet.Cells["C2:C5"].Style.Numberformat.Format = "#,##0";`
@@ -13,9 +13,9 @@ using (var range = worksheet.Cells[1, 1, 1, 5])  //Address "A1:A5"
     range.Style.Font.Color.SetColor(Color.White);
 }
 ```
-To see the some real code showing cell access and styling look into the sample project, for example [sample 6](/JanKallman/EPPlus/blob/master/SampleApp/Sample1.cs)
+To see the some real code showing cell access and styling, look into the sample project, for example [sample 1-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/01-GettingStarted/GettingStartedSample.cs) or [sample 1-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/01-GettingStarted/GettingStartedSample.cs)
 
-You can also create your own named styles, using the Workbook.Style.CreateNamedStyle method and the ExcelRange.StyleName property. As shown in [sample 6](/JanKallman/EPPlus/blob/master/SampleApp/Sample6.cs)...
+You can also create your own named styles, using the Workbook.Style.CreateNamedStyle method and the ExcelRange.StyleName property. As shown in [Sample 20-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/20-CreateFileSystemReport/CreateAFileSystemReport.cs) or [sample 6-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/20-CreateFileSystemReport/CreateAFileSystemReport.cs)...
 ```C#      
             //Add a HyperLink to the statistics sheet. 
             var namedStyle = pck.Workbook.Styles.CreateNamedStyle("HyperLink");  

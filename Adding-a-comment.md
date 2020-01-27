@@ -1,5 +1,5 @@
 You can add comment either by the ExcelRange class or via the Comment Property of the ExcelWorksheet class.
-Comments can be added using plain text or using richtext as descibed in this example taken from [Sample 6](/JanKallman/EPPlus/blob/master/SampleApp/Sample6.cs)...
+Comments can be added using plain text or using richtext as descibed in this example taken from [Sample 20-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/20-CreateFileSystemReport/CreateAFileSystemReport.cs) or [sample 6-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/20-CreateFileSystemReport/CreateAFileSystemReport.cs)...
 ```C#
             //Add Comments using the range class
             var comment = ws.Cells["A3"].AddComment("Jan Källman:\r\n", "JK");

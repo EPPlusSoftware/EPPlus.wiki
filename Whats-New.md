@@ -1,0 +1,40 @@
+## What is new in EPPlus 5
+
+#  Filter support
+  * Value filters
+  * Date group filters
+  * Custom filters
+  * Top 10 filters  
+  * Dynamic filters
+# Saving Range To Csv
+  * `ExcelRange.ToText`
+  * `ExcelRange.ToTextAsync`
+  * `ExcelRange.SaveToText`
+  * `ExcelRange.SaveToTextAsync`
+#  Async support
+  * Several new async functions
+     * `ExcelPackage.SaveAsync`
+     * `ExcelPackage.SaveAsAsync`
+     * `ExcelPackage.GetAsByteArrayAsync`
+     * `ExcelPackage.LoadAsync`
+     * `ExcelRange.LoadFromDataReaderAsync`
+     * `ExcelRange.LoadFromTextAsync`
+#  Theme support
+  * Creating and modifying theme properties.
+  * Loading and applying theme files (.thmx)
+#  Drawing enhancments
+  * New `ColorManger`, that adds support for theme colors, HSL colors, preset colors, rgb colors, rgb percentage colors and system colors.
+    Also adds support for color transformations with effects like alpha, shade, hsl, rgb and more.
+  * New `FillManager` to support solid fills, gradient fills, pattern fills and blip fills.
+  * Support for numerous effects and 3D styling for drawing objects.
+  * Applying predefined glow, reflection, shadow and 3d effects
+#  Chart enhancments
+  * New chart `StyleManager` to support over 100 Excel build-in style for all EPPlus supported chattypes
+  * Loading and applying chart templates files (.crtx).
+  * Loading and applying chart style xml and color xml (can be extracted from a .xlsx package).
+  * New typed methods to add charts to the drawings collection. For example, `AddPieChart` or `AddLineChart`.
+  * New typed `Series` collection to more easily access chart specific typed series.
+  * Errorbars, High-Low lines, Drop lines and Up/Down bars
+# Ignore Errors
+* Support for ignoring errors on cell ranges, for example 
+  

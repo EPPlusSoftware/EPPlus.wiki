@@ -64,4 +64,4 @@ private static void AddListValidationValues(ExcelPackage package)
 
 }
 ```
-More samples can be found in the [sample 11](https://github.com/JanKallman/EPPlus/blob/master/SampleApp/Sample11.cs)
+More samples can be found in [sample 12-.NET Franework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/12-DataValidation) or [sample 12-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/12-DataValidation)

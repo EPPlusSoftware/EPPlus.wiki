@@ -1,15 +1,16 @@
 ## What are the requirements for this library? 
-.Net Framwork 3.5 or higher. EPPlus 4.5 will supports .Net Core 2.0 as well.
-## What features are supported in version 4.1
+EPPlus supports .Net Framwork 3.5 or higher and .Net Core 2.0 and higher.
+## What features are supported in version 5.0
 * Cell access using ranges (values, formulas, Formula R1C1 format...) 
 * Cell styling (Numberformat, Font, Fill, Border, Alignments and more) 
 * Merging cells 
+* Filters (Value filters, Date Time Filters, Top 10 filters, Custom filter and Dynamic filters)
 * Names ranges 
 * In-cell Richtext 
 * Comments 
 * Pictures 
 * Shapes 
-* Charts (Except Radar-, Stock- and Surface charts) 
+* Charts (Except Stock charts) 
 * Hyperlinks 
 * Workbook properties 
 * Header & Footers 
@@ -28,6 +29,7 @@
 * Data validation 
 * Conditional formatting 
 * VBA
+* Themes
 ## What is NOT supported by the library (these are the most obvious features)? 
 * Drawing objects 
 * Lines, smart art 
@@ -36,16 +38,14 @@
 * Handling of External links (you can reference an external workbook using formulas) 
 * Slice / Timeline
 * Win/Loss
-* Themes 
 * Chart & Macro worksheets 
 * Form & ActiveX controls
 ## How do I install this library
-Easiest way is to use Nuget, eather from Visual studio or from the console. 
-Optionally you can download it from here or any older version from [http://epplus.codeplex.com/releases](epplus.codeplex.com).Unzip the package and copy the EPPlus.dll to a directory of your choice, then simply add a reference to it in your project.
+Use Nuget, either from Visual studio or from the console. 
 
 ## How do I get started?
-Download the sample project and step through the different samples in the console application. The samples show most things you can use the library for. There is also a simple web sample that shows different ways to send your generated workbooks to the client.
-The sample project is created in Visual Studio 2015.
+Download the sample project and explore the different samples in the console application. The samples show most things you can use the library for. 
+The sample project is created in Visual Studio 2019.
 
 ## How do I address a range?
 This works pretty much as it works in Excel. Here are a few samples...
@@ -88,16 +88,10 @@ The easiest way to check a format or a formula is to create an Excel file --> Do
 ## I don't know what number format code to use
 Do the same procedure as above and look at the formats in the styles.xml file
 
-## I have a lot of data I want to load. What should I think of to get the best performance?
-If you have more than, let's say 5 000 cells in the sheet and experience performance problems, have this in mind...
-Always load cells from top to bottom left to right. That means that if you add a formula on the data you load, it's faster to add it for every row than to add it for a range after you have loaded the data (for ex. this will take a while,Worksheet.Cells"C1:C100000".Formula="A1+B1").
-If you want to use a shared formula, like the sample, make sure you create the cells in sequence (use something like worksheet.Cellsrow,forumlaColumn.Value=null to create the cell. Then you can add the formula after you have finished loading your data.
-Avoid using the InsertRow and DeleteRow methods.
-
 ## How do I add a chart to my worksheet?
 Use the drawings collection...
 ```CSharp
-var chart = sheet.Drawings.AddChart("chart1", eChartType.AreaStacked);
+var chart = sheet.Drawings.AddAreaChart("chart1", eAreaChartType.AreaStacked);
 //Set position and size
 chart.SetPosition(0, 630);
 chart.SetSize(800, 600);
@@ -107,19 +101,19 @@ var serie = chart.Series.Add(Worksheet.Cells["A1:A4"],Worksheet.Cells["B1:B4"]);
 ## How can I add a series with a different chart type to my chart?
 Here's how you do...
 ```C#
-ExcelChart chart = worksheet.Drawings.AddChart("chtLine", eChartType.LineMarkers);        
+ExcelChart chart = worksheet.Drawings.AddLineChart("chtLine", eLineChartType.LineMarkers);        
 var serie1= chart.Series.Add(Worksheet.Cells["B1:B4"],Worksheet.Cells["A1:A4"]);
 //Now for the second chart type we use the chart.PlotArea.ChartTypes collection...
-var chartType2 = chart.PlotArea.ChartTypes.Add(eChartType.ColumnClustered);
+var chartType2 = chart.PlotArea.ChartTypes.AddBarChart(eBarChartType.ColumnClustered);
 var serie2 = chartType2.Series.Add(Worksheet.Cells["C1:C4"],Worksheet.Cells["A1:A4"]);
 ```
 ## How do I add a secondary axis to my chart?
 If you want to have a secondary axis on your chart you have to add a new charttype to the chart. 
 Something like this...
 ```C#
-ExcelChart chart = worksheet.Drawings.AddChart("chtLine", eChartType.LineMarkers);        
+ExcelChart chart = worksheet.Drawings.AddLineChart("chtLine", eLineChartType.LineMarkers);        
 var serie1= chart.Series.Add(Worksheet.Cells["B1:B4"],Worksheet.Cells["A1:A4"]);
-var chartType2 = chart.PlotArea.ChartTypes.Add(eChartType.LineMarkers);
+var chartType2 = chart.PlotArea.ChartTypes.AddLineChart(eLineChartType.LineMarkers);
 var serie2 = chartSerie2.Series.Add(Worksheet.Cells["C1:C4"],Worksheet.Cells["A1:A4"]);
 chartType2.UseSecondaryAxis = true;
 
@@ -127,5 +121,3 @@ chartType2.UseSecondaryAxis = true;
 chartType2.XAxis.Deleted = false;
 chartType2.XAxis.TickLabelPosition = eTickLabelPosition.High;
 ```
-## Can I use this library with Mono?
-Yes. I have not build it, but for all i know it should work. From version 4.5 Encryption and VBA should work as well.

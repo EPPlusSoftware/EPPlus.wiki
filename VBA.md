@@ -1,5 +1,6 @@
 EPPlus supports Creating, Reading and Writing VBA. Execution/Interpretation of VBA code is not supported.  
-A VBA project is created by the `CreateVBAProject()` method of the ExcelWorkbook class. This enables you to write VBA code to the project as shown in [Sample 15](/JanKallman/EPPlus/blob/master/SampleApp/Sample15.cs)...
+A VBA project is created by the `CreateVBAProject()` method of the ExcelWorkbook class. This enables you to write VBA code to the project as shown in [Sample 21-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/21-VBA) or [Sample 21-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/21-VBA)
+)...
 ```C#
         private static void VBASample1(DirectoryInfo outputDir)
         {
