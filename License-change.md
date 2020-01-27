@@ -1,4 +1,7 @@
-* **What License does EPPlus use?**
+**Why have you changed the license?**
+
+See [LGPL To Polyform](https://epplussoftware.com/Home/LgplToPolyform)
+* **Which license does EPPlus use?**
 
 EPPlus 5 uses a dual license model, with [Polyform Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0/) as the community license and a commercial license for commercial businesses.
 The commercial license can be purchased at [epplussoftware.com](https://epplussoftware.com). 
@@ -11,7 +14,7 @@ Yes, the polyform NC license permits personal use. See [Polyform Noncommercial](
 
 * **Can I use EPPlus for free in my project?**
 
-If you qualify as a Noncommercial Organizations, See [Polyform Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0/). 
+If you qualify as a Noncommercial Organization, See [Polyform Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0/). 
 
 * **Does the Commercial license include support?**
 
