@@ -14,7 +14,7 @@ Yes, the polyform NC license permits personal use. See [Polyform Noncommercial](
 
 * **Can I use EPPlus for free in my project?**
 
-If you qualify as a Noncommercial Organization, See [Polyform Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0/). 
+You can use EPPlus for free if you qualify as a noncommercial organization, See [Polyform Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0/). 
 
 * **Does the Commercial license include support?**
 
