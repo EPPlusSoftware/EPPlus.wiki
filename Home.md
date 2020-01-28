@@ -10,7 +10,3 @@ The API documentation will be available shortly
 ## Problem or a Question?  Try the [FAQ](FAQ)
 
 ## So where are we heading?... [Roadmap](Roadmap)
-
-## Formula calculation
-* [Overview](Formula-Calculation)
-* [Supported functions](Supported-Functions)
