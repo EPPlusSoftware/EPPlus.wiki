@@ -1,4 +1,4 @@
-### The following functions are supported by EPPlus 4.1.0 when evaluating formulas:
+### The following functions are supported by EPPlus when evaluating formulas:
 * ABS
 * ACOS
 * ACOSH
