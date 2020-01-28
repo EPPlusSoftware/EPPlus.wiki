@@ -6,7 +6,7 @@ See [LGPL To Polyform](https://epplussoftware.com/Home/LgplToPolyform)
 EPPlus 5 uses a dual license model, with [Polyform Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0/) as the community license and a commercial license for commercial businesses.
 The commercial license can be purchased at [epplussoftware.com](https://epplussoftware.com). 
 
-Version prior to version 5 is licensed LGPL.
+Versions prior to version 5 is licensed LGPL.
 
 * **Can I use EPPlus for my personal project?**
 
@@ -18,4 +18,4 @@ If you qualify as a Noncommercial Organization, See [Polyform Noncommercial](htt
 
 * **Does the Commercial license include support?**
 
-Yes, anyone that buys a Commercial license is entitled to support at our [website](https://epplussoftware.com).
+Yes, anyone who purchase a Commercial license is entitled to support via our [website](https://epplussoftware.com).
