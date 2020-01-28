@@ -1,4 +1,3 @@
-The sample project is available on here on EPPlus Software's github page, 
-[Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore).
+The sample projects are available on here on github, there is one for [NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) and one for [NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore).
 
-To explore the sample project, select your environment and then **Clone or download** the repository to your machine.
+The sample projects are console apps - the entry point is _Sample_Main.cs_. In each folder of the sample project - including the root - there is a readme file with documentation.
