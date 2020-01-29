@@ -8,5 +8,6 @@
 * Insert & delete in ranges with different shiftings
 * Improved formula calc engine (performance, more functions/functionality).
 * Improve test coverage
+* Implement branching strategy and CI/CD
 ## Long term
 * Redesign of the library into a modular architecture
