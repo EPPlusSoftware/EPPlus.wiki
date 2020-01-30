@@ -1,6 +1,7 @@
 ## [Home](Home)
 ## Tutorial
 * [What is new in EPPlus 5](Whats-New)
+* [Breaking Changes](Breaking-Changes)
 * [Getting Started](Getting-Started)
 * [The Sample Project](The-Sample-Project)
 * [Reading and Writing Data](Reading-and-Writing-Data)
