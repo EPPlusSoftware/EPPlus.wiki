@@ -22,6 +22,7 @@
 * [Pivot tables and pivot charts](Pivot-Tables)
 * [Encrypt and Protect your workbook](Encrypt-and-Protect-your-workbook)
 * [VBA](VBA)
+## [Branching strategy and CI](Branching-stragegy-and-CI)
 ## [Roadmap](Roadmap)
 ## [License FAQ](License-change)
 ## [FAQ](FAQ)
