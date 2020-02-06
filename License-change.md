@@ -19,3 +19,7 @@ You can use EPPlus for free if you qualify as a noncommercial organization, See 
 * **Does the Commercial license include support?**
 
 Yes, anyone who purchase a Commercial license is entitled to support via our [website](https://epplussoftware.com).
+
+* **Can I use EPPlus without a commercial license internally within a commercial company**
+
+No, all usage within an commercial company requires a commercial license. 
