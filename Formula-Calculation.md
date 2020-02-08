@@ -69,3 +69,19 @@ __.NET Framework__ (app.config/web.config)
 The following features of Excel are currently not supported by EPPlus when it comes to Formula caluclation: Array Formulas, the Intersect operator, references to external workbooks.
 
 We are are trying to keep EPPlus compatible with the most common functions in Excel, but it does not support all functions. See this page - [[Supported functions]]. You can also [[add your own implementation|Implementing missing or new Excel functions]] of functions in runtime, see the Samples project (available in a separate repository).
+
+### Floating point precision
+Internally Excel stores numbers in the IEEE 754 binary 64-bit floating point format. In EPPlus we use the [.NET double](https://docs.microsoft.com/en-us/dotnet/api/system.double) struct, which is same size and conforms to the same standard. Since some decimal numbers can't be exactly represented with a float number, these might look as a small error when you see the result of a calculation.
+
+Here is a simple example where two doubles are added that you can try yourself in Visual Studios Immediate Window:
+
+```
+1.1d + 2.2d
+3.3000000000000003
+```
+
+As you can see the result is not 3.3 as one would expect. Excel round these values to 15 significant decimals and (we would guess) has the ability to round this to a user friendly format in the user interface.
+
+So when you see these small deviation from what Excel shows you, it is because EPPlus returns the "raw" result from the calculation based on mathematical operations on floating point numbers. It currently contains no functionality to round these numbers to the "exact" mathematical number.
+
+Here is a [good article](https://www.microsoft.com/en-us/microsoft-365/blog/2008/04/10/understanding-floating-point-precision-aka-why-does-excel-give-me-seemingly-wrong-answers/) on this topic.
