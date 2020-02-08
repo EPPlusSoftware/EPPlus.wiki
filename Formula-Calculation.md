@@ -41,7 +41,30 @@ By default EPPlus will throw an exception when it detects a circular reference. 
 
 EPPlus 5 has improved handling of circular references during calculation compared to EPPlus 4. Functions that should not be affected by circular references such as ROW, ROWS, COLUMN and COLUMN now works as expected. If *ExcelCalculationOption.AllowCircularReferences* is set to true a cell containing a circular reference will be handled as a cell containing no value, which is more like Excel.
 
+#### Configuration
+You can configure the behaviour of the formula engine regarding circular references via your applications configuration settings.
 
+__.NET Core__ (appsettings.json)
+``` json
+{
+  "EPPlus": {
+    "ExcelPackage": {
+      "LicenseContext": "Commercial",
+      "AllowCircularReferences" :  "true"
+    }
+  }
+}
+```
+__.NET Framework__ (app.config/web.config)
+``` xml
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+  <appSettings>
+    <add key="EPPlus:ExcelPackage.LicenseContext" value="Commercial" />
+    <add key="EPPlus:ExcelPackage.AllowCircularReferences" value="false" />
+  </appSettings>
+</configuration>
+```
 ### Excel compatibility
 The following features of Excel are currently not supported by EPPlus when it comes to Formula caluclation: Array Formulas, the Intersect operator, references to external workbooks.
 
