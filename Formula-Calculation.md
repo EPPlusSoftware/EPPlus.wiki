@@ -71,7 +71,7 @@ The following features of Excel are currently not supported by EPPlus when it co
 We are are trying to keep EPPlus compatible with the most common functions in Excel, but it does not support all functions. See this page - [[Supported functions]]. You can also [[add your own implementation|Implementing missing or new Excel functions]] of functions in runtime, see the Samples project (available in a separate repository).
 
 ### Floating point precision
-Internally Excel stores numbers in the IEEE 754 binary 64-bit floating point format. In EPPlus we use the [.NET double](https://docs.microsoft.com/en-us/dotnet/api/system.double) struct, which is same size and conforms to the same standard. Since some decimal numbers can't be exactly represented with a float number, these might look as a small error when you see the result of a calculation.
+Internally Excel stores numbers in the IEEE 754 binary 64-bit floating point format. In EPPlus we use the [.NET double](https://docs.microsoft.com/en-us/dotnet/api/system.double) struct, which is same size and conforms to the same standard. Since some decimal numbers can't be exactly represented with a float number, these might look like a small error when you see the result of a calculation.
 
 Here is a simple example where two doubles are added that you can try yourself in Visual Studios Immediate Window:
 
