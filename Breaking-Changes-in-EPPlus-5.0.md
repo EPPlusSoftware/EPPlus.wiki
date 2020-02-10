@@ -19,18 +19,11 @@ This property can also be set in the app.config:
 * eEndStyle --> OfficeOpenXml.Drawing
 * eEndSize --> OfficeOpenXml.Drawing
 
-### Head footer properties with lowercase first char (not changed yet)
-differentFirst --> DifferentFirst
-differentOddEven --> DifferentOddEven
-
 ### Package
 Package property of ExcelPackage has been removed.
 
 ### Styles
 Unused ExcelXsf.Styles has been removed 
-
-### HeaderFooter
-<i>Vi borde kanske byta namn på differentOddEven och differentFirst på ExcelHeaderFooter, så första bokstaven är stor?</i>
 
 ### Named ranges
 Misspelled method `AddFormla` has been removed. Use `AddFormula`
