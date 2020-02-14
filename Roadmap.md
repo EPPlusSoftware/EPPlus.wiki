@@ -9,5 +9,6 @@
 * Improved formula calc engine (performance, more functions/functionality).
 * Improve test coverage
 * Implement branching strategy and CI/CD
+* Slicers
 ## Long term
 * Redesign of the library into a modular architecture
