@@ -8,6 +8,10 @@ The commercial license can be purchased at [epplussoftware.com](https://epplusso
 
 Versions prior to version 5 is licensed LGPL.
 
+* **With the Commercial license, can I distribute EPPlus with software that I sell?**
+
+Yes, you can - as long as you don't expose EPPlus functionality to your customers via some kind of programming interface.  We will clarify this further here in the near future.
+
 * **Can I use EPPlus for my personal project?**
 
 Yes, the polyform NC license permits personal use. See [Polyform Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0/).
