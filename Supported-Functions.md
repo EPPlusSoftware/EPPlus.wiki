@@ -1,4 +1,4 @@
-### The following functions are supported by EPPlus when evaluating formulas:
+### The following functions are supported by EPPlus 5.0 when evaluating formulas:
 * ABS
 * ACOS
 * ACOSH
@@ -16,8 +16,10 @@
 * CEILING
 * CHAR
 * CHOOSE
+* CLEAN
 * COLUMN
 * COLUMNS
+* CONCAT
 * CONCATENATE
 * COS
 * COSH
@@ -90,11 +92,15 @@
 * MONTH
 * N
 * NA
+* NETWORKDAYS
+* NETWORKDAYS.INTL
 * NOT
 * NOW
+* NUMBERVALUE
 * OFFSET
 * OR
 * PI
+* PMT
 * POWER
 * PRODUCT
 * PROPER
@@ -138,15 +144,18 @@
 * TIME
 * TIMEVALUE
 * TODAY
+* TRIM
 * TRUE
 * TRUNC
+* UNICHAR
+* UNICODE
 * UPPER
 * VALUE
 * VAR
 * VARP
-* VLOOKUP
 * WEEKDAY
 * WEEKNUM
+* VLOOKUP
 * WORKDAY
 * YEAR
 * YEARFRAC
