@@ -28,3 +28,7 @@ Yes, anyone who purchase a Commercial license is entitled to support via our [we
 
 No, all usage within an commercial company requires a commercial license. 
 
+* **Can I read your EULA for the commercial licenses?**
+
+Sure, it is available [here](https://www.epplussoftware.com/LicenseOverview/EULA)
+
