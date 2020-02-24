@@ -31,3 +31,5 @@ No, all usage within an commercial company requires a commercial license.
 * **Do I still need the licenses when my project is done and no one is developing the code?**
 
 Technically the answer to this question is no. The license is per developer, not end user, so if you get to a situation where no one is maintaining your production code you don't need a license. Our recommendation would be to keep at least one license if a developer needs to do a hotfix. 
+
+You can easily adjust the number of licenses via our website.
