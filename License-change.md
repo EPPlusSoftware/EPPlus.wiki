@@ -40,3 +40,7 @@ No, all usage within an commercial company requires a commercial license.
 * **Do I still need the licenses when my project is done?** 
 
 When your project is complete, you only need licenses for the developers who maintain the code. If your project has been deprecated and is no longer maintained; you can cancel your subscription.
+
+* **Can I read your EULA for the commercial licenses?**  
+
+Sure, it is available [here](https://www.epplussoftware.com/LicenseOverview/EULA)
