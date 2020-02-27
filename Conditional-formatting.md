@@ -1,6 +1,6 @@
 Conditional formatting is accessable via the ConditionalFormatting property of the ExcelWorksheet class.
 
-Some examples (more extensive examples are available in the [sample 11-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/11-ConditionalFormatting) and [sample 11-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/11-ConditionalFormatting)) :
+Some examples (more extensive examples are available in the [sample 11-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/11-ConditionalFormatting) and [sample 11-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/11-ConditionalFormatting)) :
 ```C#
 // -------------------------------------------------------------------
 // TwoColorScale Conditional Formatting example
