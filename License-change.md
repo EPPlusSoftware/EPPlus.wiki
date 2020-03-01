@@ -1,4 +1,4 @@
-**Why have you changed the license?**
+* **Why have you changed the license?**
 
 See [LGPL To Polyform](https://epplussoftware.com/Home/LgplToPolyform)
 * **Which license does EPPlus use?**
