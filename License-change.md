@@ -21,14 +21,11 @@ Yes, the polyform NC license permits personal use. See [Polyform Noncommercial](
 You can use EPPlus for free if you qualify as a noncommercial organization, See [Polyform Noncommercial](https://polyformproject.org/licenses/noncommercial/1.0.0/). 
 * **How many Commercial licenses do I need?**
 
-You need one license per developer in the project referencing EPPlus. 
-Licenses are per individual and can't be shared. If you expose EPPlus functionality as a service, developers consuming this service will also need a license.
+You need one license per developer using EPPlus. Licenses are granted per person and can’t be shared. .
 
 * **I'm a Contractor, can I use my license for my customers project?**
 
-EPPlus licenses are issued to the company that owns the code. 
-This means: If your customer owns the code, they will buy the license. 
-If you own the code and license it to the customer, you will buy the license.
+EPPlus licenses are issued to the company that directs the developers using EPPlus. This means: If your customer directs your work, your customer must buy the license. If you however are self-directed and introduce EPPlus into a software that will be used by your customer, you must buy the license.
 * **Does the Commercial license include support?**
 
 Yes, anyone who purchase a Commercial license is entitled to support via our [website](https://epplussoftware.com).
@@ -39,7 +36,7 @@ No, all usage within an commercial company requires a commercial license.
 
 * **Do I still need the licenses when my project is done?** 
 
-When your project is complete, you only need licenses for the developers who maintain the code. If your project has been deprecated and is no longer maintained; you can cancel your subscription.
+When your project is complete, you only need licenses for the developers who maintain the code. If your project has been deprecated and is no longer being maintained; you can cancel your subscription.
 
 * **Can I read your EULA for the commercial licenses?**  
 
