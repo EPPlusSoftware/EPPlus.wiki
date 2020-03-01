@@ -37,4 +37,20 @@
   * Errorbars, High-Low lines, Drop lines and Up/Down bars
 # Ignore Errors
 * Support for ignoring errors on cell ranges, for example 
+# Formula calculation
+* Improved functionality for circular references
+* New functions: 
+   * IFS 
+   * SWITCH
+   * WORKDAY.INTL
+   * TYPE 
+   * ODD 
+   * EVEN 
+   * DAYS 
+   * NUMBERVALUE 
+   * UNICHAR 
+   * UNICODE 
+   * CLEAN 
+   * TRIM
+   * CONCAT
   
