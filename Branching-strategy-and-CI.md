@@ -10,4 +10,4 @@ Our development main branch. All feature branches/pull requests should be merged
 These are separate branches that will be merged into the develop branch when they are ready.
 
 ## Continous integration
-The develop branch is automatically built with Appveyor for every new commit. This build runs all the unit tests and, if successful, deploys the build in our Appveyor Nuget feed. There is a badge in the Readme file of EPPlus that links to this build.
+The develop branch is automatically built with Appveyor for every new commit. This build runs all the unit tests and, if successful, deploys the build in our [Appveyor Nuget feed](https://ci.appveyor.com/nuget/epplus).
