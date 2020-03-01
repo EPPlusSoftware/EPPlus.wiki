@@ -29,7 +29,7 @@
   * Support for numerous effects and 3D styling for drawing objects.
   * Applying predefined glow, reflection, shadow and 3d effects
 #  Chart enhancments
-  * New chart `StyleManager` to support over 100 Excel build-in style for all EPPlus supported chattypes
+  * New chart `StyleManager` to support over 100 Excel build-in style for all EPPlus supported chart types
   * Loading and applying chart templates files (.crtx).
   * Loading and applying chart style xml and color xml (can be extracted from a .xlsx package).
   * New typed methods to add charts to the drawings collection. For example, `AddPieChart` or `AddLineChart`.
