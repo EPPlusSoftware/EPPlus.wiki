@@ -11,6 +11,7 @@
 * [Data validation](Data-validation)
 * [Adding a comment](Adding-a-comment)
 * [Formula Calculation](Formula-Calculation)
+   * [Circular references](Circular-references)
    * [Supported Functions](Supported-Functions)
    * [Implementing missing or new Excel functions](Implementing-missing-or-new-Excel-functions)
 * [Working with filters](Working-with-filters)
