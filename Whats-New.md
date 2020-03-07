@@ -38,7 +38,7 @@
 # Ignore Errors
 * Support for ignoring errors on cell ranges, for example 
 # Formula calculation
-* Improved functionality for [circular references](Circular-referencs)
+* Improved functionality for [circular references](Circular-references)
 * New functions: 
    * IFS 
    * SWITCH
