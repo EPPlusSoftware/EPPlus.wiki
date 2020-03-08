@@ -64,4 +64,8 @@ private static void AddListValidationValues(ExcelPackage package)
 
 }
 ```
+
+### Performance
+Due to how Data validations are implemented in Excel/Office Open Xml it is always better to use a shared range rather than adding the validations on each row. For example: if you have 50 000 cells and wants to add a data validation on each one of them try - if feasible - to define a common validation for the cells (i.e. Worksheet.AddListValidation("C1:C50000")) rather than setting them per row.
+
 More samples can be found in [sample 12-.NET Franework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/12-DataValidation) or [sample 12-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/12-DataValidation)
