@@ -25,5 +25,5 @@
 * [VBA](VBA)
 ## [Branching strategy and CI](Branching-strategy-and-CI)
 ## [Roadmap](Roadmap)
-## [License FAQ](License-change)
+## [License FAQ](https://epplussoftware.com/LicenseOverview/LicenseFAQ)
 ## [FAQ](FAQ)
