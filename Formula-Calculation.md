@@ -52,8 +52,8 @@ Here is a simple example where two doubles are added that you can try yourself i
 3.3000000000000003
 ```
 
-As you can see the result is not 3.3 as one would expect. Excel round these values to 15 significant decimals and (we would guess) has the ability to round this to a user friendly format in the user interface.
+As you can see the result is not 3.3 as one would expect.
 
-So when you see these small deviations from what Excel shows you, it is because EPPlus returns the "raw" result from the calculation based on mathematical operations on floating point numbers. It currently contains no functionality to round these numbers to the "exact" mathematical number.
+So when you see these small deviations from what Excel shows you, it is because EPPlus returns the "raw" result from the calculation based on mathematical operations on floating point numbers, whilst Excel rounds it to 15 significant decimals. EPPlus currently contains no functionality to round these numbers to the "exact" mathematical number, nor does it have a default startegy for rounding to a specific number of decimals. We will look deeper into this in future versions of the library.
 
 Here is a [good article](https://www.microsoft.com/en-us/microsoft-365/blog/2008/04/10/understanding-floating-point-precision-aka-why-does-excel-give-me-seemingly-wrong-answers/) on this topic.
