@@ -25,3 +25,48 @@ You can also create your own named styles, using the Workbook.Style.CreateNamedS
             ws.Cells["K13"].StyleName = "HyperLink";
 ```
 
+## Number formats
+Number formats in EPPlus use the ooxml number format style. 
+If you are unsure what format to use, please try this to get a specifict format:
+* Open a new Excel document and format a cell to the number format you want to apply. 
+* Save the workbook.  
+
+From here you can either open the workbook using EPPlus to see the number format for the cell or exctract the package as described here:
+
+* Rename the workbook to *.zip 
+* Extract the zip package.
+* Open the file xl\styles.xml in the folder where you extracted the package.
+* Number formats can be found under the numFmts element in the xml file.
+
+OOXml has several build in number formats:
+|Id|Format|
+|--|:------|
+|0|General|
+|1|0|
+|2|0.00|
+|3|#,##0|
+|4|#,##0.00|
+|9|0%|
+|10|0.00%|
+|11|0.00E+00|
+|12|# ?/?|
+|13|# ??/??|
+|14|mm-dd-yy| 
+|15|d-mmm-yy|
+|16|d-mmm |
+|17|mmm-yy|
+|18|h:mm AM/PM|
+|19|h:mm:ss AM/PM|
+|20|h:mm|
+|21|h:mm:ss|
+|22|m/d/yy h:mm|
+|37|#,##0 ;(#,##0)|
+|38|#,##0 ;\[Red\](#,##0)|
+|39|#,##0.00;(#,##0.00)|
+|40|#,##0.00;\[Red](#,##0.00)|
+|45|mm:ss|
+|46|\[h\]:mm:ss|
+|47|mmss.0|
+|48|##0.0E+0|
+|49|@|
+Always use the number format. EPPlus will translate formats to the corresponding number format id.
