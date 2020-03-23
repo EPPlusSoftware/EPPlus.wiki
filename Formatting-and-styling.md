@@ -69,4 +69,5 @@ OOXml has several build in number formats:
 |47|mmss.0|
 |48|##0.0E+0|
 |49|@|
+
 Always use the number format. EPPlus will translate formats to the corresponding number format id.
