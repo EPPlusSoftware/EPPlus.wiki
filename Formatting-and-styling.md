@@ -5,7 +5,7 @@ Lets say you want to set the numberformat of a range...
 
 ...or you want to set the header row to bold and dark background and white font...
 ```C#
-using (var range = worksheet.Cells[1, 1, 1, 5])  //Address "A1:A5"
+using (var range = worksheet.Cells[1, 1, 5, 1])  //Address "A1:A5"
 {
     range.Style.Font.Bold = true;
     range.Style.Fill.PatternType = ExcelFillStyle.Solid;
