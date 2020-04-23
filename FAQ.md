@@ -1,6 +1,6 @@
 ## What are the requirements for this library? 
 EPPlus supports .NET Framwork 3.5 or higher and .NET Core 2.0 and higher.  
-To use .NET Core on non-Windows systems, libgdiplus is required.
+To use EPPlus with .NET Core on non-Windows systems, libgdiplus is required.
 
 Homebrew on MacOS:  
 `brew install mono-libgdiplus`
