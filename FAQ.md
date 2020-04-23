@@ -1,5 +1,13 @@
 ## What are the requirements for this library? 
-EPPlus supports .Net Framwork 3.5 or higher and .Net Core 2.0 and higher.
+EPPlus supports .NET Framwork 3.5 or higher and .NET Core 2.0 and higher.  
+To use .NET Core on non-Windows systems, libgdiplus is required.
+
+Homebrew on MacOS:  
+`brew install mono-libgdiplus`
+
+apt-get:  
+`apt-get install libgdiplus`
+
 ## What features are supported in version 5.0
 * Cell access using ranges (values, formulas, Formula R1C1 format...) 
 * Cell styling (Numberformat, Font, Fill, Border, Alignments and more) 
@@ -32,15 +40,6 @@ EPPlus supports .Net Framwork 3.5 or higher and .Net Core 2.0 and higher.
 * Themes
 ## How do I install this library
 Use Nuget, either from Visual studio or from the console. 
-
-## Are there any requirements for EPPlus to work?
-To use .NET Core on non-Windows systems, libgdiplus is required.
-
-Homebrew on MacOS:  
-`brew install mono-libgdiplus`
-
-apt-get:  
-`apt-get install libgdiplus`
 
 ## How do I get started?
 _Clone or Download_ the sample project and explore the different samples in the console application. The samples show most things you can use the library for. 
