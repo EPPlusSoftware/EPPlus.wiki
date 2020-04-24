@@ -1,6 +1,5 @@
 ## Version 5.2
 * Add support for Extended chart types, like treemap, sunburst, histogram and more
-* Fix known issues.
 * Improve documentation & samples
 * Improve test coverage
 ## Short / mid term
