@@ -35,9 +35,9 @@
 	* Treemap Chart
 	* Histogram Chart
 	* Pareto Chart
-	* Funnel Chat
+	* Funnel Chart
 	* Waterfall Chart	
-	* Box &amp; Whister Chart
+	* Box &amp; Whiskter Chart
 	* Region Map Chart.
   * New chart `StyleManager` to support over 100 Excel build-in style for all EPPlus supported chart types
   * Loading and applying chart templates files (.crtx).
@@ -45,6 +45,7 @@
   * New typed methods to add charts to the drawings collection. For example, `AddPieChart` or `AddLineChart`.
   * New typed `Series` collection to more easily access chart specific typed series.
   * Errorbars, High-Low lines, Drop lines and Up/Down bars
+  * New `As` property to the Drawing, ConditionalFormatting and Datavalidation objects for easier type cast. For example `var sunburstChart = worksheet.Drawings[0].As.Chart.SunburstChart;` or `var listDv = sheet.DataValidations.First().As.ListValidation;`
 # Ignore Errors
 * Support for ignoring errors on cell ranges, for example 
 # Formula calculation
