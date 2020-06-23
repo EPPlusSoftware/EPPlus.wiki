@@ -1,4 +1,4 @@
-### The following functions are supported by EPPlus 5.2 when evaluating formulas:
+### The following 260 functions are supported by EPPlus 5.2 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
@@ -289,4 +289,3 @@
 |UNICODE|Returns the number (code point) corresponding to the first character of a supplied text string|5.0
 |UPPER|Converts all characters in a supplied text string to upper case|4
 |VALUE|Converts a text string into a numeric value|4
-
