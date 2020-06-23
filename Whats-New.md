@@ -29,6 +29,16 @@
   * Support for numerous effects and 3D styling for drawing objects.
   * Applying predefined glow, reflection, shadow and 3d effects
 #  Chart enhancments
+  * Support for all Excel 2019 chart types including new types:
+	* Four types of stock charts: High-Low-Close, Open-High-Low-Close, Volume-High-Low-Close and Volume-Open-High-Low-Close
+	* Sunburst Chart
+	* Treemap Chart
+	* Histogram Chart
+	* Pareto Chart
+	* Funnel Chat
+	* Waterfall Chart	
+	* Box &amp; Whister Chart
+	* Region Map Chart.
   * New chart `StyleManager` to support over 100 Excel build-in style for all EPPlus supported chart types
   * Loading and applying chart templates files (.crtx).
   * Loading and applying chart style xml and color xml (can be extracted from a .xlsx package).
@@ -97,3 +107,43 @@
 	* BITOR
 	* BITRSHIFT
 	* BITXOR
+	* NPV 
+	* PV
+	* RATE
+	* NPER
+	* FV
+	* IRR
+	* MIRR
+	* PPT
+	* IPMT
+	* SYD
+	* SLN
+	* DDB
+	* FVSCHEADULE
+	* NOMINAL 
+	* EFFECT
+	* XNPV
+	* ISPMT
+	* COUPDAYSBS
+	* COUPDAYS
+	* COUPDAYSNC
+	* COUPNCD
+	* COUPNUM
+	* COUPPCD
+	* PDURATION
+	* RRI
+	* ERF
+	* ERF.PRECISE
+	* ERFC
+	* ERFC.PRECISE
+	* CUMIPMT
+	* PRICE
+	* BESSELI
+	* BESSELJ
+	* BESSELK
+	* BESSELY
+	* CUMPRINC
+	* DURATION
+	* DISC
+	* PERCENTRANK
+	* PERCENTRANK.INC
