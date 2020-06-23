@@ -29,7 +29,7 @@
   * Support for numerous effects and 3D styling for drawing objects.
   * Applying predefined glow, reflection, shadow and 3d effects
 #  Chart enhancments
-  * Support for all Excel 2019 chart types including new types:
+  * Support for all Excel 2019 chart types, with 12 new types from EPPlus 5.2:
 	* Four types of stock charts: High-Low-Close, Open-High-Low-Close, Volume-High-Low-Close and Volume-Open-High-Low-Close
 	* Sunburst Chart
 	* Treemap Chart
