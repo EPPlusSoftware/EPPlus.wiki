@@ -18,7 +18,7 @@ apt-get:
 * Comments 
 * Pictures 
 * Shapes 
-* Charts (Except Stock charts) 
+* Charts (From version 5.2 EPPlus supports all Excel 2019 chart types)
 * Hyperlinks 
 * Workbook properties 
 * Header & Footers 
