@@ -53,7 +53,7 @@
 |**BITOR**|Returns a Bitwise 'Or' of two numbers|5.1
 |**BITRSHIFT**|Returns a number shifted right by a specified number of bits|5.1
 |**BITXOR**|Returns a Bitwise 'Exclusive Or' of two numbers |5.1
-|**CONVERT**|Calculates the modified Bessel function Yn(x)|5.1
+|**CONVERT**|Converts a number from one measurement system to another|5.1
 |**DEC2BIN**|Converts a decimal number to binary|5.1
 |**DEC2HEX**|Converts a decimal number to hexadecimal|5.1
 |**DEC2OCT**|Converts a decimal number to octal|5.1
