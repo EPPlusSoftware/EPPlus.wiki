@@ -65,7 +65,7 @@ private static void AddListValidationValues(ExcelPackage package)
 
 }
 ```
-### Read Data validations from a sheets
+### Read existing Data validations from a worksheet
 ```C#
 foreach (var dataValidation in worksheet.DataValidations)
 {
