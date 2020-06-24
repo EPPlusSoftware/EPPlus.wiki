@@ -1,3 +1,4 @@
+### Add Data validations
 Data validation is accessed via the DataValidation Property of the ExcelWorksheet class or via the ExcelRange class.
 Some examples:
 The following code adds a data validation to a range that only allows integer values between 1 and 5.
@@ -64,7 +65,23 @@ private static void AddListValidationValues(ExcelPackage package)
 
 }
 ```
-
+### Read Data validations from a sheets
+```C#
+foreach (var dataValidation in worksheet.DataValidations)
+{
+   switch(dataValidation.ValidationType.Type)
+   {
+       case eDataValidationType.Whole:
+          var intValidation = dataValidation.As.IntegerValidation;
+          break;
+       case eDataValidationType.List:
+          var listValidation = dataValidation.As.ListValidation;
+          break;
+       default:
+          break;
+   }
+}
+```
 ### Performance
 Due to how Data validations are implemented in Excel/Office Open Xml it is always better to use a shared range rather than adding the validations on each row. For example: if you have 50 000 cells and wants to add a data validation on each one of them try - if feasible - to define a common validation for the cells (i.e. Worksheet.AddListValidation("C1:C50000")) rather than setting them per row.
 
