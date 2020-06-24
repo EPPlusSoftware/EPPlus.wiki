@@ -82,6 +82,13 @@ foreach (var dataValidation in worksheet.DataValidations)
    }
 }
 ```
+### Search/Modify
+The following functions exposed as members of the worksheet.DataValidations property are useful for searching/modifying data validations:
+- FindAll(Predicate<IExcelDataValidation> match) - returns all matches
+- Find(Predicate<IExcelDataValidation> match) - returns the first match
+- Clear() - removes all data validations from the worksheet
+- RemoveAll(Predicate<IExcelDataValidation> match) - Removes the validations that matches the predicate
+
 ### Performance
 Due to how Data validations are implemented in Excel/Office Open Xml it is always better to use a shared range rather than adding the validations on each row. For example: if you have 50 000 cells and wants to add a data validation on each one of them try - if feasible - to define a common validation for the cells (i.e. Worksheet.AddListValidation("C1:C50000")) rather than setting them per row.
 
