@@ -18,7 +18,7 @@ Adding an image to the workbook will work very similar way.
             var pic = ws.Drawings.AddPicture(myPicture, img);
             shape.SetPosition(3, 0, 3, 0)       //Position Row, RowOffsetPixels, Column, ColumnOffsetPixels
 ```
-To add a chart use the AddChart method...
+To add a chart use the AddChart method or even better its typed variant...
 ```C#
             //Add the piechart
             var pieChart = ws.Drawings.AddPieChart("crtExtensionsSize", ePieChartType.PieExploded3D);
@@ -34,5 +34,22 @@ To add a chart use the AddChart method...
             pieChart.DataLabel.ShowLeaderLines = true;
             pieChart.Legend.Remove();
 ```
+From EPPlus 5.2, all chart types are supporter, even newer types like Sunburst Charts and Region Maps. 
 
+Here's a piece of code from the sample project showing how to add a Sunburst Chart:
+```
+            var ws = package.Workbook.Worksheets.Add("Sunburst & Treemap Chart");
+            var range = await LoadSalesFromDatabase(connectionString, ws);
+
+            var sunburstChart = ws.Drawings.AddSunburstChart("SunburstChart1");
+            var sbSerie = sunburstChart.Series.Add(ws.Cells[2, 4, range.Rows, 4], ws.Cells[2, 1, range.Rows, 3]);
+            sbSerie.HeaderAddress = ws.Cells["D1"];
+            sunburstChart.SetPosition(1, 0, 6, 0);
+            sunburstChart.SetSize(800, 800);
+            sunburstChart.Title.Text = "Sales";            
+            sunburstChart.Legend.Add();
+            sunburstChart.Legend.Position = eLegendPosition.Bottom;
+            sbSerie.DataLabel.Add(true, true);
+            sunburstChart.StyleManager.SetChartStyle(ePresetChartStyle.SunburstChartStyle3);
+```
 For more details have a look at sample 14 & 15 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
