@@ -1,11 +1,12 @@
 You can read and write data from your spreadsheet in a few different ways. The most obvious is to use the _Cells_ property of the ExcelWorksheet class, shown in the samples above. There are also a few other ways to access the data...
 
 **From the Cells property (ExcelRange) you can access these methods to load data from various sources:**
-* `LoadFromText` and `LoadFromTextAsync`- Read a csv test file.
+* `LoadFromText` and `LoadFromTextAsync`- Read a csv text file.
 * `LoadFromDataReader` and `LoadFromDataReaderAsync` - Loads data from a DataReader
 * `LoadFromDataTable` - Loads data from a DataTable
 * `LoadFromCollection` - Loads data from an IEnumerable using reflection.
 * `LoadFromArrays` - Loads data from arrays
+
 You can optionally specify a parameter to create an ExcelTable when you use these methods. For more detailed examples, have a look at sample 4 & 5 the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
 **From the Cells property (ExcelRange) you can access these methods to write:**
 * `ToText` and `ToTextAsync` - Writes a range to a csv text.
