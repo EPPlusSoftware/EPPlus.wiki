@@ -57,3 +57,29 @@ sheet.Cells["C1"].LoadFromCollection(items, c => {
 });
 ```
 The TableStyles enum gives you over 60 different table styles to pick from!
+
+## Headers ##
+The default behaviour of the LoadFromCollection method is to replace underscores with a space - "My_property" will be "My property". But there are a few options to configure this.
+
+### Attributes ###
+If you decorate the members of your class with the _System.ComponentModel.DescriptionAttribute_ the value of this attribute will be used instead of the name of the property. If this attribute is not present EPPlus will look for the _System.ComponentModel.DisplayNameAttribute_. If none of this is present it will use the default behaviour (see above).
+
+```csharp
+public class MyClass
+{
+    [DisplayName("The id")]
+    public string Id { get; set; }
+    [Description("The name")]
+    public string Name { get; set; }
+    public int Number { get; set; }
+}
+```
+### HeaderParsingType ###
+The HeaderParsingType argument is available on the following method signature:
+```csharp
+sheet.Cells["C1"].LoadFromCollection(items, c => {
+    c.PrintHeaders = true;
+    c.HeaderParsingType = HeaderParsingTypes.CamelCaseToSpace;;
+});
+```
+If you set HeaderParsingType to HeaderParsingTypes.Preserve the header will be exactly like the member name. If you set it to HeaderParsingTypes.CamelCaseToSpace it will put a space before each capital letter in the property name ("MyProperty" to "My Property").
