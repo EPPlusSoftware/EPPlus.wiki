@@ -82,4 +82,4 @@ sheet.Cells["C1"].LoadFromCollection(items, c => {
     c.HeaderParsingType = HeaderParsingTypes.CamelCaseToSpace;;
 });
 ```
-If you set HeaderParsingType to HeaderParsingTypes.Preserve the header will be exactly like the member name. If you set it to HeaderParsingTypes.CamelCaseToSpace it will put a space before each capital letter in the property name ("MyProperty" to "My Property").
+If you set HeaderParsingType to _HeaderParsingTypes.Preserve_ the header will be exactly like the member name. If you set it to _HeaderParsingTypes.CamelCaseToSpace_ it will put a space before each capital letter in the property name ("MyProperty" to "My Property").
