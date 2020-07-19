@@ -94,3 +94,12 @@ sheet.Cells["C1"].LoadFromCollection(items, true, TableStyles.Dark1, LoadFromCol
         t.GetProperty("Name")
     });
 ```
+...alternatively:
+sheet.Cells["C1"].LoadFromCollection(items, c => {
+    c.PrintHeaders = true;
+    c.Members = new MemberInfo[]
+        {
+            t.GetProperty("Id"), 
+            t.GetProperty("Name")
+        }
+});
