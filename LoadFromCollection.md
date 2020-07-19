@@ -95,6 +95,7 @@ sheet.Cells["C1"].LoadFromCollection(items, true, TableStyles.Dark1, LoadFromCol
     });
 ```
 ...alternatively:
+```csharp
 sheet.Cells["C1"].LoadFromCollection(items, c => {
     c.PrintHeaders = true;
     c.Members = new MemberInfo[]
@@ -103,3 +104,4 @@ sheet.Cells["C1"].LoadFromCollection(items, c => {
             t.GetProperty("Name")
         }
 });
+```
