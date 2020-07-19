@@ -83,3 +83,14 @@ sheet.Cells["C1"].LoadFromCollection(items, c => {
 });
 ```
 If you set HeaderParsingType to _HeaderParsingTypes.Preserve_ the header will be exactly like the member name. If you set it to _HeaderParsingTypes.CamelCaseToSpace_ it will put a space before each capital letter in the property name ("MyProperty" to "My Property").
+
+## Filtering members ##
+The default behaviour is to import all members of a class, but you can specify which members to import with the Members argument. See the following example:
+```csharp
+sheet.Cells["C1"].LoadFromCollection(items, true, TableStyles.Dark1, LoadFromCollectionParams.DefaultBindingFlags, 
+    new MemberInfo[] 
+    { 
+        t.GetProperty("Id"), 
+        t.GetProperty("Name")
+    });
+```
