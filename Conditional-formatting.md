@@ -20,7 +20,7 @@ Some examples (more extensive examples are available in the [sample 11-.NET Fram
 
 To get a the specific typed conditional formatting rule from the ConditionalFormatting collection use the `As` property of the base class
 Example:
-```
+```csharp
         if(worksheet.ConditionalFormatting[0].Type==eExcelConditionalFormattingRuleType.ThreeIconSet)
         {
             var iconRule = worksheet.ConditionalFormatting[0].As.ThreeIconSet; //Type cast the rule as an iconset rule.    
