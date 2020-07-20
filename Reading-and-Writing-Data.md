@@ -21,4 +21,10 @@ You can optionally specify a parameter to create an ExcelTable when you use thes
 * `GetValue<T>` - Gets a value of a single cell, with the option to specify a datatype
 * `SetValue` - Sets a value of a single cell
 
+**Since the Cells property implements the IEnumerable interface, you can use Linq to query data from a worksheet.**
+
+```csharp
+var query1= (from cell in sheet.Cells["d:d"] where cell.Value is double && (double)cell.Value >= 9990 && (double)cell.Value <= 10000 select cell);
+```
+
 Most of these methods are demonstrated in the sample project.
