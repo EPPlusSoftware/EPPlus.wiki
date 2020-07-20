@@ -8,6 +8,7 @@ You can read and write data from and to your spreadsheet in a few different ways
 * `LoadFromArrays` - Loads data from arrays
 
 You can optionally specify a parameter to create an ExcelTable when you use these methods. For more detailed examples, have a look at sample 4 & 5 the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
+
 **From the Cells property (ExcelRange) you can access these methods to write:**
 * `ToText` and `ToTextAsync` - Writes a range to a csv text.
 * `SaveToText` and `SaveToTextAsync` - Writes a range to a csv file.
