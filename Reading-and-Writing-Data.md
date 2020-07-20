@@ -1,7 +1,7 @@
 You can read and write data from and to your spreadsheet in a few different ways. The most obvious is to use the _Cells_ property of the ExcelWorksheet class, shown on the [Getting Started page](https://github.com/EPPlusSoftware/EPPlus/wiki/Getting-Started). There are also a few other ways to import/export/read data from/into spreadsheets with EPPlus.
 
 **From the Cells property (ExcelRange) you can access these methods to load data from various sources:**
-* [`LoadFromText`](LoadFromText) and `LoadFromTextAsync`- Read a csv text file and load the data into a range on a worksheet.
+* [`LoadFromText`](LoadFromText) and [`LoadFromTextAsync`](LoadFromTextAsync)- Read a csv text file and load the data into a range on a worksheet.
 * `LoadFromDataReader` and `LoadFromDataReaderAsync` - Loads data into a range from a DataReader
 * `LoadFromDataTable` - Loads data into a range from a DataTable
 * `LoadFromCollection` - Loads data into a range from an IEnumerable using reflection.
