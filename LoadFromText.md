@@ -37,3 +37,38 @@ var format = new ExcelTextFormat();
 format.DataTypes = new eDataTypes[] { eDataTypes.String, eDataTypes.String, eDataTypes.String};
 sheet.Cells["C1"].LoadFromText(file, format);
 ```
+### Skipping lines
+You can make LoadFromText skip a number of lines in the beginning and/or in the end:
+```csharp
+var format = new ExcelTextFormat();
+// will ignore the first line
+format.SkipLinesBeginning = 1;
+// will ignore the last two lines
+format.SkipLinesEnd = 2;
+sheet.Cells["C1"].LoadFromText(file, format);
+```
+### Culture/Encoding
+You can configure these via properties on the ExcelTextFormat class. Default Culture is InvariantCulture and default encoding is ASCII.
+## Table style
+The third argument - TableStyle - gives you the possibility to style the range as a table.
+
+```csharp
+var format = new ExcelTextFormat();
+sheet.Cells["C1"].LoadFromText(file, format, TableStyles.Dark1);
+```
+The [TableStyles enum](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src/EPPlus/Table/enums/TableStyles.cs) gives you over 60 different table styles to pick from!
+
+## Headers
+If the first row of the content should be used as headers in the range, set the bool argument _FirstRowIsHeader_ to true.
+
+Given this input:
+```
+Header 1, Header 2, Header 3
+a,2,3%
+d,3,5%
+```
+...you can call LoadFromText like below to get headers for each column in the range from the first row:
+```csharp
+var format = new ExcelTextFormat();
+sheet.Cells["C1"].LoadFromText(file, format, TableStyles.Dark1, true);
+```
