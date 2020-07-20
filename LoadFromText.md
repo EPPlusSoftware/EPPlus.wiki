@@ -86,3 +86,5 @@ d,3,5%
 var format = new ExcelTextFormat();
 sheet.Cells["C1"].LoadFromText(file, format, TableStyles.Dark1, true);
 ```
+
+## Samples
