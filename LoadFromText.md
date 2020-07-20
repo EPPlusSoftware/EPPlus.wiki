@@ -88,3 +88,4 @@ sheet.Cells["C1"].LoadFromText(file, format, TableStyles.Dark1, true);
 ```
 
 ## Samples
+[Sample for .NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/05-ImportAndExportCsvFiles/ImportAndExportCsvFilesSample.cs)
