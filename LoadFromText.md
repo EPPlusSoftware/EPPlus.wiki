@@ -37,7 +37,7 @@ var format = new ExcelTextFormat();
 format.DataTypes = new eDataTypes[] { eDataTypes.String, eDataTypes.String, eDataTypes.String};
 sheet.Cells["C1"].LoadFromText(file, format);
 ```
-### Text qualifier
+### TextQualifier
 The _TextQualifier_ is a character used for defining a string/block of text in a row. The default value is null which means that you must specify this if you need it.
 
 Input:
@@ -62,7 +62,7 @@ format.SkipLinesEnd = 2;
 sheet.Cells["C1"].LoadFromText(file, format);
 ```
 ### Culture/Encoding
-You can configure these via properties on the ExcelTextFormat class. Default Culture is InvariantCulture and default encoding is ASCII.
+You can configure these via properties on the ExcelTextFormat class. Default Culture is _InvariantCulture_ and default encoding is _ASCII_.
 ## Table style
 The third argument - TableStyle - gives you the possibility to style the range as a table.
 
