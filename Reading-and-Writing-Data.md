@@ -1,7 +1,7 @@
 You can read and write data from and to your spreadsheet in a few different ways. The most obvious is to use the _Cells_ property of the ExcelWorksheet class, shown in the samples above. There are also a few other ways to access the data...
 
 **From the Cells property (ExcelRange) you can access these methods to load data from various sources:**
-* [LoadFromText](`LoadFromText`) and `LoadFromTextAsync`- Read a csv text file.
+* [`LoadFromText`](LoadFromText) and `LoadFromTextAsync`- Read a csv text file.
 * `LoadFromDataReader` and `LoadFromDataReaderAsync` - Loads data from a DataReader
 * `LoadFromDataTable` - Loads data from a DataTable
 * `LoadFromCollection` - Loads data from an IEnumerable using reflection.
