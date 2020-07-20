@@ -1,11 +1,11 @@
-You can read and write data from and to your spreadsheet in a few different ways. The most obvious is to use the _Cells_ property of the ExcelWorksheet class, shown in the samples above. There are also a few other ways to access the data...
+You can read and write data from and to your spreadsheet in a few different ways. The most obvious is to use the _Cells_ property of the ExcelWorksheet class, shown on the [Getting Started page](https://github.com/EPPlusSoftware/EPPlus/wiki/Getting-Started). There are also a few other ways to import/export/read data from/into spreadsheets with EPPlus.
 
 **From the Cells property (ExcelRange) you can access these methods to load data from various sources:**
-* [`LoadFromText`](LoadFromText) and `LoadFromTextAsync`- Read a csv text file.
-* `LoadFromDataReader` and `LoadFromDataReaderAsync` - Loads data from a DataReader
-* `LoadFromDataTable` - Loads data from a DataTable
-* `LoadFromCollection` - Loads data from an IEnumerable using reflection.
-* `LoadFromArrays` - Loads data from arrays
+* [`LoadFromText`](LoadFromText) and `LoadFromTextAsync`- Read a csv text file and load the data into a range on a worksheet.
+* `LoadFromDataReader` and `LoadFromDataReaderAsync` - Loads data into a range from a DataReader
+* `LoadFromDataTable` - Loads data into a range from a DataTable
+* `LoadFromCollection` - Loads data into a range from an IEnumerable using reflection.
+* `LoadFromArrays` - Loads data into a range from an IEnumerable of object[] where each object array becomes a row in the worksheet.
 
 You can optionally specify a parameter to create an ExcelTable when you use these methods. For more detailed examples, have a look at sample 4 & 5 the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
 
