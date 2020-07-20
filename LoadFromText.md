@@ -37,6 +37,20 @@ var format = new ExcelTextFormat();
 format.DataTypes = new eDataTypes[] { eDataTypes.String, eDataTypes.String, eDataTypes.String};
 sheet.Cells["C1"].LoadFromText(file, format);
 ```
+### Text qualifier
+The _TextQualifier_ is a character used for defining a string/block of text in a row. The default value is null which means that you must specify this if you need it.
+
+Input:
+```
+'One apple, one orange',2,3%
+'Look, a bird!',3,5%
+```
+Set the _TextQualifier_ to parse this input correctly:
+```csharp
+var format = new ExcelTextFormat();
+format.TextQualifier = '\'';
+sheet.Cells["C1"].LoadFromText(file, format);
+```
 ### Skipping lines
 You can make LoadFromText skip a number of lines in the beginning and/or in the end:
 ```csharp
