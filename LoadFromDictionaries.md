@@ -3,7 +3,7 @@
 **The LoadFromDictionaries is available from version 5.2.1 and higher.**
 
 ### Basic usage
-The main purpose of this method is to support IEnumerables of ExpandoObjects, so that it what we will use in these examples. But you can create your own dictionaries to load data.
+The main purpose of this method is to support IEnumerables of ExpandoObjects, so that it what we will use in these examples. But you can also create your own dictionaries to load the data.
 
 First, let us create a list of System.Dynamic.ExpandoObject's:
 
