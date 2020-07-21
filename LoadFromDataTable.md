@@ -49,15 +49,21 @@ You can use this method to import XML data to a spreadsheet.
 ```csharp
 var dataSet = new DataSet();
 var xml = "<?xml version=\"1.0\" encoding=\"utf-8\"?>" +
-            "<Items>" +
-            "<Id>1</Id>" +
-            "<Name>Test name</Name>" +
-            "</Items>";
+            "<Astronauts>" +
+            "<Astronaut Id=\"1\">" +
+            "<FirstName>Bob</FirstName>" +
+            "<LastName>Behnken</LastName>" +
+            "</Astronaut>" +
+            "<Astronaut Id=\"2\">" +
+            "<FirstName>Doug</FirstName>" +
+            "<LastName>Hurley</LastName>" +
+            "</Astronaut>" +
+            "</Astronauts>";
 var reader = XmlReader.Create(new StringReader(xml));
 dataSet.ReadXml(reader);
 using(var package = new ExcelPackage())
 {
     var sheet = package.Workbook.Worksheets.Add("test");
-    sheet.Cells["A1"].LoadFromDataTable(dataSet.Tables["Items"], true, TableStyles.Dark1);
+    sheet.Cells["A1"].LoadFromDataTable(dataSet.Tables["Astronaut"], true, TableStyles.Dark1);
 }
 ```
