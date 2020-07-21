@@ -21,6 +21,8 @@ using(var package = new ExcelPackage())
 ```
 This will set the value of cell A1 to 1, B1 to "Bob" and C1 to "Behnken". A2 to 2, B2 to "Doug" and C2 to "Hurley". The return value is the resulting range, containing the added data.
 
+The order of the columns on the worksheet will be the same as in the supplied DataTable.
+
 ### Headers
 By supplying the parameter PrintHeaders to the LoadFromDataSet method you can add headers to the first row above the data.
 ```csharp
