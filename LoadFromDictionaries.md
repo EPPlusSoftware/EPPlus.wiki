@@ -29,3 +29,33 @@ using (var package = new ExcelPackage())
     var r = sheet.Cells["A1"].LoadFromDictionaries(items);
 }
 ```
+### Headers
+By supplying the parameter PrintHeaders to the LoadFromDictionaries method you can add headers to the first row above the data. EPPlus will use the property names/Dictionary keys as header names.
+```csharp
+sheet.Cells["A1"].LoadFromDictionaries(items, c => c.PrintHeaders = true);
+```
+### TableStyle
+If you supply the parameter TableStyle EPPlus will create a table for the data in the worksheet. The TableStyles enum contains over 60 different table styles to choose from.
+```csharp
+sheet.Cells["A1"].LoadFromDictionaries(items, true, TableStyles.Dark1);
+// alternatively
+sheet.Cells["A1"].LoadFromDictionaries(items, c =>
+            {
+                c.PrintHeaders = true;
+                c.TableStyle = TableStyles.Dark1;
+            });
+```
+### Filtering keys
+If you supply the Keys argument only properties/values matching those keys will be included.
+```csharp
+using (var package = new ExcelPackage())
+{
+    var sheet = package.Workbook.Worksheets.Add("test");
+    sheet.Cells["A1"].LoadFromDictionaries(_items, false, TableStyles.None, new string[] { "Name" });
+    // alternatively
+    sheet.Cells["A1"].LoadFromDictionaries(items, c =>
+            {
+                c.Keys = new string[] { "Name" }
+            });
+}
+```
