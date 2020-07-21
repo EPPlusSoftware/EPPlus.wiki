@@ -26,6 +26,6 @@ Now we can import these objects to a spreadsheet using the LoadFromDictionaries 
 using (var package = new ExcelPackage())
 {
     var sheet = package.Workbook.Worksheets.Add("test");
-    var r = sheet.Cells["A1"].LoadFromDictionaries(items, true, TableStyles.None, null);
+    var r = sheet.Cells["A1"].LoadFromDictionaries(items);
 }
 ```
