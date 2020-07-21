@@ -11,9 +11,11 @@ First, let us create a list of System.Dynamic.ExpandoObject's:
 dynamic o1 = new ExpandoObject();
 o1.Id = 1;
 o1.Name = "TestName 1";
+o1.Number = 10;
 dynamic o2 = new ExpandoObject();
 o2.Id = 2;
 o2.Name = "TestName 2";
+o2.Number = 20;
 var items = new List<ExpandoObject>()
 {
     o1,
@@ -51,11 +53,14 @@ If you supply the Keys argument only properties/values matching those keys will 
 using (var package = new ExcelPackage())
 {
     var sheet = package.Workbook.Worksheets.Add("test");
-    sheet.Cells["A1"].LoadFromDictionaries(_items, false, TableStyles.None, new string[] { "Name" });
+    sheet.Cells["A1"].LoadFromDictionaries(_items, false, TableStyles.None, new string[] { "Name", "Number" });
     // alternatively
     sheet.Cells["A1"].LoadFromDictionaries(items, c =>
             {
-                c.Keys = new string[] { "Name" }
+                // SetKeys takes a params string[] - you can add any number of
+                // keys as arguments to this function.
+                c.SetKeys("Name", "Number");
             });
 }
 ```
+Only the _Name_ and _Number_ properties will be imported to the spreadsheet, _Id_ will be excluded.
