@@ -36,6 +36,16 @@ By supplying the parameter PrintHeaders to the LoadFromDictionaries method you c
 ```csharp
 sheet.Cells["A1"].LoadFromDictionaries(items, c => c.PrintHeaders = true);
 ```
+The default behaviour is that underscores in the keys will be replaced by a space, the header for a key named "First_name" will be "First name". You can change the behaviour by setting the HeaderParsingType on the parameters as below:
+```csharp
+sheet.Cells["A1"].LoadFromDictionaries(_items, c =>
+    {
+        c.PrintHeaders = true;
+        // this will add a space before every capitalized letter in the key
+        c.HeaderParsingType = HeaderParsingTypes.CamelCaseToSpace;
+    });
+```
+
 ### TableStyle
 If you supply the parameter TableStyle EPPlus will create a table for the data in the worksheet. The TableStyles enum contains over 60 different table styles to choose from.
 ```csharp
