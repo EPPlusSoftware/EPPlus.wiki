@@ -3,7 +3,7 @@ You can read and write data from and to your spreadsheet in a few different ways
 **From the Cells property (ExcelRange) you can access these methods to load data from various sources:**
 * [`LoadFromText`](LoadFromText) and [`LoadFromTextAsync`](LoadFromTextAsync)- Read a csv text file and load the data into a range on a worksheet.
 * `LoadFromDataReader` and `LoadFromDataReaderAsync` - Loads data into a range from a DataReader
-* `LoadFromDataTable` - Loads data into a range from a DataTable
+* [`LoadFromDataTable`](LoadFromDataTable) - Loads data into a range from a DataTable
 * `LoadFromCollection` - Loads data into a range from an IEnumerable using reflection.
 * `LoadFromArrays` - Loads data into a range from an IEnumerable of object[] where each object array becomes a row in the worksheet.
 
