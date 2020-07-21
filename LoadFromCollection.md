@@ -37,7 +37,7 @@ LoadFromCollection has several method signatures and argument number 2 specifies
 ```csharp
 sheet.Cells["C1"].LoadFromCollection(items, true);
 ```
-...alternatively:
+...alternatively (from version 5.2.1 and higher):
 ```csharp
 sheet.Cells["C1"].LoadFromCollection(items, c => c.PrintHeaders = true);
 ```
@@ -49,7 +49,7 @@ The third argument - TableStyle - gives you the possibility to style the range a
 ```csharp
 sheet.Cells["C1"].LoadFromCollection(items, true, TableStyles.Dark1);
 ```
-...alternatively:
+...alternatively (from version 5.2.1 and higher):
 ```csharp
 sheet.Cells["C1"].LoadFromCollection(items, c => {
     c.PrintHeaders = true;
@@ -75,6 +75,8 @@ public class MyClass
 }
 ```
 ### HeaderParsingType ###
+**Available from version 5.2.1 and higher**
+
 The HeaderParsingType argument is available on the following method signature:
 ```csharp
 sheet.Cells["C1"].LoadFromCollection(items, c => {
