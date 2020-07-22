@@ -89,6 +89,7 @@ If you set HeaderParsingType to _HeaderParsingTypes.Preserve_ the header will be
 ## Filtering members ##
 The default behaviour is to import all members of a class, but you can specify which members to import with the Members argument. See the following example:
 ```csharp
+var t = typeof(MyClass);
 sheet.Cells["C1"].LoadFromCollection(items, true, TableStyles.Dark1, LoadFromCollectionParams.DefaultBindingFlags, 
     new MemberInfo[] 
     { 
@@ -98,6 +99,7 @@ sheet.Cells["C1"].LoadFromCollection(items, true, TableStyles.Dark1, LoadFromCol
 ```
 ...alternatively:
 ```csharp
+var t = typeof(MyClass);
 sheet.Cells["C1"].LoadFromCollection(items, c => {
     c.PrintHeaders = true;
     c.Members = new MemberInfo[]
