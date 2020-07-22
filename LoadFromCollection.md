@@ -60,6 +60,10 @@ sheet.Cells["C1"].LoadFromCollection(items, c => {
     c.TableStyle = TableStyles.Dark1;
 });
 ```
+...and this gives us the following result:
+
+[[Images/ImportExport/LoadFromColl4.png]]
+
 The [TableStyles enum](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src/EPPlus/Table/enums/TableStyles.cs) gives you over 60 different table styles to pick from!
 
 ## Headers ##
