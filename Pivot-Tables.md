@@ -26,4 +26,6 @@ When you have created a pivot table you can easily create a pivot chart on the p
 Here we create a 3D exploded pie chart on the data, setting the style to preset style 6.
 Pivot charts are added as normal charts via the AddChart method in the Drawings Collection as descibed [here](Shapes,-Pictures-and-Charts). The pivot table is added as argument three of this method.  
 
+[[Images/Pivottable.PNG]]
+
 See [Sample 18-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/18-PivotTables/PivotTablesSample.cs) or [Sample 18-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/18-PivotTables/PivotTablesSample.cs)
