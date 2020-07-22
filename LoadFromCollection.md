@@ -29,7 +29,7 @@ using (var pck = new ExcelPackage())
     sheet.Cells["C1"].LoadFromCollection(items);
 }
 ```
-This will load data into the worksheet, starting at cell C1. C1 will get the value "123", D1 will get the value "Item 1", E1 will get the value 3.
+This will load the following data into the worksheet.
 
 [[Images/ImportExport/LoadFromColl2.png]]
 
