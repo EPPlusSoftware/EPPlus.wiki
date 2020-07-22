@@ -74,3 +74,57 @@ using (var package = new ExcelPackage())
 }
 ```
 Only the _Name_ and _Number_ properties will be imported to the spreadsheet, _Id_ will be excluded.
+
+### Load data from json
+This method is useful for loading json data into a spreadsheet. Let's assume that we have this file - astronauts.json - with json data:
+```yaml
+[
+  {
+    "Id": 1,
+    "FirstName": "Bob",
+    "LastName": "Behnken",
+    "LastSpaceFlight" :  "2020-05-30T19:22:45"
+  },
+  {
+    "Id": 2,
+    "FirstName": "Doug",
+    "LastName": "Hurley",
+    "LastSpaceFlight": "2020-05-30T19:22:45"
+  },
+  {
+    "Id": 3,
+    "FirstName": "Neil",
+    "LastName": "Armstrong",
+    "LastSpaceFlight": "1969-07-16T13:32:00"
+  }
+]
+```
+Let's load this data into a spreadsheet with this code:
+```csharp
+// read the file content and deserialize with Json.NET
+var jsonString = File.ReadAllText(@"c:\astronauts.json");
+var jsonItems = JsonConvert.DeserializeObject<IEnumerable<ExpandoObject>>(jsonString);
+
+// create workbook, import the data and save it
+var excelFile = new FileInfo(@"c:\astronauts.xlsx");
+using (var package = new ExcelPackage(excelFile)))
+{
+    var sheet = package.Workbook.Worksheets.Add("Astronauts");
+    sheet.Cells["A1"].LoadFromDictionaries(jsonItems, c =>
+    {
+        // Print headers using the property names
+        c.PrintHeaders = true;
+        // insert a space before each capital letter in the header
+        c.HeaderParsingType = HeaderParsingTypes.CamelCaseToSpace;
+        // when TableStyle is not TableStyles.None the data will be loaded into a table with the 
+        // selected style.
+        c.TableStyle = TableStyles.Medium1;
+    });
+    sheet.Cells["D:D"].Style.Numberformat.Format = "yyyy-mm-dd";
+    sheet.Cells[1, 1, sheet.Dimension.End.Row, sheet.Dimension.End.Column].AutoFitColumns();
+    package.Save();
+}
+```
+The resulting worksheet will look like this:
+
+[[Images/ImportExport/LoadFromDictionaries6.png]]
