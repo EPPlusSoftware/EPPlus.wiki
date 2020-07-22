@@ -1,5 +1,6 @@
-Supported Charts and Styles
-EPPlus from version 5.2 supports all Excel 2019 chart types:
+EPPlus from version 5.2 supports all Excel 2019 chart types
+
+Supported Charts and Styles:
 | Chart type          | Chart Style                      | Remark
 | :------------------ | :------------------------------ | ------
 | **Column Chart**    | All Excel 2019 chart styles      | 
