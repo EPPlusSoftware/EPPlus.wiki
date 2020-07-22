@@ -43,7 +43,9 @@ sheet.Cells["C1"].LoadFromCollection(items, true);
 ```csharp
 sheet.Cells["C1"].LoadFromCollection(items, c => c.PrintHeaders = true);
 ```
-The headers ("Id", "Name" and "Number") will be written in the range C1:E1 and the data will be written from D1.
+This will load the following data into the worksheet.
+
+[[Images/ImportExport/LoadFromColl3.png]]
 
 ## Table style
 The third argument - TableStyle - gives you the possibility to style the range as a table.
