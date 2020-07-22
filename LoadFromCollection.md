@@ -29,9 +29,9 @@ using (var pck = new ExcelPackage())
     sheet.Cells["C1"].LoadFromCollection(items);
 }
 ```
-This will load data into the worksheet, starting at cell C1. C1 will get the value "123", D1 will get the value "Item 1", E1 will get the value 3.
+This will load the following data into the worksheet.
 
-[[Images/ImportExport/LoadFromColl1.png]]
+[[Images/ImportExport/LoadFromColl2.png]]
 
 ## Print headers
 LoadFromCollection has several method signatures and argument number 2 specifies if we should have a row with headers above the data. In this case the headers will have the same values as the names of the class properties, i.e. "Id", "Name" and "Number".

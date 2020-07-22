@@ -1,5 +1,5 @@
 Shapes, Pictures and Charts are all added via the Drawings collection of the ExcelWorksheet class.
-EPPlus 5 supports several new styling features for Drawing objects like shadows, glows, blurs and 3D effects.
+EPPlus 5 supports several new [styling features](Styling-Charts) for Drawing objects like shadows, glows, blurs and 3D effects.
 For example 
 ```C#
             //Add the textbox
