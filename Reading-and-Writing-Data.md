@@ -5,6 +5,7 @@ You can read and write data from and to your spreadsheet in a few different ways
 * `LoadFromDataReader` and `LoadFromDataReaderAsync` - Loads data into a range from a DataReader
 * [`LoadFromDataTable`](LoadFromDataTable) - Loads data into a range from a DataTable. Can be used for importing data from a range of sources, like XML and databases.
 * [`LoadFromCollection`](LoadFromCollection) - Loads data into a range from an IEnumerable using reflection.
+* [`LoadFromDictionaries`](LoadFromDictionaries) - Loads data into a range from an IEnumerable of ExpandoObject/dynamic objects (via their IDictionary<string, object> interface.
 * `LoadFromArrays` - Loads data into a range from an IEnumerable of object[] where each object array becomes a row in the worksheet.
 
 You can optionally specify a parameter to create an ExcelTable when you use these methods. For more detailed examples, have a look at sample 4 & 5 the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
