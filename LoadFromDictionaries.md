@@ -1,4 +1,4 @@
-**This method loads data from a collection of IDictionary<string, object> or ExpandoObject (which implements the IDictionary<string, object> interface) into a spreadsheet.**
+**This method loads data from a collection of IDictionary<string, object> or [ExpandoObject](https://docs.microsoft.com/en-us/dotnet/api/system.dynamic.expandoobject) (which implements the IDictionary<string, object> interface) into a spreadsheet.**
 
 **The LoadFromDictionaries method is available from version 5.2.1 and higher.**
 
