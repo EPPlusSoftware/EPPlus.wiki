@@ -21,8 +21,13 @@ using(var package = new ExcelPackage())
 ```
 This will set the value of cell A1 to 1, B1 to "Bob" and C1 to "Behnken". A2 to 2, B2 to "Doug" and C2 to "Hurley". The return value is the resulting range, containing the added data.
 
-The order of the columns on the worksheet will be the same as in the supplied DataTable.
+The order of the columns on the worksheet will be the same as in the supplied DataTable. You can re-order the columns by using the _DataColumn.SetOrdinal_ method:
 
+```csharp
+table.Columns["LastName"].SetOrdinal(0);
+table.Columns["FirstName"].SetOrdinal(1);
+table.Columns["Id"].SetOrdinal(2);
+```
 ### Headers
 By supplying the parameter PrintHeaders to the LoadFromDataSet method you can add headers to the first row above the data.
 ```csharp
