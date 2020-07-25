@@ -9,7 +9,7 @@ The IDataReader can be used for reading data from many different types of databa
      sqlConn.Open(); 
      using (var sqlCmd = new SQLiteCommand("select CompanyName, [Name], Email, c.Country, o.OrderId, orderdate, ordervalue, currency from Customer c inner join Orders o on c.CustomerId=o.CustomerId inner join SalesPerson s on o.salesPersonId = s.salesPersonId ORDER BY 1,2 desc", sqlConn)) 
      { 
-         using (var sqlReader = sqlCmd.ExecuteReader())```
+         using (var sqlReader = sqlCmd.ExecuteReader())
          { 
              // Create a workbook and load the data from the IDataReader
              using(var package = new ExcelPackage())
