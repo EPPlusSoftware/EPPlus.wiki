@@ -16,7 +16,7 @@ The IDataReader can be used for reading data from many different types of databa
              {
                  var sheet = package.Workbook.Worksheets.Add("TestSheet");
                  // The second argument specifies if we should print headers on the first row or not
-                 sheet.LoadFromDataReader(sqlReader, true);
+                 sheet.Cells["A1"].LoadFromDataReader(sqlReader, true);
          } 
      } 
  }
