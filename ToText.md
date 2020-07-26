@@ -36,7 +36,7 @@ The ExcelOutputTextFormat has the following properties:
 - **Header** - A text written at the start of the content
 - **Footer** - A text written at the end of the content
 - **FirstRowIsHeader** (bool) - First row of the range contains the headers. All header cells will be treated as strings.
-- **UseCellFormat** (bool) - Use the cells Text property with the applied culture. This only applies to columns with no format set in the Formats collection. If _SkipLinesBeginning_ (see below) is larger than zero, headers will still be read from the first row in the range. If a _TextQualifier_ (see below) is set, non numeric and date columns will be wrapped with the TextQualifier.
+- **UseCellFormat** (bool) - Use the cells Text property with the applied culture. This only applies to columns with no format set in the Formats collection. If _SkipLinesBeginning_ (see above) is larger than zero, headers will still be read from the first row in the range. If a _TextQualifier_ (see above) is set, non numeric and date columns will be wrapped with the TextQualifier.
 - **Formats** (string[]) - A specific .NET format for the column. Format is applied with the used culture. For a text column use $ as format.
 - **DecimalSeparator** (string) - Decimal separator, if other than the used culture.
 - **ThousandsSeparator** (string) - Thousands separator, if other than the used culture
