@@ -44,4 +44,4 @@ The ExcelOutputTextFormat has the following properties:
 - **Formats** (string[]) - A specific .NET format for the column. Format is applied with the used culture. For a text column use $ as format.
 - **DecimalSeparator** (string) - Decimal separator, if other than the used culture.
 - **ThousandsSeparator** (string) - Thousands separator, if other than the used culture
-- **EncodedTextQualifiers** - What to replace the TextQualifier with inside a text when TextQualifier is set. Default is two TextQualifier characters, for example " is replaced with "".
+- **EncodedTextQualifiers** (string) - What to replace the TextQualifier with inside a text when TextQualifier is set. Default is two TextQualifier characters, for example " is replaced with "".
