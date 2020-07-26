@@ -31,7 +31,7 @@ sheet.Cells["A1:B2"].SaveToText(file, format);
 ```
 The ExcelOutputTextFormat has the following properties:
 - **Delimiter** (char) - Delimiter character. Default is comma.
-- **TextQualifier** (char) - A character that encapsulates text. Default is not TextQualifier (\0).
+- **TextQualifier** (char) - A character that encapsulates text. Default is no TextQualifier (\0).
 - **EOL** (string) - End of line characters. Default is CRLF.
 - **Culture** (CultureInfo) - Culture used when parsing cell values. Default is CultureInfo.InvariantCulture.
 - **SkipLinesBeginning** (int) - Number of lines skpped in the beginning.
