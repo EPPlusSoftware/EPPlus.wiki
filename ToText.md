@@ -1,4 +1,4 @@
-**This method exports a range in a worksheet to a string. You can configure the format of this content by using the ExcelOutputTextFormat class as input parameter. This method generates the same output as the SaveToText method, which sends the output to a file instead of a string.**
+**This method exports a range in a worksheet to a string. You can configure the format of this content by using the ExcelOutputTextFormat class as input parameter. This method generates the same output as the [[SaveToText]] method, which sends the output to a file instead of a string.**
 
 ### Basic usage
 Lets create a worksheet and add some values to the cells:
