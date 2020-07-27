@@ -7,16 +7,16 @@ Supported Charts and Styles:
 |    Clustered        |                                  |
 |    Stacked          |                                  |
 |    100 % Stacked    |                                  |
-| **Column Chart 3D** | All Excel 2019 chart styles      | Box, Pyramid, Cone, Cylinder
+| **Column Chart 3D** | All Excel 2019 chart styles      | Box, Pyramid, Partial Pyramid, Cone, Partial Cone, Cylinder
 |    Clustered        |                                  |
 |    Stacked          |                                  |
 |    100 % Stacked    |                                  |
 |    3D Column        |                                  | With secondary Axis
-| **Bar Chart**    | All Excel 2019 chart styles      | 
+| **Bar Chart**       | All Excel 2019 chart styles      | 
 |    Clustered        |                                  |
 |    Stacked          |                                  |
 |    100 % Stacked    |                                  |
-| **Bar Chart 3D** | All Excel 2019 chart styles      | Box, Pyramid, Cone, Cylinder
+| **Bar Chart 3D**    | All Excel 2019 chart styles      | Box, Pyramid, Partial Pyramid, Cone, Partial Cone, Cylinder
 |    Clustered        |                                  |
 |    Stacked          |                                  |
 |    100 % Stacked    |                                  |
