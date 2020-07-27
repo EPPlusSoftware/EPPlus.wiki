@@ -19,6 +19,7 @@
 * [Shapes, Pictures and Charts](Shapes,-Pictures-and-Charts)
    * [Styling Charts](Styling-Charts)
    * [Using chart templates](Using-chart-templates)
+   * [Supported Charts](Supported-Charts)
 * [Tables](Tables)
 * [Pivot tables and pivot charts](Pivot-Tables)
 * [Encrypt and Protect your workbook](Encrypt-and-Protect-your-workbook)
