@@ -4,6 +4,7 @@
 * Improve test coverage
 ## Version 5.3 / 5.4
 * [Slicers](https://github.com/EPPlusSoftware/EPPlus/pull/137)
+* Threaded comments
 * Add support for for controls like, buttons and checkboxs
 * Better support for External references.
 * Improve documentation & samples
