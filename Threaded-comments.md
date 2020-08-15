@@ -1,7 +1,9 @@
-**EPPlus supports threaded comments from version 5.3. With threaded comments users can add comments to a thread that belongs to a cell in a worksheet. The users can mention eachother in the comments and the entire thread can be resolved (closed/locked) and re-opened. EPPlus supports all of these features. Threaded comments exists in several spreadsheet programs, however the EPPlus implementation is designed to cover most of the functionality in Excel/Office 365.**
+**EPPlus supports threaded comments from version 5.3. With threaded comments users can add comments to a thread that belongs to a cell in a worksheet. The users can mention eachother in the comments and the entire thread can be resolved (closed/locked) and re-opened. EPPlus 5 supports all of these features. Threaded comments exists in several spreadsheet programs, however the EPPlus 5 implementation is designed to cover most of the functionality in Excel/Office 365.**
+
+**For backward compatibility cells with a threaded comments also contains a "legacy comment", that replicates the content of the thread. This comment will be overwritten with new content when opened in a spreadsheet program that supports threaded comments.**
 
 ## Persons
-When a user adds a threaded comment in Excel/Office 365 the user is added to a collection of Persons in the workbook. With EPPlus you can read/edit/delete these users, see code below.
+When a user adds a threaded comment in Excel/Office 365 the user is added to a collection of Persons in the workbook. With EPPlus 5 you can read/edit/delete these users, see code below.
 ```csharp
 var persons = package.Workbook.ThreadedCommentPersons;
 ```
@@ -27,7 +29,7 @@ This enum represent the for different sources that are supported:
 * **Office365** - The person corresponds to an Office 365 user. The Person's userId should be a string that uniquely identifies a user. It SHOULD be comprised of three individual values separated by a &quot;::&quot; delimiter.
 * **PeoplePicker** - The person corresponds to a People Picker user. The Persons userId should be an email address provided by People Picker.
 
-Read more about managing persons here: https://docs.microsoft.com/en-us/openspecs/windows_protocols/MS-DTYP/cca27429-5689-4a16-b2b4-9325d93e4ba2
+Read more about managing persons here: https://docs.microsoft.com/en-us/openspecs/office_standards/ms-xlsx/6274371e-7c5c-46e3-b661-cbeb4abfe968
 
 ## Adding comments
 The comment threads can be accessed either on worksheet level or directly via a cell.
@@ -46,3 +48,38 @@ using (var package = new ExcelPackage())
 This code will result in this thread:
 
 [[Images/ThreadedComments/tc1.png]]
+
+### Mentions
+You can mention one or more persons in a comment. Continuing with the code above, we can mention both John and Jane like this
+```csharp
+var person3 = sheet.ThreadedComments.Persons.Add("IT Support");
+thread.AddComment(person3.Id, "Hello {0} and {1}, do you need any assistance today?", person, person2);
+```
+As you can see, the way of inserting mentions works similar to the .NET string.Format method. You can mention a person more than once in a comment, but only the first occurance will be a "proper" mention.
+
+The mentions in a comment can be read using the comments _Mentions_ property.
+```csharp
+foreach(var mention in c2.Mentions)
+{
+    var id = mention.MentionId;
+    var mentionPersonId = mention.MentionPersonId;
+    var startIndex = mention.StartIndex;
+    var length = mention.Length;
+}
+```
+### Notifications
+In Office 365, when a user inserts a mention in a comment an email is sent as a notification to the mentioned person. Please not that EPPlus doesn't send notifications. If you want to send notifications when you create a mention you need to use data from the Persons collection, connect to your IdentityProvider and retrieve the information needed to send a notification.
+
+### Edit a comment
+The Text property of a comment is readonly. Use the _EditText_ function to change the text of an existing comment. With the _EditText_ function you can set a new text on the comment with or without mentions.
+```csharp
+c2.EditText("Hello");
+c2.EditText("Hello {0}, I have edited your comment!", person);
+```
+
+## Resolve/Re-open a thread
+You can resolve (lock the thread for new comments) and re-open a thread by using the _Resolve_ and _Reopen_ methods.
+```csharp
+sheet1.ThreadedComments["A1"].ResolveThread();
+sheet1.ThreadedComments["A1"].ReopenThread();
+```
