@@ -43,3 +43,5 @@ using (var package = new ExcelPackage())
     var c2 = thread.AddComment(person.Id, "Hello {0}, how are you?", person2);
 }
 ```
+This code will result in this thread:
+[[Images/ThreadedComments/tc1.png]]
