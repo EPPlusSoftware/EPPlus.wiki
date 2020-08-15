@@ -9,7 +9,7 @@ You can add a new person this way:
 ```csharp
 var p1 = persons.Add("John Doe");
 //This method call above is using default parameters same as below
-var p2 = persons.Add("Jane Doe", "Jan Källman", IdentityProvider.NoProvider);
+var p2 = persons.Add("John Doe", "John Doe", IdentityProvider.NoProvider);
 ```
 The Persons collection is also available via the worksheet, see code below.
 ```csharp
@@ -41,4 +41,5 @@ using (var package = new ExcelPackage())
     var c1 = thread.AddComment(person2.Id, "Hello");
     // Mention Jane Doe (person2) in the comment.
     var c2 = thread.AddComment(person.Id, "Hello {0}, how are you?", person2);
+}
 ```
