@@ -68,7 +68,7 @@ foreach(var mention in c2.Mentions)
 }
 ```
 ### Notifications
-In Office 365, when a user inserts a mention in a comment an email is sent as a notification to the mentioned person. Please not that EPPlus doesn't send notifications. If you want to send notifications when you create a mention you need to use data from the Persons collection, connect to your IdentityProvider and retrieve the information needed to send a notification.
+In Office 365, when a user inserts a mention in a comment an email is sent as a notification to the mentioned person. Please note that EPPlus doesn't send notifications. If you want to send notifications when you create a mention you need to use data from the Persons collection, connect to your IdentityProvider and retrieve the information needed to send a notification.
 
 ### Edit a comment
 The Text property of a comment is readonly. Use the _EditText_ function to change the text of an existing comment. With the _EditText_ function you can set a new text on the comment with or without mentions.
