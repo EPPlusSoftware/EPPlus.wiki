@@ -78,7 +78,7 @@ c2.EditText("Hello {0}, I have edited your comment!", person);
 ```
 
 ## Resolve/Re-open a thread
-You can resolve (lock the thread for new comments) and re-open a thread by using the _Resolve_ and _Reopen_ methods.
+You can resolve (lock the thread for new comments) and re-open a thread by using the _ResolveThread_ and _ReopenThread_ methods.
 ```csharp
 sheet1.ThreadedComments["A1"].ResolveThread();
 sheet1.ThreadedComments["A1"].ReopenThread();
