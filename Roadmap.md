@@ -6,6 +6,7 @@
 * [Threaded comments](Threaded-comments)
 * Improve test coverage
 ## Version 5.4 / 5.5
+* Pivot Table Enhancements - Filters and Shared Caches
 * [Slicers](https://github.com/EPPlusSoftware/EPPlus/pull/137)
 * Add support for for controls like, buttons and checkboxs
 * Better support for External references.
