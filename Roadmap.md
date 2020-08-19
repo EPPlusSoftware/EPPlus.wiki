@@ -2,13 +2,14 @@
 * Add support for Extended chart types, like treemap, sunburst, histogram and more
 * Improve documentation & samples
 * Improve test coverage
-## Version 5.3 / 5.4
-* [Slicers](https://github.com/EPPlusSoftware/EPPlus/pull/137)
+## Version 5.3
 * Threaded comments
+* Improve test coverage
+## Version 5.4 / 5.5
+* [Slicers](https://github.com/EPPlusSoftware/EPPlus/pull/137)
 * Add support for for controls like, buttons and checkboxs
 * Better support for External references.
 * Improve documentation & samples
-* Improve test coverage
 ## Short / mid term
 * Improved formula calc engine (performance, more functions/functionality).
 * Improve test coverage
