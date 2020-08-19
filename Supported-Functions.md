@@ -1,4 +1,4 @@
-### The following 262 functions are supported by EPPlus 5.2 when evaluating formulas:
+### The following 262 functions are supported by EPPlus 5.3 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
