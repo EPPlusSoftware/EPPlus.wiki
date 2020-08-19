@@ -3,7 +3,7 @@
 * Improve documentation & samples
 * Improve test coverage
 ## Version 5.3
-* Threaded comments
+* [Threaded comments](../Threaded-comments)
 * Improve test coverage
 ## Version 5.4 / 5.5
 * [Slicers](https://github.com/EPPlusSoftware/EPPlus/pull/137)
