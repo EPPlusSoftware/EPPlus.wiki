@@ -1,4 +1,4 @@
-### The following 260 functions are supported by EPPlus 5.2 when evaluating formulas:
+### The following 262 functions are supported by EPPlus 5.2 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
@@ -53,7 +53,7 @@
 |**BITOR**|Returns a Bitwise 'Or' of two numbers|5.1
 |**BITRSHIFT**|Returns a number shifted right by a specified number of bits|5.1
 |**BITXOR**|Returns a Bitwise 'Exclusive Or' of two numbers |5.1
-|**CONVERT**|Converts a number from one measurement system to another|5.1
+|**CONVERT**|Calculates the modified Bessel function Yn(x)|5.1
 |**DEC2BIN**|Converts a decimal number to binary|5.1
 |**DEC2HEX**|Converts a decimal number to hexadecimal|5.1
 |**DEC2OCT**|Converts a decimal number to octal|5.1
@@ -129,7 +129,9 @@
 |**IF**|Tests a user-defined condition and returns one result if the condition is TRUE, and another result if the condition is FALSE|4
 |**IFERROR**|Tests a user-defined condition and returns one result if the condition is TRUE, and another result if the condition is FALSE|4
 |**IFNA**|Tests a user-defined condition and returns one result if the condition is TRUE, and another result if the condition is FALSE|4
-|**IFS**|Tests a user-defined condition and returns one result if the condition is TRUE, and another result if the condition is FALSE|5.0
+|**IFS**|Returns the largest numeric value that meets one or more criteria in a range of values|5.0
+|**MAXIFS**|Tests a user-defined condition and returns one result if the condition is TRUE, and another result if the condition is FALSE|5.3
+|**MINIFS**|Returns the smallest numeric value that meets one or more criteria in a range of values.|5.3
 |**NOT**|Returns a logical value that is the opposite of a user supplied logical value or expression (i.e.returns FALSE is the supplied argument is TRUE and returns TRUE if the supplied argument is FALSE)|4
 |**OR**|Returns the logical value FALSE|4
 |**SWITCH**|Compares a number of supplied values to a supplied test expression and returns a result corresponding to the first value that matches the test expression. |5.0
