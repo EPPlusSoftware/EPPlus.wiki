@@ -127,10 +127,10 @@
 |**AND**|Tests a number of user-defined conditions and returns TRUE if ALL of the conditions evaluate to TRUE, or FALSE otherwise|4
 |**FALSE**|Returns the logical value FALSE|4
 |**IF**|Tests a user-defined condition and returns one result if the condition is TRUE, and another result if the condition is FALSE|4
-|**IFERROR**|Tests a user-defined condition and returns one result if the condition is TRUE, and another result if the condition is FALSE|4
-|**IFNA**|Tests a user-defined condition and returns one result if the condition is TRUE, and another result if the condition is FALSE|4
-|**IFS**|Returns the largest numeric value that meets one or more criteria in a range of values|5.0
-|**MAXIFS**|Tests a user-defined condition and returns one result if the condition is TRUE, and another result if the condition is FALSE|5.3
+|**IFERROR**|Tests if an initial supplied value (or expression) returns an error, and if so, returns a supplied value; Otherwise the function returns the initial value.|4
+|**IFNA**|Tests if an expression returns the #N/A error and if so, returns an alternative specified value; Otherwise the function returns the value of the supplied expression.|4
+|**IFS**|Tests a number of supplied conditions and returns a result corresponding to the first condition that evaluates to TRUE|5.0
+|**MAXIFS**|Returns the largest numeric value that meets one or more criteria in a range of values.|5.3
 |**MINIFS**|Returns the smallest numeric value that meets one or more criteria in a range of values.|5.3
 |**NOT**|Returns a logical value that is the opposite of a user supplied logical value or expression (i.e.returns FALSE is the supplied argument is TRUE and returns TRUE if the supplied argument is FALSE)|4
 |**OR**|Returns the logical value FALSE|4
