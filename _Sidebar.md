@@ -9,7 +9,7 @@
 * [Formatting and styling](Formatting-and-styling)
 * [Conditional formatting](Conditional-formatting)
 * [Data validation](Data-validation)
-* [Comments and Threaded Comments](Comments-and-Threaded-Comments)
+* [Comments](Comments-and-Threaded-Comments)
    * [Comments/Notes](Adding-a-comment)
    * [Threaded Comments](Threaded-Comments)
 * [Adding a comment](Adding-a-comment)
