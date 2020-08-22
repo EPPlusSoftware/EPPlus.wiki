@@ -2,3 +2,6 @@
 
 - [[Comments/Notes|Adding a comment]]
 - [[Threaded Comments|Threaded Comments]]
+
+***
+More detailed examples in our sample projects: [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/23-Comments) and [.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/23-Comments)
