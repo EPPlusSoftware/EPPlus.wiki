@@ -12,7 +12,6 @@
 * [Comments](Comments-and-Threaded-Comments)
    * [Comments/Notes](Adding-a-comment)
    * [Threaded Comments](Threaded-Comments)
-* [Adding a comment](Adding-a-comment)
 * [Formula Calculation](Formula-Calculation)
    * [Circular references](Circular-references)
    * [Supported Functions](Supported-Functions)
