@@ -36,3 +36,5 @@ Somthing like this...
                 }
             }
 ```
+***
+See Sample 21 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/21-VBA) or [.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/21-VBA)
