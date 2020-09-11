@@ -24,7 +24,7 @@ chart.Series[0].DataLabel.Position = eLabelPosition.OutEnd;
 chart.StyleManager.SetChartStyle(ePresetChartStyle.Pie3dChartStyle6);
 ```
 Here we create a 3D exploded pie chart on the data, setting the style to preset style 6.
-Pivot charts are added as normal charts via the AddChart method in the Drawings Collection as descibed [here](Shapes,-Pictures-and-Charts). The pivot table is added as argument three of this method.  
+Pivot charts are added as normal charts via the AddChart method in the Drawings Collection as described [here](Shapes,-Pictures-and-Charts). The pivot table is added as argument three of this method.  
 
 [[Images/Pivottable.PNG]]
 
