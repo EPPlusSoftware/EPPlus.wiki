@@ -57,7 +57,14 @@ slicer1.Style = eSlicerStyle.Light4;
 slicer1.Cache.Data.Items.GetByValue("Brown Kutch").Hidden = true;
 slicer1.Cache.Data.Items.GetByValue("Tierra Ratke").Hidden = true;
 slicer1.Cache.Data.Items.GetByValue("Jamarcus Schimmel").Hidden = true;
+
+//Add a column with two columns and start showing the item 3.
+slicer1.ColumnCount = 2; //Use two columns on this slicer
+slicer1.StartItem = 3;   //First visible item is 3
+slicer1.Cache.Data.CrossFilter = eCrossFilter.ShowItemsWithNoData;
+slicer1.Cache.Data.SortOrder = eSortOrder.Descending;
 ```
+[[Images/PivottableSlicer1.png]]
 
 A slicer can also be connected to multiple Pivot tables if the Pivot table share the same cache. In the sample below we add three slicers, one connected to both Pivot tables and the other two just connected to one Pivot table each.
 
@@ -100,3 +107,4 @@ slicer3.ChangeCellAnchor(eEditAs.Absolute);
 slicer3.SetPosition(0, 448);
 slicer3.SetSize(256, 260);
 ```
+[[Images/PivottableSlicer2.png]]
