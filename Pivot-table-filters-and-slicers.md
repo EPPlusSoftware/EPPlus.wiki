@@ -36,3 +36,67 @@ var dataField1 = pt2.DataFields.Add(pt2.Fields["OrderValue"]);
 var dataField2 = pt2.DataFields.Add(pt2.Fields["OrderId"]);
 dataField2.Function = DataFieldFunctions.CountNums;
 ```
+
+See [Filter Sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/13-Filter) or [Filter Sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/13-Filter)
+
+## Pivot table slicers
+Pivot table slicers are drawing objects that map to a Pivot table fields value filter. The slicer can be connected to any item filter in a Pivot table.
+
+```csharp
+var pivotTable = wsPivot.PivotTables.Add(wsPivot.Cells["A1"], wsSource.Cells[wsSource.Dimension.Address], "PivotTable1");
+pivotTable.RowFields.Add(pivotTable.Fields["Company Name"]);
+pivotTable.DataFields.Add(pivotTable.Fields["Order Value"]);
+pivotTable.DataFields.Add(pivotTable.Fields["Tax"]);
+pivotTable.DataFields.Add(pivotTable.Fields["Freight"]);
+pivotTable.DataOnRows = false;
+
+var slicer1 = pivotTable.Fields["Name"].AddSlicer();
+slicer1.SetPosition(0, 0, 10, 0);
+slicer1.SetSize(400, 208);
+slicer1.Style = eSlicerStyle.Light4;
+slicer1.Cache.Data.Items.GetByValue("Brown Kutch").Hidden = true;
+slicer1.Cache.Data.Items.GetByValue("Tierra Ratke").Hidden = true;
+slicer1.Cache.Data.Items.GetByValue("Jamarcus Schimmel").Hidden = true;
+```
+
+A slicer can also be connected to multiple Pivot tables if the Pivot table share the same cache. In the sample below we add three slicers, one connected to both Pivot tables and the other two just connected to one Pivot table each.
+
+```csharp
+var wsSource = p.Workbook.Worksheets["PivotTableSourceData"];
+var wsPivot = p.Workbook.Worksheets.Add("OneSlicerToTwoPivotTables");
+
+var pivotTable1 = wsPivot.PivotTables.Add(wsPivot.Cells["D15"], wsSource.Cells[wsSource.Dimension.Address], "PivotTable1");
+pivotTable1.RowFields.Add(pivotTable1.Fields["Company Name"]);
+pivotTable1.DataFields.Add(pivotTable1.Fields["Order Value"]);
+pivotTable1.DataFields.Add(pivotTable1.Fields["Tax"]);
+pivotTable1.DataFields.Add(pivotTable1.Fields["Freight"]);
+pivotTable1.DataOnRows = false;
+
+//To connect a slicer to multiple pivot tables the tables need to use the same pivot table cache, so we use pivotTable1's cache as source to pivotTable2...
+var pivotTable2 = wsPivot.PivotTables.Add(wsPivot.Cells["H15"], pivotTable1.CacheDefinition, "PivotTable2");
+pivotTable2.RowFields.Add(pivotTable2.Fields["Country"]);
+pivotTable2.DataFields.Add(pivotTable2.Fields["Order Value"]);
+pivotTable2.DataFields.Add(pivotTable2.Fields["Tax"]);
+pivotTable2.DataFields.Add(pivotTable2.Fields["Freight"]);
+pivotTable2.DataOnRows = false;
+
+var slicer1 = pivotTable1.Fields["Country"].AddSlicer();
+slicer1.Caption = "Country - Both";
+
+//Now add the second pivot table to the slicer cache. This require that the pivot tables share the same cache. 
+slicer1.Cache.PivotTables.Add(pivotTable2);
+slicer1.SetPosition(0, 0, 0, 0);
+slicer1.Style = eSlicerStyle.Light4;
+
+var slicer2 = pivotTable1.Fields["Company Name"].AddSlicer();
+slicer2.Caption = "Company Name - PivotTable1";
+slicer2.ChangeCellAnchor(eEditAs.Absolute);
+slicer2.SetPosition(0, 192);
+slicer2.SetSize(256, 260);
+
+var slicer3 = pivotTable2.Fields["Order date"].AddSlicer();
+slicer3.Caption = "Order date - PivotTable2";
+slicer3.ChangeCellAnchor(eEditAs.Absolute);
+slicer3.SetPosition(0, 448);
+slicer3.SetSize(256, 260);
+```
