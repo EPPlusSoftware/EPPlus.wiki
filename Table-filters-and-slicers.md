@@ -56,4 +56,4 @@ slicer3.FilterValues.Add(new ExcelFilterDateGroupItem(2017, 7));
 slicer3.FilterValues.Add(new ExcelFilterDateGroupItem(2017, 8));
 slicer3.SetPosition(0, 384);
 ```
-[[Images/Tableslicers1.PNG]]
+[[Images/Tableslicers2.PNG]]
