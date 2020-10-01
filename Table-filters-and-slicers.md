@@ -57,3 +57,5 @@ slicer3.FilterValues.Add(new ExcelFilterDateGroupItem(2017, 8));
 slicer3.SetPosition(0, 384);
 ```
 [[Images/Tableslicers2.PNG]]
+
+See [Slicers Sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/24-Slicers) or [Slicers Sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/24-Slicers)
