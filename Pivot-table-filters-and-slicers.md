@@ -108,3 +108,7 @@ slicer3.SetPosition(0, 448);
 slicer3.SetSize(256, 260);
 ```
 [[Images/PivottableSlicer2.png]]
+
+See  
+[Pivot table Sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/18-PivotTables) or [Filter Sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/18-PivotTables)  
+[Slicer Sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/24-Slicers) or [Slicer Sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/24-Slicers)
