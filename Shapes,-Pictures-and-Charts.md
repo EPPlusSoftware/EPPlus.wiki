@@ -1,3 +1,4 @@
+## Shapes, Pictures and Charts
 Shapes, Pictures and Charts are all added via the Drawings collection of the ExcelWorksheet class.
 EPPlus 5 supports several new [styling features](Styling-Charts) for Drawing objects like shadows, glows, blurs and 3D effects.
 For example 
@@ -52,4 +53,21 @@ Here's a piece of code from the sample project showing how to add a Sunburst Cha
             sbSerie.DataLabel.Add(true, true);
             sunburstChart.StyleManager.SetChartStyle(ePresetChartStyle.SunburstChartStyle3);
 ```
+## Shapes
+Supports adding 187 different types of shapes with multiple way of formatting.
+## Pictures
+  Supports adding images from a file, a stream or via an image object.
+  Support the following formats:
+* Jpeg
+* Gif
+* Png
+* Tiff
+* Bmp
+* Emf (Windows)
+* Wmf (Windows)
+## Charts
+Supports all Excel 2019 chart types with modern chart styling.
+Also see [Supported-Charts](Supported-Charts)  
+
+
 For more details have a look at sample 14 & 15 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
