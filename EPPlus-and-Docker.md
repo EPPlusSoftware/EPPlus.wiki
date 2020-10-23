@@ -1,4 +1,4 @@
-**If you use the .NET core version of EPPlus you can run it inside a Linux Docker container. Here below you will find a few examples of Dockerfiles that we have tested on various Linux distributions (to publish an ASP.NET Core 3.1 web application).**
+**If you use the .NET core version of EPPlus you can run it inside a Linux Docker container. Here below you will find a few examples of Dockerfiles that we have tested with various Linux distributions (to publish an ASP.NET Core 3.1 web application that references EPPlus 5).**
 
 Alpine
 ```dockerfile
