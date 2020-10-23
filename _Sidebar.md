@@ -4,6 +4,7 @@
 * [Breaking Changes in EPPlus 5](Breaking-Changes-in-EPPlus-5)
 * [Getting Started](Getting-Started)
 * [The Sample Project](The-Sample-Project)
+* [EPPlus and Docker](EPPlus-and-Docker)
 * [Reading and Writing Data](Reading-and-Writing-Data)
 * [Addressing a worksheet](Addressing-a-worksheet)
 * [Formatting and styling](Formatting-and-styling)
