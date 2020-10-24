@@ -8,12 +8,13 @@
 ## Version 5.4 / 5.5
 * Pivot Table Enhancements - Filters and Shared Caches
 * [Slicers](https://github.com/EPPlusSoftware/EPPlus/pull/137)
-* Add support for for controls like, buttons and checkboxs
+* Add support for for controls like, buttons and checkboxes
+* Export range to DataTable
 * Better support for External references.
-* Improve documentation & samples
 ## Short / mid term
 * Improved formula calc engine (performance, more functions/functionality).
+* Improved support for array formulas
 * Improve test coverage
-* Implement branching strategy and CI/CD
+* Improve documentation & samples
 ## Long term
 * Redesign of the library into a modular architecture
