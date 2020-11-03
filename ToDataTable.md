@@ -40,3 +40,37 @@ Here are the properties you can set on the ToDataTableOptions class:
 | ColumnNamePrefix  | string| "column"  | If column names are not read from the first row, column names will be generated using this prefix followed by a number (1..n) |
 | DataTableName  | string  | "dataTable1"  | Name of the DataTable |
 | DataTableNamespace  | string  |   | Namespace of the DataTable |
+
+### Methods
+
+**SetPrimaryKey(params string[] columnNames)**
+Sets the supplied column och columns to the primary key of the DataTable
+
+**SetPrimaryKey(params int[] zeroBasedRangeIndexes)**
+Sets the column or columns at the corresponding zero based index/indexes (in the range) to the primary key of the DataTable.
+
+Mappings
+You can configure how certain columns in the range are mapped to the columns in the DataTable by using the _Mappings_ property of the _ToDataTableOptions_ class.
+
+See this example:
+```csharp
+var dataTable = sheet.Cells["A1:F11"].ToDataTable(c =>
+{
+    // set name and namespace
+    c.DataTableName = "MyDataTable";
+    c.DataTableNamespace = "MyNamespace";
+    // Removes spaces in column names when read from the first row
+    c.ColumnNameParsingStrategy = NameParsingStrategy.RemoveSpace;
+    // Rename the third column from E-Mail to EmailAddress
+    c.Mappings.Add(2, "EmailAddress");
+    // Ensure that the OrderDate column is casted to DateTime (in Excel it can sometimes be stored as a double/OADate)
+    c.Mappings.Add(4, "OrderDate", typeof(DateTime));
+    // Change the OrderValue to a string
+    c.Mappings.Add(5, "OrderValue", typeof(string), false, cellVal => "Val: " + cellVal.ToString());
+    // Skip the first 2 rows
+    c.SkipNumberOfRowsStart = 2;
+    // Skip the last 100 rows
+    c.SkipNumberOfRowsEnd = 100;
+
+});
+```
