@@ -2,7 +2,9 @@
 
 ## Default behaviour
 You can call this method without arguments, in this case the method will execute with its default behaviour.
+```csharp
 var dataTable = worksheet.Cells["A1:F2"].ToDataTable();
+```
 In this case it is assumed that:
 * The first row of the range contains the column names, the remaining rows contains data.
 * Errors in the cells will be handled as blank values.
