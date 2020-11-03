@@ -49,7 +49,7 @@ Sets the supplied column och columns to the primary key of the DataTable
 **SetPrimaryKey(params int[] zeroBasedRangeIndexes)**
 Sets the column or columns at the corresponding zero based index/indexes (in the range) to the primary key of the DataTable.
 
-Mappings
+### Mappings
 You can configure how certain columns in the range are mapped to the columns in the DataTable by using the _Mappings_ property of the _ToDataTableOptions_ class.
 
 See this example:
