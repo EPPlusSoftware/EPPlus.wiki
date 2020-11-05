@@ -8,7 +8,7 @@ var dataTable = worksheet.Cells["A1:F2"].ToDataTable();
 In this case it is assumed that:
 * The first row of the range contains the column names, the remaining rows contains data.
 * Errors in the cells will be handled as blank values.
-* Blank values are not allowed for value types (InvalidOperationException will be called).
+* Blank values are not allowed for value types (InvalidOperationException will be thrown).
 * Rows where every cell is empty will be ignored.
 * The data type of each _DataColumn_ in the _DataTable_ will be determined by the first non blank cell in the corresponding column in the range.
 
@@ -74,3 +74,5 @@ var dataTable = sheet.Cells["A1:F11"].ToDataTable(c =>
 
 });
 ```
+
+See our sample projects for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/25-ImportAndExportDataTable/DataTableSample.cs) and [.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/25-ImportAndExportDataTable/DataTableSample.cs)
