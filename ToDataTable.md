@@ -44,7 +44,7 @@ Here are the properties you can set on the ToDataTableOptions class:
 ### Methods
 
 **SetPrimaryKey(params string[] columnNames)**
-Sets the supplied column och columns to the primary key of the DataTable
+Sets the supplied column or columns to the primary key of the DataTable
 
 **SetPrimaryKey(params int[] zeroBasedRangeIndexes)**
 Sets the column or columns at the corresponding zero based index/indexes (in the range) to the primary key of the DataTable.
