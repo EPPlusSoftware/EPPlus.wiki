@@ -72,7 +72,8 @@ This will result in the following table
 ## Export the table data to a System.Data.DataTable
 You can export the data in the table range to a DataTable. See the [ToDataTable](ToDataTable) method to explore the possibilities.
 ```csharp
-var dataTable = table.ToDataTable();
+var myTable = sheet.Tables["myTable"];
+var dataTable = myTable .ToDataTable();
 ```
 
 ## Delete a table
