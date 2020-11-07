@@ -70,10 +70,12 @@ This will result in the following table
 
 [[Images/Tables2.png]]
 ## Export the table data to a System.Data.DataTable
-You can export the data in the table range to a DataTable. See the [ToDataTable](ToDataTable) method to explore the possibilities.
+You can export the data in the table range to a DataTable. See the [ToDataTable](ToDataTable) method to explore the possibilities. 
+
+_This method was introduced in EPPlus 5.4.1_.
 ```csharp
 var myTable = sheet.Tables["myTable"];
-var dataTable = myTable .ToDataTable();
+var dataTable = myTable.ToDataTable();
 ```
 
 ## Delete a table
