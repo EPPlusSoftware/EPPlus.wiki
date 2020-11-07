@@ -1,7 +1,7 @@
-EPPlus 5 lets you add/modify table filters and slicers. A table filter is set on a table column and defines a filter critera for the data in the table. A slicer is a drawing object connected to a value filter of a table column.
+EPPlus 5 lets you add/modify [table](Tables) filters and slicers. A table filter is set on a table column and defines a filter critera for the data in the table. A slicer is a drawing object connected to a value filter of a table column.
 
 ## Table filters
-EPPlus supports the following filters for tables:
+EPPlus supports the following filters for [tables](Tables):
   * **Value filters** - Filters on texts/values in a table column
   * **Date group filters** - Filters by grouping dates per year, month, day, etc.
   * **Custom filters** - Filters using operators, like GreaterThanOrEqual, Between, etc.
