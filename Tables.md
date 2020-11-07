@@ -74,6 +74,20 @@ You can export the data in the table range to a DataTable. See the [ToDataTable]
 ```csharp
 var dataTable = table.ToDataTable();
 ```
+
+## Delete a table
+The delete method (see below) also has method signatures where you can choose to delete all data in the range.
+```csharp
+using (var package = new ExcelPackage(file))
+{
+    var sheet = package.Workbook.Worksheets["Tables"];
+    // get a table by its name and change properties
+    sheet.Tables.Delete("myTable");
+
+    package.Save();
+}
+```
+
 See [Table-filters-and-slicers](Table-filters-and-slicers) for more advanced usage.
 
 See sample 4 & 5 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
