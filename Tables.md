@@ -52,7 +52,24 @@ This will result in the following table
 
 [[Images/Tables1.png]]
 
-## Export the table to a System.Data.DataTable
+## Change an existing table
+```csharp
+using(var package = new ExcelPackage(file))
+{
+    var sheet = package.Workbook.Worksheets["Tables"];
+    // get a table by its name and change properties
+    var myTable = sheet.Tables["myTable"];
+    myTable.ShowFirstColumn = false;
+    myTable.ShowLastColumn = true;
+    myTable.TableStyle = TableStyles.Medium8;
+
+    package.Save();
+}
+```
+This will result in the following table
+
+[[Images/Tables2.png]]
+## Export the table data to a System.Data.DataTable
 You can export the data in the table range to a DataTable. See the [ToDataTable](ToDataTable) method to explore the possibilities.
 ```csharp
 var dataTable = table.ToDataTable();
