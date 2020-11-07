@@ -75,6 +75,6 @@ var dataTable = sheet.Cells["A1:F11"].ToDataTable(c =>
 });
 ```
 
-You can also use this method on a [DataTable](Tables#export-the-table-data-to-a-systemdatadatatable).
+You can also use this method on an [Excel Table](Tables#export-the-table-data-to-a-systemdatadatatable).
 
 See our sample projects for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/25-ImportAndExportDataTable/DataTableSample.cs) and [.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/25-ImportAndExportDataTable/DataTableSample.cs)
