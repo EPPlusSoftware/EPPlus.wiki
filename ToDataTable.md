@@ -74,6 +74,32 @@ var dataTable = sheet.Cells["A1:F11"].ToDataTable(c =>
 
 });
 ```
+### Add mappings
+You can add mappings by calling the _Add_ method on the _Mappings_ collection on the ToDataTableOptions instance. The first argument of these method signatures is always the zero based index of a column in the range on the spreadsheet. See examples above.
+
+* **Add(int zeroBasedIndexInRange, string columnName)**
+* **Add(int zeroBasedIndexInRange, string columnName, bool allowNull)**
+* **Add(int zeroBasedIndexInRange, string columnName, Func<object, object> transformCellValueFunc)** - you can use the transformCellValueFunc to control how the values should be cast/transformed before they are written to the DataTable.
+* **Add(int zeroBasedIndexInRange, string columnName, Type columnDataType)** - if you specify a type, this type will be used for this column in the DataTable instead of using the first value in the range.
+* **Add(int zeroBasedIndexInRange, string columnName, Type columnDataType, bool allowNull, Func<object, object> transformCellValueFunc)**
+* **Add(int zeroBasedIndexInRange, DataColumn dataColumn)**
+* **Add(int zeroBasedIndexInRange, DataColumn dataColumn, Func<object, object> transformCellValueFunc)**
+
+## Use an existing DataTable
+If you prefer you can setup the DataTable yourself instead of letting EPPlus create it as shown above.
+
+```csharp
+var dataTable3 = new DataTable("myDataTableWithMappings", "myNamespace");
+var col1 = dataTable3.Columns.Add("CompanyName");
+var col2 = dataTable3.Columns.Add("Email");
+sheet.Cells["A1:F11"].ToDataTable(o =>
+{
+    o.FirstRowIsColumnNames = true;
+    o.Mappings.Add(0, col1);
+    o.Mappings.Add(1, col2);
+}
+, dataTable3);
+```
 
 You can also use this method on an [Excel Table](Tables#export-the-table-data-to-a-systemdatadatatable).
 
