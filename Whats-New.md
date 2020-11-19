@@ -1,16 +1,23 @@
 ## What is new in EPPlus 5
-
+For more detalils see our feature page at our web site, https://www.epplussoftware.com/en/Developers/Features
 #  Filter support
   * Value filters
   * Date group filters
   * Custom filters
   * Top 10 filters  
   * Dynamic filters
-# Saving Range To Csv
+# Extended support for Pivot tables
+* Filters
+* Calculated columns 
+* support for shared caches
+* Pivot table slicers
+# Table Slicers
+# Saving Range To Csv or a Data Table
   * `ExcelRange.ToText`
   * `ExcelRange.ToTextAsync`
   * `ExcelRange.SaveToText`
   * `ExcelRange.SaveToTextAsync`
+  * `ExcelRange.ToDataTable`
 #  Async support
   * Several new async functions
      * `ExcelPackage.SaveAsync`
@@ -47,7 +54,8 @@
   * Errorbars, High-Low lines, Drop lines and Up/Down bars
   * New `As` property to the Drawing, ConditionalFormatting and Datavalidation objects for easier type cast. For example `var sunburstChart = worksheet.Drawings[0].As.Chart.SunburstChart;` or `var listDv = sheet.DataValidations.First().As.ListValidation;`
 # Ignore Errors
-* Support for ignoring errors on cell ranges, for example 
+# Threaded Comments
+* Support for ignoring errors on cell ranges
 # Formula calculation
 * Improved functionality for [circular references](Circular-references)
 * New functions: See full list [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Supported-Functions)
