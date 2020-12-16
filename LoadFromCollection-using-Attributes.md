@@ -48,3 +48,19 @@ using (var package = new ExcelPackage())
 }
 ```
 And you will get this result:
+
+[[Images/ImportExport/LoadFromCollAttr1.png]]
+
+## Attributes
+
+### EPPlusTableAttribute
+This attribute should be set on class/interface level and has properties to control the layout of the table. It also provides properties that indicates if EPPlus should autofit column width and/or calculate formulas in the table range after the data has been imported. Please note that this attribute only will be used by LoadFromCollection's method signature with one argument (the Enumerable of class instances). If you supply more arguments to the function, such as PrintHeaders and TableStyle, the EPPlusTable attribute will be ignored.
+
+### EpplusFormulaTableColumn
+This attribute should be set on class/interface level and allows you to add additional columns that are based on a formula instead of data from your class instances. As shown in the example above the R1C1 format is useful here. The formula will be set as a shared formula for the entire column, so if you want to use the A1 format you need to set the formula with the first row of the table (EPPlus/Excel will then apply the formula for each row). The _Order_ property controls which of the table's column (sort order starting from the left) should be used.
+
+### EpplusIgnore
+This attribute should be set on property/member level. Any member decorated with this attribute will be ignored by the LoadFromCollection method and not included in the table.
+
+### EpplusTableColumn
+This attribute should be set on property/member level and allows you to set Order, header, NumberFormat, TotalsRowFormula, etc.
