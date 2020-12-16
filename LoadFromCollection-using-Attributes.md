@@ -1,5 +1,6 @@
 **From EPPlus 5.5 you can decorate your classes with a new set of attributes from the namespace OfficeOpenXml.Attributes instead of using function parameters. These attributes provides a richer functionality than the previous versions of the functions - you can for example access more of the tables properties, control in which order the columns are mapped to the properties of the class and add calculated columns.**
 
+## Usage
 Here is an example that shows most of the functionality:
 
 ```csharp
@@ -54,7 +55,7 @@ And you will get this result:
 ## Attributes
 
 ### EPPlusTableAttribute
-This attribute should be set on class/interface level and has properties to control the layout of the table. It also provides properties that indicates if EPPlus should autofit column width and/or calculate formulas in the table range after the data has been imported. Please note that this attribute only will be used by LoadFromCollection's method signature with one argument (the Enumerable of class instances). If you supply more arguments to the function, such as PrintHeaders and TableStyle, the EPPlusTable attribute will be ignored.
+This attribute should be set on class/interface level and has properties to control the layout of the table. It also provides properties that indicates if EPPlus should autofit column width and/or calculate formulas in the table range after the data has been imported. Please note that this attribute only will be used by _LoadFromCollection_'s method signature with one argument (the Enumerable of class instances). If you supply more arguments to the function, such as _PrintHeaders_ and _TableStyle_, the EPPlusTable attribute will be ignored.
 
 ### EpplusFormulaTableColumn
 This attribute should be set on class/interface level and allows you to add additional columns that are based on a formula instead of data from your class instances. As shown in the example above the R1C1 format is useful here. The formula will be set as a shared formula for the entire column, so if you want to use the A1 format you need to set the formula with the first row of the table (EPPlus/Excel will then apply the formula for each row). The _Order_ property controls which of the table's column (sort order starting from the left) should be used.
@@ -64,3 +65,13 @@ This attribute should be set on property/member level. Any member decorated with
 
 ### EpplusTableColumn
 This attribute should be set on property/member level and allows you to set Order, header, NumberFormat, TotalsRowFormula, etc.
+
+## Inheritance
+If you don't want to decorate your classes with all these attributes you can create a subclass and use that as a model for the table:
+```csharp
+[EpplusTable(TableStyle = TableStyles.Medium1, PrintHeaders = true, AutofitColumns = true, AutoCalculate = true, ShowLastColumn = true)]
+internal class Actor2 : Actor
+{
+
+}
+```
