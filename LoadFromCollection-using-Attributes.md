@@ -54,7 +54,7 @@ And you will get this result:
 
 ## Attributes
 
-### EPPlusTableAttribute
+### EPPlusTable
 This attribute should be set on class/interface level and has properties to control the layout of the table. It also provides properties that indicates if EPPlus should autofit column width and/or calculate formulas in the table range after the data has been imported. Please note that this attribute only will be used by _LoadFromCollection_'s method signature with one argument (the Enumerable of class instances). If you supply more arguments to the function, such as _PrintHeaders_ and _TableStyle_, the EPPlusTable attribute will be ignored.
 
 ### EpplusFormulaTableColumn
