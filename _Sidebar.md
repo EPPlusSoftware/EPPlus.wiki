@@ -20,7 +20,7 @@
 * [Working with filters](Working-with-filters)
 * [Working with slicers](working-with-slicers)
 * [Using Themes](Using-Themes)
-* [Shapes, Pictures and Charts](Shapes,-Pictures-and-Charts)
+* [Shapes, Pictures, Controls and Charts](Shapes,-Pictures,-Controls-and-Charts)
    * [Styling Charts](Styling-Charts)
    * [Using chart templates](Using-chart-templates)
    * [Supported Charts](Supported-Charts)
