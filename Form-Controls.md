@@ -64,7 +64,6 @@ grp.Drawings.Add(r4); //This will add the fourth radio button to the group
 Controls can also be connected to a VBA macro.
 Here we connect a button to the VBA function `ExportButton_Click`:
 ```C#
-//Last, add a button and connect it to a macro appending the data to a text file.
 var button = formSheet.Drawings.AddButtonControl("ExportButton");
 button.Text = "Make Reservation";
 button.Macro = "ExportButton_Click";
