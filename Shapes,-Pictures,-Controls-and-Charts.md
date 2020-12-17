@@ -1,5 +1,5 @@
-## Shapes, Pictures and Charts
-Shapes, Pictures and Charts are all added via the Drawings collection of the ExcelWorksheet class.
+## Shapes, Pictures, Controls and Charts
+Shapes, Pictures, Form Controls and Charts are all added via the Drawings collection of the ExcelWorksheet class.
 EPPlus 5 supports several new [styling features](Styling-Charts) for Drawing objects like shadows, glows, blurs and 3D effects.
 For example 
 ```C#
@@ -69,5 +69,18 @@ Supports adding 187 different types of shapes with multiple way of formatting.
 Supports all Excel 2019 chart types with modern chart styling.
 Also see [Supported-Charts](Supported-Charts)  
 
+## Form Controls
+From EPPlus 5.5 adding, removing and modifying form controls are supported. 
+Supported form controls are:
+* Buttons
+* Drop-Downs
+* List Boxes
+* Check Boxes
+* Radio Buttons
+* Spin Buttons
+* Scroll Bars
+* Labels
+* Group Boxes
+For controls can be linked to a cell or connected to a macro.
 
 For more details have a look at sample 14 & 15 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
