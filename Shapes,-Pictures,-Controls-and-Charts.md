@@ -70,7 +70,7 @@ Supports all Excel 2019 chart types with modern chart styling.
 Also see [Supported-Charts](Supported-Charts)  
 
 ## Form Controls
-From EPPlus 5.5 adding, removing and modifying form controls is supported. 
+From EPPlus 5.5 adding, removing and modifying form controls is supported.  
 Supported form controls are:
 * Buttons
 * Drop-Downs
@@ -81,6 +81,6 @@ Supported form controls are:
 * Scroll Bars
 * Labels
 * Group Boxes
-For controls can be linked to a cell or connected to a macro.
+For controls can be linked to a cell or connected to a macro. See [Form-Controls](Form-Controls) for more details
 
 For more details have a look at sample 14 & 15 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
