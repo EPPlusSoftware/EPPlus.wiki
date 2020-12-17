@@ -70,7 +70,7 @@ Supports all Excel 2019 chart types with modern chart styling.
 Also see [Supported-Charts](Supported-Charts)  
 
 ## Form Controls
-From EPPlus 5.5 adding, removing and modifying form controls are supported. 
+From EPPlus 5.5 adding, removing and modifying form controls is supported. 
 Supported form controls are:
 * Buttons
 * Drop-Downs
