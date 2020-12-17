@@ -24,7 +24,7 @@ dropDown.SetPosition(3, 1, 1, 0);                   //Set position to row 4 with
 dropDown.SetSize(453, 32);
 ```
 
-Controls like other drawings can be grouped to make them act as a unit.
+Controls like other drawings can be grouped to make them act as one unit.
 Here is an example how to add a groupbox and some radio buttons and group them together:
 ```C#
 //Add a group box and four option boxes to select room type
@@ -60,6 +60,16 @@ r4.SetPosition(8, 15, 1, 5);
 var grp = grpBox.Group(r1, r2, r3);     //This will group the groupbox and three of the radio buttons. You would normally include r4 here as well, but we add it in the next statement to demonstrate how group shapes work.
 //...Or add them to a group drawing returned by the Group method.
 grp.Drawings.Add(r4); //This will add the fourth radio button to the group
+```
+Controls can also be connected to a VBA macro.
+Here we connect a button to the VBA function `ExportButton_Click`:
+```C#
+//Last, add a button and connect it to a macro appending the data to a text file.
+var button = formSheet.Drawings.AddButtonControl("ExportButton");
+button.Text = "Make Reservation";
+button.Macro = "ExportButton_Click";
+button.SetPosition(15, 0, 1, 0);
+button.AutomaticSize = true;
 ```
 
 For more details have a look at sample 26 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
