@@ -1,4 +1,4 @@
-**This method provides an easy way to load data from IEnumerables of .NET classes into a spreadsheet.**
+**This method provides an easy way to load data from IEnumerables of .NET classes into a spreadsheet. From EPPlus 5.5 [you can use attributes](LoadFromCollection-using-Attributes) to get more fine granular control over the spreadsheet table and add calculated columns.**
 
 ## Basic usage
 We can start with the following simple class...
