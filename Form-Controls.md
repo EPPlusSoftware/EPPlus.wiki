@@ -1,4 +1,4 @@
-From EPPlus 5.5 adding, removing and modifying form controls is supported. 
+From EPPlus 5.5 adding, removing and modifying form controls is supported.  
 Supported form controls are:
 * Buttons
 * Drop-Downs
