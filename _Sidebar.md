@@ -24,6 +24,7 @@
    * [Styling Charts](Styling-Charts)
    * [Using chart templates](Using-chart-templates)
    * [Supported Charts](Supported-Charts)
+   * [Form Controls](Form-Controls)
 * [Tables](Tables)
    * [Table filters and slicers](Table-filters-and-slicers)
 * [Pivot tables and pivot charts](Pivot-Tables)
