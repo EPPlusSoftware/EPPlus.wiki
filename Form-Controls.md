@@ -71,4 +71,4 @@ button.SetPosition(15, 0, 1, 0);
 button.AutomaticSize = true;
 ```
 
-For more details have a look at sample 26 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
+For more details have a look at sample 26 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore). Also see our [wiki page on how to add VBA macros](VBA) with EPPlus.
