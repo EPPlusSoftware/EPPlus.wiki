@@ -12,6 +12,7 @@ For more detalils see our feature page at our web site, https://www.epplussoftwa
 * support for shared caches
 * Pivot table slicers
 # Table Slicers
+* See [this wiki page](Table-filters-and-slicers)
 # Saving Range To Csv or a Data Table
   * `ExcelRange.ToText`
   * `ExcelRange.ToTextAsync`
