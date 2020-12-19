@@ -54,8 +54,9 @@ For more detalils see our feature page at our web site, https://www.epplussoftwa
   * Errorbars, High-Low lines, Drop lines and Up/Down bars
   * New `As` property to the Drawing, ConditionalFormatting and Datavalidation objects for easier type cast. For example `var sunburstChart = worksheet.Drawings[0].As.Chart.SunburstChart;` or `var listDv = sheet.DataValidations.First().As.ListValidation;`
 # Ignore Errors
-# Threaded Comments
 * Support for ignoring errors on cell ranges
+# Threaded Comments
+* See [this wiki page](Threaded-Comments)
 # Formula calculation
 * Improved functionality for [circular references](Circular-references)
 * More Excel compatible handling of floatnumbers/rounding, see [this wiki page](Formula-Calculation#floating-point-precision)
