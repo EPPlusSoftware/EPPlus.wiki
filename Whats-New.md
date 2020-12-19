@@ -10,7 +10,7 @@ For more detalils see our feature page at our web site, https://www.epplussoftwa
 * Filters
 * Calculated columns 
 * support for shared caches
-* Pivot table slicers
+* [Pivot table slicers](Pivot-Table-filters-and-slicers)
 # Table Slicers
 * See [this wiki page](Table-filters-and-slicers)
 # Saving Range To Csv or a Data Table
