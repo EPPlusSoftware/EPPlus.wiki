@@ -70,7 +70,7 @@ using(var package = new ExcelPackage())
     Assert.AreEqual(120253.87, sheet.Cells["A2"].Value);
 }
 ```
-You can also configure this behaviour via your application configuration file:
+The default value in EPPlus is PrecisionAndRoundingStrategy.DotNet, so if you want to use the Excel value you need to set it explicitly. You can also configure this behaviour via your application configuration file:
 
 **.NET Core/5** - appsettings.json
 ```
