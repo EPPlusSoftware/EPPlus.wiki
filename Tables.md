@@ -1,4 +1,4 @@
-**Tables can be created via the Tables property in the ExcelWorksheet class. EPPlus has 60 built in table styles to choose from and many parameters to configure the appearence of the table**
+**Tables can be created via the Tables property in the ExcelWorksheet class. EPPlus has [60 built in table styles](Built-in-Table-styles) to choose from and many parameters to configure the appearence of the table**
 
 ## Add a table to a worksheet
 Here is an example that will help you getting started with Excel Tables.
