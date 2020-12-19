@@ -27,6 +27,7 @@
    * [Form Controls](Form-Controls)
 * [Tables](Tables)
    * [Table filters and slicers](Table-filters-and-slicers)
+   * [Built in Table styles](Built-in-Table-styles)
 * [Pivot tables and pivot charts](Pivot-Tables)
    * [Pivot table filters and slicers](Pivot-Table-filters-and-slicers)
 * [Encrypt and Protect your workbook](Encrypt-and-Protect-your-workbook)
