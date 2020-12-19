@@ -38,7 +38,10 @@ using (var package = new ExcelPackage(excelFile))
 ```
 
 ### Excel compatibility
-The following features of Excel are currently not supported by EPPlus when it comes to Formula caluclation: Array Formulas, the Intersect operator, references to external workbooks.
+The Formula calculation capabilities of EPPlus is a subset of Excel's - here are some examples that are currently not supported yet by EPPlus: 
+- Array Formulas (applying operators and conditions on combinations of ranges and so called spill over)
+- The Intersect operator 
+- References to external workbooks.
 
 We are are trying to keep EPPlus compatible with the most common functions in Excel, but it does not support all functions. See this page - [[Supported functions]]. You can also [[add your own implementation|Implementing missing or new Excel functions]] of functions in runtime, see the Samples project (available in a separate repository).
 
@@ -54,6 +57,40 @@ Here is a simple example where two doubles are added that you can try yourself i
 
 As you can see the result is not 3.3 as one would expect.
 
-So when you see these small deviations from what Excel shows you, it is because EPPlus returns the "raw" result from the calculation based on mathematical operations on floating point numbers, whilst Excel rounds it to 15 significant figures. EPPlus currently contains no functionality to round these numbers to the "exact" mathematical number, nor does it have a default startegy for rounding to a specific number of decimals. We will look deeper into this in future versions of the library.
+So when you see these small deviations from what Excel shows you, it is because EPPlus returns the "raw" result from the calculation based on mathematical operations on floating point numbers, whilst Excel rounds it to 15 significant figures. From version 5.5 we have added a parameter that rounds the .NET double type to 15 significant figures in the rounding functions (this is where the results can differ the most as a small deviation can cause the rounding to go in the "wrong" direction). The code below illustrates how this can generate different results.
+```csharp
+using(var package = new ExcelPackage())
+{
+    var sheet = package.Workbook.Worksheets.Add("test");
+    sheet.Cells["A1"].Value = 120253.8749999999d;
+    sheet.Cells["A2"].Formula = "ROUND(A1,2)";
+    sheet.Calculate(opt => opt.PrecisionAndRoundingStrategy = PrecisionAndRoundingStrategy.Excel);
+    Assert.AreEqual(120253.88, sheet.Cells["A2"].Value);
+    sheet.Calculate(opt => opt.PrecisionAndRoundingStrategy = PrecisionAndRoundingStrategy.DotNet);
+    Assert.AreEqual(120253.87, sheet.Cells["A2"].Value);
+}
+```
+You can also configure this behaviour via your application configuration file:
 
+**.NET Core/5** - appsettings.json
+```
+{
+  "EPPlus": {
+    "ExcelPackage": {
+      "LicenseContext": "Commercial",
+      "PrecisionAndRoundingStrategy " :  "Excel"
+    }
+  }
+}
+```
+**.NET Framework** (app.config/web.config)
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+  <appSettings>
+    <add key="EPPlus:ExcelPackage.LicenseContext" value="Commercial" />
+    <add key="EPPlus:ExcelPackage.PrecisionAndRoundingStrategy " value="DotNet" />
+  </appSettings>
+</configuration>
+```
 Here is a [good article](https://www.microsoft.com/en-us/microsoft-365/blog/2008/04/10/understanding-floating-point-precision-aka-why-does-excel-give-me-seemingly-wrong-answers/) on this topic.
