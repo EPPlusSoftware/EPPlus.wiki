@@ -91,6 +91,6 @@ using (var package = new ExcelPackage(file))
 }
 ```
 
-See [Table-filters-and-slicers](Table-filters-and-slicers) for more advanced usage.
+See [Table-filters-and-slicers](Table-filters-and-slicers) for more advanced usage and [Built in Table styles](Built-in-Table-styles) to explore the table styles.
 
 See sample 4 & 5 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
