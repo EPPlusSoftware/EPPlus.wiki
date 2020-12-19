@@ -1,4 +1,4 @@
-### The following 262 functions are supported by EPPlus 5.3 when evaluating formulas:
+### The following 284 functions are supported by EPPlus 5.5 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
@@ -15,6 +15,7 @@
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
 |**DATE**|Returns a date, from a user-supplied year, month and day|4
+|**DATEDIF**|Get days, months, or years between two dates|5.5
 |**DATEVALUE**|Converts a text string showing a date, to an integer that represents the date in Excel's date-time code|4
 |**DAY**|Returns the day (of the month) from a user-supplied date|4
 |**DAYS**|Calculates the number of days between 2 dates|4
@@ -81,6 +82,8 @@
 |**CUMPRINC**|Calculates the cumulative principal paid on a loan, between two specified periods|5.2
 |**DDB**|Calculates the depreciation of an asset for a specified period, using the double-declining balance method, or some other user-specified method|5.2
 |**DISC**|Calculates the discount rate for a security|5.2
+|**DOLLARDE**|Converts a dollar price expressed as a fraction, into a dollar price expressed as a decimal|5.5
+|**DOLLARFR**|Converts a dollar price expressed as a decimal, into a dollar price expressed as a fraction|5.5
 |**DURATION**|Calculates the Macauley duration of a security with an assumed par value of $100|5.2
 |**EFFECT**|Calculates the effective annual interest rate from a supplied Nominal interest rate and number of periods|5.2
 |**FV**|Calculates the future value of an investment with periodic constant payments and a constant interest rate|5.2
@@ -104,6 +107,7 @@
 |**XIRR**|Calculates the internal rate of return for a schedule of cash flows occurring at a series of supplied dates|5.2
 |**XNPV**|Calculates the net present value for a schedule of cash flows occurring at a series of supplied dates|5.2
 |**YIELD**|Calculates the yield of a security that pays periodic interest|5.2
+|**YIELDMAT**|Returns the annual yield of a security that pays interest at maturity.|5.5
 ## Information
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
@@ -128,14 +132,15 @@
 |**FALSE**|Returns the logical value FALSE|4
 |**IF**|Tests a user-defined condition and returns one result if the condition is TRUE, and another result if the condition is FALSE|4
 |**IFERROR**|Tests if an initial supplied value (or expression) returns an error, and if so, returns a supplied value; Otherwise the function returns the initial value.|4
-|**IFNA**|Tests if an expression returns the #N/A error and if so, returns an alternative specified value; Otherwise the function returns the value of the supplied expression.|4
-|**IFS**|Tests a number of supplied conditions and returns a result corresponding to the first condition that evaluates to TRUE|5.0
+|**IFNA**|Tests if an expression returns the #N/A error and if so, returns an alternative specified value; Otherwise the function returns the value of the supplied expression. |4
+|**IFS**|Returns the largest numeric value that meets one or more criteria in a range of values|5.0
 |**MAXIFS**|Returns the largest numeric value that meets one or more criteria in a range of values.|5.3
 |**MINIFS**|Returns the smallest numeric value that meets one or more criteria in a range of values.|5.3
 |**NOT**|Returns a logical value that is the opposite of a user supplied logical value or expression (i.e.returns FALSE is the supplied argument is TRUE and returns TRUE if the supplied argument is FALSE)|4
 |**OR**|Returns the logical value FALSE|4
 |**SWITCH**|Compares a number of supplied values to a supplied test expression and returns a result corresponding to the first value that matches the test expression. |5.0
 |**TRUE**|Returns the logical value TRUE|4
+|**XOR**|Returns a logical Exclusive Or of all arguments|5.5
 ## Lookup and reference
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
@@ -192,7 +197,10 @@
 |**LOG10**|Returns the base 10 logarithm of a given number|4
 |**MOD**|Returns the remainder from a division between two supplied numbers|4
 |**MROUND**|Rounds a number up or down, to the nearest multiple of significance|5.1
+|**MULTINOMIAL**|Returns the ratio of the factorial of a sum of values to the product of factorials.|5.5
 |**ODD**|Rounds a number away from zero (i.e. rounds a positive number up and a negative number down), to the next odd number|5.0
+|**PERMUT**|Returns the number of permutations for a given number of objects|5.5
+|**PERMUTATIONA**|Returns the number of permutations for a given number of objects (with repetitions) that can be selected from the total objects|5.5
 |**PI**|Returns the constant value of pi|4
 |**POWER**|Returns the result of a given number raised to a supplied power|4
 |**PRODUCT**|Returns the product of a supplied list of numbers|4
@@ -227,6 +235,7 @@
 ## Statistical
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
+|**AGGREGATE**|Performs a specified calculation (e.g. the sum, product, average, etc.) for a list or database, with the option to ignore hidden rows and error values|5.5
 |**AVERAGE**|Returns the Average of a list of supplied numbers|4
 |**AVERAGEA**|Returns the Average of a list of supplied numbers, counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|4
 |**AVERAGEIF**|Calculates the Average of the cells in a supplied range, that satisfy a given criteria|4
@@ -236,6 +245,9 @@
 |**COUNTBLANK**|Returns the number of blank cells in a supplied range|4
 |**COUNTIF**|Returns the number of cells (of a supplied range), that satisfy a given criteria|4
 |**COUNTIFS**|Returns the number of cells (of a supplied range), that satisfy a set of given criteria|4
+|**COVAR**|Returns covariance, the average of the products of deviations for each data point pair in two data sets.|5.5
+|**COVARIANCE.P**|Returns covariance, the average of the products of deviations for each data point pair in two data sets.|5.5
+|**COVARIANCE.S**|Returns covariance, the average of the products of deviations for each data point pair in two data sets.|5.5
 |**LARGE**|Returns the Kth LARGEST value from a list of supplied numbers, for a given value K|4
 |**LCM**|Returns the Least Common Multiple of two or more supplied numbers|5.1
 |**MAX**|Returns the largest value from a list of supplied numbers|4
@@ -246,9 +258,14 @@
 |**MODE**|Returns the Mode (the most frequently occurring value) of a list of supplied numbers |5.2
 |**MODE.SNGL**|Returns the Mode (the most frequently occurring value) of a list of supplied numbers |5.2
 |**PERCENTILE**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.2
+|**PERCENTILE.EXC**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (exclusive)|5.5
 |**PERCENTILE.INC**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.2
 |**PERCENTRANK**|The Excel Percentrank function calculates the relative position, between 0 and 1 (inclusive), of a specified value within a supplied array.|5.2
+|**PERCENTRANK.EXC**|Returns the rank of a value in a data set, as a percentage (0 - 1 exclusive)|5.5
 |**PERCENTRANK.INC**|The Excel Percentrank.Inc function calculates the relative position, between 0 and 1 (inclusive), of a specified value within a supplied array.|5.2
+|**QUARTILE**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.5
+|**QUARTILE.EXC**|Returns the specified quartile of a set of supplied numbers, based on percentile value 0 - 1 (exclusive) |5.5
+|**QUARTILE.INC**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.5
 |**RANK**|Returns the statistical rank of a given value, within a supplied array of values|4
 |**RANK.AVG**|Returns the statistical rank of a given value, within a supplied array of values (if more than one value has same rank, the average rank is returned) |4
 |**RANK.EQ**|Returns the Mode (the most frequently occurring value) of a list of supplied numbers (if more than one value has same rank, the top rank of that set is returned)|4
@@ -256,11 +273,15 @@
 |**STDEV**|Returns the standard deviation of a supplied set of values (which represent a sample of a population) |4
 |**STDEV.P**|Returns the standard deviation of a supplied set of values (which represent an entire population)|4
 |**STDEV.S**|Returns the standard deviation of a supplied set of values (which represent a sample of a population) |4
+|**STDEVA**|Returns the standard deviation of a supplied set of values (which represent a sample of a population), counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|5.5
 |**STDEVP**|Returns the standard deviation of a supplied set of values (which represent an entire population)|4
+|**STDEVPA**|Returns the standard deviation of a supplied set of values (which represent an entire population), counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|5.5
 |**VAR**|Returns the variance of a supplied set of values (which represent a sample of a population) |4
 |**VAR.P**|Returns the variance of a supplied set of values (which represent an entire population) |5.2
 |**VAR.S**|Returns the variance of a supplied set of values (which represent a sample of a population) |5.2
+|**VARA**|Returns the variance of a supplied set of values (which represent a sample of a population), counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|5.5
 |**VARP**|Returns the variance of a supplied set of values (which represent an entire population) |4
+|**VARPA**|Returns the variance of a supplied set of values (which represent a sample of a population), counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|5.5
 ## Text
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
@@ -268,6 +289,7 @@
 |**CLEAN**|Removes all non-printable characters from a supplied text string|5.0
 |**CONCAT**|Joins together two or more text strings|5.0
 |**CONCATENATE**|Joins together two or more text strings|4
+|**DOLLAR**|Converts a supplied number into text, using a currency format|5.5
 |**EXACT**|Tests if two supplied text strings are exactly the same and if so, returns TRUE; Otherwise, returns FALSE. (case-sensitive)|4
 |**FIND**|Tests if two supplied text strings are exactly the same and if so, returns TRUE; Otherwise, returns FALSE. (case-sensitive)|4
 |**FIXED**|Rounds a supplied number to a specified number of decimal places, and then converts this into text|4
