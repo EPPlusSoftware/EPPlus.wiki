@@ -40,8 +40,9 @@ using (var package = new ExcelPackage(excelFile))
 ### Excel compatibility
 The Formula calculation capabilities of EPPlus is a subset of Excel's - here are some examples that are currently not supported yet by EPPlus: 
 - Array Formulas (applying operators and conditions on combinations of ranges and so called spill over)
-- The Intersect operator 
+- The Intersect operator (space between addresses)
 - References to external workbooks.
+- Addresses in A1-format with more than two parts (> 2 colons)
 
 We are are trying to keep EPPlus compatible with the most common functions in Excel, but it does not support all functions. See this page - [[Supported functions]]. You can also [[add your own implementation|Implementing missing or new Excel functions]] of functions in runtime, see the Samples project (available in a separate repository).
 
