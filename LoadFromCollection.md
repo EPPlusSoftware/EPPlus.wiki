@@ -64,7 +64,7 @@ sheet.Cells["C1"].LoadFromCollection(items, c => {
 
 [[Images/ImportExport/LoadFromColl4.png]]
 
-The [TableStyles enum](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src/EPPlus/Table/enums/TableStyles.cs) gives you over 60 different table styles to pick from!
+The [TableStyles enum](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src/EPPlus/Table/enums/TableStyles.cs) gives you over [60 different table styles](Built-in-Table-styles) to pick from!
 
 ## Headers ##
 The default behaviour of the LoadFromCollection method is to replace underscores with a space - "My_property" will be "My property". But there are a few options to configure this.
