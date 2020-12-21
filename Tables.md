@@ -69,6 +69,19 @@ using(var package = new ExcelPackage(file))
 This will result in the following table
 
 [[Images/Tables2.png]]
+
+## Insert rows/cols
+From EPPlus 5 you can add rows/cols to an existing table, references in affected cells will be updated/shifted. Here is an example where we add a row to an existing table.
+```csharp
+// you can also supply number of new rows as an argument to the AddRow method
+var rowRange = table.AddRow();
+var newRowIx = rowRange.Start.Row;
+sheet.Cells[newRowIx, 1].Value = new DateTimeFormatInfo().GetMonthName(newRowIx);
+sheet.Cells[newRowIx, 2].Value = rnd.Next(10000, 100000);
+sheet.Cells[newRowIx, 3].Formula = $"B{newRowIx} * 0.25";
+sheet.Cells[newRowIx, 4].Formula = $"B{newRowIx} + C{newRowIx}";
+rowRange.Style.Numberformat.Format = "€#,##0.00";
+```
 ## Export the table data to a System.Data.DataTable
 You can export the data in the table range to a DataTable. See the [ToDataTable](ToDataTable) method to explore the possibilities. 
 
