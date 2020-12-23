@@ -8,10 +8,14 @@
 ## Version 5.4
 * Pivot Table Enhancements - Filters, Calculated Columns and Shared Caches
 * [Slicers](https://github.com/EPPlusSoftware/EPPlus/pull/137)
-## Version 5.5-5.6
+## Version 5.5
 * Add support for for controls like, buttons and checkboxes
 * Export range to DataTable.
+## Version 5.6-5.7
+* Custom styles for Tables and Pivot Table
+* Extended functionality for pivot tables.
 * Better support for External references.
+* Improvments to the formula parser.
 ## Short / mid term
 * Improved formula calc engine (performance, more functions/functionality).
 * Improved support for array formulas
