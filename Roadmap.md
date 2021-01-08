@@ -15,7 +15,7 @@
 * Custom styles for Tables and Pivot Table
 * Extended functionality for pivot tables.
 * Better support for External references.
-* Improvments to the formula parser.
+* Improvements to the formula parser.
 ## Short / mid term
 * Improved formula calc engine (performance, more functions/functionality).
 * Improved support for array formulas
