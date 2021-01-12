@@ -1,4 +1,4 @@
-### The following 284 functions are supported by EPPlus 5.5 when evaluating formulas:
+### The following 297 functions are supported by EPPlus 5.5 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
@@ -80,6 +80,7 @@
 |**COUPPCD**|Returns the previous coupon date, before the settlement date|5.2
 |**CUMIPMT**|Calculates the cumulative interest paid between two specified periods|5.2
 |**CUMPRINC**|Calculates the cumulative principal paid on a loan, between two specified periods|5.2
+|**DB**|Calculates the depreciation of an asset for a specified period, using the fixed-declining balance method|5.5
 |**DDB**|Calculates the depreciation of an asset for a specified period, using the double-declining balance method, or some other user-specified method|5.2
 |**DISC**|Calculates the discount rate for a security|5.2
 |**DOLLARDE**|Converts a dollar price expressed as a fraction, into a dollar price expressed as a decimal|5.5
@@ -88,9 +89,11 @@
 |**EFFECT**|Calculates the effective annual interest rate from a supplied Nominal interest rate and number of periods|5.2
 |**FV**|Calculates the future value of an investment with periodic constant payments and a constant interest rate|5.2
 |**FVSCHEDULE**|Calculates the future value of an initial principal, after applying a series of compound interest rates|5.2
+|**INTRATE**|Calculates the interest rate for a fully invested security|5.5
 |**IPMT**|Calculates the interest payment for a given period of an investment, with periodic constant payments and a constant interest rate|5.2
 |**IRR**|Calculates the internal rate of return for a series of periodic cash flows|5.2
 |**ISPMT**|Returns the interest paid during a specified period of an investment|5.2
+|**MDURATION**|Calculates the Macauley modified duration for a security with an assumed par value of $100|5.5
 |**MIRR**|Calculates the internal rate of return for a series of periodic cash flows, considering the cost of the investment and the interest on the reinvestment of cash|5.2
 |**NOMINAL**|Calculates the annual nominal interest rate from a supplied Effective interest rate and number of periods|5.2
 |**NPER**|Returns the number of periods for an investment with periodic constant payments and a constant interest rate|5.2
@@ -124,6 +127,7 @@
 |**ISTEXT**|Tests if a supplied value is text, and if so, returns TRUE; Otherwise, returns FALSE|4
 |**N**|Converts a non-number value to a number, a date to a serial number, the logical value TRUE to 1 and all other values to 0|4
 |**NA**|Returns the Excel #N/A error|4
+|**SHEET**|Returns the sheet number relating to a supplied reference|5.5
 |**TYPE**|Returns information about the data type of a supplied value|4
 ## Logical
 |Function|Description|From EPPlus version|
@@ -236,10 +240,15 @@
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
 |**AGGREGATE**|Performs a specified calculation (e.g. the sum, product, average, etc.) for a list or database, with the option to ignore hidden rows and error values|5.5
+|**AVEDEV**|Returns the average of the absolute deviations of data points from their mean|5.5
 |**AVERAGE**|Returns the Average of a list of supplied numbers|4
 |**AVERAGEA**|Returns the Average of a list of supplied numbers, counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|4
 |**AVERAGEIF**|Calculates the Average of the cells in a supplied range, that satisfy a given criteria|4
 |**AVERAGEIFS**|Calculates the Average of the cells in a supplied range, that satisfy multiple criteria|4
+|**COMPLEX**|Converts user-supplied real and imaginary coefficients into a complex number|5.5
+|**CONFIDENCE**|Returns the confidence interval for a population mean, using a normal distribution|5.5
+|**CONFIDENCE.NORM**|Returns the confidence interval for a population mean, using a normal distribution|5.5
+|**CONFIDENCE.T**|Returns the confidence interval for a population mean, using a Student's t distribution|5.5
 |**COUNT**|Returns the number of numerical values in a supplied set of cells or values|4
 |**COUNTA**|Returns the number of non-blanks in a supplied set of cells or values|4
 |**COUNTBLANK**|Returns the number of blank cells in a supplied range|4
@@ -248,6 +257,10 @@
 |**COVAR**|Returns covariance, the average of the products of deviations for each data point pair in two data sets.|5.5
 |**COVARIANCE.P**|Returns covariance, the average of the products of deviations for each data point pair in two data sets.|5.5
 |**COVARIANCE.S**|Returns covariance, the average of the products of deviations for each data point pair in two data sets.|5.5
+|**DEVSQ**|Returns the sum of the squares of the deviations of a set of data points from their sample mean|5.5
+|**GAMMA**|Return the gamma function value for a supplied number|5.5
+|**GAMMALN**|Calculates the natural logarithm of the gamma function for a supplied value|5.5
+|**GAMMALN.PRECISE**|Calculates the natural logarithm of the gamma function for a supplied value|5.5
 |**LARGE**|Returns the Kth LARGEST value from a list of supplied numbers, for a given value K|4
 |**LCM**|Returns the Least Common Multiple of two or more supplied numbers|5.1
 |**MAX**|Returns the largest value from a list of supplied numbers|4
