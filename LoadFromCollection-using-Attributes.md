@@ -1,5 +1,6 @@
 **From EPPlus 5.5 you can decorate your classes with a new set of attributes from the namespace OfficeOpenXml.Attributes instead of using function parameters. These attributes provides a richer functionality than the previous versions of the functions - you can for example access more of the tables properties, control in which order the columns are mapped to the properties of the class and add calculated columns.**
-
+## Important
+This attributes are only used by the method signature _LoadFromCollection(items)_, i.e. with no other argument than the collection itself. The reason for this is that all the subsequent parameters (like PrintHeaders, TableStyle, etc) can be set via the attributes instead (see below).
 ## Usage
 Here is an example that shows most of the functionality:
 
