@@ -77,6 +77,19 @@ table1.StyleName = "Custom Table Style 1";
 ```
 ### Custom Slicer Styles
 In the same way as you create custom table style you can create named styles from slicers. A named slicer style is created with the `CreateSlicerStyle` method...
+
+```C#
+            //Slicers can also be styled by creating a named style. Here we use the build in Light 5 as a template and changes the font of the slicer.
+            //See Sample 27 for more detailed samples.
+            var slicer = pivotTable4.Fields["CompanyName"].Slicer;
+            var styleName = "CustomSlicerStyle1";
+            var style = pck.Workbook.Styles.CreateSlicerStyle(styleName, eSlicerStyle.Light5);
+            style.WholeTable.Style.Font.Name = "Stencil";
+            slicer.StyleName = styleName;
+```
+[[Images/CustomSlicerStyle1.PNG]]
+
+The slicer styles contains slicer unique elements, like `SelectedItemWithData` in the code below, that can have different styles.
 ```C#
 //Create a named style that applies to slicers with a console feel to the style.
 var customSlicerStyle = p.Workbook.Styles.CreateSlicerStyle(styleName);
@@ -89,3 +102,5 @@ customSlicerStyle.WholeTable.Style.Fill.BackgroundColor.SetColor(Color.Black);
 customSlicerStyle.SelectedItemWithData.Style.Fill.BackgroundColor.SetColor(Color.Gray);
 customSlicerStyle.SelectedItemWithData.Style.Border.BorderAround(ExcelBorderStyle.Thin, Color.DarkGray);
 ```
+
+See [Custom Named Styles sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/27-CustomNamedStyles) or [Custom Named Styles  sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/27-CustomNamedStyles)
