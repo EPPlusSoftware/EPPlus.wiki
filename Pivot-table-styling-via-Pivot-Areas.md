@@ -96,5 +96,8 @@ style4.Conditions.DataFields.Add(pivot3.DataFields[2]);
 style4.Style.NumberFormat.Format = "#,##0.00000";            
 style4.CollapsedLevelsAreSubtotals = true; //Only for the total only. Setting this to false will set the format for the sub items as well
 ```
+This is the output of the first worksheet in sample 17. 
+
+[[Images/PivotTableStyling1.PNG]]
 
 See [Pivot Table Sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/18-PivotTables) or [Pivot Table Sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/18-PivotTables)
