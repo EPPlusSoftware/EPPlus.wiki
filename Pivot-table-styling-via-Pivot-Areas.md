@@ -1,8 +1,9 @@
 Pivot tables can be styled with using special conditions rather than styling via the A1C1 notation.
+As an option to custom styling for individual pivot tables you can create your own custom named table styles as shown [here](Custom-named-table-styles)
 EPPlus from version 5.6 supports this custom styling. 
 
 ## Samples
-The samples below are taken from our sample project, 18-PivotTables - [PivotTablesStylingSample.cs](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/18-PivotTables/PivotTablesStylingSample.cs)
+The samples below are taken from our sample project, [18-PivotTables/PivotTablesStylingSample.cs](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/18-PivotTables/PivotTablesStylingSample.cs)
 
 ### Styling the entire pivot table
 A pivot area defines an area within the pivot table.
@@ -49,7 +50,7 @@ var topRightOffset1 = pivot2.Styles.AddTopEnd("B1");
 topRightOffset1.Style.Border.BorderAround(ExcelBorderStyle.Dotted, eThemeSchemeColor.Text1);
 ```
 
-### Styling areas using with fields and conditions.
+### Styling areas using fields and conditions.
 Pivot areas can also be used to style individual parts of a pivot table. Conditions can be set for column and row fields and their values and data fields. 
 
 This pivot area add the row fields Name, Years and Quarters and will style the "Q4" label with Name: Christina Parker and Year: 2017
@@ -80,7 +81,7 @@ dataItem1.Conditions.DataFields.Add(pivot2.DataFields[2]);  //Freight
 dataItem1.Style.Font.Color.SetColor(Color.DarkMagenta);
 ```
 
-You also have properties on the pivot area to apply the style to a total or grand row/column. 
+You also have properties on the pivot area to apply the style to a totals or grand rows/columns. 
 ```C#
 //Here we mark the grand total cell for the last data column.
 var style2 = pivot3.Styles.AddData();
