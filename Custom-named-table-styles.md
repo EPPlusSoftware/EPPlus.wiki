@@ -1,4 +1,4 @@
-From EPPlus version 5.6 you can create your own custom names table, pivot table or slicer styles. Custom named styles are created via the `ExcelPackage.Workbook.Styles` property. Custom styles can either be created from scratch or use a build-in or another custom style as a template.
+From EPPlus version 5.6 you can create your own custom named table, pivot table or slicer styles. Custom named styles are created via the `ExcelPackage.Workbook.Styles` property. Custom styles can either be created from scratch or use a build-in or another custom style as a template.
 
 The samples below are from our sample project - [Sample 27](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/versions/master/27-CustomNamedStyles)
 ## Samples
