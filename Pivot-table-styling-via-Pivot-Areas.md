@@ -27,7 +27,7 @@ styleLabels.Style.Font.Bold = true;
 ```
 
 ### Styling other parts of the pivot table.
-You can also add styles for other parts of the pivot table like the button fields, top left and right area.
+You can also add styles for other parts of the pivot table like the button fields, top left or right area.
 
 ```C#
 //Styles the area to the left of the column axis button field.
@@ -96,7 +96,7 @@ style4.Conditions.DataFields.Add(pivot3.DataFields[2]);
 style4.Style.NumberFormat.Format = "#,##0.00000";            
 style4.CollapsedLevelsAreSubtotals = true; //Only for the total only. Setting this to false will set the format for the sub items as well
 ```
-This is the output of the first worksheet in sample 17. 
+This is the output of the first worksheet in sample 18. 
 
 [[Images/PivotTableStyling1.PNG]]
 
