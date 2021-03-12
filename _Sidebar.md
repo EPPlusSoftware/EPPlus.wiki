@@ -19,7 +19,7 @@
    * [Implementing missing or new Excel functions](Implementing-missing-or-new-Excel-functions)
 * [Working with filters](Working-with-filters)
 * [Working with slicers](working-with-slicers)
-* [Working with custom named table or slicer styles](Working-with-custom-named-table-or-slicer-styles)
+* [Working with custom named table- or slicer- styles](Working-with-custom-named-table-or-slicer-styles)
 * [Using Themes](Using-Themes)
 * [Shapes, Pictures, Controls and Charts](Shapes,-Pictures,-Controls-and-Charts)
    * [Styling Charts](Styling-Charts)
