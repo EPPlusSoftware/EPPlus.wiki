@@ -1,0 +1,16 @@
+All builds in our Develop branch are build and published on our Nuget feed at AppVeyor.  
+The link is https://ci.appveyor.com/nuget/epplus.  
+
+To add the feed to Visual Studio follow these steps:
+
+1. In the Visual Studio 2019 menu, choose _Tools --> Nuget Package Manager --> Package Manager Settings_.
+1. In the tree view to the left, select Package Sources.
+1. Press the + button and enter a Name and a paste _https://ci.appveyor.com/nuget/epplus_ into the source text box. Press the Update button.
+1. In the Nuget package install window, select the source added.
+1. Check the Include prerelease checkbox. Search for EPPlus and install the package.
+
+The actual Nuget package can also be downloaded locally to setup a local feed usin this URL:
+
+https://ci.appveyor.com/project/EPPlusSoftware/epplus/build/artifacts
+
+
