@@ -1,4 +1,4 @@
-Pivot tables can be styled with using special conditions rather than styling via the A1C1 notation.
+Pivot tables can by styled by using special conditions rather than styling via the A1C1 notation.
 As an option to custom styling for individual pivot tables you can create your own custom named table styles as shown [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Working-with-custom-named-table--or-slicer--styles)
 EPPlus from version 5.6 supports this custom styling. 
 
