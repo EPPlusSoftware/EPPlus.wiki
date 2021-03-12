@@ -1,5 +1,5 @@
 ## What is new in EPPlus 5
-For more detalils see our feature page at our web site, https://www.epplussoftware.com/en/Developers/Features
+For more details see our feature page at our web site, https://www.epplussoftware.com/en/Developers/Features
 #  Filter support
   * Value filters
   * Date group filters
@@ -11,6 +11,8 @@ For more detalils see our feature page at our web site, https://www.epplussoftwa
 * Calculated columns 
 * support for shared caches
 * [Pivot table slicers](Pivot-Table-filters-and-slicers)
+* Create
+* [Style pivot tables using pivot areas](Pivot-table-styling-via-Pivot-Areas)
 # Table Slicers
 * See [this wiki page](Table-filters-and-slicers)
 # Saving Range To Csv or a Data Table
@@ -64,3 +66,7 @@ For more detalils see our feature page at our web site, https://www.epplussoftwa
 * 128 new functions: See full list [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Supported-Functions)
 # Form controls
 * See [this wiki page](Form-Controls)
+# Creating custom named table styles
+* Create custom styles that can be applied to tables, pivot table or both from scratch or use a build in style as template.
+* Create custom styles for slicers from scratch or use a build in style as template.
+* See [this wiki page](Working-with-custom-named-table--or-slicer--styles)]
