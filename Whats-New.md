@@ -69,4 +69,4 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 # Creating custom named table styles
 * Create custom styles that can be applied to tables, pivot table or both from scratch or use a build in style as template.
 * Create custom styles for slicers from scratch or use a build in style as template.
-* See [this wiki page](Working-with-custom-named-table--or-slicer--styles)]
+* See [this wiki page](Working-with-custom-named-table--or-slicer--styles)
