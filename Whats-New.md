@@ -11,7 +11,7 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 * Calculated columns 
 * support for shared caches
 * [Pivot table slicers](Pivot-Table-filters-and-slicers)
-* Create
+* Create and modify custom pivot table styles
 * [Style pivot tables using pivot areas](Pivot-table-styling-via-Pivot-Areas)
 # Table Slicers
 * See [this wiki page](Table-filters-and-slicers)
