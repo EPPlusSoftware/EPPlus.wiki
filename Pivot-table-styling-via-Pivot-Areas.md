@@ -13,7 +13,7 @@ var styleWholeTable = pivotTable1.Styles.AddWholeTable();
 styleWholeTable.Style.Font.Name = "Times New Roman";
 styleWholeTable.Style.Font.Color.SetColor(eThemeSchemeColor.Accent2);
 ```
-You can also specify a specific style for all Labels...
+You can also specify a style for all Labels...
 ```C#
 var styleLabels = pivot1.Styles.AddAllLabels();
 styleLabels.Style.Font.Color.SetColor(eThemeSchemeColor.Accent4);
