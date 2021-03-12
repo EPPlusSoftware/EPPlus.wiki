@@ -39,4 +39,5 @@
 ## [Branching strategy and CI](Branching-strategy-and-CI)
 ## [Roadmap](Roadmap)
 ## [License FAQ](https://epplussoftware.com/LicenseOverview/LicenseFAQ)
+## [Using our Develop Nuget Feed](Using-our-Develop-Nuget-Feed)
 ## [FAQ](FAQ)
