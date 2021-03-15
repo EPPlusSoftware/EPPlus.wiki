@@ -1,4 +1,4 @@
-**Tables can be created via the Tables property in the ExcelWorksheet class. EPPlus has [60 built in table styles](Built-in-Table-styles) to choose from and many parameters to configure the appearence of the table**
+**Tables can be created via the Tables property in the ExcelWorksheet class. EPPlus has [60 built in table styles](Built-in-Table-styles) to choose from and many parameters to configure the appearence of the table. From EPPlus 5.6 you can also create and modify [custom table styles](Custom-Table-Styles).**
 
 ## Add a table to a worksheet
 Here is an example that will help you getting started with Excel Tables.
@@ -104,6 +104,6 @@ using (var package = new ExcelPackage(file))
 }
 ```
 
-See [Table-filters-and-slicers](Table-filters-and-slicers) for more advanced usage and [Built in Table styles](Built-in-Table-styles) to explore the table styles.
+See [Table-filters-and-slicers](Table-filters-and-slicers) for more advanced usage and [Built in Table styles](Built-in-Table-styles)/[custom table styles](Custom-Table-Styles) to explore the table styles.
 
-See sample 4 & 5 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
+See sample 4, 5 and 28 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
