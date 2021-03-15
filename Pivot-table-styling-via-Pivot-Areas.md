@@ -1,5 +1,5 @@
-Pivot tables can be styled with using special conditions rather than styling via the A1C1 notation.
-As an option to custom styling for individual pivot tables you can create your own custom named table styles as shown [here](Custom-named-table-styles)
+Pivot tables can by styled by using special conditions rather than styling via the A1C1 notation.
+As an option to custom styling for individual pivot tables you can create your own custom named table styles as shown [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Working-with-custom-named-table--or-slicer--styles)
 EPPlus from version 5.6 supports this custom styling. 
 
 ## Samples
@@ -13,7 +13,7 @@ var styleWholeTable = pivotTable1.Styles.AddWholeTable();
 styleWholeTable.Style.Font.Name = "Times New Roman";
 styleWholeTable.Style.Font.Color.SetColor(eThemeSchemeColor.Accent2);
 ```
-You can also specify a specific style for all Labels...
+You can also specify a style for all Labels...
 ```C#
 var styleLabels = pivot1.Styles.AddAllLabels();
 styleLabels.Style.Font.Color.SetColor(eThemeSchemeColor.Accent4);
@@ -27,7 +27,7 @@ styleLabels.Style.Font.Bold = true;
 ```
 
 ### Styling other parts of the pivot table.
-You can also add styles for other parts of the pivot table like the button fields, top left and right area.
+You can also add styles for other parts of the pivot table like the button fields, top left or right area.
 
 ```C#
 //Styles the area to the left of the column axis button field.
@@ -96,5 +96,8 @@ style4.Conditions.DataFields.Add(pivot3.DataFields[2]);
 style4.Style.NumberFormat.Format = "#,##0.00000";            
 style4.CollapsedLevelsAreSubtotals = true; //Only for the total only. Setting this to false will set the format for the sub items as well
 ```
+This is the output of the first worksheet in sample 18. 
+
+[[Images/PivotTableStyling1.PNG]]
 
 See [Pivot Table Sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/18-PivotTables) or [Pivot Table Sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/18-PivotTables)

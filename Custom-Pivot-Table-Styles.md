@@ -1,43 +1,9 @@
-From EPPlus version 5.6 you can create your own custom named table, pivot table or slicer styles. Custom named styles are created via the `ExcelPackage.Workbook.Styles` property. Custom styles can either be created from scratch or use a build-in or another custom style as a template.
+From EPPlus version 5.6 you can create your own custom pivot table styles. Custom named styles are created via the `ExcelPackage.Workbook.Styles` property. Custom styles can either be created from scratch or use a build-in or another custom style as a template.
 
 The samples below are from our sample project - [Sample 27](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/versions/master/27-CustomNamedStyles)
 ## Samples
-### Custom table and pivot table styles
-Tables and Pivot tables can share the same styles or be created to apply to tables or pivot table only.
-```C#
-//Create a named style used for tables only.
-var customTableStyle = p.Workbook.Styles.CreateTableStyle("Custom Table Style 1");
-```
-The returned object exposes properties to set styles for different elements of a table.
-```C#
-customTableStyle.WholeTable.Style.Font.Color.SetColor(eThemeSchemeColor.Text2);
-customTableStyle.HeaderRow.Style.Font.Bold = true;
-customTableStyle.HeaderRow.Style.Font.Italic = true;
-
-customTableStyle.HeaderRow.Style.Fill.Style = eDxfFillStyle.GradientFill;
-customTableStyle.HeaderRow.Style.Fill.Gradient.Degree = 90;
-
-var c1 = customTableStyle.HeaderRow.Style.Fill.Gradient.Colors.Add(0);
-c1.Color.SetColor(Color.LightGreen);
-
-var c3 = customTableStyle.HeaderRow.Style.Fill.Gradient.Colors.Add(100);
-c3.Color.SetColor(Color.DarkGreen);
-
-customTableStyle.TotalRow.Style.Font.Italic = true;
-```
-Elements setting style for stripes also exposes the BandSize property to set the number of stripes used.
-```C#
-var customTableStyle = p.Workbook.Styles.CreateTableStyle(styleName, TableStyles.Dark11);
-
-//Set the stripe size to 2 rows for both the both the first and second row stripes element.
-customTableStyle.FirstRowStripe.BandSize = 2;
-customTableStyle.FirstRowStripe.Style.Fill.BackgroundColor.SetColor(Color.LightGreen);
-
-customTableStyle.SecondRowStripe.BandSize = 2;
-customTableStyle.SecondRowStripe.Style.Fill.BackgroundColor.SetColor(Color.LightSkyBlue);
-```
-
-Pivot table styles will expose other parts than a table style.
+### Custom pivot table styles
+A custom pivot table style is created via the `CreatePivotTableStyle` or the `CreateTableAndPivotTableStyle` method. 
 ```C#
 //Create a named style that applies only to pivot tables.
 var customPivotTableStyle = p.Workbook.Styles.CreatePivotTableStyle(styleName);
@@ -55,15 +21,6 @@ c1.Color.SetColor(Color.LightBlue);
 
 var c3 = customPivotTableStyle.HeaderRow.Style.Fill.Gradient.Colors.Add(100);
 c3.Color.SetColor(Color.DarkCyan);
-```
-Custom styles can also be created using another style as a template:
-```C#
-//Create a new custom table style with the build in style Dark11 as template.
-var customTableStyle = p.Workbook.Styles.CreateTableStyle(styleName, TableStyles.Dark11);
-//Then set the header and total row font to italic.
-customTableStyle.HeaderRow.Style.Font.Italic = true;
-customTableStyle.TotalRow.Style.Font.Italic = true;
-```
 You can also create a named table style that can be applied to both tables and pivot tables.
 This style will have all elements for both tables and pivot tables.
 ```C#
@@ -77,6 +34,19 @@ table1.StyleName = "Custom Table Style 1";
 ```
 ### Custom Slicer Styles
 In the same way as you create custom table style you can create named styles from slicers. A named slicer style is created with the `CreateSlicerStyle` method...
+
+```C#
+            //Slicers can also be styled by creating a named style. Here we use the build in Light 5 as a template and changes the font of the slicer.
+            //See Sample 27 for more detailed samples.
+            var slicer = pivotTable4.Fields["CompanyName"].Slicer;
+            var styleName = "CustomSlicerStyle1";
+            var style = pck.Workbook.Styles.CreateSlicerStyle(styleName, eSlicerStyle.Light5);
+            style.WholeTable.Style.Font.Name = "Stencil";
+            slicer.StyleName = styleName;
+```
+[[Images/CustomSlicerStyle1.PNG]]
+
+The slicer styles contains slicer unique elements, like `SelectedItemWithData` in the code below, that can have different styles.
 ```C#
 //Create a named style that applies to slicers with a console feel to the style.
 var customSlicerStyle = p.Workbook.Styles.CreateSlicerStyle(styleName);
@@ -89,3 +59,5 @@ customSlicerStyle.WholeTable.Style.Fill.BackgroundColor.SetColor(Color.Black);
 customSlicerStyle.SelectedItemWithData.Style.Fill.BackgroundColor.SetColor(Color.Gray);
 customSlicerStyle.SelectedItemWithData.Style.Border.BorderAround(ExcelBorderStyle.Thin, Color.DarkGray);
 ```
+
+See [Custom Named Styles sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/27-CustomNamedStyles) or [Custom Named Styles  sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/27-CustomNamedStyles)
