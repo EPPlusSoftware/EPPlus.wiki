@@ -12,7 +12,7 @@
 * Add support for [Form controls](https://github.com/EPPlusSoftware/EPPlus/wiki/Form-Controls) like, buttons and checkboxes
 * Export range to DataTable.
 ## Version 5.6
-* Custom styles for Tables and Pivot Table and slicers
+* [Custom styles for Tables and Pivot Table and slicers](Working-with-custom-named-table--or-slicer--styles)
 * Styling for tables.
 * Extended functionality for pivot tables.
 ## Version 5.7-5.8
