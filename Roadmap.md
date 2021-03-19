@@ -14,7 +14,7 @@
 ## Version 5.6
 * [Custom styles for Tables and Pivot Table and slicers](Working-with-custom-named-table--or-slicer--styles)
 * Styling for tables.
-* Extended functionality for pivot tables.
+* [Pivot table styling via Pivot Areas](Pivot-table-styling-via-Pivot-Areas)
 ## Version 5.7-5.8
 * Extended functionality for pivot tables.
 * Better support for External references in the formula parser. 
