@@ -11,10 +11,13 @@
 ## Version 5.5
 * Add support for [Form controls](https://github.com/EPPlusSoftware/EPPlus/wiki/Form-Controls) like, buttons and checkboxes
 * Export range to DataTable.
-## Version 5.6-5.7
-* Custom styles for Tables and Pivot Table
+## Version 5.6
+* Custom styles for Tables and Pivot Table and slicers
+* Styling for tables.
 * Extended functionality for pivot tables.
-* Better support for External references.
+## Version 5.7-5.8
+* Extended functionality for pivot tables.
+* Better support for External references in the formula parser. 
 * Improvements to the formula parser.
 ## Short / mid term
 * Improved formula calc engine (performance, more functions/functionality).
