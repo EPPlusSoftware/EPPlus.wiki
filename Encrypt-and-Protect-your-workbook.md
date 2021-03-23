@@ -44,4 +44,4 @@ using (ExcelPackage package = new ExcelPackage(new FileInfo("MyEncryptedFile.xls
     Console.WriteLine(package.Workbook.Worksheets["MyWorksheet"].Cells["A1"]);
 }
 ```
-Encryption and protection of your workbook is shown i [Sample 19-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/19-EncryptionAndProtection/EncryptionAndProtectionSample.cs) or [Sample 19-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/19-EncryptionAndProtection/EncryptionAndProtectionSample.cs)
+Encryption and protection of your workbook is shown in [Sample 19-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/19-EncryptionAndProtection/EncryptionAndProtectionSample.cs) or [Sample 19-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/19-EncryptionAndProtection/EncryptionAndProtectionSample.cs)
