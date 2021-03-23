@@ -117,3 +117,27 @@ sheet.Cells["C1"].LoadFromCollection(items, c => {
         }
 });
 ```
+## Hyperlinks ##
+From EPPlus version 5.6.1 a class exposing an property of type `Uri` or `ExcelHyperLink` will set the hyperlink property for cells in that column.  
+This example shows how to add a 'Mail To' property, setting the displayed text to the Name:
+```csharp
+public ExcelHyperLink MailTo
+{
+    get
+    {
+        var url = new ExcelHyperLink("mailto:" + EMailAddress);
+        url.Display = Name;
+        return url;
+    }
+}
+```
+The ExcelHyperLink class can also be used to create links to cells inside the workbook.
+
+To add a column with url's, just create a property of type `Uri` in your class:
+```csharp
+public Uri Url
+{
+    get;
+    set;
+}
+```
