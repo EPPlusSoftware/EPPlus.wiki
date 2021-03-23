@@ -1,5 +1,5 @@
 EPPlus 5 support creating and loading themes. Themes can be created or loaded via the `Workbook.ThemeManager`.
-A theme can be exported from Excel using the thmx format an then loaded via EPPLus:
+A theme can be exported from Excel using the thmx format and then loaded via EPPLus:
 ```C#
    package.Workbook.ThemeManager.Load(FileInputUtil.GetFileInfo("15-ChartsAndThemes", "integral.thmx"));
 ```
