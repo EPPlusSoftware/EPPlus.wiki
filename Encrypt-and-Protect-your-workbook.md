@@ -1,6 +1,6 @@
 EPPlus supports both setting protection and reading and writing encrypted packages.  
 ## Protection
-Protection can be set both on the workbook and the worksheet level. 
+Protection can be set both on the workbook and the worksheet level.   
 This example locks the window and the structure and sets a password.
 ```csharp
 package.workbook.Protection.LockWindows = true;
@@ -16,7 +16,7 @@ To do that you can set the `IsEncrypted` property:
     //The file can be opened by EPPlus by providing an empty string as password ("")
     package.Encryption.IsEncrypted = true;
 ```
-Worksheets can also be protected by using the worksheets Protection property:
+Worksheets can also be protected by using the worksheets `Protection` property.  
 Here is an example of how you can lock cells in a worksheet:
 ```csharp
 sheet.Protection.AllowSelectLockedCells = false;
