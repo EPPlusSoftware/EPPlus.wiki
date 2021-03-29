@@ -1,4 +1,4 @@
-All builds in our Develop branch are build and published on our Nuget feed at AppVeyor.  
+All builds in our 'develop' branch are build and published on our Nuget feed at AppVeyor.  
 The link is https://ci.appveyor.com/nuget/epplus.  
 
 To add the feed to Visual Studio follow these steps:
