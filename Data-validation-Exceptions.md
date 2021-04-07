@@ -40,6 +40,6 @@ v.ShowErrorMessage = true;
 
 Please note that the above only is relevant if your formula changes from refering within the same worksheet to refering to another worksheet or vice versa. But we recommend to always set the ExcelFormula after any other property to avoid this side effect.
 ### DataValidationFormulaTooLongException
-This Exception was introduced in EPPlus 5.6.1, in previous versions this was an `System.InvalidOperationException`. The DataValidationFormulaTooLongException inherits the `System.InvalidOperationException` for backward compatibility.
+This Exception was introduced in EPPlus 5.6.1, in previous versions this was a `System.InvalidOperationException`. The DataValidationFormulaTooLongException inherits the `System.InvalidOperationException`.
 
 The length of a data validation formula must not exceed 255 characters.
