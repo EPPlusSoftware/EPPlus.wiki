@@ -26,6 +26,18 @@ var v = sheet1.Cells["A1"].DataValidation.AddListDataValidation();
 v.ShowErrorMessage = true;
 v.Formula.ExcelFormula = "sheet2!A1:A2";
 ```
+You can also use the data validations IsStale property and reload it from the worksheet if needed:
+```csharp
+var v = sheet1.Cells["A1"].DataValidation.AddListDataValidation();
+v.Formula.ExcelFormula = "extlist_sheet2!A1:A2";
+if(v.IsStale)
+{
+    // reload the data validation from the workbook
+    v = sheet1.DataValidations.Find(x => x.Uid == v.Uid).As.ListValidation;
+}
+v.ShowErrorMessage = true;
+```
+
 Please note that the above only is relevant if your formula changes from refering within the same worksheet to refering to another worksheet or vice versa. But we recommend to always set the ExcelFormula after any other property to avoid this side effect.
 ### DataValidationFormulaTooLongException
 This Exception was introduced in EPPlus 5.6.1, in previous versions this was an `System.InvalidOperationException`. The DataValidationFormulaTooLongException inherits the `System.InvalidOperationException` for backward compatibility.
