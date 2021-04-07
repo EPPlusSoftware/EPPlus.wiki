@@ -1,4 +1,4 @@
-**When working with Data validations EPPlus can under some circumstances throw some specialiced Exceptions. These Exceptions resides in the `OfficeOpenXml.DataValidation.Exceptions` namespace.**
+**When working with Data validations EPPlus can under some circumstances throw some specialised Exceptions. These Exceptions resides in the `OfficeOpenXml.DataValidation.Exceptions` namespace.**
 ## DataValidationStaleException
 This Exception is introduced in EPPlus 5.6.1. It inherits `System.InvalidOperationException`.
 
