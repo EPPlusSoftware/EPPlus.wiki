@@ -1,6 +1,6 @@
 **When working with Data validations EPPlus can under some circumstances throw some specialised Exceptions. These Exceptions resides in the `OfficeOpenXml.DataValidation.Exceptions` namespace.**
 ## DataValidationStaleException
-This Exception is introduced in EPPlus 5.6.1. It inherits `System.InvalidOperationException`.
+This Exception is introduced in EPPlus 5.6.2. It inherits `System.InvalidOperationException`.
 
 As you might know EPPlus saves workbooks in the Office Open XML format (which is also used by various spreadsheet applications such as Excel). In this format the formulas of data validations can only refer to the worksheet where they resides. To allow the formulas to refer to other worksheets the data validation must be moved from one part of the xml structure to another. Currently EPPlus 5 supports this for two data validation types: _List_ and _Custom_ validations.
 
@@ -40,6 +40,6 @@ v.ShowErrorMessage = true;
 
 Please note that the above only is relevant if your formula changes from refering within the same worksheet to refering to another worksheet or vice versa. But we recommend to always set the ExcelFormula after any other property to avoid this side effect.
 ### DataValidationFormulaTooLongException
-This Exception was introduced in EPPlus 5.6.1, in previous versions this was a `System.InvalidOperationException`. The DataValidationFormulaTooLongException inherits the `System.InvalidOperationException`.
+This Exception was introduced in EPPlus 5.6.2, in previous versions this was a `System.InvalidOperationException`. The DataValidationFormulaTooLongException inherits the `System.InvalidOperationException`.
 
 The length of a data validation formula must not exceed 255 characters.
