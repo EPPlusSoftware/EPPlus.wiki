@@ -26,7 +26,7 @@ var v = sheet1.Cells["A1"].DataValidation.AddListDataValidation();
 v.ShowErrorMessage = true;
 v.Formula.ExcelFormula = "sheet2!A1:A2";
 ```
-You can also use the data validations IsStale property and reload it from the worksheet if needed:
+You can also use the data validations `IsStale` property and reload it from the worksheet if needed:
 ```csharp
 var v = sheet1.Cells["A1"].DataValidation.AddListDataValidation();
 v.Formula.ExcelFormula = "extlist_sheet2!A1:A2";
