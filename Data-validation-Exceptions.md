@@ -2,7 +2,7 @@
 ## DataValidationStaleException
 This Exception is introduced in EPPlus 5.6.1. It inherits `System.InvalidOperationException`.
 
-As you might know EPPlus saves workbooks in the Office Open XML format (which is also used by various spreadsheet applications such as Excel). In this format the formulas of data validations can only refer to the worksheet where they resides. To allow the formulas to refer to other worksheets the data validation must be moved from one part of the xml structure to another. Currently EPPlus supports this for two data validation types: _List_ and _Custom_ validations.
+As you might know EPPlus saves workbooks in the Office Open XML format (which is also used by various spreadsheet applications such as Excel). In this format the formulas of data validations can only refer to the worksheet where they resides. To allow the formulas to refer to other worksheets the data validation must be moved from one part of the xml structure to another. Currently EPPlus 5 supports this for two data validation types: _List_ and _Custom_ validations.
 
 What happens behind the scenes is that when EPPlus discovers that a formula refers to another worksheet it moves the data validation to another place in the xml. When this happens the data validation you have a reference to might become stale. This should be resolved by always setting the ExcelFormula property of the data validations last. When EPPlus detects that a property is changed on a stale data validation it will throw a DataValidationStaleException.
 
@@ -26,6 +26,7 @@ var v = sheet1.Cells["A1"].DataValidation.AddListDataValidation();
 v.ShowErrorMessage = true;
 v.Formula.ExcelFormula = "sheet2!A1:A2";
 ```
+Please note that the above only is relevant if your formula changes from refering within the same worksheet to refering to another worksheet or vice versa. But we recommend to always set the ExcelFormula after any other property to avoid this side effect.
 ### DataValidationFormulaTooLongException
 This Exception was introduced in EPPlus 5.6.1, in previous versions this was an `System.InvalidOperationException`. The DataValidationFormulaTooLongException inherits the `System.InvalidOperationException` for backward compatibility.
 
