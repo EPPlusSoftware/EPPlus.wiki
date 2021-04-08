@@ -10,6 +10,7 @@
 * [Formatting and styling](Formatting-and-styling)
 * [Conditional formatting](Conditional-formatting)
 * [Data validation](Data-validation)
+   * [Data validation exceptions](Data-validation-Exceptions)
 * [Comments](Comments-and-Threaded-Comments)
    * [Comments/Notes](Adding-a-comment)
    * [Threaded Comments](Threaded-Comments)
