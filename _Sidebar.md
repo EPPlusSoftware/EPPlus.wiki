@@ -35,6 +35,7 @@
    * [Pivot table filters and slicers](Pivot-Table-filters-and-slicers)
    * [Pivot table styling via pivot areas](Pivot-table-styling-via-Pivot-Areas)
    * [Custom pivot table styles](Custom-Pivot-Table-Styles)
+   * [Expanding and collapsing Pivot Table items](Expanding-and-collapsing-Pivot-Table-items)
 * [Encrypt and Protect your workbook](Encrypt-and-Protect-your-workbook)
 * [VBA](VBA)
 ### [Branching strategy and CI](Branching-strategy-and-CI)
