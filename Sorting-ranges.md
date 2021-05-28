@@ -1,7 +1,9 @@
-**EPPlus has a new interface for sorting ranges from version 5.7. With this interface you can sort a range on one or multiple columns based on cell values in ascending or descending order. You can also use a custom list to define the sort order. EPPlus will also update the _SortState_ in the Office Open Xml, so the configuration of your last sort operation on a worksheet will be visible in your spreadsheet program.**
+**EPPlus has a new interface and extended functionality for sorting ranges from version 5.7. With this interface you can either sort the rows of a range on one or multiple columns (top-down) or sort the columns of a range on one or multiple rows - in both cases sorting is based on cell values. Ascending as well as descending sort direction is supported. You can also use a custom list to define the sort order. EPPlus will also update the _SortState_ in the Office Open Xml, so the configuration of your last sort operation on a worksheet will be visible in your spreadsheet program.**
+
+**When EPPlus sorts a range hyperlinks, comments, formulas and metadata of the cells will be adjusted to the new cell address in the spreadsheet.**
 ## The Sort function
 A range in EPPlus has a Sort function - this function has several different signatures but in this example we will use the variant that takes a lambda (_Action&lt;RangeSortOptions&gt;_) as a parameter.
-## Examples
+## Examples sort rows by columns (top-down)
 ### Sort on one column ascending
 ```csharp
 // The Column function takes the zero based column index in the range
@@ -28,4 +30,26 @@ A custom list can be used when you want to define your own sort order. In this c
 ```csharp
 // The Column function takes the zero based column index in the range
 worksheet.Cells["A1:D15"].Sort(x => x.SortBy.Column(0).ThenSortBy.Column(2).UsingCustomList("S", "M", "L", "XL").ThenSortBy.Column(3));
+```
+## Examples sort columns by rows (Left to right)
+### Sort on one row ascending
+```csharp
+// The Row function takes the zero based row index in the range
+worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0));
+```
+### Sort on one row descending
+```csharp
+// The Row function takes the zero based row index in the range
+worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0, eSortDirection.Descending));
+```
+### Sort on three rows, the two first ascending, the last descending
+```csharp
+// The Rowfunction takes the zero based row index in the range
+worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0).ThenSortBy.Row(2).ThenSortBy.Row(3, eSortDirection.Descending));
+```
+### Sort on one row using a custom list
+A custom list can be used when you want to define your own sort order. In this case we use a list for T-shirt sizes with sort order from S to XL.
+```csharp
+// The Row function takes the zero based row index in the range
+worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0).UsingCustomList("S", "M", "L", "XL"));
 ```
