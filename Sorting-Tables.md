@@ -31,3 +31,12 @@ A custom list can be used when you want to define your own sort order. In this c
 // The Column function takes the zero based column index in the range
 table.Sort(x => x.SortBy.Column(0).ThenSortBy.Column(2).UsingCustomList("S", "M", "L", "XL").ThenSortBy.ColumnNamed("Price"));
 ```
+## Ignore case
+Here is an example of configure your sort to ignore case. In Excel this is set once for the entire sort, so it works the same with EPPlus for compatibility reasons. The SortState´s _CaseSensitive_ property will be set to true if CompareOptions is either _IgnoreCase_ or _OrdinalIgnoreCase_.
+```csharp
+table.Sort(x =>
+{
+    x.CompareOptions = CompareOptions.IgnoreCase;
+    x.SortBy.Column(0).UsingCustomList("S", "M", "L").ThenSortBy.Column(1);
+});
+```
