@@ -51,6 +51,8 @@ table.Sort(x => x.SortBy.ColumnNamed("Size").UsingCustomList("S", "M", "L", "XL"
 
 _Screenshot from Excel 2019_
 
-If you open the sort configuration in Excel 2019 (right click the table => Sort => Custom sort), the sort set by EPPlus will be set.
+If you open the sort configuration in Excel 2019 (right click the table => Sort => Custom sort), the sort set by EPPlus will be filled in.
 
 [[/Images/TableSort_1.png]]
+
+You can read the Sort state via the ExcelTable.SortState property. Modifying it will not trigger a new sort by EPPlus.
