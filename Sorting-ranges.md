@@ -2,7 +2,7 @@
 
 **When EPPlus sorts a range hyperlinks, comments, formulas and metadata of the cells will be adjusted to the new cell address in the spreadsheet.**
 ## The Sort function
-A range in EPPlus has a Sort function - this function has several different signatures but in this example we will use the variant that takes a lambda (_Action&lt;RangeSortOptions&gt;_) as a parameter.
+A range in EPPlus has a Sort function - this function has several different signatures but in this examples we will use the variant that takes a lambda (_Action&lt;RangeSortOptions&gt;_) as a parameter.
 ## Examples sort rows by columns (top-down)
 ### Sort on one column ascending
 ```csharp
@@ -31,6 +31,15 @@ A custom list can be used when you want to define your own sort order. In this c
 // The Column function takes the zero based column index in the range
 worksheet.Cells["A1:D15"].Sort(x => x.SortBy.Column(0).ThenSortBy.Column(2).UsingCustomList("S", "M", "L", "XL").ThenSortBy.Column(3));
 ```
+### Adding sort conditions without the fluent syntax.
+Using the previous example.
+```csharp
+var options = RangeSortOptions.Create();
+var builder = options.SortBy.Column(0);
+builder.ThenSortBy.Column(2).UsingCustomList("S", "M", "L", "XL");
+builder.ThenSortBy.Column(3);
+worksheet.Cells["A1:D15"].Sort(options);
+```
 ## Examples sort columns by rows (Left to right)
 ### Sort on one row ascending
 ```csharp
@@ -52,4 +61,13 @@ A custom list can be used when you want to define your own sort order. In this c
 ```csharp
 // The Row function takes the zero based row index in the range
 worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0).UsingCustomList("S", "M", "L", "XL"));
+```
+## Ignore case
+Here is an example of configure your sort to ignore case. In Excel this is set once for the entire sort, so it works the same with EPPlus for compatibility reasons. The SortState´s _CaseSensitive_ property will be set to true if CompareOptions is either _IgnoreCase_ or _OrdinalIgnoreCase_.
+```csharp
+sheet.Cells["A1:E2"].Sort(x =>
+{
+    x.CompareOptions = CompareOptions.IgnoreCase;
+    x.SortLeftToRightBy.Row(0).UsingCustomList("S", "M", "L").ThenSortBy.Row(1);
+});
 ```
