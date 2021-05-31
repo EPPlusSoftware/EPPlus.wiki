@@ -40,3 +40,17 @@ table.Sort(x =>
     x.SortBy.Column(0).UsingCustomList("S", "M", "L").ThenSortBy.Column(1);
 });
 ```
+## Sort state
+With the new sorting functionality added in v 5.7 EPPlus also updates the table's SortState. This means that the sort configuration will be visible in Excel. In this example we use the following sort:
+```csharp
+table.Sort(x => x.SortBy.ColumnNamed("Size").UsingCustomList("S", "M", "L", "XL")
+                    .ThenSortBy.ColumnNamed("Price", eSortDirection.Descending)
+                    .ThenSortBy.Column(2).UsingCustomList("Blue", "Yellow"));
+```
+[[/Images/TableSort_2.png]]
+
+_Screenshot from Excel 2019_
+
+If you open the sort configuration in Excel 2019 (right click the table => Sort => Custom sort), the sort set by EPPlus will be set.
+
+[[/Images/TableSort_1.png]]
