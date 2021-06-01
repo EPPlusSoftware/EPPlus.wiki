@@ -73,3 +73,5 @@ sheet.Cells["A1:E2"].Sort(x =>
 ```
 ## Sort state
 With the new sorting functionality added in v 5.7 EPPlus also updates the worksheet's SortState. This means that the sort configuration will be visible in Excel - if you have autofilters on the row directly above the sorted range there will be arrows on the filter showing the sort direction.
+
+You can read the sort state via the _ExcelWorksheet.SortState_ property.
