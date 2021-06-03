@@ -25,6 +25,7 @@ A custom list can be used when you want to define your own sort order. In this c
 // The Column function takes the zero based column index in the range
 worksheet.Cells["A1:D15"].Sort(x => x.SortBy.Column(0).UsingCustomList("S", "M", "L", "XL"));
 ```
+Note that if you sort using a custom list a sort order argument (ascending/descending) will be ignored if present. When using a custom list the set will always be sorted by the custom list in ascending order and non matching items will be sorted in ascending order below the items that matches the custom list.
 ### Sort on three columns using a custom list on the second level
 A custom list can be used when you want to define your own sort order. In this case we use a list for T-shirt sizes with sort order from S to XL.
 ```csharp
@@ -62,6 +63,7 @@ A custom list can be used when you want to define your own sort order. In this c
 // The Row function takes the zero based row index in the range
 worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0).UsingCustomList("S", "M", "L", "XL"));
 ```
+Note that if you sort using a custom list a sort order argument (ascending/descending) will be ignored if present. When using a custom list the set will always be sorted by the custom list in ascending order and non matching items will be sorted in ascending order to the right of the items that matches the custom list.
 ## Ignore case
 Here is an example of configure your sort to ignore case. In Excel this is set once for the entire sort, so it works the same with EPPlus for compatibility reasons. The SortState´s _CaseSensitive_ property will be set to true if CompareOptions is either _IgnoreCase_ or _OrdinalIgnoreCase_.
 ```csharp
