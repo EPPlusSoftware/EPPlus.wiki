@@ -25,6 +25,7 @@ A custom list can be used when you want to define your own sort order. In this c
 // The Column function takes the zero based column index in the range
 table.Sort(x => x.SortBy.Column(0).UsingCustomList("S", "M", "L", "XL"));
 ```
+Note that if you sort using a custom list a sort order argument (ascending/descending) will be ignored if present. When using a custom list the set will always be sorted by the custom list in ascending order and non matching items will be sorted in ascending order below the items that matches the custom list.
 ### Sort on three columns using a custom list on the second level
 A custom list can be used when you want to define your own sort order. In this case we use a list for T-shirt sizes with sort order from S to XL.
 ```csharp
