@@ -20,9 +20,9 @@ The external references can be found in the `package.Workbook.ExternalReferences
 ```C#
 var externalWorkbook=p.Workbook.ExternalReferences[0].As.ExternalWorkbook;
 var address = $"'[{externalWorkbook.Index}]Sheet 1'!F38"`
-//Prints '[1]Sheet 1'!F38
+//The first external reference in the collection will have `Index` 1, setting the `address` to '[1]Sheet 1'!F38
 ```
-
+Note that the Index should be included in the single quotes if the worksheet name contains spaces or other characters that need to be wrapped.
 ### The External Workbook Cache
 ...
 
