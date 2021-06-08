@@ -1,5 +1,5 @@
-**EPPlus from version 5.7 supports external references via the `Workbook.ExternalReference` collection.
-This includes support for using the external workbooks in the formula calculation. By default EPPlus will use the external workbook cache saved with the workbook, but you can also load the external workbook, and use the values directly from another package.**
+**EPPlus from version 5.7 supports external references via the `Workbook.ExternalReference` collection.**
+**This includes support for using the external workbooks in the formula calculation. By default EPPlus will use the external workbook cache saved with the workbook, but you can also load the external workbook, and use the values directly from another package.**
 
 Version 5.7 supports:
 * Formula calculation via the external workbook cache or via loading and calculating the external package directly.
