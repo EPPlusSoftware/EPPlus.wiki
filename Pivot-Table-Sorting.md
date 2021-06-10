@@ -1,4 +1,4 @@
-You can sort pivot tables by setting the PivotTable Field - `Sort` Property. 
+You can sort pivot tables by setting the PivotTable Field - `Sort` property. 
 ```C#
 rf.Sort = eSortType.Ascending;
 ```
