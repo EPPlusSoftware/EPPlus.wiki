@@ -1,4 +1,4 @@
-**EPPlus from version 5.7 supports external references via the `Workbook.ExternalReference` collection.**
+**EPPlus from version 5.7 supports external references via the `Workbook.ExternalReferences` collection.**
 **This includes support for using the external workbooks in the formula calculation. By default EPPlus will use the external workbook cache saved with the workbook, but you can also load the external workbook, and use the values directly from another package.**
 
 Version 5.7 supports:
@@ -56,7 +56,8 @@ var externalWorkbook = p.Workbook.ExternalReferences.AddExternalWorkbook(externa
 This adds a reference to the workbook so it can be accessed in formulas. Use the `Index` of the `externalWorkbook` to access it in formulas.
 
 ### Breaking links
-...
+EPPlus will break any formula links to an external workbook when it's removed.
+To remove an external workbook use the `Remove` or `RemoveAt` methods of the `ExternalReferences` collection
 
 ### Limitation of external links in EPPlus
 * Formula calculation - Formula dependency chains is currently limited within a package. This means that circular references between different packages will not be handled.
