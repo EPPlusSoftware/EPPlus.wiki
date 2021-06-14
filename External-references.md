@@ -44,6 +44,16 @@ externalReference.Load();
 ws.ClearFormulaValues();
 ws.Calculate();
 ```
+If you change values in an external workbook and you want to reflect the changes to the cache, you use `UpdateCaches` method.
+```C#
+//Update the cache for all external workbooks in the collection
+package.Workbook.ExternalReferences.UpdateCaches();
+
+//If you only want to update a single external workbook.
+var externalWorkbook = p.Workbook.ExternalReferences[0].As.ExternalWorkbook;
+externalWorkbook.UpdateCache();
+```
+
 
 ### Adding a reference to an external workbook
 You can also add a reference to an external workbook to your package. 
@@ -57,7 +67,12 @@ This adds a reference to the workbook so it can be accessed in formulas. Use the
 
 ### Breaking links
 EPPlus will break any formula links to an external workbook when it's removed.
-To remove an external workbook use the `Remove` or `RemoveAt` methods of the `ExternalReferences` collection
+To remove an external workbook use the `Remove` or `RemoveAt` methods of the `ExternalReferences` collection.
+```C#
+//Removes the external reference at position 0 in the collection and break any links in formulas or defined names.
+p.Workbook.ExternalReferences.RemoveAt(0);
+```
+
 
 ### Limitation of external links in EPPlus
 * Formula calculation - Formula dependency chains is currently limited within a package. This means that circular references between different packages will not be handled.
