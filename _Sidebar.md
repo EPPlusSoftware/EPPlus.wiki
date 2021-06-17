@@ -8,6 +8,7 @@
 * [Reading and Writing Data](Reading-and-Writing-Data)
 * [Addressing a worksheet](Addressing-a-worksheet)
 * [Formatting and styling](Formatting-and-styling)
+* [Sorting ranges](Sorting-ranges)
 * [Conditional formatting](Conditional-formatting)
 * [Data validation](Data-validation)
    * [Data validation exceptions](Data-validation-Exceptions)
