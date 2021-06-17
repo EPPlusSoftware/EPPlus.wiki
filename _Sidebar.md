@@ -21,6 +21,7 @@
 * [Working with filters](Working-with-filters)
 * [Working with slicers](working-with-slicers)
 * [Working with custom named table- or slicer- styles](Working-with-custom-named-table--or-slicer--styles)
+* [Working with External Workbooks](External-links)
 * [Using Themes](Using-Themes)
 * [Shapes, Pictures, Controls and Charts](Shapes,-Pictures,-Controls-and-Charts)
    * [Styling Charts](Styling-Charts)
@@ -36,8 +37,7 @@
    * [Pivot table styling via pivot areas](Pivot-table-styling-via-Pivot-Areas)
    * [Custom pivot table styles](Custom-Pivot-Table-Styles)
    * [Expanding and collapsing Pivot Table items](Expanding-and-collapsing-Pivot-Table-items)
-   * [Data-field-ShowValueAs]
-* [Working with Links to External Workbooks](External-links)
+   * [Using the Data-field - ShowValueAs property](Data-field-ShowValueAs)
 * [Encrypt and Protect your workbook](Encrypt-and-Protect-your-workbook)
 * [VBA](VBA)
 ### [Branching strategy and CI](Branching-strategy-and-CI)
