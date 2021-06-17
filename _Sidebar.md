@@ -36,6 +36,8 @@
    * [Pivot table styling via pivot areas](Pivot-table-styling-via-Pivot-Areas)
    * [Custom pivot table styles](Custom-Pivot-Table-Styles)
    * [Expanding and collapsing Pivot Table items](Expanding-and-collapsing-Pivot-Table-items)
+   * [Data-field-ShowValueAs]
+* [Working with Links to External Workbooks](External-links)
 * [Encrypt and Protect your workbook](Encrypt-and-Protect-your-workbook)
 * [VBA](VBA)
 ### [Branching strategy and CI](Branching-strategy-and-CI)
