@@ -15,10 +15,10 @@ In a formula this can look something like this:
 `ws.Cells["A1:C3"].Formula = "[1]SimpleWorksheet!A1";`
 
 In this example, Cell A1 in worksheet SimpleWorksheet is referenced for the external reference with index 1. 
-The external references can be found in the `package.Workbook.ExternalReferences` collection. Index 1 references the first item in the collection (Index 0 references the current workbook). If you have multiple external references in your workbook you prefix the address with the index of that external reference.
+The external references can be found in the `package.Workbook.ExternalLinks` collection. Index 1 references the first item in the collection (Index 0 references the current workbook). If you have multiple external links in your workbook you prefix the address with the index of that external link.
 
 ```C#
-var externalWorkbook=p.Workbook.ExternalReferences[0].As.ExternalWorkbook;
+var externalWorkbook=p.Workbook.ExternalLinks[0].As.ExternalWorkbook;
 var address = $"'[{externalWorkbook.Index}]Sheet 1'!F38"`
 //The first external reference in the collection will have `Index` 1, setting the `address` to '[1]Sheet 1'!F38
 ```
@@ -38,8 +38,8 @@ To calculate using the actual workbook instead, you can load the external workbo
 ```C#
 //To avoid this behavior you can load the external workbook before doing the calculate.
 //This is only an issue in special cases where the function needs information not available in the cache, as for example hidden cells and numeric formats.
-var externalReference = p.Workbook.ExternalReferences[0].As.ExternalWorkbook;
-externalReference.Load();
+var externalWorkbook = p.Workbook.ExternalLinks[0].As.ExternalWorkbook;
+externalWorkbook.Load();
 
 ws.ClearFormulaValues();
 ws.Calculate();
@@ -47,10 +47,10 @@ ws.Calculate();
 If you change values in an external workbook and you want to reflect the changes to the cache, you use `UpdateCaches` method.
 ```C#
 //Update the cache for all external workbooks in the collection
-package.Workbook.ExternalReferences.UpdateCaches();
+package.Workbook.ExternalLinks.UpdateCaches();
 
 //If you only want to update a single external workbook.
-var externalWorkbook = p.Workbook.ExternalReferences[0].As.ExternalWorkbook;
+var externalWorkbook = p.Workbook.ExternalLinks[0].As.ExternalWorkbook;
 externalWorkbook.UpdateCache();
 ```
 
@@ -61,16 +61,16 @@ You can also add a reference to an external workbook to your package.
 ```C#
 //Add a reference to an external file.
 var externalLinkFile = new FileInfo("ExternalyLinkedData.xlsx");
-var externalWorkbook = p.Workbook.ExternalReferences.AddExternalWorkbook(externalLinkFile);
+var externalWorkbook = p.Workbook.ExternalLinks.AddExternalWorkbook(externalLinkFile);
 ```
 This adds a reference to the workbook so it can be accessed in formulas. Use the `Index` of the `externalWorkbook` to access it in formulas.
 
 ### Breaking links
 EPPlus will break any formula links to an external workbook when it's removed.
-To remove an external workbook use the `Remove` or `RemoveAt` methods of the `ExternalReferences` collection.
+To remove an external workbook use the `Remove` or `RemoveAt` methods of the `ExternalLinks` collection.
 ```C#
 //Removes the external reference at position 0 in the collection and break any links in formulas or defined names.
-p.Workbook.ExternalReferences.RemoveAt(0);
+p.Workbook.ExternalLinks.RemoveAt(0);
 ```
 
 
