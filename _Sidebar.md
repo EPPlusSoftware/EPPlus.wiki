@@ -32,6 +32,7 @@
    * [Table filters and slicers](Table-filters-and-slicers)
    * [Built in Table styles](Built-in-Table-styles)
    * [Custom Table Styles](Custom-Table-Styles)
+   * [Sorting tables](Sorting-Tables)
 * [Pivot tables and pivot charts](Pivot-Tables)
    * [Pivot table filters and slicers](Pivot-Table-filters-and-slicers)
    * [Pivot table styling via pivot areas](Pivot-table-styling-via-Pivot-Areas)
