@@ -26,7 +26,7 @@ Note that the Index should be included in the single quotes if the worksheet nam
 ### The External Workbook Cache
 References to external workbooks can have a cache that is used if when the external workbook is not available or loaded. The external cache contains cell values from the last time the external workbook was updated and information about defined names defined. The cache is stored within the workbook.
 The cache is used to calculate formulas without having the original workbook available. Be aware that as the cache only contains the cell values, so not all formulas will evaluate to the same value. An example where it can differ is when using a formula, like `SUBTOTAL` that don't sum hidden rows or formulas that is dependent on on cell formats. 
-EPPlus will by default calculate any external formula using the internal cache. Optionally you can load the external package into and use in the calculation.
+EPPlus will by default calculate any external formula using the internal cache. Optionally you can load the external workbook and use it in the calculation.
 
 ```C#
 //In this case, EPPlus uses the package internal saved cache for the external workbook to calculate the formulas referencing this workbook.
@@ -53,7 +53,6 @@ package.Workbook.ExternalLinks.UpdateCaches();
 var externalWorkbook = p.Workbook.ExternalLinks[0].As.ExternalWorkbook;
 externalWorkbook.UpdateCache();
 ```
-
 
 ### Adding a reference to an external workbook
 You can also add a reference to an external workbook to your package. 
