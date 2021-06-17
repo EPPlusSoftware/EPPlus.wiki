@@ -14,6 +14,7 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 * Create and modify custom pivot table styles
 * [Style pivot tables using pivot areas](Pivot-table-styling-via-Pivot-Areas)
 * [Sorting](Pivot-table-sorting)
+* [Show Value As for data fields](Data-field-ShowDataAs)
 # Table Slicers
 * See [this wiki page](Table-filters-and-slicers)
 # Saving Range To Csv or a Data Table
