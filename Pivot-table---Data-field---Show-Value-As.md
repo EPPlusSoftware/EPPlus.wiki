@@ -28,9 +28,12 @@ df.Format = "0.0%;";
 Some ShowValueAs types requires you to relate to an individual item or the previous or the next item:
 
 ```C#
+var rowField1 = pivotTable5.RowFields.Add(pivotTable5.Fields["CompanyName"]);
+
 var df3 = pivotTable5.DataFields.Add(pivotTable5.Fields["OrderValue"]);
 df3.Name = "Count Difference From Previous";
 df3.ShowDataAs.SetDifference(rowField1, ePrevNextPivotItem.Previous);
 df3.Function = DataFieldFunctions.Count;
 df3.Format = "#,##0";
 ```
+[[Images/PivotTableShowDataAs.png]]
