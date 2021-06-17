@@ -18,12 +18,14 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 # Tables
 * [Filters and slicers](Table-filters-and-slicers)
 * [Sorting](Sorting-Tables)
-# Saving Range To Csv or a Data Table
-  * `ExcelRange.ToText`
-  * `ExcelRange.ToTextAsync`
-  * `ExcelRange.SaveToText`
-  * `ExcelRange.SaveToTextAsync`
-  * `ExcelRange.ToDataTable`
+# Ranges
+* [Sorting enhancments](Sorting-ranges)
+* Saving Range To Csv or a Data Table
+  * [`ExcelRange.ToText`](ToText)
+  * [`ExcelRange.ToTextAsync`](ToText)
+  * [`ExcelRange.SaveToText`](SaveToText)
+  * [`ExcelRange.SaveToTextAsync`](SaveToText)
+  * [`ExcelRange.ToDataTable`](ToDataTable)
 #  Async support
   * Several new async functions
      * `ExcelPackage.SaveAsync`
