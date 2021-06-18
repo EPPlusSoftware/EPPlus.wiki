@@ -12,12 +12,12 @@ table.Sort(x => x.SortBy.ColumnNamed("Size")
 ### Sort on one column descending
 ```csharp
 // The Column function takes the zero based column index in the range
-table.Sort(x => x.SortBy.Column(0, eSortDirection.Descending));
+table.Sort(x => x.SortBy.Column(0, eSortOrder.Descending));
 ```
 ### Sort on three columns, the two first ascending, the last descending
 ```csharp
 // The Column function takes the zero based column index in the range
-table.Sort(x => x.SortBy.Column(0).ThenSortBy.Column(2).ThenSortBy.ColumnNamed("Price", eSortDirection.Descending));
+table.Sort(x => x.SortBy.Column(0).ThenSortBy.Column(2).ThenSortBy.ColumnNamed("Price", eSortOrder.Descending));
 ```
 ### Sort on one column using a custom list
 A custom list can be used when you want to define your own sort order. In this case we use a list for T-shirt sizes with sort order from S to XL.
@@ -45,7 +45,7 @@ table.Sort(x =>
 With the new sorting functionality added in v 5.7 EPPlus also updates the table's SortState. This means that the sort configuration will be visible in Excel. In this example we use the following sort:
 ```csharp
 table.Sort(x => x.SortBy.ColumnNamed("Size").UsingCustomList("S", "M", "L", "XL")
-                    .ThenSortBy.ColumnNamed("Price", eSortDirection.Descending)
+                    .ThenSortBy.ColumnNamed("Price", eSortOrder.Descending)
                     .ThenSortBy.Column(2).UsingCustomList("Blue", "Yellow"));
 ```
 [[/Images/TableSort_2.png]]
