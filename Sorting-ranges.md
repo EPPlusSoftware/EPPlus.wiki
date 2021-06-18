@@ -12,12 +12,12 @@ worksheet.Cells["A1:D15"].Sort(x => x.SortBy.Column(0));
 ### Sort on one column descending
 ```csharp
 // The Column function takes the zero based column index in the range
-worksheet.Cells["A1:D15"].Sort(x => x.SortBy.Column(0, eSortDirection.Descending));
+worksheet.Cells["A1:D15"].Sort(x => x.SortBy.Column(0, eSortOrder.Descending));
 ```
 ### Sort on three columns, the two first ascending, the last descending
 ```csharp
 // The Column function takes the zero based column index in the range
-worksheet.Cells["A1:D15"].Sort(x => x.SortBy.Column(0).ThenSortBy.Column(2).ThenSortBy.Column(3, eSortDirection.Descending));
+worksheet.Cells["A1:D15"].Sort(x => x.SortBy.Column(0).ThenSortBy.Column(2).ThenSortBy.Column(3, eSortOrder.Descending));
 ```
 ### Sort on one column using a custom list
 A custom list can be used when you want to define your own sort order. In this case we use a list for T-shirt sizes with sort order from S to XL.
@@ -50,12 +50,12 @@ worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0));
 ### Sort on one row descending
 ```csharp
 // The Row function takes the zero based row index in the range
-worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0, eSortDirection.Descending));
+worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0, eSortOrder.Descending));
 ```
 ### Sort on three rows, the two first ascending, the last descending
 ```csharp
 // The Rowfunction takes the zero based row index in the range
-worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0).ThenSortBy.Row(2).ThenSortBy.Row(3, eSortDirection.Descending));
+worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0).ThenSortBy.Row(2).ThenSortBy.Row(3, eSortOrder.Descending));
 ```
 ### Sort on one row using a custom list
 A custom list can be used when you want to define your own sort order. In this case we use a list for T-shirt sizes with sort order from S to XL.
@@ -77,3 +77,6 @@ sheet.Cells["A1:E2"].Sort(x =>
 With the new sorting functionality added in v 5.7 EPPlus also updates the worksheet's SortState. This means that the sort configuration will be visible in Excel - if you have autofilters on the row directly above the sorted range there will be arrows on the filter showing the sort direction.
 
 You can read the sort state via the _ExcelWorksheet.SortState_ property.
+
+## Samples
+See Sample 30 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/30-SortingRanges)
