@@ -15,9 +15,14 @@
 * [Custom styles for Tables and Pivot Table and slicers](Working-with-custom-named-table--or-slicer--styles)
 * Styling for tables.
 * [Pivot table styling via Pivot Areas](Pivot-table-styling-via-Pivot-Areas)
-## Version 5.7-5.8
-* Extended functionality for pivot tables.
-* Better support for External references in the formula parser. 
+## Version 5.7
+* Support for 'Show data as' on pivot tables data fields.
+* Support for External references in the formula parser. 
+* Enhanced sorting.
+## Version 5.8-
+* Pivot table enhancements
+* Support for splitting panes in a worksheet. 
+* Better support for Row and Column properties (easier access via range, enumeration). 
 * Improvements to the formula parser.
 ## Short / mid term
 * Improved formula calc engine (performance, more functions/functionality).
