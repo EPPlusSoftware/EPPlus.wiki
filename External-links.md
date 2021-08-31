@@ -78,4 +78,5 @@ p.Workbook.ExternalLinks.RemoveAt(0);
 * External references to pivot table sources is currently not supported. 
 * DDE and OLE links are only retained and can not be added or changed. 
 
-
+## Samples
+See [Sample 29](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/29-ExternalLinks)
