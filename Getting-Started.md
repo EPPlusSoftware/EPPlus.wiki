@@ -3,7 +3,7 @@ In most cases you probably have some data that you want to move to an Excel spre
 
 But before we get started, here's something to keep in mind when you work with EPPlus:  
 Cell addresses, number formats and formulas are culture-insensitive,  meaning things might look a little bit different when you write your code.
-This is the way OOXML is stored and is then translated too your culture when the workbook is opened in Excel.
+This is the way OOXML is stored and is then translated to your culture when the workbook is opened in Excel.
 
 Addresses are separated by a comma (,).  
 Example `worksheet.Cells["A1:C1,C3"].Style.Font.Bold = true`.
