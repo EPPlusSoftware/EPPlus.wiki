@@ -32,4 +32,5 @@ If you only want to split horizontally or vertically you set visible row/column 
 ```C#
 ws.View.SplitPanes(4, 0);
 ```
+
 [[/Images/SplitPanes4_0.PNG]]
