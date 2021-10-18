@@ -14,7 +14,9 @@ ws.Cells["B1:E1"].Style.Font.Bold = true;
 ws.View.FreezePanes(2, 1);
 ```
 This example will freeze the panes above and to the left of cell A2 in the worksheet, in this case freezing row one.
-[[/Images/FreezePanes.png]]
+
+[[/Images/FreezePanes.PNG]]
+
 ##Split Panes
 You can also split the spreadsheet window in two or four panes that are scrollable and resizable. 
 EPPlus can to this by using the `worksheet.View.SplitPanes` or `worksheet.View.SplitPanesPixel` methods.
