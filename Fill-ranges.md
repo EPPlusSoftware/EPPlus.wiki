@@ -99,3 +99,6 @@ ws.Cells[2,3,primes.Count+1, 3].FillList(primes, x =>
 ```
 
 [[Images/Fill/FillList.PNG]]
+
+## Samples
+See Sample 30 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/30-WorkingWithRanges)/[.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/30-WorkingWithRanges)
