@@ -5,10 +5,10 @@ EPPlus 5.8 adds three methods to the ExcelRangeBase class to fill values.
 
 The code below comes from sample 30 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/30-WorkingWithRanges)/[.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/30-WorkingWithRanges)
 ## FillNumber
-`FillNumber` fills a range with numbers. Lets say you want to add a serie of number with an increment of one:
+`FillNumber` fills a range with numbers. 
 ```C#
 ws.SetValue("A1",50);
-//FillNumber with no parameters will fill the range using the value in the top-left cell and increase by one.
+//FillNumber with no parameters will fill the range using the value in the top-left cell as start value and increment it by 1 for each cell in the column. If the range has multiple columns the first value in the column will be used as start value.
 ws.Cells["A1:A20"].FillNumber();
 ```
 You can add a number of parameters to this method like initial value, increment and more. 
@@ -29,10 +29,10 @@ ws.Cells["E1:AA1"].FillNumber(x =>
 The output will look like this:
 [[Images/Fill/FillNumber.PNG]]
 ## FillDateTime
-`FillDateTime` fills a range using the DateTime data type. It works similar to the `FillNumber` method.  
+`FillDateTime` fills a range using the `DateTime` data type. It works similar to the `FillNumber` method.  
 Here are some samples:
 ```C#
-//Default Fill, starting from the value in the top-left cell increase one day per cell.
+//Default Fill, starting from the value in the top-left cell increase by one day per cell.
 ws.SetValue("A2", new DateTime(2021, 1, 1));
 ws.Cells["A2:A60"].FillDateTime();
 
