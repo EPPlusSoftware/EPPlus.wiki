@@ -1,7 +1,8 @@
 EPPlus 5.8 adds three methods to the ExcelRangeBase class to fill values. 
 - `FillNumber`
 - `FillDateTime`
-- `FillList`
+- `FillList`  
+
 The code below comes from sample 30 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/30-WorkingWithRanges)/[.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/30-WorkingWithRanges)
 ## FillNumber
 `FillNumber` fills a range with numbers. Lets say you want to add a serie of number with an increment of one:
@@ -17,7 +18,7 @@ Here are a few samples:
 ws.Cells["B1:B20"].FillNumber(30, -2);
 
 //Fill by starting with 100 and increase 5% for each cell. Fill to the left by row
-ws.Cells["CD2:AA2"].FillNumber(x =>
+ws.Cells["E1:AA1"].FillNumber(x =>
 {
   x.CalculationMethod = eCalculationMethod.Multiply;
   x.StartValue = 100;
@@ -26,7 +27,7 @@ ws.Cells["CD2:AA2"].FillNumber(x =>
 });
 ```
 The output will look like this:
-[[Images/FillNumber.PNG]]
+[[Images/Fill/FillNumber.PNG]]
 ## FillDateTime
 `FillDateTime` fills a range using the DateTime data type. It works similar to the `FillNumber` method.  
 Here are some samples:
@@ -68,6 +69,33 @@ ws.Cells["C2:D60"].FillDateTime(x =>
   );
 });
 ```
-[[Images/FillDateTime.PNG]]
+[[Images/Fill/FillDateTime.PNG]]
 ## FillList
-[[Images/FillList.PNG]]
+`FillList` fills a range using an IEnumerable<T>. 
+For example:
+```C#
+var list = new[] { "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday" };
+ws.SetValue("A1", "FillList-Default");
+FillList repeates the list. By default it starts from the first item at position 0
+ws.Cells["A2:A20"].FillList(list);
+
+//Starts at position 6 in the list
+ws.Cells["B2:B20"].FillList(list,  x=> { x.StartIndex=6; });
+
+//Fill per row
+ws.Cells["F1:AA1"].FillList(list, x => 
+{ 
+  x.Direction = eFillDirection.Row;
+});
+
+//Fill the list of primes starting from the bottom-up.
+//We set the range to the size of the list so it's not repeated.
+var primes = new List<int>{ 2,5,7,11,13,17,19,23,29,997,1009 };
+ws.Cells[2,3,primes.Count+1, 3].FillList(primes, x =>
+{
+  x.NumberFormat = "#,##0";
+  x.StartPosition = eFillStartPosition.BottomRight;
+});
+```
+
+[[Images/Fill/FillList.PNG]]
