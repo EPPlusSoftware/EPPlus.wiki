@@ -2,7 +2,7 @@ EPPlus 5.8 adds three methods to the ExcelRangeBase class to fill values.
 - `FillNumber`
 - `FillDateTime`
 - `FillList`
-
+The code below comes from sample 30 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/30-WorkingWithRanges)/[.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/30-WorkingWithRanges)
 ## FillNumber
 `FillNumber` fills a range with numbers. Lets say you want to add a serie of number with an increment of one:
 ```C#
@@ -68,6 +68,6 @@ ws.Cells["C2:D60"].FillDateTime(x =>
   );
 });
 ```
-[[Images/FillDateTime1.PNG]]
+[[Images/FillDateTime.PNG]]
 ## FillList
 [[Images/FillList.PNG]]
