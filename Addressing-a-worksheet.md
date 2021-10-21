@@ -13,4 +13,10 @@ worksheet.Cells["1:1,A:A,C3"].Style.Font.Bold = true; //Sets font-bold to true f
 worksheet.Cells["A:XFD"].Style.Font.Name = "Arial"; //Sets font to Arial for all cells in a worksheet.
 worksheet.Cells.Style.Font.Name = "Arial"; //This is equal to the above.
 
+//Access row and column properties. These properties are available from EPPlus 5.8.
+worksheet.Rows[1, 18].Height = 25;
+worksheet.Cells["A1:A18"].EntireRow.Height = 25; //Access row properties for a range, in this case row 1-18
+
+worksheet.Columns[2, 3].Width = 18;
+worksheet.Cells["B1:C1"].EntireColumn.Width = 18; //Access column properties for a range, in this case column B:C
 ```
