@@ -8,7 +8,7 @@
 ### Worksheet & Ranges
 * [Reading and Writing Data](Reading-and-Writing-Data)
 * [Addressing a worksheet](Addressing-a-worksheet)
-* [Copying ranges](Copying-ranges)
+* [Copying ranges](Copy-Ranges-or-Entire-Worksheets)
 * [Filling ranges](Fill-ranges)
 * [Sorting ranges](Sorting-ranges)
 * [Data validation](Data-validation)
