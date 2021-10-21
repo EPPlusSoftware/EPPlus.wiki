@@ -1,7 +1,7 @@
 ## Sparklines
 Sparklines are small in-cell charts rendered in the fill area of a cell.  
 Sparklines are added in groups via the `ExcelWorksheet.SparklineGroups` collection.  
-EPPlus supports sparklines these types:
+EPPlus supports sparklines of the following types:
 - Line
 - Column
 - Stacked (Called Win/Loss in Excel)
