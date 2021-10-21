@@ -79,4 +79,4 @@ With the new sorting functionality added in v 5.7 EPPlus also updates the worksh
 You can read the sort state via the _ExcelWorksheet.SortState_ property.
 
 ## Samples
-See Sample 30 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/30-SortingRanges)/[.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/30-SortingRanges)
+See Sample 30 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/30-WorkingWithRanges)/[.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/30-WorkingWithRanges)
