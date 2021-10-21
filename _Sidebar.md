@@ -1,5 +1,5 @@
 ## [Home](Home)
-## Tutorial
+## EPPlus wiki
 * [What is new in EPPlus 5](Whats-New)
 * [Breaking Changes in EPPlus 5](Breaking-Changes-in-EPPlus-5)
 * [Getting Started](Getting-Started)
