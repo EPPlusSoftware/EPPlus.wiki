@@ -7,7 +7,7 @@ You can read and write data from and to your spreadsheet in a few different ways
 * [`LoadFromDataReader`](LoadFromDataReader) and [`LoadFromDataReaderAsync`](LoadFromDataReaderAsync) - Loads data into a range from a DataReader
 * [`LoadFromDataTable`](LoadFromDataTable) - Loads data into a range from a DataTable. Can be used for importing data from a range of sources, like XML (example provided) and databases.
 * [`LoadFromCollection`](LoadFromCollection) - Loads data into a range from an IEnumerable using reflection.
-* [`LoadFromCollection using attributes`](LoadFromCollection-using-Attributes) - Loads data into a range/table from an IEnumerable using reflection. Uses attribute that specifies styling, number formats, formulas, etc.
+* [`LoadFromCollection using attributes`](LoadFromCollection-using-Attributes) - Loads data into a range/table from an IEnumerable using reflection. Uses attributes that specifies styling, number formats, formulas, etc.
 * [`LoadFromDictionaries`](LoadFromDictionaries) - Loads data into a range from an IEnumerable of ExpandoObject/dynamic objects (via their IDictionary<string, object> interface. Useful for importing json data, example provided.
 * `LoadFromArrays` - Loads data into a range from an IEnumerable of object[] where each object array becomes a row in the worksheet.
 
