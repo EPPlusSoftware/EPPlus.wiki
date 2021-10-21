@@ -13,7 +13,7 @@ var sourceRange = sourceWs.Cells["A1:G10"];
 //Only one cell is needed for the destination as the size of source range determines the copied size.
 sourceRange.Copy(ws.Cells["C1"]);
 ```
-You can also exclude different cell properties in the copy operation:
+From EPPlus 5.8 you can also exclude different cell properties in the copy operation:
 ```C#
 //Copy the same source range to C15 and exclude the hyperlinks.
 //We also remove the Hyperlink style from the range containing the hyperlinks, so the blue underline is removed.
