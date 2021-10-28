@@ -43,9 +43,10 @@ table.Columns["LastName"].Caption = "Last name";
 ### TableStyle
 If you supply the parameter TableStyle EPPlus will create a table for the data in the worksheet. The TableStyles enum contains over [60 different table styles](Built-in-Table-styles) to choose from.
 ```csharp
-var range = sheet.Cells["A1"].LoadFromDataTable(table, true, TableStyles.Dark1);
+var filledRange = sheet.Cells["A1"].LoadFromDataTable(table, true, TableStyles.Dark1);
 // if you want access to the created table in the sheet
-var excelTable = sheet.Tables.GetFromRange(range);
+var excelTable = sheet.Tables.GetFromRange(filledRange);
+
 // alternatively from version 5.2.1 or higher
 sheet.Cells["A1"].LoadFromDataTable(table, c =>
             {
