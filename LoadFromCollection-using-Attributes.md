@@ -71,7 +71,7 @@ This attribute should be set on property/member level and allows you to set Orde
 This attribute should be set on property/member level and allows you include a property of a complex type (see sample below). This attribute was added in EPPlus 5.8.1.
 
 ## Complex type properties
-This functionality was added in EPPlus 5.8.1. If you want a property that is of a complex type to be included you should decorate that property with the EpplusNestedTableColumn attribute. This attribute has an Order property and this will define the order compared with the other properties in the class. In the sample below the Actor3 class has a property _Name_ of type ActorName. Since this property´s attribute has _Order = 1_ it will be placed between _Birthdate_ and _Salary_. The column order of the properties of the Actor Name class will be defined by its EpplusTableColumn attributes.
+This functionality was added in EPPlus 5.8.1. If you want a property that is of a complex type to be included you should decorate that property with the _EpplusNestedTableColumn_ attribute. This attribute has an _Order_ property and this will define the order compared with the other properties in the class. In the sample below the Actor3 class has a property _Name_ of type ActorName. Since this property´s attribute has _Order = 1_ it will be placed between _Birthdate_ and _Salary_. The column order of the properties of the Actor Name class will be defined by its EpplusTableColumn attributes.
 
 You can nest complex types, i.e. the ActorName class can in its turn also have one or more complex type property/properties.
 ```csharp
