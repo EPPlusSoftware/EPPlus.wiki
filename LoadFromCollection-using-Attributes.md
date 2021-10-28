@@ -104,6 +104,20 @@ internal class ActorName
     public string MiddleName { get; set; }
 }
 ```
+Usage of the classes above:
+```csharp
+var complexTypeActors = new List<Actor3>
+{
+    new Actor3{ Salary = 256.24, Tax = 0.21, Name = new ActorName{ FirstName="John", MiddleName="Bernhard", LastName="Doe" }, Birthdate = new DateTime(1950, 3, 15) },
+    new Actor3{ Salary = 278.55, Tax = 0.23, Name = new ActorName{ FirstName="Sven", MiddleName="Bertil", LastName="Svensson" }, Birthdate = new DateTime(1962, 6, 10)},
+    new Actor3{ Salary = 315.34, Tax = 0.28, Name = new ActorName{ FirstName="Lisa", MiddleName="Maria", LastName="Gonzales" }, Birthdate = new DateTime(1971, 10, 2)}
+};
+var complexTypePropertySheet = package.Workbook.Worksheets.Add("Complex type property");
+complexTypePropertySheet.Cells["A1"].LoadFromCollection(complexTypeActors);
+```
+Result:
+
+[[Images/ImportExport/LoadFromColl5.png]]
 ## Inheritance
 If you don't want to decorate your classes with all these attributes you can create a subclass and use that as a model for the table:
 ```csharp
