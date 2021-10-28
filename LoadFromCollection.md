@@ -51,14 +51,18 @@ This will load the following data into the worksheet.
 The third argument - TableStyle - gives you the possibility to style the range as a table.
 
 ```csharp
-sheet.Cells["C1"].LoadFromCollection(items, true, TableStyles.Dark1);
+var tableRange = sheet.Cells["C1"].LoadFromCollection(items, true, TableStyles.Dark1);
+// to get access to the created table:
+var table = sheet.Tables.GetFromRange(tableRange);
 ```
 ...alternatively (from version 5.2.1 and higher):
 ```csharp
-sheet.Cells["C1"].LoadFromCollection(items, c => {
+var tableRange = sheet.Cells["C1"].LoadFromCollection(items, c => {
     c.PrintHeaders = true;
     c.TableStyle = TableStyles.Dark1;
 });
+// to get access to the created table:
+var table = sheet.Tables.GetFromRange(tableRange);
 ```
 ...and this gives us the following result:
 
