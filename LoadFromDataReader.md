@@ -24,5 +24,7 @@ The IDataReader can be used for reading data from many different types of databa
 ### TableStyle
 If you supply the parameter TableStyle EPPlus will create a table for the data in the worksheet. The TableStyles enum contains over [60 different table styles](Built-in-Table-styles) to choose from.
 ```csharp
-sheet.Cells["A1"].LoadFromDataReader(sqlReader, true, TableStyles.Dark1);
+var filledRange = sheet.Cells["A1"].LoadFromDataReader(sqlReader, true, TableStyles.Dark1);
+// if you want to get access to the created table:
+var table = sheet.Tables.GetFromRange(filledRange);
 ```
