@@ -21,12 +21,12 @@ var items = new List<MyClass>()
     new MyClass(){ Id = "456", Name = "Item 2", Number = 6}
 };
 ```
-Now let's create a workbook with a worksheet and add this data into it using the LoadFromCollection method:
+Now let's create a workbook with a worksheet and add this data into it using the LoadFromCollection method. The method returns the range to which data was imported.
 ```csharp
 using (var pck = new ExcelPackage())
 {
     var sheet = pck.Workbook.Worksheets.Add("sheet");
-    sheet.Cells["C1"].LoadFromCollection(items);
+    var range = sheet.Cells["C1"].LoadFromCollection(items);
 }
 ```
 This will load the following data into the worksheet.
