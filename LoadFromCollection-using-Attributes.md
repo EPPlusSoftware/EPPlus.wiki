@@ -67,6 +67,43 @@ This attribute should be set on property/member level. Any member decorated with
 ### EpplusTableColumn
 This attribute should be set on property/member level and allows you to set Order, header, NumberFormat, TotalsRowFormula, etc.
 
+### EpplusNestedTableColumn
+This attribute should be set on property/member level and allows you include a property of a complex type (see sample below). This attribute was added in EPPlus 5.8.1.
+
+## Complex type properties
+This functionality was added in EPPlus 5.8.1. If you want a property that is of a complex type to be included you should decorate that property with the EpplusNestedTableColumn attribute. This attribute has an Order property and this will define the order compared with the other properties in the class. In the sample below the Actor3 class has a property _Name_ of type ActorName. Since this property´s attribute has _Order = 1_ it will be placed between _Birthdate_ and _Salary_. The column order of the properties of the Actor Name class will be defined by its EpplusTableColumn attributes.
+
+You can nest complex types, i.e. the ActorName class can in its turn also have one or more complex type property/properties.
+```csharp
+[EpplusTable(TableStyle = TableStyles.Light14, PrintHeaders = true, AutofitColumns = true, AutoCalculate = true, ShowLastColumn = true)]
+internal class Actor3
+{
+    [EpplusIgnore]
+    public int Id { get; set; }
+
+    [EpplusNestedTableColumn(Order = 1)]
+    public ActorName Name { get; set; }
+
+    [EpplusTableColumn(Order = 0, NumberFormat = "yyyy-MM-dd", TotalsRowLabel = "Total")]
+    public DateTime Birthdate { get; set; }
+
+    [EpplusTableColumn(Order = 2, NumberFormat = "€#,##0.00", TotalsRowFunction = RowFunctions.Sum, TotalsRowNumberFormat = "€#,##0.00")]
+    public double Salary { get; set; }
+
+    [EpplusTableColumn(Order = 3, NumberFormat = "0%", TotalsRowFormula = "Table1[[#Totals],[Tax amount]]/Table1[[#Totals],[Salary]]", TotalsRowNumberFormat = "0 %")]
+    public double Tax { get; set; }
+}
+
+internal class ActorName
+{
+    [EpplusTableColumn(Order = 3)]
+    public string LastName { get; set; }
+    [EpplusTableColumn(Order = 1, Header = "First name")]
+    public string FirstName { get; set; }
+    [EpplusTableColumn(Order = 2)]
+    public string MiddleName { get; set; }
+}
+```
 ## Inheritance
 If you don't want to decorate your classes with all these attributes you can create a subclass and use that as a model for the table:
 ```csharp
