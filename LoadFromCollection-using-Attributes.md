@@ -47,6 +47,8 @@ using (var package = new ExcelPackage())
 {
     var sheet = package.Workbook.Worksheets.Add("test");
     var tableRange = sheet.Cells["A1"].LoadFromCollection(actors);
+    // if you want to access the created table:
+    var table = sheet.Tables.GetFromRange(tableRange);
 }
 ```
 And you will get this result:
