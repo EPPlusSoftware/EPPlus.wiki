@@ -17,6 +17,7 @@
    * [Comments/Notes](Adding-a-comment)
    * [Threaded Comments](Threaded-Comments)
 * [Freeze and Split Panes](Freeze-and-Split-Panes)
+* [Header and Footer](Header-and-Footer)
 ### Styling
 * [Formatting and styling](Formatting-and-styling)
 * [Conditional formatting](Conditional-formatting)
