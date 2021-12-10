@@ -32,7 +32,7 @@ Here is what the end result will look like:
 [[Images/Copy/CopyRange.PNG]]
 
 ## Copy Values without formulas
-Sometimes it's useful to copy a range removing the formulas:
+Sometimes it's useful to copy a range and remove the formulas:
 ```C#
 var ws = p.Workbook.Worksheets.Add("CopyValues");
 //Add some numbers and formulas and calculate the worksheet
