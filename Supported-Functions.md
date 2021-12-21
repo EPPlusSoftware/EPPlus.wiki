@@ -1,4 +1,4 @@
-### The following 303 functions are supported by EPPlus 5.5 when evaluating formulas:
+### The following 303 functions are supported by EPPlus 5.8 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
