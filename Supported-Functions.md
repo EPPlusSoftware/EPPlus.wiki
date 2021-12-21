@@ -1,4 +1,4 @@
-### The following 297 functions are supported by EPPlus 5.5 when evaluating formulas:
+### The following 303 functions are supported by EPPlus 5.5 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
@@ -54,6 +54,7 @@
 |**BITOR**|Returns a Bitwise 'Or' of two numbers|5.1
 |**BITRSHIFT**|Returns a number shifted right by a specified number of bits|5.1
 |**BITXOR**|Returns a Bitwise 'Exclusive Or' of two numbers |5.1
+|**COMPLEX**|Converts user-supplied real and imaginary coefficients into a complex number|5.5
 |**CONVERT**|Calculates the modified Bessel function Yn(x)|5.1
 |**DEC2BIN**|Converts a decimal number to binary|5.1
 |**DEC2HEX**|Converts a decimal number to hexadecimal|5.1
@@ -203,8 +204,6 @@
 |**MROUND**|Rounds a number up or down, to the nearest multiple of significance|5.1
 |**MULTINOMIAL**|Returns the ratio of the factorial of a sum of values to the product of factorials.|5.5
 |**ODD**|Rounds a number away from zero (i.e. rounds a positive number up and a negative number down), to the next odd number|5.0
-|**PERMUT**|Returns the number of permutations for a given number of objects|5.5
-|**PERMUTATIONA**|Returns the number of permutations for a given number of objects (with repetitions) that can be selected from the total objects|5.5
 |**PI**|Returns the constant value of pi|4
 |**POWER**|Returns the result of a given number raised to a supplied power|4
 |**PRODUCT**|Returns the product of a supplied list of numbers|4
@@ -245,7 +244,6 @@
 |**AVERAGEA**|Returns the Average of a list of supplied numbers, counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|4
 |**AVERAGEIF**|Calculates the Average of the cells in a supplied range, that satisfy a given criteria|4
 |**AVERAGEIFS**|Calculates the Average of the cells in a supplied range, that satisfy multiple criteria|4
-|**COMPLEX**|Converts user-supplied real and imaginary coefficients into a complex number|5.5
 |**CONFIDENCE**|Returns the confidence interval for a population mean, using a normal distribution|5.5
 |**CONFIDENCE.NORM**|Returns the confidence interval for a population mean, using a normal distribution|5.5
 |**CONFIDENCE.T**|Returns the confidence interval for a population mean, using a Student's t distribution|5.5
@@ -270,12 +268,20 @@
 |**MINA**|Returns the smallest value from a list of supplied values, counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|4
 |**MODE**|Returns the Mode (the most frequently occurring value) of a list of supplied numbers |5.2
 |**MODE.SNGL**|Returns the Mode (the most frequently occurring value) of a list of supplied numbers |5.2
+|**NORM.DIST**|Calculates the Normal Probability Density Function or the Cumulative Normal Distribution. Function for a supplied set of parameters.|5.8
+|**NORM.INV**|Calculates the inverse of the Cumulative Normal Distribution Function for a supplied value of x, and a supplied distribution mean & standard deviation. Note that this is the same implementation as NORMINV.|5.8
+|**NORM.S.INV**|Calculates the inverse of the Cumulative Normal Distribution Function for a supplied value of x, and a supplied distribution mean & standard deviation.|5.8
+|**NORMDIST**|Calculates the Normal Probability Density Function or the Cumulative Normal Distribution. Function for a supplied set of parameters.|5.8
+|**NORMINV**|Calculates the inverse of the Cumulative Normal Distribution Function for a supplied value of x, and a supplied distribution mean & standard deviation.|5.8
+|**NORMSINV**|Calculates the inverse of the Cumulative Normal Distribution Function for a supplied value of x, and a supplied distribution mean & standard deviation.|5.8
 |**PERCENTILE**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.2
 |**PERCENTILE.EXC**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (exclusive)|5.5
 |**PERCENTILE.INC**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.2
 |**PERCENTRANK**|The Excel Percentrank function calculates the relative position, between 0 and 1 (inclusive), of a specified value within a supplied array.|5.2
 |**PERCENTRANK.EXC**|Returns the rank of a value in a data set, as a percentage (0 - 1 exclusive)|5.5
 |**PERCENTRANK.INC**|The Excel Percentrank.Inc function calculates the relative position, between 0 and 1 (inclusive), of a specified value within a supplied array.|5.2
+|**PERMUT**|Returns the number of permutations for a given number of objects|5.5
+|**PERMUTATIONA**|Returns the number of permutations for a given number of objects (with repetitions) that can be selected from the total objects|5.5
 |**QUARTILE**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.5
 |**QUARTILE.EXC**|Returns the specified quartile of a set of supplied numbers, based on percentile value 0 - 1 (exclusive) |5.5
 |**QUARTILE.INC**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.5
@@ -326,3 +332,4 @@
 |**UNICODE**|Returns the number (code point) corresponding to the first character of a supplied text string|5.0
 |**UPPER**|Converts all characters in a supplied text string to upper case|4
 |**VALUE**|Converts a text string into a numeric value|4
+
