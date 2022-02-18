@@ -1,11 +1,11 @@
 ## Removing dependence on System.Drawing.Common
 In EPPlus 6 all public interfaces referencing to System.Drawing.Common has been removed. The reason for this is that Microsoft has depricated System.Drawing.Common on all non-Windows platforms. To replace this System.Drawing.Common we have implemented native code to handle images the different image formats and text measuring. 
 The following methods and properties have been removed or changed:
-* ExcelDrawings.AddPicture(string, Image) - Has been removed.
-* ExcelDrawings.AddPicture(string, Image, Uri) - Has been removed.
-* ExcelDrawings.AddPictureAsync(string, Image) - Has been removed.
+* ExcelDrawings.AddPicture(string, Image) - Has been removed. Use other overloads.
+* ExcelDrawings.AddPicture(string, Image, Uri) - Has been removed. Use other overloads.
+* ExcelDrawings.AddPictureAsync(string, Image) - Has been removed. Use other overloads.
 * ExcelDrawings.AddPictureAsync(string, Image, Uri) - Has been removed.
-* ExcelPicture.ImageFormat - Has been removed.
+* ExcelPicture.ImageFormat - Has been removed. Use other overloads.
 * ExcelBackgroundImage.Image - Property has changed data type to ExcelImage. See description on ExcelImage below.
 * ExcelDrawingBlipFill.Image - Property has changed data type to ExcelImage. See description on ExcelImage below.
 * ExcelDrawingBlipFill.ImageFormat  - Has been removed. Use ExcelImage.Type instead.
@@ -24,7 +24,7 @@ The `ExcelImage` class replaces all System.Drawing.Common.Image properties.
 | ImageBytes  | The image as a byte-array                                    |
 | Type        | The type of image, for example jpg, gif or svg               |
 | Bounds      | The bound and resolution of the image                        |
-To 
+------
 |Methods|Description
 | ----------- | ----------- |
 | SetImage(string)    | Sets the image from a file path             |
