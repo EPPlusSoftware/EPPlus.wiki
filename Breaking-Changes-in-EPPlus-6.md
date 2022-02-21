@@ -20,13 +20,13 @@ The following methods and properties have been removed or changed:
 The `ExcelImage` class replaces all System.Drawing.Common.Image properties (see list above). 
 |Properties|Description
 | ----------- | ----------- |
-| ImageBytes  | The image as a byte-array                                    |
+| ImageBytes&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | The image as a byte-array                                    |
 | Type        | The type of image, for example jpg, gif or svg               |
 | Bounds      | The bounds and resolution of the image                       |
 ------
 |Methods|Description
 | ----------- | ----------- |
-| SetImage(string)    | Sets the image from a file path             |
+| SetImage(string)| Sets the image from a file path &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp; &nbsp; &nbsp; &nbsp; |
 | SetImage(FileInfo)  | Sets the image from a FileInfo object    |
 | SetImage(byte[], ePictureType)  | Sets the image from a byte array    |
 | SetImage(Stream, ePictureType)  | Sets the image from a stream    |
