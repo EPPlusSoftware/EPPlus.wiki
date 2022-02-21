@@ -1,5 +1,5 @@
-## Removing dependence on System.Drawing.Common
-In EPPlus 6 all public interfaces referencing to System.Drawing.Common has been removed. The reason for this is that Microsoft has depricated System.Drawing.Common on all non-Windows platforms. To replace this System.Drawing.Common we have implemented native code to handle images the different image formats and text measuring. 
+## Removing dependency on System.Drawing.Common
+In EPPlus 6 all public interfaces referencing to System.Drawing.Common has been removed. The reason for this is that Microsoft has depricated System.Drawing.Common on all non-Windows platforms. To replace System.Drawing.Common we have implemented native code to handle the different image formats and text measurings. 
 The following methods and properties have been removed or changed:
 * ExcelDrawings.AddPicture(string, Image) - Has been removed. Use other overloads.
 * ExcelDrawings.AddPicture(string, Image, Uri) - Has been removed. Use other overloads.
@@ -9,7 +9,6 @@ The following methods and properties have been removed or changed:
 * ExcelBackgroundImage.Image - Property has changed data type to ExcelImage. See description on ExcelImage below.
 * ExcelDrawingBlipFill.Image - Property has changed data type to ExcelImage. See description on ExcelImage below.
 * ExcelDrawingBlipFill.ImageFormat  - Has been removed. Use ExcelImage.Type instead.
-* ExcelDrawingBlipFill.AddImage(Image) - Has been removed.
 * ExcelVmlDrawingPicture.Image - Property has changed data type to ExcelImage. See description on ExcelImage below.
 * ExcelVmlDrawingPicture.InsertPicture - Has been removed.
 * ExcelVmlDrawingPictureFill.Image - Property has changed data type to ExcelImage. See description on ExcelImage below.
@@ -48,3 +47,110 @@ The internal image handler supports the following image formats:
 * Wmf/Wmz
 * Emf/Wmz
 
+## Adding extension methods for removed methods referencing System.Drawing.Common
+Switching to overloads supported natively by EPPlus 6 is recommended, but if you have a lot of references to System.Drawing.Common, adding extension methods for images and fonts might simplify...
+```C#
+using System;
+using System.Drawing;
+using System.Drawing.Imaging;
+using System.IO;
+using OfficeOpenXml.Drawing;
+using OfficeOpenXml.Style;
+namespace DrawingExtensions
+{
+    public static class EPPlusDrawingExtensions
+    {
+        /// <summary>
+        /// Adds a picture to the drawings 
+        /// </summary>
+        /// <param name="drawings">The collection </param>
+        /// <param name="name">The name of the drawing</param>
+        /// <param name="image">The image object to add</param>
+        /// <returns>A picture added to the drawings collection.</returns>
+        public static ExcelPicture AddPicture(this ExcelDrawings drawings, string name, Image image)
+        {
+            var ms = new MemoryStream();
+            image.Save(ms, image.RawFormat);
+            return drawings.AddPicture(name, ms, GetPictuteType(image));
+        }
+        /// <summary>
+        /// Adds a picture to the drawings 
+        /// </summary>
+        /// <param name="drawings">The collection </param>
+        /// <param name="name">The name of the drawing</param>
+        /// <param name="image">The image object to add</param>
+        /// <param name="uri">An hyperlink reference used when clicking the drawing object.</param>
+        /// <returns>A picture added to the drawings collection.</returns>
+        public static ExcelPicture AddPicture(this ExcelDrawings drawings, string name, Image image, Uri uri)
+        {
+            var ms = new MemoryStream();
+            image.Save(ms, image.RawFormat);
+            return drawings.AddPicture(name, ms, GetPictuteType(image), uri);
+        }
+        /// <summary>
+        /// Sets the image
+        /// </summary>
+        /// <param name="xlImage">The image object </param>
+        /// <param name="image">The image to set</param>
+        public static void SetImage(this ExcelImage xlImage, Image image)
+        {
+            var ms = new MemoryStream();
+            image.Save(ms, image.RawFormat);
+            xlImage.SetImage(ms, GetPictuteType(image));
+        }
+        /// <summary>
+        /// Sets the font from a font object 
+        /// </summary>
+        /// <param name="xlFont">The EPPlus Text Font object</param>
+        /// <param name="font">The font object.</param>
+        public static void SetFromFont(this ExcelTextFont xlFont, Font font)
+        {
+            xlFont.SetFromFont(font.Name, font.SizeInPoints, font.Bold, font.Italic, font.Underline, font.Strikeout);
+        }
+        /// <summary>
+        /// Sets the font from a font object 
+        /// </summary>
+        /// <param name="xlFont">The EPPlus Text Font object</param>
+        /// <param name="font">The font object.</param>
+        public static void SetFromFont(this OfficeOpenXml.Style.ExcelFont xlFont, Font font)
+        {
+            xlFont.SetFromFont(font.Name, font.SizeInPoints, font.Bold, font.Italic, font.Underline, font.Strikeout);
+        }
+        private static ePictureType GetPictuteType(Image image)
+        {
+            if (image.RawFormat.Equals(ImageFormat.Jpeg) || image.RawFormat.Equals(ImageFormat.Exif))
+            {
+                return ePictureType.Jpg;
+            }
+            else if (image.RawFormat.Equals(ImageFormat.Gif))
+            {
+                return ePictureType.Gif;
+            }
+            else if(image.RawFormat.Equals(ImageFormat.Png))
+            {
+                return ePictureType.Png;
+            }
+            else if (image.RawFormat.Equals(ImageFormat.Emf))
+            {
+                return ePictureType.Emf;
+            }
+            else if (image.RawFormat.Equals(ImageFormat.Wmf))
+            {
+                return ePictureType.Wmf;
+            }
+            else if (image.RawFormat.Equals(ImageFormat.Tiff))
+            {
+                return ePictureType.Tif;
+            }
+            else if (image.RawFormat.Equals(ImageFormat.Icon))
+            {
+                return ePictureType.Ico;
+            }
+            else
+            { 
+                return ePictureType.Bmp;
+            }
+        }
+    }
+}
+```
