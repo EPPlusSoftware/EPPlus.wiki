@@ -22,7 +22,7 @@ The `ExcelImage` class replaces all System.Drawing.Common.Image properties (see 
 | ----------- | ----------- |
 | ImageBytes  | The image as a byte-array                                    |
 | Type        | The type of image, for example jpg, gif or svg               |
-| Bounds      | The bound and resolution of the image                        |
+| Bounds      | The bounds and resolution of the image                       |
 ------
 |Methods|Description
 | ----------- | ----------- |
