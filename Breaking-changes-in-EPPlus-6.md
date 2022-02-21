@@ -17,7 +17,7 @@ The following methods and properties have been removed or changed:
 * ExcelFontXml.SetFromFont(Font) - Has been replaced with new signature. 
 
 ## The `ExcelImage` class
-The `ExcelImage` class replaces all System.Drawing.Common.Image properties. 
+The `ExcelImage` class replaces all System.Drawing.Common.Image properties (see list above). 
 |Properties|Description
 | ----------- | ----------- |
 | ImageBytes  | The image as a byte-array                                    |
@@ -56,7 +56,7 @@ using System.Drawing.Imaging;
 using System.IO;
 using OfficeOpenXml.Drawing;
 using OfficeOpenXml.Style;
-namespace DrawingExtensions
+namespace OfficeOpenXml.Drawing.Extensions
 {
     public static class EPPlusDrawingExtensions
     {
@@ -154,3 +154,6 @@ namespace DrawingExtensions
     }
 }
 ```
+Remember to add the name space where you want to use the methods, so they are accessible.
+
+`using OfficeOpenXml.Drawing.Extensions;` 
