@@ -34,10 +34,10 @@ The `ExcelImage` class replaces all System.Drawing.Common.Image properties (see 
 | SetImageAsync(FileInfo)  | Sets the image from a FileInfo object    |
 | SetImageAsync(Stream, ePictureType)  | Sets the image from a stream    |
 
-Supported Image Formats
+Supported Image Formats.  
 The internal image handler supports the following image formats:
 * Bmp
-* Jpeg
+* Jpeg/Exif
 * Gif
 * Png
 * Tif
