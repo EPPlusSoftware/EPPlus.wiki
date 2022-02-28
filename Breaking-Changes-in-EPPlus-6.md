@@ -1,5 +1,5 @@
 ## Targeting frameworks
-The EPPlus 6 Nuget package will no longer target .NET 4.0 and 4.5, as these versions are no longer supported. 
+The EPPlus 6 Nuget package will no longer target .NET 4.0 and 4.5, as these versions are no longer supported.  
 EPPlus 6 will instead target .NET 4.5.2. A target for .NET 6 has also been added.
 
 ## Removing dependency on System.Drawing.Common
