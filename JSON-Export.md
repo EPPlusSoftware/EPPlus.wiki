@@ -1,5 +1,9 @@
 **EPPlus 6 provides a new functionality to export JSON directly from a range or a table. The .NET datatypes from EPPlus will be translated to a more generic format and both the raw value and the formatted value from the cells will be included. JSON export for ranges and table looks slightly different as tables contains a more structured format.**
 
+[[/Images/ImportExport/JsonExport1.png]]
+
+_Json export can be used for many purposes, one example is to export spreadsheet data to a front end ui library. See our [sample site](https://samples.epplussoftware.com/JsonExport)._
+
 ## Datatypes
 See the table below for how .NET datatypes are mapped to the export.
 | .NET data type                 | JSON datatype name        | Comment                |
