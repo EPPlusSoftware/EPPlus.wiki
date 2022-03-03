@@ -1,11 +1,19 @@
 **EPPlus 6 introduces the ability to export a table or a range to HTML/CSS.  The best way to get started with this functionality is to have a look at the examples in our [web samples project](https://samples.epplussoftware.com/HtmlExport)**
 
 ## Overview
+The purpose of this functionality is to support integration of spreadsheet data and styling into web applications.
+
 ### Html
-The html is always exported as a html table. The html has support for accessibility (aria-\*) attributes that can be configured when exporting the data. You can also get the raw cell data and javascript compatible datatypes included via data-* attributes in order to use the exported table not only as a UI element but also as a data carrier.
+The spreadsheet data is always exported as a html table. The html has support for accessibility (aria-\*) attributes that can be configured when exporting the data. You can also get the raw cell data and javascript compatible datatypes included via data-* attributes in order to use the exported table not only as a UI element but also as a data carrier.
 
 ### Style/css
 EPPlus separates styling from html and creates a separate stylesheet (css) for the exported data. The classes in this stylesheet are created based on the internal Excel styles. This is per default based on the built in Office theme, but you can easily switch to another theme as demonstrated our [html sample 1](https://samples.epplussoftware.com/HtmlExport/ExportTable1).
+
+### Images
+Images in the cells will be included by default as base64 encoded strings in the stylesheet.
+
+### Limitations
+This is not an implementation of Excel's "Save the workbook as html" feature. We will add new features to this export over time, but please note that Excel features such as charts, shapes and conditional formatting is not included in the export.
 
 ## The data-* attributes
 In html you can add attributes that starts with "data-", followed by any word of your choice. In EPPlus we have added two attributes to the exported table elements: _data-value_ and _data-datatype_.
@@ -18,4 +26,29 @@ This attribute is added either on the _table.thead.tr.th_ element or on the _tab
 |DateTime                        | datetime                  | Exported to milliseconds before/after January 1, 1970. |
 |TimeSpan                        | timespan                  | Exported as a numeric value, total milliseconds  |
 |string (an all other datatypes) | string                    | Exported as-is         |
-`ExcelRangeBase.CreateHtmlExporter` and the `ExcelTable.CreateHtmlExporter` methods. The difference between the two is that the `ExcelTable.CreateHtmlExporter` method will also export table styles. To see the Html Export in action, have a look at our [Sample site](https://samples.epplussoftware.com/HtmlExport/). The HTML is designed to separate the HTML and the CSS into separate files.
+
+See below how the data-datatype attribute is included in the html of an exported table.
+
+```html
+<thead role="rowgroup">
+    <tr role="row">
+      <th data-datatype="string" class="epp-al" role="columnheader" scope="col">Country</th>
+      <th data-datatype="string" class="epp-al" role="columnheader" scope="col">FirstName</th>
+      <th data-datatype="string" class="epp-al" role="columnheader" scope="col">LastName</th>
+      <th data-datatype="datetime" class="epp-al" role="columnheader" scope="col">BirthDate</th>
+      <th data-datatype="string" class="epp-al" role="columnheader" scope="col">City</th>
+    </tr>
+  </thead>
+```
+### data-value
+This attribute will contain the raw value of the cell, see the datatypes table above. Here is an example:
+```html
+<tr role="row" scope="row">
+  <td role="cell">Scotland</td>
+  <td role="cell">Autumn</td>
+  <td role="cell">Toy</td>
+  <td data-value="-1485302400000" role="cell" class="epp-ar">1922-12-08</td>
+  <td role="cell">New Andrewhaven</td>
+</tr>
+```
+Note that this attribute is only present if the raw value differs from the formatted value (the content of the td element). 
