@@ -10,6 +10,47 @@ See the table below for how .NET datatypes are mapped to the export.
 |TimeSpan                        | timespan                  | Exported as a numeric value, total milliseconds  |
 |string (an all other datatypes) | string                    | Exported as-is         |
 
+Datatypes are exported in the field **_dt_** (see examples below) and is either present on the column or the cell level.
+
+## Examples of exported elements
+### Numeric cell value
+Note that in this sample the formatted value (t) uses a comma as decimal separator, however the raw value (v) always uses a dot.
+```Json
+{
+   "v": "10.35",
+   "t": "10,35"
+}
+```
+### Datetime
+```Json
+{
+   "v": "1635811200000",
+   "t": "2021-11-02"
+}
+```
+### TimeSpan/Time of day
+```Json
+{
+    "v": "3720000",
+    "t": "01:02:00"
+}
+```
+### Cell with a comment
+```Json
+{
+   "v": "1635724800000",
+   "t": "2021-11-01",
+   "comment": "Comment in A2"
+}
+```
+### Cell with a hyperlink
+```Json
+{
+    "v": "https://epplussoftware.com",
+    "t": "https://epplussoftware.com",
+    "uri": "https://epplussoftware.com"
+}
+```
 ## Export a range
 To export a range you use the `ToJson `method or the `SaveToJson` method. The ToJson method returns a JSON string, while the SaveToJson saves to a file or a stream. Exporting to a range will by default set the data type on the cell level. You can alter this by using the AddDataTypesOn property in the settings argument. 
 The json export will export values, data types, texts, comments and hyperlinks. For table it will also export some table properties like the table column data, name, showHeader and showTotals.
