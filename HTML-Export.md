@@ -15,6 +15,20 @@ Images in the cells will be included by default as base64 encoded strings in the
 ### Limitations
 This is not an implementation of Excel's "Save the workbook as html" feature. We will add new features to this export over time, but please note that Excel features such as charts, shapes, pivot tables and conditional formatting is not included in the export.
 
+## Basic usage
+You can export html/css either from a range or from a a table in your workbook. This is done via the `CreateHtmlExporter()` function, see below:
+```csharp
+// export from a range
+var exporter = sheet.Cells["B5:M19"].CreateHtmlExporter();
+var html = exporter.GetHtmlString();
+var css = exporter.GetCssString();
+
+// ...or from a table
+var exporter = sheet.Tables[0].CreateHtmlExporter();
+var html = exporter.GetHtmlString();
+var css = exporter.GetCssString();
+```
+
 ## The data-* attributes
 In html you can add custom attributes that is prefixed with "data-". In EPPlus we have added two attributes to the exported table elements: _data-value_ and _data-datatype_.
 ### data-datatype
