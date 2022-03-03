@@ -45,7 +45,7 @@ Via the Settings property on the exporter you can control how the html is export
 |TableId                  | string           | null                   | id of the table html element |
 |Minify                   | bool             | true                   | If true the html will not contain indents and linebreaks.|
 |HiddenRows               | eHiddenState     |Exclude    | See members of enum eHiddenState
-| HorizontalAlignementWhenGeneral|eHtmlGeneralAlignmentHandling | CellDataType | Controls alignment when a cells style is set to General. See members of enum eHtmlGeneralAlignmentHandling|
+| HorizontalAlignmentWhenGeneral|eHtmlGeneralAlignmentHandling | CellDataType | Controls alignment when a cells style is set to General. See members of enum eHtmlGeneralAlignmentHandling|
 |Accessibility            | AccessibilitySettings| N/A                | See Accessibility attributes below |
 |AdditionalTableClassNames | List<string>   | The list is empty       | Here you can add additional class names that will be added to the exported tables class attribute |
 |Culture                 | System.Globalization.CultureInfo      |CurrentCulture|The culture used when formatting the cell output.|
