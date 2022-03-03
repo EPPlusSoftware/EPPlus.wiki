@@ -92,3 +92,13 @@ If you don't want to include accessibility attributes in the html set the below 
 ```csharp
 exporter.Settings.Accessibility.TableSettings.AddAccessibilityAttributes = false;
 ```
+Via the exporter's Settings.Accessibility.TableSettings property you can set the following attributes:
+| EPPlus attribute                 | Html attribute          | Html element           | Default value    |
+|:-------------------------------|:--------------------------|:-----------------------|:-----------------|
+|AriaLabel                       | aria-label                | table                  |null               |
+|AriaLabelledBy                  | aria-labelledby           | table                  |null               |
+|AriaDescribedBy                 | aria-describedby          | table                  |null               |
+|TableRole                       | role                      | table                  |rowgroup           |
+|TheadRole                       | role                      | table.thead            |rowgroup           |
+|TbodyRole                       | role                      | table.tbody            |rowgroup           |
+|TableHeaderCellRole             | role                      | table.thead.tr.td      |columnheader       |
