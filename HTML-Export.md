@@ -44,11 +44,11 @@ Via the Settings property on the exporter you can control how the html is export
 |:------------------------|:-----------------|:-----------------------|:-----------------------|
 |TableId                  | string           | null                   | id of the table html element |
 |Minify                   | bool             | true                   | If true the html will not contain indents and linebreaks.|
-|HiddenRows               | eHiddenState     |eHiddenState.Exclude    | See members of enum eHiddenState
-| HorizontalAlignementWhenGeneral|eHtmlGeneralAlignmentHandling | eHtmlGeneralAlignmentHandling.CellDataType | Controls alignment when a cells style is set to General. See members of enum eHtmlGeneralAlignmentHandling|
+|HiddenRows               | eHiddenState     |Exclude    | See members of enum eHiddenState
+| HorizontalAlignementWhenGeneral|eHtmlGeneralAlignmentHandling | CellDataType | Controls alignment when a cells style is set to General. See members of enum eHtmlGeneralAlignmentHandling|
 |Accessibility            | AccessibilitySettings| N/A                | See Accessibility attributes below |
 |AdditionalTableClassNames | List<string>   | The list is empty       | Here you can add additional class names that will be added to the exported tables class attribute |
-|Culture                 | System.Globalization.CultureInfo      |CultureInfo.CurrentCulture|The culture used when formatting the cell output.|
+|Culture                 | System.Globalization.CultureInfo      |CurrentCulture|The culture used when formatting the cell output.|
 |Encoding                |System.Text.Encoding|Encoding.UTF8          | Encoding for the output |
 |SetColumnWidth          |bool                |false                  | Set the column width for columns in the table via the columngroup/col element. Columns with the default width will have the default column width class set, ({Settings.StyleClassPrefix}dcw). Columns with custom column width will have the width set directly via the style attribute.|
 |SetRowHeight            |bool                 |false                 |Set the row height for rows in the table. Rows with the default height will have the default row height class set, ({Settings.StyleClassPrefix}drh). Rows with custom row height will have the height set directly via the style attribute.|
