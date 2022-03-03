@@ -98,7 +98,8 @@ Via the exporter's Settings.Accessibility.TableSettings property you can set the
 |AriaLabel                       | aria-label                | table                  |null               |
 |AriaLabelledBy                  | aria-labelledby           | table                  |null               |
 |AriaDescribedBy                 | aria-describedby          | table                  |null               |
-|TableRole                       | role                      | table                  |rowgroup           |
+|TableRole                       | role                      | table                  |table              |
 |TheadRole                       | role                      | table.thead            |rowgroup           |
 |TbodyRole                       | role                      | table.tbody            |rowgroup           |
+|TfootRole                       | role                      | table.tfoot            |rowgroup           |
 |TableHeaderCellRole             | role                      | table.thead.tr.td      |columnheader       |
