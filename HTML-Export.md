@@ -83,6 +83,11 @@ Accessibility attributes are included by default. Here is an example on how to s
 var exporter = sheet.Cells["B5:M19"].CreateHtmlExporter();
 var settings = exporter.Settings.Accessibility.TableSettings.AriaLabel = "This html-table is exported from EPPlus";
 ```
+results in:
+```html
+<table class="epplus-table" role="table" aria-label="This html-table is is exported from EPPlus">
+```
+
 If you don't want to include accessibility attributes in the html set the below property to false:
 ```csharp
 exporter.Settings.Accessibility.TableSettings.AddAccessibilityAttributes = false;
