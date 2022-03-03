@@ -8,7 +8,7 @@ See the table below for how .NET datatypes are mapped to the export.
 |Byte, Sbyte, UInt16, UInt32, UInt64, Int16, Int32, Int64, Decimal, Double, Single (float) | number | All types mapped to the single number datatype |
 |DateTime                        | datetime                  | Exported to milliseconds before/after January 1, 1970. |
 |TimeSpan                        | timespan                  | Exported as a numeric value, total milliseconds  |
-|string                          | string                    | Exported as-is         |
+|string (an all other datatypes) | string                    | Exported as-is         |
 
 ## Export a range
 To export a range you use the `ToJson `method or the `SaveToJson` method. The ToJson method returns a JSON string, while the SaveToJson saves to a file or a stream. Exporting to a range will by default set the data type on the cell level. You can alter this by using the AddDataTypesOn property in the settings argument. 
