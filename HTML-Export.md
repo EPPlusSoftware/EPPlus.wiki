@@ -13,7 +13,7 @@ EPPlus separates styling from html and creates a separate stylesheet (css) for t
 Images in the cells will be included by default as base64 encoded strings in the stylesheet.
 
 ### Limitations
-This is not an implementation of Excel's "Save the workbook as html" feature. We will add new features to this export over time, but please note that Excel features such as charts, shapes and conditional formatting is not included in the export.
+This is not an implementation of Excel's "Save the workbook as html" feature. We will add new features to this export over time, but please note that Excel features such as charts, shapes, pivot tables and conditional formatting is not included in the export.
 
 ## The data-* attributes
 In html you can add custom attributes that is prefixed with "data-". In EPPlus we have added two attributes to the exported table elements: _data-value_ and _data-datatype_.
@@ -52,3 +52,14 @@ This attribute will contain the raw value of the cell, see the datatypes table a
 </tr>
 ```
 Note that this attribute is only present if the raw value differs from the formatted value (the content of the td element). 
+
+## Accessibility attributes
+Accessibility attributes are included by default. Here is an example on how to set the aria-label attribute on the exported table:
+```csharp
+var exporter = sheet.Cells["B5:M19"].CreateHtmlExporter();
+var settings = exporter.Settings.Accessibility.TableSettings.AriaLabel = "This html-table is exported from EPPlus";
+```
+If you don't want to include accessibility attributes in the html set the below property to false:
+```csharp
+exporter.Settings.Accessibility.TableSettings.AddAccessibilityAttributes = false;
+```
