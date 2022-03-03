@@ -16,7 +16,7 @@ Images in the cells will be included by default as base64 encoded strings in the
 This is not an implementation of Excel's "Save the workbook as html" feature. We will add new features to this export over time, but please note that Excel features such as charts, shapes and conditional formatting is not included in the export.
 
 ## The data-* attributes
-In html you can add attributes that starts with "data-", followed by any word of your choice. In EPPlus we have added two attributes to the exported table elements: _data-value_ and _data-datatype_.
+In html you can add custom attributes that is prefixed with "data-". In EPPlus we have added two attributes to the exported table elements: _data-value_ and _data-datatype_.
 ### data-datatype
 This attribute is added either on the _table.thead.tr.th_ element or on the _table.tbody.tr.td_ element. See the table below for how the .NET datatypes from EPPlus are mapped to the exported html.
 | .NET data type                 | Exported datatype name        | Comment                |
