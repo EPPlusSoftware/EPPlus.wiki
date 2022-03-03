@@ -1,4 +1,16 @@
-EPPlus 6 provides a new functionality to export JSON directly from a range or a table. JSON export for ranges and table looks slightly different as tables contains a more structured format. 
+**EPPlus 6 provides a new functionality to export JSON directly from a range or a table. The .NET datatypes from EPPlus will be translated to a more generic format and both the raw value and the formatted value from the cells will be included. JSON export for ranges and table looks slightly different as tables contains a more structured format.**
+
+## Datatypes
+See the table below for how .NET datatypes are mapped to the export.
+| .NET data type                 | JSON datatype name        | Comment                |
+|:-------------------------------|:--------------------------|:-----------------------|
+|bool                            | boolean                   | Exported as 1/0        |
+|Byte, Sbyte, UInt16, UInt32, UInt64, Int16, Int32, Int64, Decimal, Double, Single (float) | number | All types mapped to the single number datatype |
+|DateTime                        | datetime                  | Exported to milliseconds before/after January 1, 1970. |
+|TimeSpan                        | timespan                  | Exported as a numeric value, total milliseconds  |
+|string                          | string                    | Exported as-is         |
+
+## Export a range
 To export a range you use the `ToJson `method or the `SaveToJson` method. The ToJson method returns a JSON string, while the SaveToJson saves to a file or a stream. Exporting to a range will by default set the data type on the cell level. You can alter this by using the AddDataTypesOn property in the settings argument. 
 The json export will export values, data types, texts, comments and hyperlinks. For table it will also export some table properties like the table column data, name, showHeader and showTotals.
 To see how you can use the JSON export, have a look at our [sample web site](https://samples.epplussoftware.com/JsonExport)
@@ -63,6 +75,7 @@ The output can look like this the output below. The first row is by default assu
         ]
     }
 ```
+## Export a table
 A table object also exposes the `ToJson` and the `SaveToJson` methods. A table will by default set the data type on the Column level.
 ```C#
 var json = table.ToJson(x =>
@@ -168,5 +181,5 @@ The output from a table export will look slightly different than a range as it e
     }
 }
 ```
-
+## See also
 For more details have a look at sample 32 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore). Also see our [sample web site](https://samples.epplussoftware.com/JsonExport) with EPPlus.
