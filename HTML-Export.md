@@ -13,7 +13,7 @@ EPPlus separates styling from html and creates a separate stylesheet (css) for t
 Images in the cells will be included by default as base64 encoded strings in the stylesheet.
 
 ### Limitations
-This is not an implementation of Excel's "Save the workbook as html" feature. We will add new features to this export over time, but please note that Excel features such as charts, shapes, pivot tables and conditional formatting is not included in the export.
+This is not an implementation of Excel's "Save the workbook as html" feature. We will add new features to this export over time, but please note that some Excel features such as charts, shapes, pivot tables, sparklines, threaded comments and conditional formatting are not included in the export.
 
 ## Basic usage
 ### Create Html exporter
@@ -67,7 +67,7 @@ This attribute is added either on the _table.thead.tr.th_ element or on the _tab
 |Byte, Sbyte, UInt16, UInt32, UInt64, Int16, Int32, Int64, Decimal, Double, Single (float) | number | All types mapped to the single number datatype |
 |DateTime                        | datetime                  | Exported to milliseconds before/after January 1, 1970. |
 |TimeSpan                        | timespan                  | Exported as a numeric value, total milliseconds  |
-|string (an all other datatypes) | string                    | Exported as-is         |
+|string (and all other datatypes) | string                    | Exported as-is         |
 
 See below how the data-datatype attribute is included in the html of an exported table.
 
