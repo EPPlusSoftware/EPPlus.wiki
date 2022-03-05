@@ -13,7 +13,9 @@ EPPlus separates styling from html and creates a separate stylesheet (css) for t
 Images in the cells will be included by default as base64 encoded strings in the stylesheet.
 
 ### Limitations
-This is not an implementation of Excel's "Save the workbook as html" feature. We will add new features to this export over time, but please note that some Excel features such as charts, shapes, pivot tables, sparklines, threaded comments and conditional formatting are not included in the export.
+This is not an implementation of Excel's "Save the workbook as html" feature. Our intention with this functionality is to make EPPlus a useful tool for bringing the spreadsheet model to web applications, not providing a pixel-perfect html-representation of an existing workbook.
+
+We will add new features to this export over time, but please note that some Excel features such as charts, shapes, pivot tables, sparklines, threaded comments and conditional formatting are not included in the export.
 
 ## Basic usage
 ### Create Html exporter
@@ -120,4 +122,4 @@ Via the exporter's Settings.Accessibility.TableSettings property you can set the
 |TheadRole                       | role                      | table.thead            |rowgroup           |
 |TbodyRole                       | role                      | table.tbody            |rowgroup           |
 |TfootRole                       | role                      | table.tfoot            |rowgroup           |
-|TableHeaderCellRole             | role                      | table.thead.tr.td      |columnheader       |
+|TableHeaderCellRole             | role                      | table.thead.tr.th      |columnheader       |
