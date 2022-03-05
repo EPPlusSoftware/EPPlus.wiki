@@ -1,10 +1,10 @@
 **EPPlus 6 introduces the ability to export a table or a range to HTML/CSS.  The best way to get started with this functionality is to have a look at the examples in our [web samples project](https://samples.epplussoftware.com/HtmlExport)**
 
 ## Overview
-The purpose of this functionality is to support integration of spreadsheet data and styling into web applications.
+This feature supports integration of spreadsheet data and styling into web applications - and it is not an implementation of Excel's "Save the workbook as html" feature. Our intention is to make EPPlus a useful tool for bringing the spreadsheet model to web applications rather than providing a pixel-perfect html-representation of an existing workbook.
 
 ### Html
-The spreadsheet data is always exported as a html table. The html has support for accessibility (aria-\*) attributes that can be configured when exporting the data. You can also get the raw cell data and javascript compatible datatypes included via data-* attributes in order to use the exported table not only as a UI element but also as a data carrier.
+The spreadsheet data is always exported as a html table. The html has support for [accessibility](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) (aria-\*) attributes that can be configured when exporting the data. You can also get the raw cell data and javascript compatible datatypes included via [data-* attributes](https://developer.mozilla.org/en-US/docs/Learn/HTML/Howto/Use_data_attributes) in order to use the exported table not only as a UI element but also as a data carrier.
 
 ### Style/css
 EPPlus separates styling from html and creates a separate stylesheet (css) for the exported data. The classes in this stylesheet are created based on the internal Excel styles. This is per default based on the built in Office theme, but you can easily switch to another theme as demonstrated our [html sample 1](https://samples.epplussoftware.com/HtmlExport/ExportTable1).
@@ -13,8 +13,6 @@ EPPlus separates styling from html and creates a separate stylesheet (css) for t
 Images in the cells will be included by default as base64 encoded strings in the stylesheet.
 
 ### Limitations
-This is not an implementation of Excel's "Save the workbook as html" feature. Our intention with this functionality is to make EPPlus a useful tool for bringing the spreadsheet model to web applications, not providing a pixel-perfect html-representation of an existing workbook.
-
 We will add new features to this export over time, but please note that some Excel features such as charts, shapes, pivot tables, sparklines, threaded comments and conditional formatting are not included in the export.
 
 ## Basic usage
@@ -58,7 +56,7 @@ Via the Settings property on the exporter you can control how the html is export
 |IncludePictures         |bool                 |true                  |If pictures in cells should be included |
 
 ## The data-* attributes
-In html you can add custom attributes that is prefixed with "data-". In EPPlus we have added two attributes to the exported table elements: _data-value_ and _data-datatype_.
+In html you can add [custom attributes](https://developer.mozilla.org/en-US/docs/Learn/HTML/Howto/Use_data_attributes) that is prefixed with "data-". In EPPlus we have added two attributes to the exported table elements: _data-value_ and _data-datatype_.
 
 Our [web sample 4](https://samples.epplussoftware.com/HtmlExport/ExportTable4) demonstrates how these attributes can be used.
 ### data-datatype
