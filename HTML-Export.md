@@ -96,7 +96,7 @@ This attribute will contain the raw value of the cell, see the datatypes table a
 Note that this attribute is only present if the raw value differs from the formatted value (the content of the td element). 
 
 ## Accessibility attributes
-Accessibility attributes are included by default. Here is an example on how to set the aria-label attribute on the exported table:
+[Accessibility attributes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) are included by default. Here is an example on how to set the aria-label attribute on the exported table:
 ```csharp
 var exporter = sheet.Cells["B5:M19"].CreateHtmlExporter();
 var settings = exporter.Settings.Accessibility.TableSettings.AriaLabel = "This html-table is exported from EPPlus";
