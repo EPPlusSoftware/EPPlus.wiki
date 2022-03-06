@@ -11,8 +11,8 @@ See the table below for how .NET datatypes are mapped to the export.
 |:-------------------------------|:--------------------------|:-----------------------|
 |bool                            | boolean                   | Exported as 1/0        |
 |Byte, Sbyte, UInt16, UInt32, UInt64, Int16, Int32, Int64, Decimal, Double, Single (float) | number | All types mapped to the single number datatype |
-|DateTime                        | datetime                  | Exported to milliseconds before/after January 1, 1970. |
-|TimeSpan                        | timespan                  | Exported as a numeric value, total milliseconds  |
+|DateTime                        | datetime                  | Exported to milliseconds before/after January 1, 1970 (Unix time). |
+|TimeSpan                        | timespan                  | Exported as a numeric value, total milliseconds after midnight.  |
 |string (an all other datatypes) | string                    | Exported as-is         |
 
 Datatypes are exported in the field **_dt_** (see examples below) and is either present on the column or the cell level.
