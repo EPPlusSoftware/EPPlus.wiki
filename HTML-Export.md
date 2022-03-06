@@ -32,6 +32,7 @@ var css = exporter.GetCssString();
 
 There are async versions of `GetHtmlString()` and `GetCssString()`.  There are also methods that render html and css on a `System.IO.Stream`, see `RenderHtml(stream)`, `RenderHtmlAsync(stream)`, `RenderCss(stream)` and `RenderCssAsync(stream)`.
 ### Table Id and addtional table classes
+Use the properties below to set the id attribute and add additional css classes on the exported html table.
 ```csharp
 var settings = exporter.Settings;
 settings.TableId = "currency-table";
@@ -53,7 +54,7 @@ Via the Settings property on the exporter you can control how the html is export
 |Culture                 | System.Globalization.CultureInfo      |CurrentCulture|The culture used when formatting the cell output.|
 |Encoding                |System.Text.Encoding|Encoding.UTF8          | Encoding for the output |
 |SetColumnWidth          |bool                |false                  | Set the column width for columns in the table via the columngroup/col element. Columns with the default width will have the default column width class set. Columns with custom column width will have the width set directly via the style attribute.|
-|SetRowHeight            |bool                 |false                 |Set the row height for rows in the table. Rows with the default height will have the default row height class set, ({Settings.StyleClassPrefix}drh). Rows with custom row height will have the height set directly via the style attribute.|
+|SetRowHeight            |bool                 |false                 |Set the row height for rows in the table. Rows with the default height will have the default row height class set. Rows with custom row height will have the height set directly via the style attribute.|
 |StyleClassPrefix        |string               |epp-                  |Prefix for style classes added by EPPlus.
 |IncludePictures         |bool                 |true                  |If pictures in cells should be included |
 
