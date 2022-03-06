@@ -29,6 +29,8 @@ var exporter = sheet.Tables[0].CreateHtmlExporter();
 var html = exporter.GetHtmlString();
 var css = exporter.GetCssString();
 ```
+
+There are async versions of `GetHtmlString()` and `GetCssString()`.  There are also methods that render html and css on a `System.IO.Stream`, see `RenderHtml(stream)`, `RenderHtmlAsync(stream)`, `RenderCss(stream)` and `RenderCssAsync(stream)`.
 ### Table Id and addtional table classes
 ```csharp
 var settings = exporter.Settings;
@@ -50,7 +52,7 @@ Via the Settings property on the exporter you can control how the html is export
 |AdditionalTableClassNames | List<string>   | The list is empty       | Here you can add additional class names that will be added to the exported tables class attribute |
 |Culture                 | System.Globalization.CultureInfo      |CurrentCulture|The culture used when formatting the cell output.|
 |Encoding                |System.Text.Encoding|Encoding.UTF8          | Encoding for the output |
-|SetColumnWidth          |bool                |false                  | Set the column width for columns in the table via the columngroup/col element. Columns with the default width will have the default column width class set, ({Settings.StyleClassPrefix}dcw). Columns with custom column width will have the width set directly via the style attribute.|
+|SetColumnWidth          |bool                |false                  | Set the column width for columns in the table via the columngroup/col element. Columns with the default width will have the default column width class set. Columns with custom column width will have the width set directly via the style attribute.|
 |SetRowHeight            |bool                 |false                 |Set the row height for rows in the table. Rows with the default height will have the default row height class set, ({Settings.StyleClassPrefix}drh). Rows with custom row height will have the height set directly via the style attribute.|
 |StyleClassPrefix        |string               |epp-                  |Prefix for style classes added by EPPlus.
 |IncludePictures         |bool                 |true                  |If pictures in cells should be included |
@@ -66,7 +68,7 @@ This attribute is added either on the _table.thead.tr.th_ element or on the _tab
 |bool                            | boolean                   | Exported as 1/0        |
 |Byte, Sbyte, UInt16, UInt32, UInt64, Int16, Int32, Int64, Decimal, Double, Single (float) | number | All types mapped to the single number datatype |
 |DateTime                        | datetime                  | Exported to milliseconds before/after January 1, 1970. |
-|TimeSpan                        | timespan                  | Exported as a numeric value, total milliseconds  |
+|TimeSpan                        | timespan                  | Exported as a numeric value, total milliseconds after midnight  |
 |string (and all other datatypes) | string                    | Exported as-is         |
 
 See below how the data-datatype attribute is included in the html of an exported table.
