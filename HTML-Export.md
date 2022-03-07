@@ -48,15 +48,18 @@ Via the Settings property on the exporter you can control how the html is export
 |TableId                  | string           | null                   | id of the table html element |
 |Minify                   | bool             | true                   | If true the html will not contain indents and linebreaks.|
 |HiddenRows               | eHiddenState     |Exclude    | See members of enum eHiddenState
-| HorizontalAlignmentWhenGeneral|eHtmlGeneralAlignmentHandling | CellDataType | Controls alignment when a cells style is set to General. See members of enum eHtmlGeneralAlignmentHandling|
+| HorizontalAlignmentWhenGeneral|eHtmlGeneral-AlignmentHandling | CellDataType | Controls alignment when a cells style is set to General. See members of enum eHtmlGeneralAlignmentHandling|
 |Accessibility            | AccessibilitySettings| N/A                | See Accessibility attributes below |
 |AdditionalTableClassNames | List<string>   | The list is empty       | Here you can add additional class names that will be added to the exported tables class attribute |
-|Culture                 | System.Globalization.CultureInfo      |CurrentCulture|The culture used when formatting the cell output.|
-|Encoding                |System.Text.Encoding|Encoding.UTF8          | Encoding for the output |
+|Culture                 | CultureInfo      |CurrentCulture|The culture used when formatting the cell output.|
+|Encoding                | Encoding|Encoding.UTF8          | Encoding for the output |
 |SetColumnWidth          |bool                |false                  | Set the column width for columns in the table via the columngroup/col element. Columns with the default width will have the default column width class set. Columns with custom column width will have the width set directly via the style attribute.|
 |SetRowHeight            |bool                 |false                 |Set the row height for rows in the table. Rows with the default height will have the default row height class set. Rows with custom row height will have the height set directly via the style attribute.|
 |StyleClassPrefix        |string               |epp-                  |Prefix for style classes added by EPPlus.
 |IncludePictures         |bool                 |true                  |If pictures in cells should be included |
+|IncludeCssClassNames    |bool                 |true                  |If true the exported html will include css classnames that refers to exported css.|
+|RenderDataAttributes    |bool                 |true                  |If true raw cell data values will be included in the [data-value](#data-value) attribute|
+|RenderDataTypes         |bool                 |true                  |If true data types will be included in the [data-datatype](#data-datatype) attribute|
 
 ## The data-* attributes
 In html you can add [custom attributes](https://developer.mozilla.org/en-US/docs/Learn/HTML/Howto/Use_data_attributes) that is prefixed with "data-". In EPPlus we have added two attributes to the exported table elements: _data-value_ and _data-datatype_.
