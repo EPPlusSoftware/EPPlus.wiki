@@ -72,7 +72,7 @@ Here are the parameters you can set via the Exporter.Settings.Picture property.
 | Property                | Data type        | Default value          | Description            |
 |:------------------------|:-----------------|:-----------------------|:-----------------------|
 |Include                  |ePictureInclude   |Exclude                 |Sets if and how pictures should be included.|
-|Position                 |ePicturePosition  |Relative                |Possible values: `NoSet`, `Absolute` or `Relative`|
+|Position                 |ePicturePosition  |Relative                |Possible values: `DontSet`, `Absolute` or `Relative`|
 |AddMarginTop             |bool              |false                   |If the margin in pixels from the left corner should be used.|
 |AddMarginLeft            |bool              |false                   |If the margin in pixels from the top corner should be used|
 |KeepOriginalSize         |bool              |false                   |If set to true the original size of the image is used, otherwise the size in the workbook is used|
