@@ -161,3 +161,5 @@ namespace OfficeOpenXml.Drawing.Extensions
 Remember to add the name space where you want to use the methods, so they are accessible.
 
 `using OfficeOpenXml.Drawing.Extensions;` 
+## FontSize class
+Static class 'FontSize' has splitted width and heights into two dictionaries. FontSizes are lazy-loaded when needed.
