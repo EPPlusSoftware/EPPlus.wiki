@@ -47,9 +47,9 @@ Via the Settings property on the exporter you can control how the html is export
 |:------------------------|:-----------------|:-----------------------|:-----------------------|
 |TableId                  | string           | null                   | id of the table html element |
 |Minify                   | bool             | true                   | If true the html will not contain indents and linebreaks.|
-|HiddenRows               | eHiddenState     |Exclude    | See members of enum eHiddenState
-| HorizontalAlignmentWhenGeneral|eHtmlGeneral-AlignmentHandling | CellDataType | Controls alignment when a cells style is set to General. See members of enum eHtmlGeneralAlignmentHandling|
-|Accessibility            | AccessibilitySettings| N/A                | See Accessibility attributes below |
+|HiddenRows               | eHiddenState     |Exclude    | Controls how hidden cells are exported. One of the following: `Exclude`, `IncludeButHide`, `Include`|
+| HorizontalAlignmentWhenGeneral|eHtmlGeneral-AlignmentHandling | CellDataType | Controls alignment when a cells style is set to General. One of the following: `DontSet`, `ColumnDataType` (if the cell value data type is numeric or date, alignment will be right otherwise left), `CellDataType` (if the cell value data type is numeric or date, alignment will be right otherwise left)|
+|Accessibility            | AccessibilitySettings| N/A                | See [Accessibility attributes](#accessibility-attributes) below |
 |AdditionalTableClassNames | List<string>   | The list is empty       | Here you can add additional class names that will be added to the exported tables class attribute |
 |Culture                 | CultureInfo      |CurrentCulture|The culture used when formatting the cell output.|
 |Encoding                | Encoding|Encoding.UTF8          | Encoding for the output |
