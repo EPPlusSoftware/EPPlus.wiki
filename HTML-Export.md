@@ -10,7 +10,7 @@ The spreadsheet data is always exported as a html table. The html has support fo
 EPPlus separates styling from html and creates a separate stylesheet (css) for the exported data. The classes in this stylesheet are created based on the internal Excel styles. This is per default based on the built in Office theme, but you can easily switch to another theme as demonstrated our [html sample 1](https://samples.epplussoftware.com/HtmlExport/ExportTable1).
 
 ### Images
-Images in the cells will be included by default as base64 encoded strings in the stylesheet.
+Images in the cells will be included by default as base64 encoded strings in the stylesheet. Images are per default not included in the export, for more details see [this chapter](#exportersettingspictures).
 
 ### Limitations
 We will add new features to this export over time, but please note that some Excel features such as charts, shapes, pivot tables, sparklines, threaded comments and conditional formatting are not included in the export.
