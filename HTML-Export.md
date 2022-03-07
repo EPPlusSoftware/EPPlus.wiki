@@ -30,7 +30,7 @@ var html = exporter.GetHtmlString();
 var css = exporter.GetCssString();
 ```
 
-There are async versions of `GetHtmlString()` and `GetCssString()`.  There are also methods that render html and css on a `System.IO.Stream`, see `RenderHtml(stream)`, `RenderHtmlAsync(stream)`, `RenderCss(stream)` and `RenderCssAsync(stream)`.
+There are async versions of `GetHtmlString()` and `GetCssString()`, suffixed with "Async".  Other methods renders html and css on a `System.IO.Stream`, see `RenderHtml(stream)`, `RenderHtmlAsync(stream)`, `RenderCss(stream)` and `RenderCssAsync(stream)`.
 ### Table Id and addtional table classes
 Use the properties below to set the id attribute and add additional css classes on the exported html table.
 ```csharp
