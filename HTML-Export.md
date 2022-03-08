@@ -9,7 +9,7 @@ The spreadsheet data is always exported as a html table. The html has support fo
 ### Style/css
 EPPlus separates styling from html and creates a separate stylesheet (css) for the exported data. The classes in this stylesheet are created based on the internal Excel styles. This is per default based on the built in Office theme, but you can easily switch to another theme as demonstrated our [html sample 1](https://samples.epplussoftware.com/HtmlExport/ExportTable1).
 
-### Images
+### Pictures/Images
 Images in the cells will be included by default as base64 encoded strings in the stylesheet. Images are per default not included in the export, for more details see [this chapter](#exportersettingspictures).
 
 ### Limitations
@@ -121,7 +121,7 @@ Note that this attribute is only present if the raw value differs from the forma
 [Accessibility attributes](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) are included by default. Here is an example on how to set the aria-label attribute on the exported table:
 ```csharp
 var exporter = sheet.Cells["B5:M19"].CreateHtmlExporter();
-var settings = exporter.Settings.Accessibility.TableSettings.AriaLabel = "This html-table is exported from EPPlus";
+exporter.Settings.Accessibility.TableSettings.AriaLabel = "This html-table is exported from EPPlus";
 ```
 results in:
 ```html
