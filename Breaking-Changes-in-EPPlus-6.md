@@ -5,20 +5,21 @@ EPPlus 6 will instead target .NET 4.5.2. A target for .NET 6 has also been added
 ## Removing dependency on System.Drawing.Common
 In EPPlus 6 all public interfaces referencing to System.Drawing.Common has been removed. The reason for this is that Microsoft has depricated System.Drawing.Common on all non-Windows platforms. To replace System.Drawing.Common we have implemented native code to handle the different image formats and text measurings. 
 The following methods and properties have been removed or changed:
-* ExcelDrawings.AddPicture(string, Image) - Has been removed. Use other overloads.
-* ExcelDrawings.AddPicture(string, Image, Uri) - Has been removed. Use other overloads.
-* ExcelDrawings.AddPictureAsync(string, Image) - Has been removed. Use other overloads.
-* ExcelDrawings.AddPictureAsync(string, Image, Uri) - Has been removed.
-* ExcelPicture.ImageFormat - Has been removed. Use other overloads.
-* ExcelBackgroundImage.Image - Property has changed data type to ExcelImage. See description on ExcelImage below.
-* ExcelDrawingBlipFill.Image - Property has changed data type to ExcelImage. See description on ExcelImage below.
-* ExcelDrawingBlipFill.ImageFormat  - Has been removed. Use ExcelImage.Type instead.
-* ExcelVmlDrawingPicture.Image - Property has changed data type to ExcelImage. See description on ExcelImage below.
-* ExcelVmlDrawingPicture.InsertPicture - Has been removed.
-* ExcelVmlDrawingPictureFill.Image - Property has changed data type to ExcelImage. See description on ExcelImage below.
-* ExcelFont.SetFromFont(Font) - Has been replaced with new signature. 
-* ExcelTextFont.SetFromFont(Font) - Has been replaced with new signature. 
-* ExcelFontXml.SetFromFont(Font) - Has been replaced with new signature. 
+* `ExcelDrawings.AddPicture(string, Image)` - Has been removed. Use other overloads.
+* `ExcelDrawings.AddPicture(string, Image, Uri)` - Has been removed. Use other overloads.
+* `ExcelDrawings.AddPictureAsync(string, Image)` - Has been removed. Use other overloads.
+* `ExcelDrawings.AddPictureAsync(string, Image, Uri)` - Has been removed.
+* `ExcelPicture.ImageFormat` - Has been removed. Use other overloads.
+* `ExcelBackgroundImage.Image` - Property has changed data type to `ExcelImage`. See description on `ExcelImage `below.   
+`ExcelBackgroundImage.Image` can no longer be set to null. Use `ExcelBackgroundImage.Remove` instead.
+* `ExcelDrawingBlipFill.Image` - Property has changed data type to `ExcelImage`. See description on `ExcelImage `below.
+* `ExcelDrawingBlipFill.ImageFormat`  - Has been removed. Use ExcelImage.Type instead.
+* `ExcelVmlDrawingPicture.Image` - Property has changed data type to `ExcelImage`. See description on `ExcelImage `below.
+* `ExcelVmlDrawingPicture.InsertPicture` - Has been removed.
+* `ExcelVmlDrawingPictureFill.Image` - Property has changed data type to `ExcelImage`. See description on `ExcelImage `below.
+* `ExcelFont.SetFromFont(Font)` - Has been replaced with new signature. 
+* `ExcelTextFont.SetFromFont(Font)` - Has been replaced with new signature. 
+* `ExcelFontXml.SetFromFont(Font) `- Has been replaced with new signature. 
 
 ## The `ExcelImage` class
 The `ExcelImage` class replaces all System.Drawing.Common.Image properties (see list above). 
@@ -34,11 +35,12 @@ The `ExcelImage` class replaces all System.Drawing.Common.Image properties (see 
 | SetImage(FileInfo)  | Sets the image from a FileInfo object    |
 | SetImage(byte[], ePictureType)  | Sets the image from a byte array    |
 | SetImage(Stream, ePictureType)  | Sets the image from a stream    |
+| SetImage(ExcelImage)  | Sets the image from a stream    |
 | SetImageAsync(string)    | Sets the image from a file path             |
 | SetImageAsync(FileInfo)  | Sets the image from a FileInfo object    |
 | SetImageAsync(Stream, ePictureType)  | Sets the image from a stream    |
 
-Supported Image Formats.  
+## Supported Image Formats.  
 The internal image handler supports the following image formats:
 * Bmp
 * Jpeg/Exif
