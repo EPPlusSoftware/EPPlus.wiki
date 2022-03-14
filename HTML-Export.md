@@ -7,7 +7,7 @@ This feature supports integration of spreadsheet data and styling into web appli
 The spreadsheet data is always exported as a html table. The html has support for [accessibility](#accessibility-attributes) (aria-\*) attributes that can be configured when exporting the data. You can also get the raw cell data and javascript compatible datatypes included via [data-* attributes](#the-data--attributes) in order to use the exported table not only as a UI element but also as a data carrier.
 
 ### Style/css
-EPPlus separates styling from html and creates a separate stylesheet (css) for the exported data. The classes in this stylesheet are created based on the internal Excel styles. This is per default based on the built in Office theme, but you can easily switch to another theme as demonstrated our [html sample 1](https://samples.epplussoftware.com/HtmlExport/ExportTable1).
+EPPlus separates styling from html and creates a separate stylesheet (css) for the exported data. The classes in this stylesheet are created based on the internal Excel styles. This is per default based on the built in Office theme, but you can easily switch to another theme as demonstrated our [html sample 1](https://samples.epplussoftware.com/HtmlExport/ExportTable1). EPPlus will export css for table styles when exporting a table. NOTE: Exporting a range that contains a table will not include the table styles in the css.
 
 ### Pictures/Images
 Images in the cells will be included by default as base64 encoded strings in the stylesheet. Images are per default not included in the export, for more details see [this chapter](#exportersettingspictures).
@@ -17,14 +17,15 @@ We will add new features to this export over time, but please note that some Exc
 
 ## Basic usage
 ### Create Html exporter
-You can export html/css either from a range or from a a table in your workbook. This is done via the `CreateHtmlExporter()` function, see below:
+You can export html/css either from a range or from a a table in your workbook. This is done via the `CreateHtmlExporter()` function, see below:  
+Please note that table styles are not included in the css, if you export a range that contains a table. 
 ```csharp
 // export from a range
 var exporter = sheet.Cells["B5:M19"].CreateHtmlExporter();
 var html = exporter.GetHtmlString();
 var css = exporter.GetCssString();
 
-// ...or from a table
+// ...or from a table. This export will contain the css for the table style as well as any cell style css. 
 var exporter = sheet.Tables[0].CreateHtmlExporter();
 var html = exporter.GetHtmlString();
 var css = exporter.GetCssString();
@@ -56,8 +57,9 @@ Via the Settings property on the exporter you can control how the html is export
 |SetColumnWidth          |bool                |false                  | Set the column width for columns in the table via the columngroup/col element. Columns with the default width will have the default column width class set. Columns with custom column width will have the width set directly via the style attribute.|
 |SetRowHeight            |bool                 |false                 |Set the row height for rows in the table. Rows with the default height will have the default row height class set. Rows with custom row height will have the height set directly via the style attribute.|
 |StyleClassPrefix        |string               |epp-                  |Prefix for style classes added by EPPlus.
-|IncludePictures         |bool                 |true                  |If pictures in cells should be included |
-|IncludeCssClassNames    |bool                 |true                  |If true the exported html will include css classnames that refers to exported css.|
+|CellStyleClassName      |string               |s                     |Then name used for cell style css classes. Cell style css classes will be named `{StyleClassPrefix}{CellStyleClassName}{index}`|
+|IncludePictures         |bool                 |false                 |If pictures in cells should be included |
+|IncludeCssClassNames    |bool                 |true                  |If true the exported html will include css class names that refers to exported css.|
 |RenderDataAttributes    |bool                 |true                  |If true raw cell data values will be included in the [data-value](#data-value) attribute|
 |RenderDataTypes         |bool                 |true                  |If true data types will be included in the [data-datatype](#data-datatype) attribute|
 
