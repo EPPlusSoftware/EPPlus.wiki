@@ -5,6 +5,10 @@
 * [Getting Started](Getting-Started)
 * [The Sample Project](The-Sample-Project)
 * [EPPlus and Docker](EPPlus-and-Docker)
+### EPPlus 6-Beta
+   * [Breaking Changes in EPPlus 6](Breaking-Changes-in-EPPlus-6)
+   * [Html Export](HTML-Export)
+   * [JSON Export](JSON-Export)
 ### Worksheet & Ranges
 * [Reading and Writing Data](Reading-and-Writing-Data)
 * [Addressing a worksheet](Addressing-a-worksheet)
