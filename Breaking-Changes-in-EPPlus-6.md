@@ -35,7 +35,7 @@ The `ExcelImage` class replaces all System.Drawing.Common.Image properties (see 
 | SetImage(FileInfo)  | Sets the image from a FileInfo object    |
 | SetImage(byte[], ePictureType)  | Sets the image from a byte array    |
 | SetImage(Stream, ePictureType)  | Sets the image from a stream    |
-| SetImage(ExcelImage)  | Sets the image from a another image object |
+| SetImage(ExcelImage)  | Sets the image from another image object |
 | SetImageAsync(string)    | Sets the image from a file path             |
 | SetImageAsync(FileInfo)  | Sets the image from a FileInfo object    |
 | SetImageAsync(Stream, ePictureType)  | Sets the image from a stream    |
