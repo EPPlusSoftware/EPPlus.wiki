@@ -18,16 +18,32 @@ We will add new features to this export over time, but please note that some Exc
 ## Basic usage
 ### Create Html exporter
 You can export html/css either from a range or from a a table in your workbook. This is done via the `CreateHtmlExporter()` function, see below:  
-Please note that table styles are not included in the css, if you export a range that contains a table. 
+Please note that table styles are not included in the css, if you export a range that contains a table via the `ExcelRangeBase.CreateHtmlExporter()`. 
+
+Export from a range.
 ```csharp
-// export from a range
 var exporter = sheet.Cells["B5:M19"].CreateHtmlExporter();
 var html = exporter.GetHtmlString();
 var css = exporter.GetCssString();
-
-// ...or from a table. This export will contain the css for the table style as well as any cell style css. 
+```
+...or from a table. This export will contain the css for the table style as well as any cell style css. 
+```csharp
 var exporter = sheet.Tables[0].CreateHtmlExporter();
 var html = exporter.GetHtmlString();
+var css = exporter.GetCssString();
+```
+You can also create an exporter for several ranges at once to get a shared css for multiple ranges over multiple worksheets. 
+```csharp
+var exporter = package.Workbook.CreateHtmlExporter(
+                 package.Workbook.Worksheet[0].Cells["B5:M19"],
+                 package.Workbook.Worksheet[1].Cells["A1:D35"]
+);
+
+//This will get the html for the first range, B5:M19  in the first sheet
+var html1 = exporter.GetHtmlString(0);
+//This will get the html for the first range, A1:D35 in the second sheet
+var html2 = exporter.GetHtmlString(1);
+//This gets the combined css for both ranges.
 var css = exporter.GetCssString();
 ```
 
