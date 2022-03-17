@@ -165,4 +165,6 @@ Remember to add the name space where you want to use the methods, so they are ac
 
 `using OfficeOpenXml.Drawing.Extensions;` 
 ## FontSize class
-Static class 'FontSize' has splitted width and heights into two dictionaries. FontSizes are lazy-loaded when needed.
+Static class 'FontSize' has splitted width and heights into two dictionaries. FontSizes are lazy-loaded when needed.  
+## Removed method
+Misspelled method `ExcelNamedRangeCollection.AddFormla` has been removed. Please use `ExcelNamedRangeCollection.AddFormula`
