@@ -1,4 +1,4 @@
-**The ability to adjust column widths to fit the widest text of the column has been around in EPPlus for a long time, but it has been rewritten in EPPlus 6. In previous versions this functionality, which requires measurements of text string, has been relying on the System.Drawing library which is the graphics library that is included in .NET). From .NET 6 Microsoft has deprecated this library on non-Windows platforms which is the main reason for the new implementation.**
+**The ability to adjust column widths to fit the widest text of the column has been around in EPPlus for a long time, but it has been rewritten in EPPlus 6. In previous versions this functionality, which requires measurements of text strings, has been relying on the System.Drawing library which is the graphics library that is included in .NET). From .NET 6 Microsoft has deprecated this library on non-Windows platforms which is the main reason for the new implementation.**
 
 ### Simple example
 Here is a simple visualization of the autofit column functionality.
@@ -7,6 +7,8 @@ Here is a simple visualization of the autofit column functionality.
 var sheet = package.Workbook.Worksheets["MySheet"];
 // entire worksheet
 sheet.Cells.AutofitColumns();
+// a column
+sheet.Columns[1].AutofitColumns();
 // a specific range
 sheet.Cells["A1:B3"].AutofitColumns();
 // a table
@@ -41,6 +43,6 @@ Here is a list of properties on ExcelTextSettings:
 | Property                | Data type        | Default value          | Description            |
 |:------------------------|:-----------------|:-----------------------|:-----------------------|
 |AutofitScaleFactor       | float            | 1f                     | Can be used to adjust the results of AutofitColumns(). A value of 1.1f will make all measurements 10% wider, a value of 0.9f will make them 10% narrower. |
-|PrimaryTextMeasurer      |ITextMeasurer     |                        |The primary text measurer, i.e. the ITextMeasurer that EPPlus will use first. This is per default the new functionality in EPPlus 6 which will measure the text without using System.Drawing.|
-|FallbackTextMeasurer      |ITextMeasurer     |                        |Will be used by EPPlus if the primary text measurer fails. This is per default a text measurer that uses System.Drawing.|
+|PrimaryTextMeasurer      |ITextMeasurer     |                        |The primary text measurer, i.e. the ITextMeasurer that EPPlus will use first. For windows platforms with support for GDI this is per default using System.Drawing. For other platforms (Linux, Blazor, Windows Nanoserver, etc) the FallbackTextMeasurer will be used.|
+|FallbackTextMeasurer      |ITextMeasurer     |                        |Will be used by EPPlus if the primary text measurer fails. This is per default EPPlus internal text measurer|
 |DefaultTextMeasurer      |ITextMeasurer     |                        |Will be used by EPPlus if both the PrimaryTextMeasurer and FallbackTextMeasurer fails. This is per default a text measurer that uses the new internal functionality in EPPlus 6 and Excels default font to measure the text.|
