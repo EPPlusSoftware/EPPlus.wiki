@@ -122,7 +122,7 @@ using (var package = new ExcelPackage())
     sheet.Cells["A1"].Value = "A long text that needs autofit...";
     // Autofit the A column using EPPlus default measurer.
     sheet.Columns[1].AutoFit();
-    // Replace the default text measurer with our custom SkiaSharp measurer
+    // Replace the primary text measurer with our custom SkiaSharp measurer
     package.Settings.TextSettings.PrimaryTextMeasurer = skiaMeasurer;
     sheet.Cells["B1"].Value = "A long text that needs autofit...";
     // Autofit the B column - now using our custom measurer
