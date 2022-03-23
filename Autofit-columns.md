@@ -46,3 +46,89 @@ Here is a list of properties on ExcelTextSettings:
 |PrimaryTextMeasurer      |ITextMeasurer     |                        |The primary text measurer, i.e. the ITextMeasurer that EPPlus will use first. For windows platforms with support for GDI this is per default using System.Drawing. For other platforms (Linux, Blazor, Windows Nanoserver, etc) the FallbackTextMeasurer will be used.|
 |FallbackTextMeasurer      |ITextMeasurer     |                        |Will be used by EPPlus if the primary text measurer fails. This is per default EPPlus internal text measurer|
 |DefaultTextMeasurer      |ITextMeasurer     |                        |Will be used by EPPlus if both the PrimaryTextMeasurer and FallbackTextMeasurer fails. This is per default a text measurer that uses the new internal functionality in EPPlus 6 and Excels default font to measure the text.|
+
+### Use a custom ITextMeasurer
+In some cases it might be useful to create a custom text measurer for EPPlus. One scenario could be that you are on a non-GDI platform and have a set of fonts that EPPlus doesn't provide accurate measurents for with its internal measurer. Here is an example using the SkiaSharp library.
+#### 1. Create the text measurer implementation
+1. Add a reference to the EPPlus.Interfaces Nuget package. 
+2. Add a reference to the SkiaSharp Nuget package.
+3. Create a class that implements the `OfficeOpenXml.Interfaces.Drawing.Text.ITextMeasurer` interface.
+```csharp
+using OfficeOpenXml.Interfaces.Drawing.Text;
+using SkiaSharp;
+
+namespace AutofitSkiaTest
+{
+    internal class SkiaSharpTextMeasurer : ITextMeasurer
+    {
+        private SKFontStyle ToSkFontStyle(MeasurementFontStyles style)
+        {
+            switch (style)
+            {
+                case MeasurementFontStyles.Regular:
+                    return SKFontStyle.Normal;
+                case MeasurementFontStyles.Bold:
+                    return SKFontStyle.Bold;
+                case MeasurementFontStyles.Italic:
+                    return SKFontStyle.Italic;
+                case MeasurementFontStyles.Bold | MeasurementFontStyles.Italic:
+                    return SKFontStyle.BoldItalic;
+                default:
+                    return SKFontStyle.Normal;
+            }
+        }
+
+        public TextMeasurement MeasureText(string text, MeasurementFont font)
+        {
+            var skFontStyle = ToSkFontStyle(font.Style);
+            var tf = SKTypeface.FromFamilyName(font.FontFamily, skFontStyle);
+            using (var paint = new SKPaint())
+            {
+                paint.TextSize = font.Size;
+                paint.Typeface = tf;
+                var rect = SKRect.Empty;
+                paint.MeasureText(text.AsSpan(), ref rect);
+                // The scaling factors below are numbers that we added to get this example right.
+                // We don't know how these works with other fonts and can not guarantee that this is the best way to translate
+                // SkiaSharps measurements to Excels column widths.
+                return new TextMeasurement(rect.Width / 0.7282505F + (0.444444444F * font.Size), rect.Height * (96F / 72F));
+            }
+
+        }
+
+        public bool ValidForEnvironment()
+        {
+            // you can use this method to check if your text measurer
+            // works in the current environment.
+            return true;
+        }
+    }
+}
+```
+#### 2. Use the custom text measurer with EPPlus
+See the console app below.
+
+```csharp
+using AutofitSkiaTest;
+using OfficeOpenXml;
+
+Console.WriteLine("Autofit columns!");
+ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
+using (var package = new ExcelPackage())
+{
+    var skiaMeasurer = new SkiaSharpTextMeasurer();
+
+    var sheet = package.Workbook.Worksheets.Add("Test");
+    sheet.Cells["A1"].Value = "A long text that needs autofit...";
+    // Autofit the A column using EPPlus default measurer.
+    sheet.Columns[1].AutoFit();
+    // Replace the default text measurer with our custom SkiaSharp measurer
+    package.Settings.TextSettings.PrimaryTextMeasurer = skiaMeasurer;
+    sheet.Cells["B1"].Value = "A long text that needs autofit...";
+    // Autofit the B column - now using our custom measurer
+    sheet.Columns[2].AutoFit();
+
+    var width1 = sheet.Columns[1].Width; // 28.03
+    var width2 = sheet.Columns[2].Width; // 27.88
+}
+```
