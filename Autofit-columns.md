@@ -1,5 +1,16 @@
 **The ability to adjust column widths to fit the widest text of the column has been around in EPPlus for a long time, but it has been rewritten in EPPlus 6. In previous versions this functionality, which requires measurements of text string, has been relying on the System.Drawing library which is the graphics library that is included in .NET). From .NET 6 Microsoft has deprecated this library on non-Windows platforms which is the main reason for the new implementation.**
 
+### Simple example
+Here is a simple visualization of the autofit column functionality.
+
+_1. Before autofit columns_
+
+[[/Images/AutofitCol1.png]]
+
+_2. After autofit columns_
+
+[[/Images/AutofitCol2.png]]
+
 ### Accuracy and Excel compatibility
 In spreadsheet applications like Excel you would autofit the column width by double-clicking the gridline between two column labels. Please note this is a client-side technology that might render different results on different computers. For this reason it is impossible to achieve a perfect column width that will appear the same on all types of clients, regardless if the System.Drawing classes are used or not.
 
