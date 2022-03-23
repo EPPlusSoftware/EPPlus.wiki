@@ -9,6 +9,7 @@
    * [Breaking Changes in EPPlus 6](Breaking-Changes-in-EPPlus-6)
    * [Html Export](HTML-Export)
    * [JSON Export](JSON-Export)
+   * [Autofit columns](Autofit-columns)
 ### Worksheet & Ranges
 * [Addressing a worksheet](Addressing-a-worksheet)
 * [Copying ranges](Copy-Ranges-or-Entire-Worksheets)
