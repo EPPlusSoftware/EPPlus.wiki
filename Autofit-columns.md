@@ -8,7 +8,7 @@ var sheet = package.Workbook.Worksheets["MySheet"];
 // entire worksheet
 sheet.Cells.AutofitColumns();
 // a column
-sheet.Columns[1].AutofitColumns();
+sheet.Columns[1].AutoFit();
 // a specific range
 sheet.Cells["A1:B3"].AutofitColumns();
 // a table
