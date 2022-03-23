@@ -83,15 +83,12 @@ Via the Settings property on the exporter you can control how the html is export
 Settings controling the css output.
 | Property                | Data type        | Default value          | Description            |
 |:------------------------|:-----------------|:-----------------------|:-----------------------|
-|CssExclude               |CssExclude        |                        |Properties to exclude specific styles from the css.
-|AdditionalCssElements    |Dictionary<string,string>|empty            |Add additional css elements to the default table style. For example                 `exporter.Settings.Css.AdditionalCssElements.Add("font-family", "verdana");`
-
-|IncludeSharedClasses     |bool              |true                    |If the css should include shared styles used for the exported table.
-|IncludeNormalFont        |bool              |true                    |If the normal font name and size should be included in the css for the table.
-|IndentValue              |float             |2                       |The value for indented cells.
-|IndentUnit               |string            |em                      |The unit for indented cells.
-
-|Include    |bool                 |true                  |If true raw cell data values will be included in the [data-value](#data-value) 
+|CssExclude               |CssExclude        |                        |Properties to exclude specific styles from the css.|
+|AdditionalCssElements    |Dictionary<string,string>|empty            |Add additional css elements to the default table style. For example                 `exporter.Settings.Css.AdditionalCssElements.Add("font-family", "verdana");`|
+|IncludeSharedClasses     |bool              |true                    |If the css should include shared styles used for the exported table.|
+|IncludeNormalFont        |bool              |true                    |If the normal font name and size should be included in the css for the table.|
+|IndentValue              |float             |2                       |The value for indented cells.|
+|IndentUnit               |string            |em                      |The unit for indented cells.|
 ## Exporter.Settings.Pictures
 Pictures/images are not exported per default, but this can be enabled like this:
 ```csharp
