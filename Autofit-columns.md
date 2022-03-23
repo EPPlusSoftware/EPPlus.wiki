@@ -13,3 +13,12 @@ using var package = new ExcelPackage();
 var textSettings = package.Settings.TextSettings;
 ```
 This property is of the class ExcelTextSettings and it has a few properties where some of them are of the type `OfficeOpenXml.Interfaces.Drawing.Text.ITextMeasurer`. The ITextMeasurer interface is from a new Nuget package that contains interfaces and abstract classes used in EPPlus, see https://www.nuget.org/packages/EPPlus.Interfaces/
+
+Here is a list of properties on ExcelTextSettings:
+
+| Property                | Data type        | Default value          | Description            |
+|:------------------------|:-----------------|:-----------------------|:-----------------------|
+|AutofitScaleFactor       | float            | 1f                     | Can be used to adjust the results of AutofitColumns(). A value of 1.1f will make all measurements 10% wider, a value of 0.9f will make them 10% narrower. |
+|PrimaryTextMeasurer      |ITextMeasurer     |                        |The primary text measurer, i.e. the ITextMeasurer that EPPlus will use first. This is per default the new functionality in EPPlus 6 which will measure the text without using System.Drawing.|
+|FallbackTextMeasurer      |ITextMeasurer     |                        |Will be used by EPPlus if the primary text measurer fails. This is per default a text measurer that uses System.Drawing.|
+|DefaultTextMeasurer      |ITextMeasurer     |                        |Will be used by EPPlus if both the PrimaryTextMeasurer and FallbackTextMeasurer fails. This is per default a text measurer that uses the new internal functionality in EPPlus 6 and Excels default font to measure the text.|
