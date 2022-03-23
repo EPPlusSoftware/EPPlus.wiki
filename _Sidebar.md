@@ -10,7 +10,6 @@
    * [Html Export](HTML-Export)
    * [JSON Export](JSON-Export)
 ### Worksheet & Ranges
-* [Reading and Writing Data](Reading-and-Writing-Data)
 * [Addressing a worksheet](Addressing-a-worksheet)
 * [Copying ranges](Copy-Ranges-or-Entire-Worksheets)
 * [Filling ranges](Fill-ranges)
@@ -27,6 +26,21 @@
 * [Conditional formatting](Conditional-formatting)
 * [Using Themes](Using-Themes)
 * [Working with custom named table- or slicer- styles](Working-with-custom-named-table--or-slicer--styles)
+### Import/Export
+* [Overview](Reading-and-Writing-Data)
+
+**Import**
+* [LoadFromText](LoadFromText)
+* [LoadFromDataReader](LoadFromDataReader)
+* [LoadFromDataTable](LoadFromDataTable)
+* [LoadFromCollection](LoadFromCollection)
+* [LoadFromCollection (attributes)](LoadFromCollection-using-Attributes)
+* [LoadFromDictionaries](LoadFromDictionaries)
+
+**Export**
+* [ToText](ToText)
+* [SaveToText](SaveToText)
+* [ToDataTable](ToDataTable)
 ### Formulas and filters
 * [Formula Calculation](Formula-Calculation)
    * [Circular references](Circular-references)
