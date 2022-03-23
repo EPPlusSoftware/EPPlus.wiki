@@ -29,18 +29,18 @@
 ### Import/Export
 * [Overview](Reading-and-Writing-Data)
 
-**Import**
-* [LoadFromText](LoadFromText)
-* [LoadFromDataReader](LoadFromDataReader)
-* [LoadFromDataTable](LoadFromDataTable)
-* [LoadFromCollection](LoadFromCollection)
-* [LoadFromCollection (attributes)](LoadFromCollection-using-Attributes)
-* [LoadFromDictionaries](LoadFromDictionaries)
+* **Import**
+  * [LoadFromText](LoadFromText)
+  * [LoadFromDataReader](LoadFromDataReader)
+  * [LoadFromDataTable](LoadFromDataTable)
+  * [LoadFromCollection](LoadFromCollection)
+  * [LoadFromCollection (attributes)](LoadFromCollection-using-Attributes)
+  * [LoadFromDictionaries](LoadFromDictionaries)
 
-**Export**
-* [ToText](ToText)
-* [SaveToText](SaveToText)
-* [ToDataTable](ToDataTable)
+* **Export**
+  * [ToText](ToText)
+  * [SaveToText](SaveToText)
+  * [ToDataTable](ToDataTable)
 ### Formulas and filters
 * [Formula Calculation](Formula-Calculation)
    * [Circular references](Circular-references)
