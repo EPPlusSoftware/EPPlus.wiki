@@ -3,6 +3,17 @@
 ### Simple example
 Here is a simple visualization of the autofit column functionality.
 
+```csharp
+var sheet = package.Workbook.Worksheets["MySheet"];
+// entire worksheet
+sheet.Cells.AutofitColumns();
+// a specific range
+sheet.Cells["A1:B3"].AutofitColumns();
+// a table
+tableRange = sheet.Cells[1, 1].LoadFromCollection(tableData2, true, TableStyles.Light1);
+tableRange.AutoFitColumns();
+```
+
 _1. Before autofit columns_
 
 [[/Images/AutofitCol1.png]]
