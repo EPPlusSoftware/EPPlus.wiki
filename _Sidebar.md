@@ -35,7 +35,7 @@
    * [LoadFromCollection](LoadFromCollection)
    * [LoadFromCollection (attributes)](LoadFromCollection-using-Attributes)
    * [LoadFromDictionaries](LoadFromDictionaries)
-* **Export**
+* [Export](Export)
    * [ToText](ToText)
    * [SaveToText](SaveToText)
    * [ToDataTable](ToDataTable)
