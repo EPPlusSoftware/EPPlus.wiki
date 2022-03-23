@@ -26,10 +26,9 @@
 * [Conditional formatting](Conditional-formatting)
 * [Using Themes](Using-Themes)
 * [Working with custom named table- or slicer- styles](Working-with-custom-named-table--or-slicer--styles)
-### Import/Export
+### Import/Export data
 * [Overview](Reading-and-Writing-Data)
-
-* **Import**
+* [Import](Import)
   * [LoadFromText](LoadFromText)
   * [LoadFromDataReader](LoadFromDataReader)
   * [LoadFromDataTable](LoadFromDataTable)
