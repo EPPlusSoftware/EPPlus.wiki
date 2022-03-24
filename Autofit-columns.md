@@ -130,6 +130,6 @@ using (var package = new ExcelPackage())
     var width2 = sheet.Columns[2].Width; // 27.88
 
     Console.WriteLine($"Width column 1 (EPPlus default): {width1}");
-    Console.WriteLine($"Width column 1 (EPPlus default): {width2}");
+    Console.WriteLine($"Width column 1 (SkiaSharpTextMeasurer): {width2}");
 }
 ```
