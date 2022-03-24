@@ -120,7 +120,7 @@ using (var package = new ExcelPackage())
     sheet.Columns[1].AutoFit();
     
     // Replace the default text measurer with our custom SkiaSharp measurer
-    package.Settings.TextSettings.PrimaryTextMeasurer = new SkiaSharpTextMeasurer(); ;
+    package.Settings.TextSettings.PrimaryTextMeasurer = new SkiaSharpTextMeasurer();
     sheet.Cells["B1"].Value = "A long text that needs autofit...";
     
     // Autofit the B column - now using our custom measurer
