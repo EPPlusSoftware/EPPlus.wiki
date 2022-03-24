@@ -25,7 +25,7 @@ _2. After autofit columns_
 [[/Images/AutofitCol2.png]]
 
 ### Accuracy and Excel compatibility
-In spreadsheet applications like Excel you would autofit the column width by double-clicking the gridline between two column labels. Please note this is a client-side technology that might render different results on different computers. For this reason it is impossible to achieve a perfect column width that will appear the same on all types of clients, regardless if the System.Drawing classes are used or not.
+In spreadsheet applications like Excel, you would autofit the column width by double-clicking the gridline between two column labels. Please note this is a client-side technology that might render different results on different computers. For this reason it is impossible to achieve a perfect column width that will appear the same on all types of clients, regardless if the System.Drawing classes are used or not.
 
 ### EPPlus 6 implementation
 The new implementation for text measurements in EPPlus does not rely on the underlying O/S. Instead it is built approximations of the width of each character in a number of fonts in combinations with scaling factors. Based on our own testing this gives similar results as the previous functionality based on System.Drawing. On Windows platforms with GDI support System.Drawing will still be used. For other platforms EPPlus will use its internal text measurer.
@@ -48,7 +48,7 @@ Here is a list of properties on ExcelTextSettings:
 |DefaultTextMeasurer      |ITextMeasurer     |                        |Will be used by EPPlus if both the PrimaryTextMeasurer and FallbackTextMeasurer fails. This is per default a text measurer that uses the new internal functionality in EPPlus 6 and Excels default font to measure the text.|
 
 ### Use a custom ITextMeasurer
-In some cases it might be useful to create a custom text measurer for EPPlus. One scenario could be that you are on a non-GDI platform and have a set of fonts that EPPlus doesn't provide accurate measurents for with its internal measurer. Here is an example using the SkiaSharp library.
+In some cases it might be useful to create a custom text measurer for EPPlus. One scenario could be that you are on a non-GDI platform and have a set of fonts that EPPlus doesn't provide accurate measurements for with its internal measurer. Here is an example using the SkiaSharp library (just a sample, provided "as-is").
 #### 1. Create the text measurer implementation
 1. Add a reference to the EPPlus.Interfaces Nuget package. 
 2. Add a reference to the SkiaSharp Nuget package.
@@ -88,9 +88,7 @@ namespace AutofitSkiaTest
                 paint.Typeface = tf;
                 var rect = SKRect.Empty;
                 paint.MeasureText(text.AsSpan(), ref rect);
-                // The scaling factors below are numbers that we added to get this example right.
-                // We don't know how these works with other fonts and can not guarantee that this is the best way to translate
-                // SkiaSharps measurements to Excels column widths.
+                // The scaling factors below are needed to translate the Skia measurements to Excel column widths.
                 return new TextMeasurement(rect.Width / 0.7282505F + (0.444444444F * font.Size), rect.Height * (96F / 72F));
             }
 
