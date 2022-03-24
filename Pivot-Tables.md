@@ -29,3 +29,7 @@ Pivot charts are added as normal charts via the AddChart method in the Drawings 
 [[Images/Pivottable.PNG]]
 
 See [Sample 18-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/18-PivotTables/PivotTablesSample.cs) or [Sample 18-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/18-PivotTables/PivotTablesSample.cs)
+
+### Restrictions of pivot tables sources.
+EPPlus only supports updating worksheet internal data sources like ranges or tables.  
+EPPlus do not update connections to external workbooks, data models or connections.
