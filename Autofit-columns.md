@@ -110,23 +110,26 @@ See the console app below.
 using AutofitSkiaTest;
 using OfficeOpenXml;
 
-Console.WriteLine("Autofit columns!");
 ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
 using (var package = new ExcelPackage())
 {
-    var skiaMeasurer = new SkiaSharpTextMeasurer();
-
     var sheet = package.Workbook.Worksheets.Add("Test");
     sheet.Cells["A1"].Value = "A long text that needs autofit...";
+    
     // Autofit the A column using EPPlus default measurer.
     sheet.Columns[1].AutoFit();
-    // Replace the primary text measurer with our custom SkiaSharp measurer
-    package.Settings.TextSettings.PrimaryTextMeasurer = skiaMeasurer;
+    
+    // Replace the default text measurer with our custom SkiaSharp measurer
+    package.Settings.TextSettings.PrimaryTextMeasurer = new SkiaSharpTextMeasurer(); ;
     sheet.Cells["B1"].Value = "A long text that needs autofit...";
+    
     // Autofit the B column - now using our custom measurer
     sheet.Columns[2].AutoFit();
 
     var width1 = sheet.Columns[1].Width; // 28.03
     var width2 = sheet.Columns[2].Width; // 27.88
+
+    Console.WriteLine($"Width column 1 (EPPlus default): {width1}");
+    Console.WriteLine($"Width column 1 (EPPlus default): {width2}");
 }
 ```
