@@ -27,6 +27,8 @@ _2. After autofit columns_
 ### Accuracy and Excel compatibility
 In spreadsheet applications like Excel, you would autofit the column width by double-clicking the gridline between two column labels. Please note this is a client-side technology that might render different results on different computers. For this reason it is impossible to achieve a perfect column width that will appear the same on all types of clients, regardless if the System.Drawing classes are used or not.
 
+Due to this EPPlus is aiming to make the column widths wide enough to fit everywhere. For this reason the auto-fitted column widths can appear just a little bit too wide in some environments.
+
 ### EPPlus 6 implementation
 The new implementation for text measurements in EPPlus does not rely on the underlying O/S. Instead it is built approximations of the width of each character in a number of fonts in combinations with scaling factors. Based on our own testing this gives similar results as the previous functionality based on System.Drawing. On Windows platforms with GDI support System.Drawing will still be used. For other platforms EPPlus will use its internal text measurer.
 
