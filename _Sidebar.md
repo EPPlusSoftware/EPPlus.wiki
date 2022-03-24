@@ -10,6 +10,7 @@
    * [Html Export](HTML-Export)
    * [JSON Export](JSON-Export)
    * [Autofit columns](Autofit-columns)
+   * [EPPlus 6 and Docker](EPPlus-6-and-Docker)
 ### Worksheet & Ranges
 * [Addressing a worksheet](Addressing-a-worksheet)
 * [Copying ranges](Copy-Ranges-or-Entire-Worksheets)
