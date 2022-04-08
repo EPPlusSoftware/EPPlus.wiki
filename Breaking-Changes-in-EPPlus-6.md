@@ -165,6 +165,39 @@ namespace OfficeOpenXml.Drawing.Extensions
 Remember to add the name space where you want to use the methods, so they are accessible.
 
 `using OfficeOpenXml.Drawing.Extensions;` 
+## Classes in the formula calc engine changed from public to internal
+One of our major focus areas for the continued development of EPPlus 6 is improving performance and functionality of the formula calculation. For this reason we have changed a number of classes and interfaces that in previous versions were public to internal. This means that these classes/interfaces will no longer be accessible when using EPPlus.
+### From public to internal
+- `OfficeOpenXml.FormulaParsing.ExcelDataProvider`
+- `OfficeOpenXml.FormulaParsing.EpplusExcelDataProvider`
+- `OfficeOpenXml.FormulaParsing.EpplusNameValueProvider`
+- `OfficeOpenXml.FormulaParsing.EpplusNameValueProvider`
+- `OfficeOpenXml.FormulaParsing.Excel.Functions.Database.DatabaseFunction`
+- `OfficeOpenXml.FormulaParsing.Excel.Functions.Database.Dsum`
+- `OfficeOpenXml.FormulaParsing.Excel.Functions.Database.Dcount`
+- `OfficeOpenXml.FormulaParsing.Excel.Functions.Database.Dget`
+- `OfficeOpenXml.FormulaParsing.Excel.Functions.Database.Dmin`
+- `OfficeOpenXml.FormulaParsing.Excel.Functions.Database.Dvarp`
+- `OfficeOpenXml.FormulaParsing.Excel.Functions.Database.ExcelDatabase`
+- `OfficeOpenXml.FormulaParsing.Excel.Functions.Database.RowMatcher`
+- `OfficeOpenXml.FormulaParsing.Excel.Functions.Database.ExcelDatabaseCriteria`
+- `OfficeOpenXml.FormulaParsing.Excel.Functions.Math.MultipleRangeCriteriasFunction`
+- `OfficeOpenXml.FormulaParsing.ExcelUtilities.AddressTranslator`
+- `OfficeOpenXml.FormulaParsing.ExcelUtilities.AddressTranslator.RangeCalculationBehaviour`
+- `OfficeOpenXml.FormulaParsing.ExcelUtilities.AddressTranslator.IndexToAddressTranslator`
+- `OfficeOpenXml.FormulaParsing.ExcelUtilities.AddressTranslator.RangeAddressFactory`
+- `OfficeOpenXml.FormulaParsing.ExcelUtilities.AddressTranslator.RangeAddressFactory`
+- `OfficeOpenXml.FormulaParsing.ExpressionGraph.ExcelAddressExpression`
+- `OfficeOpenXml.FormulaParsing.ExpressionGraph.ExpressionFactory`
+- `OfficeOpenXml.FormulaParsing.ExpressionGraph.ExpressionGraphBuilder`
+- `OfficeOpenXml.FormulaParsing.ExpressionGraph.IExpressionGraphBuilder`
+
+### Other changes related to formula calc
+- `OfficeOpenXml.FormulaParsing.ExcelDataProvider.IRangeInfo` moved to `OfficeOpenXml.FormulaParsing.IRangeInfo`
+- `OfficeOpenXml.FormulaParsing.ExcelDataProvider.ICellInfo` moved to `OfficeOpenXml.FormulaParsing.ICellInfo`
+- `OfficeOpenXml.FormulaParsing.ExcelDataProvider.INameInfo` moved to `OfficeOpenXml.FormulaParsing.INameInfo`
+- `OfficeOpenXml.FormulaParsing.FormulaParser` constructors from previous versions made internal. New public constructor `FormulaParser(ExcelPackage package)` 
+
 ## FontSize class
 Static class 'FontSize' has splitted width and heights into two dictionaries. FontSizes are lazy-loaded when needed.  
 ## Removed method
