@@ -187,16 +187,33 @@ One of our major focus areas for the continued development of EPPlus 6 is improv
 - `OfficeOpenXml.FormulaParsing.ExcelUtilities.AddressTranslator.IndexToAddressTranslator`
 - `OfficeOpenXml.FormulaParsing.ExcelUtilities.AddressTranslator.RangeAddressFactory`
 - `OfficeOpenXml.FormulaParsing.ExcelUtilities.AddressTranslator.RangeAddressFactory`
+- `OfficeOpenXml.FormulaParsing.ExcelUtilities.ExpressionEvaluator`
 - `OfficeOpenXml.FormulaParsing.ExpressionGraph.ExcelAddressExpression`
 - `OfficeOpenXml.FormulaParsing.ExpressionGraph.ExpressionFactory`
 - `OfficeOpenXml.FormulaParsing.ExpressionGraph.ExpressionGraphBuilder`
 - `OfficeOpenXml.FormulaParsing.ExpressionGraph.IExpressionGraphBuilder`
+- `OfficeOpenXml.FormulaParsing.ExpressionGraph.GroupExpression`
+- `OfficeOpenXml.FormulaParsing.ExpressionGraph.FunctionExpression`
+- `OfficeOpenXml.FormulaParsing.ExpressionGraph.FunctionArgumentExpression`
+- `OfficeOpenXml.FormulaParsing.LexicalAnalysis.TokenHandler`
+- `OfficeOpenXml.FormulaParsing.LexicalAnalysis.TokenizerContext`
+- `OfficeOpenXml.FormulaParsing.LexicalAnalysis.PostProcessing.TokenizerPostProcessor`
+- `OfficeOpenXml.FormulaParsing.LexicalAnalysis.TokenSeparatorHandlers.TokenSeparatorHandler`
+- `OfficeOpenXml.FormulaParsing.LexicalAnalysis.TokenSeparatorHandlers.MultipleCharSeparatorHandler`
+- `OfficeOpenXml.FormulaParsing.LexicalAnalysis.TokenSeparatorHandlers.SeparatorHandler`
+- `OfficeOpenXml.FormulaParsing.LexicalAnalysis.TokenSeparatorHandlers.SheetnameHandler`
+- `OfficeOpenXml.FormulaParsing.LexicalAnalysis.TokenSeparatorHandlers.StringHandler`
 
 ### Other changes related to formula calc
 - `OfficeOpenXml.FormulaParsing.ExcelDataProvider.IRangeInfo` moved to `OfficeOpenXml.FormulaParsing.IRangeInfo`
 - `OfficeOpenXml.FormulaParsing.ExcelDataProvider.ICellInfo` moved to `OfficeOpenXml.FormulaParsing.ICellInfo`
 - `OfficeOpenXml.FormulaParsing.ExcelDataProvider.INameInfo` moved to `OfficeOpenXml.FormulaParsing.INameInfo`
 - `OfficeOpenXml.FormulaParsing.FormulaParser` constructors from previous versions made internal. New public constructor `FormulaParser(ExcelPackage package)` 
+- Method `OfficeOpenXml.FormulaParsing.FormulaParser.Configure()` removed/made internal.
+- Property`OfficeOpenXml.FormulaParsing.ParsingConfiguration.GraphBuilder` removed/made internal.
+- Method `OfficeOpenXml.FormulaParsing.ParsingConfiguration.SetGraphBuilder()` removed/made internal.
+- Property`OfficeOpenXml.FormulaParsing.ParsingContext.ExcelDataProvider` removed/made internal.
+- Property`OfficeOpenXml.FormulaParsing.ParsingContext.RangeAddressFactory` removed/made internal.
 
 ## FontSize class
 Static class 'FontSize' has splitted width and heights into two dictionaries. FontSizes are lazy-loaded when needed.  
