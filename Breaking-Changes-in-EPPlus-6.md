@@ -165,8 +165,8 @@ namespace OfficeOpenXml.Drawing.Extensions
 Remember to add the name space where you want to use the methods, so they are accessible.
 
 `using OfficeOpenXml.Drawing.Extensions;` 
-## Classes in the formula calc engine changed from public to internal
-One of our major focus areas for the continued development of EPPlus 6 is improving performance and functionality of the formula calculation. For this reason we have changed a number of classes and interfaces that in previous versions were public to internal. This means that these classes/interfaces will no longer be accessible when using EPPlus.
+## Changed visibility of Formula calculation classes/interfaces.
+One of our major focus areas for the continued development of EPPlus 6 is improving performance and functionality of the formula calculation. For this reason we have changed a number of classes, interfaces, methods and properties that in previous versions were public to internal as they are likely to go away or change drastically. This means that these items will no longer be accessible via the interfaces of EPPlus 6.
 ### From public to internal
 - `OfficeOpenXml.FormulaParsing.ExcelDataProvider`
 - `OfficeOpenXml.FormulaParsing.EpplusExcelDataProvider`
@@ -219,3 +219,5 @@ One of our major focus areas for the continued development of EPPlus 6 is improv
 Static class 'FontSize' has splitted width and heights into two dictionaries. FontSizes are lazy-loaded when needed.  
 ## Removed method
 Misspelled method `ExcelNamedRangeCollection.AddFormla` has been removed. Please use `ExcelNamedRangeCollection.AddFormula`
+- Method `OfficeOpenXml.FormulaParsing.FormulaParser.Configure()` removed/made internal.
+- Method `OfficeOpenXml.FormulaParsing.ParsingConfiguration.SetGraphBuilder()` removed/made internal.
