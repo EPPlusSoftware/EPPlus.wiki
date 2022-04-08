@@ -217,7 +217,7 @@ One of our major focus areas for the continued development of EPPlus 6 is improv
 
 ## FontSize class
 Static class 'FontSize' has splitted width and heights into two dictionaries. FontSizes are lazy-loaded when needed.  
-## Removed method
-Misspelled method `ExcelNamedRangeCollection.AddFormla` has been removed. Please use `ExcelNamedRangeCollection.AddFormula`
+## Removed methods
+- Misspelled method `ExcelNamedRangeCollection.AddFormla` has been removed. Please use `ExcelNamedRangeCollection.AddFormula`
 - Method `OfficeOpenXml.FormulaParsing.FormulaParser.Configure()` removed/made internal.
 - Method `OfficeOpenXml.FormulaParsing.ParsingConfiguration.SetGraphBuilder()` removed/made internal.
