@@ -1,9 +1,10 @@
 ## Targeting frameworks
 The EPPlus 6 Nuget package will no longer target .NET 4.0 and 4.5, as these versions are no longer supported.  
-EPPlus 6 will instead target .NET 4.5.2. A target for .NET 6 has also been added.
+EPPlus 6 will instead target .NET 4.5.2. A target for .NET 6 has also been added. 
 
 ## Removing dependency on System.Drawing.Common
-In EPPlus 6 all public interfaces referencing to System.Drawing.Common has been removed. The reason for this is that Microsoft has depricated System.Drawing.Common on all non-Windows platforms. To replace System.Drawing.Common we have implemented native code to handle the different image formats and text measurings. 
+In EPPlus 6 all public interfaces referencing to System.Drawing.Common has been removed. The reason for this is that Microsoft has deprecated System.Drawing.Common on all non-Windows platforms. To replace System.Drawing.Common we have implemented native code to handle the different image formats and text measurings. To handle Colors EPPlus adds a reference to `System.Drawing.Primitives`. This means that all references to `Color` will work as before.
+
 The following methods and properties have been removed or changed:
 * `ExcelDrawings.AddPicture(string, Image)` - Has been removed. Use other overloads.
 * `ExcelDrawings.AddPicture(string, Image, Uri)` - Has been removed. Use other overloads.
