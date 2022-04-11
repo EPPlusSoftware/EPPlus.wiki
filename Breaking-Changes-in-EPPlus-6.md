@@ -79,7 +79,7 @@ namespace OfficeOpenXml.Drawing.Extensions
         {
             var ms = new MemoryStream();
             image.Save(ms, image.RawFormat);
-            return drawings.AddPicture(name, ms, GetPictuteType(image));
+            return drawings.AddPicture(name, ms, GetPictureType(image));
         }
         /// <summary>
         /// Adds a picture to the drawings 
@@ -93,7 +93,7 @@ namespace OfficeOpenXml.Drawing.Extensions
         {
             var ms = new MemoryStream();
             image.Save(ms, image.RawFormat);
-            return drawings.AddPicture(name, ms, GetPictuteType(image), uri);
+            return drawings.AddPicture(name, ms, GetPictureType(image), uri);
         }
         /// <summary>
         /// Sets the image
@@ -104,7 +104,7 @@ namespace OfficeOpenXml.Drawing.Extensions
         {
             var ms = new MemoryStream();
             image.Save(ms, image.RawFormat);
-            xlImage.SetImage(ms, GetPictuteType(image));
+            xlImage.SetImage(ms, GetPictureType(image));
         }
         /// <summary>
         /// Sets the font from a font object 
@@ -124,7 +124,7 @@ namespace OfficeOpenXml.Drawing.Extensions
         {
             xlFont.SetFromFont(font.Name, font.SizeInPoints, font.Bold, font.Italic, font.Underline, font.Strikeout);
         }
-        private static ePictureType GetPictuteType(Image image)
+        private static ePictureType GetPictureType(Image image)
         {
             if (image.RawFormat.Equals(ImageFormat.Jpeg) || image.RawFormat.Equals(ImageFormat.Exif))
             {
