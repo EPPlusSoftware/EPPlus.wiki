@@ -37,10 +37,11 @@
    * [LoadFromCollection](LoadFromCollection)
    * [LoadFromCollection (attributes)](LoadFromCollection-using-Attributes)
    * [LoadFromDictionaries](LoadFromDictionaries)
-* [Export](Export)
+* [Export](Export-data)
    * [ToText](ToText)
    * [SaveToText](SaveToText)
    * [ToDataTable](ToDataTable)
+   * [ToJson](JSON-Export)
 ### Formulas and filters
 * [Formula Calculation](Formula-Calculation)
    * [Circular references](Circular-references)
