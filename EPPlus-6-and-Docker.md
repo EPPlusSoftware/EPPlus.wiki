@@ -1,5 +1,5 @@
 EPPlus can easily be used in all environments supported by .NET. EPPlus will even work in non-GDI environments like Windows Nano Server.
-Checkout our Docker sample that includes the following images:
+Check out our Docker sample that includes the following images:
 
 ### Linux
 * Alpine 3.14 - amd64
