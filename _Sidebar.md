@@ -43,6 +43,7 @@
    * [SaveToText](SaveToText)
    * [ToDataTable](ToDataTable)
    * [ToJson](JSON-Export)
+   * [Html/Css export](HTML-Export)
 ### Formulas and filters
 * [Formula Calculation](Formula-Calculation)
    * [Circular references](Circular-references)
