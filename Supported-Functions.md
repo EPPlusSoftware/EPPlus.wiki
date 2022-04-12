@@ -1,4 +1,4 @@
-### The following 303 functions are supported by EPPlus 5.8 when evaluating formulas:
+### The following 337 functions are supported by EPPlus 6.0 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
@@ -73,6 +73,8 @@
 ## Financial
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
+|**ACCRINT**|Calculates the accrued interest for a security that pays periodic interest.|6.0
+|**ACCRINTM**|Calculates he accrued interest for a security that pays interest at maturity.|6.0
 |**COUPDAYBS**|Calculates the number of days from the beginning of the coupon period to the settlement date|5.2
 |**COUPDAYS**|Calculates the number of days in the coupon period that contains the settlement date|5.2
 |**COUPDAYSNC**|Calculates the number of days from the settlement date to the next coupon date|5.2
@@ -108,6 +110,9 @@
 |**RRI**|Calculates the interest rate required for an investment to grow to a specified future value|5.2
 |**SLN**|Returns the straight-line depreciation of an asset for one period|5.2
 |**SYD**|Returns the sum-of-years' digits depreciation of an asset for a specified period|5.2
+|**TBILLEQ**|Calculates the bond-equivalent yield for a treasury bill|6.0
+|**TBILLPRICE**|Calculates the price per $100 face value for a treasury bill|6.0
+|**TBILLYIELD**|Calculates the yield for a treasury bill|6.0
 |**XIRR**|Calculates the internal rate of return for a schedule of cash flows occurring at a series of supplied dates|5.2
 |**XNPV**|Calculates the net present value for a schedule of cash flows occurring at a series of supplied dates|5.2
 |**YIELD**|Calculates the yield of a security that pays periodic interest|5.2
@@ -244,9 +249,19 @@
 |**AVERAGEA**|Returns the Average of a list of supplied numbers, counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|4
 |**AVERAGEIF**|Calculates the Average of the cells in a supplied range, that satisfy a given criteria|4
 |**AVERAGEIFS**|Calculates the Average of the cells in a supplied range, that satisfy multiple criteria|4
+|**BETA.DIST**|Calculates the cumulative beta probability density function|6.0
+|**BETA.INV**|Calculates the inverse of the beta cumulative probability density function|6.0
+|**BETADIST**|Calculates the cumulative beta probability density function|6.0
+|**BETAINV**|Calculates the inverse of the beta cumulative probability density function|6.0
+|**CHIDIST**|Calculates the right-tailed probability of the Chi-Square Distribution. Same implementation as CHISQ.DIST.RT|6.0
+|**CHIINV**|Calculates the inverse of the right-tailed probability of the Chi-Square Distribution. Same implementation as CHISQ.INV.RT|6.0
+|**CHISQ.DIST.RT**|Calculates the right-tailed probability of the Chi-Square Distribution|6.0
+|**CHISQ.INV**|Calculates the inverse of the left-tailed probability of the Chi-Square Distribution.|6.0
+|**CHISQ.INV.RT**|Calculates the inverse of the right-tailed probability of the Chi-Square Distribution.|6.0
 |**CONFIDENCE**|Returns the confidence interval for a population mean, using a normal distribution|5.5
 |**CONFIDENCE.NORM**|Returns the confidence interval for a population mean, using a normal distribution|5.5
 |**CONFIDENCE.T**|Returns the confidence interval for a population mean, using a Student's t distribution|5.5
+|**CORREL**|Returns the correlation coefficient of two cell ranges|6.0
 |**COUNT**|Returns the number of numerical values in a supplied set of cells or values|4
 |**COUNTA**|Returns the number of non-blanks in a supplied set of cells or values|4
 |**COUNTBLANK**|Returns the number of blank cells in a supplied range|4
@@ -256,9 +271,20 @@
 |**COVARIANCE.P**|Returns covariance, the average of the products of deviations for each data point pair in two data sets.|5.5
 |**COVARIANCE.S**|Returns covariance, the average of the products of deviations for each data point pair in two data sets.|5.5
 |**DEVSQ**|Returns the sum of the squares of the deviations of a set of data points from their sample mean|5.5
+|**EXPON.DIST**|Returns the value of the exponential distribution for a give value of x.|6.0
+|**EXPONDIST**|Returns the value of the exponential distribution for a give value of x. Same implementation as EXPON.DIST|6.0
+|**FISHER**|Returns the Fisher transformation at x. This transformation produces a function that is normally distributed rather than skewed.|6.0
+|**FISHERINV**|Returns the inverse of the Fisher transformation|6.0
+|**FORECAST**|Calculate, or predict, a future value by using existing values. The future value is a y-value for a given x-value.|6.0
+|**FORECAST.LINEAR**|Calculate, or predict, a future value by using existing values. The future value is a y-value for a given x-value.|6.0
 |**GAMMA**|Return the gamma function value for a supplied number|5.5
 |**GAMMALN**|Calculates the natural logarithm of the gamma function for a supplied value|5.5
 |**GAMMALN.PRECISE**|Calculates the natural logarithm of the gamma function for a supplied value|5.5
+|**GAUSS**|Calculates the probability that a member of a standard normal population will fall between the mean and z standard deviations from the mean.|6.0
+|**GEOMEAN**|Returns the geometric mean of an array or range of positive data.|6.0
+|**HARMEAN**|Returns the harmonic mean of a data set.|6.0
+|**INTERCEPT**|Calculates the point at which a line will intersect the y-axis by using existing x-values and y-values.|6.0
+|**KURT**|Calculates the kurtosis of a data set|6.0
 |**LARGE**|Returns the Kth LARGEST value from a list of supplied numbers, for a given value K|4
 |**LCM**|Returns the Least Common Multiple of two or more supplied numbers|5.1
 |**MAX**|Returns the largest value from a list of supplied numbers|4
@@ -270,10 +296,13 @@
 |**MODE.SNGL**|Returns the Mode (the most frequently occurring value) of a list of supplied numbers |5.2
 |**NORM.DIST**|Calculates the Normal Probability Density Function or the Cumulative Normal Distribution. Function for a supplied set of parameters.|5.8
 |**NORM.INV**|Calculates the inverse of the Cumulative Normal Distribution Function for a supplied value of x, and a supplied distribution mean & standard deviation. Note that this is the same implementation as NORMINV.|5.8
+|**NORM.S.DIST**|Calculates the inverse of the Cumulative Normal Distribution Function for a supplied value of x, and a supplied distribution mean & standard deviation. Note that this is the same implementation as NORMINV.|6.0
 |**NORM.S.INV**|Calculates the inverse of the Cumulative Normal Distribution Function for a supplied value of x, and a supplied distribution mean & standard deviation.|5.8
 |**NORMDIST**|Calculates the Normal Probability Density Function or the Cumulative Normal Distribution. Function for a supplied set of parameters.|5.8
 |**NORMINV**|Calculates the inverse of the Cumulative Normal Distribution Function for a supplied value of x, and a supplied distribution mean & standard deviation.|5.8
+|**NORMSDIST**|Calculates the Standard Normal Cumulative Distribution Function for a supplied value.|6.0
 |**NORMSINV**|Calculates the inverse of the Cumulative Normal Distribution Function for a supplied value of x, and a supplied distribution mean & standard deviation.|5.8
+|**PEARSON**|Returns the Pearson product moment correlation coefficient.|6.0
 |**PERCENTILE**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.2
 |**PERCENTILE.EXC**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (exclusive)|5.5
 |**PERCENTILE.INC**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.2
@@ -282,13 +311,18 @@
 |**PERCENTRANK.INC**|The Excel Percentrank.Inc function calculates the relative position, between 0 and 1 (inclusive), of a specified value within a supplied array.|5.2
 |**PERMUT**|Returns the number of permutations for a given number of objects|5.5
 |**PERMUTATIONA**|Returns the number of permutations for a given number of objects (with repetitions) that can be selected from the total objects|5.5
+|**PHI**|Calculates the value of the density function for a standard normal distribution for a supplied number.|6.0
 |**QUARTILE**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.5
 |**QUARTILE.EXC**|Returns the specified quartile of a set of supplied numbers, based on percentile value 0 - 1 (exclusive) |5.5
 |**QUARTILE.INC**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.5
 |**RANK**|Returns the statistical rank of a given value, within a supplied array of values|4
 |**RANK.AVG**|Returns the statistical rank of a given value, within a supplied array of values (if more than one value has same rank, the average rank is returned) |4
 |**RANK.EQ**|Returns the Mode (the most frequently occurring value) of a list of supplied numbers (if more than one value has same rank, the top rank of that set is returned)|4
+|**RSQ**|Returns the geometric mean of an array or range of positive data.|6.0
+|**SKEW**|Returns the skewness of a distribution|6.0
+|**SKEW.P**|Calculates the skewness of a distribution based on a population|6.0
 |**SMALL**|Returns the Kth SMALLEST value from a list of supplied numbers, for a given value K|4
+|**STANDARDIZE**|Returns a normalized value from a distribution characterized by mean and standard_dev.|6.0
 |**STDEV**|Returns the standard deviation of a supplied set of values (which represent a sample of a population) |4
 |**STDEV.P**|Returns the standard deviation of a supplied set of values (which represent an entire population)|4
 |**STDEV.S**|Returns the standard deviation of a supplied set of values (which represent a sample of a population) |4
@@ -332,4 +366,3 @@
 |**UNICODE**|Returns the number (code point) corresponding to the first character of a supplied text string|5.0
 |**UPPER**|Converts all characters in a supplied text string to upper case|4
 |**VALUE**|Converts a text string into a numeric value|4
-
