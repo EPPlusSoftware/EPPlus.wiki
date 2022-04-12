@@ -9,6 +9,7 @@ Check out our Docker sample that includes the following images:
 ### Windows
 * Windows Nano Server - 20H2
 
+### The sample project
 The sample project requires that you have Visual Studio with container support and Docker installed.  
 You can find our docker sample project [here](https://github.com/EPPlusSoftware/EPPlus.DockerSample)
 
