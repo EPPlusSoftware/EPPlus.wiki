@@ -5,7 +5,7 @@
 * [Getting Started](Getting-Started)
 * [The Sample Project](The-Sample-Project)
 * [EPPlus and Docker](EPPlus-and-Docker)
-### EPPlus 6-Beta
+### EPPlus 6
    * [Breaking Changes in EPPlus 6](Breaking-Changes-in-EPPlus-6)
    * [Html Export](HTML-Export)
    * [JSON Export](JSON-Export)
@@ -23,6 +23,7 @@
    * [Threaded Comments](Threaded-Comments)
 * [Freeze and Split Panes](Freeze-and-Split-Panes)
 * [Header and Footer](Header-and-Footer)
+* [Autofit columns](Autofit-columns)
 ### Styling
 * [Formatting and styling](Formatting-and-styling)
 * [Conditional formatting](Conditional-formatting)
