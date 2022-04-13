@@ -1,5 +1,7 @@
-## What is new in EPPlus 5
+## What is new in EPPlus 5/6
 For more details see our feature page at our web site, https://www.epplussoftware.com/en/Developers/Features
+# [HTML/Css export](HTML-Export)
+# [JSON export](JSON-Export)
 #  Filter support
   * Value filters
   * Date group filters
