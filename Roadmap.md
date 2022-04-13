@@ -23,13 +23,15 @@
 * Support for splitting panes in a worksheet. 
 * Better support for Row and Column properties (easier access via range, enumeration). 
 * Improved Range Copy support
-## Version 5.9-
+## Version 6.0
 * Html/css & Json export.
+* Replace depricated System.Drawing.Common with SkiaSharp for .NET Core/5/6
+## Version 6.1-
 * Improvements to the formula parser.
     * Optimized tokenizer
     * Better handling of shared formulas.
-* Replace depricated System.Drawing.Common with SkiaSharp for .NET Core/5/6
-* Pivot table enhancements
+    * Support for array formulas and dynamic array formulas.
+* Pivot table enhancements.
 ## Short / mid term
 * Improved formula calc engine (performance, more functions/functionality).
 * Improved support for array formulas
