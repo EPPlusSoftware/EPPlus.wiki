@@ -1,16 +1,12 @@
 ## [Home](Home)
 ## EPPlus wiki
-* [What is new in EPPlus 5](Whats-New)
-* [Breaking Changes in EPPlus 5](Breaking-Changes-in-EPPlus-5)
 * [Getting Started](Getting-Started)
 * [The Sample Project](The-Sample-Project)
-* [EPPlus and Docker](EPPlus-and-Docker)
-### EPPlus 6
-   * [Breaking Changes in EPPlus 6](Breaking-Changes-in-EPPlus-6)
-   * [Html Export](HTML-Export)
-   * [JSON Export](JSON-Export)
-   * [Autofit columns](Autofit-columns)
-   * [EPPlus 6 and Docker](EPPlus-6-and-Docker)
+* [EPPlus and Docker](EPPlus-6-and-Docker)
+### Versions
+* [What is new in EPPlus 5/6](Whats-New)
+* [Breaking Changes in EPPlus 5](Breaking-Changes-in-EPPlus-5)
+* [Breaking Changes in EPPlus 6](Breaking-Changes-in-EPPlus-6)
 ### Worksheet & Ranges
 * [Addressing a worksheet](Addressing-a-worksheet)
 * [Copying ranges](Copy-Ranges-or-Entire-Worksheets)
