@@ -2,7 +2,7 @@
 ## EPPlus wiki
 * [Getting Started](Getting-Started)
 * [The Sample Project](The-Sample-Project)
-* [EPPlus and Docker](EPPlus-6-and-Docker)
+* [EPPlus and Docker](EPPlus-and-Docker)
 ### Versions
 * [What is new in EPPlus 5/6](Whats-New)
 * [Breaking Changes in EPPlus 5](Breaking-Changes-in-EPPlus-5)
