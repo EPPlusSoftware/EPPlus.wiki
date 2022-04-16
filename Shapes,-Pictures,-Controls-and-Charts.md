@@ -57,7 +57,7 @@ Here's a piece of code from the sample project showing how to add a Sunburst Cha
             sunburstChart.StyleManager.SetChartStyle(ePresetChartStyle.SunburstChartStyle3);
 ```
 ## Shapes
-Supports adding 187 different types of shapes with multiple way of formatting.
+Supports adding 187 different types of shapes with multiple way of formatting. See [Sample 14](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/14-ShapesAndImages) for more detailed examples.
 ## Pictures
 EPPlus supports adding images from a file, a stream or via an image object. See [Sample 14](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/14-ShapesAndImages) for more detailed examples.
 
