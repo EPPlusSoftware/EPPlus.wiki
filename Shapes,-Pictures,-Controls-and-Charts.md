@@ -4,7 +4,7 @@ EPPlus 5 supports several new [styling features](Styling-Charts) for Drawing obj
 For example 
 ```C#
             //Add the textbox
-            var shape = ws.Drawings.AddShape("myShape", eShapeStyle.Rect);
+            var shape = worksheet.Drawings.AddShape("myShape", eShapeStyle.Rect);
             shape.SetPosition(1, 5, 6, 5);       //Position Row, RowOffsetPixels, Column, ColumnOffsetPixels
             shape.SetSize(400, 200);             //Size in pixels
             //Add some effects and set the text
@@ -15,14 +15,17 @@ For example
 ```
 Adding an image to the workbook will work very similar way.
 ```C#
-            var img = Image.FromFile("image.jpg");
-            var pic = ws.Drawings.AddPicture(myPicture, img);
-            shape.SetPosition(3, 0, 3, 0)       //Position Row, RowOffsetPixels, Column, ColumnOffsetPixels
+            //Add an jpg image and apply some effects (EPPlus 6+ interface).
+            var pic = worksheet.Drawings.AddPicture("Landscape", new FileInfo("c:\\temp\\LandscapeView.jpg"));
+            pic.SetPosition(2, 0, 1, 0);
+            pic.Effect.SetPresetShadow(ePresetExcelShadowType.OuterBottomRight);
+            pic.Effect.OuterShadow.Distance = 10;
+            pic.Effect.SetPresetSoftEdges(ePresetExcelSoftEdgesType.SoftEdge5Pt);
 ```
 To add a chart use the AddChart method or even better its typed variant...
 ```C#
             //Add the piechart
-            var pieChart = ws.Drawings.AddPieChart("crtExtensionsSize", ePieChartType.PieExploded3D);
+            var pieChart = worksheet.Drawings.AddPieChart("crtExtensionsSize", ePieChartType.PieExploded3D);
             //Set top left corner to row 1 column 2
             pieChart.SetPosition(1, 0, 2, 0);
             pieChart.SetSize(400, 400);
@@ -56,8 +59,9 @@ Here's a piece of code from the sample project showing how to add a Sunburst Cha
 ## Shapes
 Supports adding 187 different types of shapes with multiple way of formatting.
 ## Pictures
-  Supports adding images from a file, a stream or via an image object.
-  Support the following formats:
+EPPlus supports adding images from a file, a stream or via an image object. See [Sample 14](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/14-ShapesAndImages) for more detailed examples.
+
+### Formats supported by EPPlus 5.x
 * Jpeg
 * Gif
 * Png
@@ -65,6 +69,19 @@ Supports adding 187 different types of shapes with multiple way of formatting.
 * Bmp
 * Emf (Windows)
 * Wmf (Windows)
+
+### Formats supported by EPPlus 6+
+* Jpeg
+* Gif
+* Png
+* Tiff
+* Bmp
+* Emf (all platforms)
+* Wmf (all platforms)
+* ico
+* svg
+* webp
+
 ## Charts
 Supports all Excel 2019 chart types with modern chart styling.
 Also see [Supported-Charts](Supported-Charts)  
