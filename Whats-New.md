@@ -74,7 +74,7 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 # Formula calculation
 * Improved functionality for [circular references](Circular-references)
 * More Excel compatible handling of floatnumbers/rounding, see [this wiki page](Formula-Calculation#floating-point-precision)
-* 128 new functions: See full list [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Supported-Functions)
+* 181 new functions: See full list [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Supported-Functions)
 # Form controls
 * See [this wiki page](Form-Controls)
 # Creating custom named table styles
