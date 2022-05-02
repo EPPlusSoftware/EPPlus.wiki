@@ -1,6 +1,6 @@
 **This method loads data from a collection of IDictionary<string, object> or [ExpandoObject](https://docs.microsoft.com/en-us/dotnet/api/system.dynamic.expandoobject) (which implements the IDictionary<string, object> interface) into a spreadsheet.**
 
-**The LoadFromDictionaries method is available from version 5.2.1 and higher.**
+**The LoadFromDictionaries method is available from version 5.2.1 and higher. You can see this method in action in our [Blazor sample](https://samples.epplussoftware.com/BlazorSamples/Sample1)**
 
 ### Basic usage
 The main purpose of this method is to support IEnumerables of ExpandoObjects, so that it what we will use in these examples. But you can also create your own dictionaries to load the data.
