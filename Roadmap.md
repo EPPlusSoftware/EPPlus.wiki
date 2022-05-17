@@ -1,37 +1,43 @@
-## Version 5.2
-* Add support for Extended chart types, like treemap, sunburst, histogram and more
-* Improve documentation & samples
-* Improve test coverage
-## Version 5.3
-* [Threaded comments](Threaded-comments)
-* Improve test coverage
-## Version 5.4
-* Pivot Table Enhancements - Filters, Calculated Columns and Shared Caches
-* [Slicers](https://github.com/EPPlusSoftware/EPPlus/pull/137)
-## Version 5.5
-* Add support for [Form controls](https://github.com/EPPlusSoftware/EPPlus/wiki/Form-Controls) like, buttons and checkboxes
-* Export range to DataTable.
-## Version 5.6
-* [Custom styles for Tables and Pivot Table and slicers](Working-with-custom-named-table--or-slicer--styles)
-* Styling for tables.
-* [Pivot table styling via Pivot Areas](Pivot-table-styling-via-Pivot-Areas)
-## Version 5.7
-* Support for 'Show data as' on pivot tables data fields.
-* Support for External references in the formula parser. 
-* Enhanced sorting.
-## Version 5.8
-* Support for splitting panes in a worksheet. 
-* Better support for Row and Column properties (easier access via range, enumeration). 
-* Improved Range Copy support
-## Version 6.0
-* Html/css & Json export.
-* Replace depricated System.Drawing.Common with SkiaSharp for .NET Core/5/6
 ## Version 6.1-
 * Improvements to the formula parser.
     * Optimized tokenizer
     * Better handling of shared formulas.
     * Support for array formulas and dynamic array formulas.
 * Pivot table enhancements.
+## Version 6.0
+* Html/css & Json export.
+* Remove dependency to System.Drawing.Common for Non GDI environments.
+## Version 5.8
+* Support for splitting panes in a worksheet. 
+* Better support for Row and Column properties (easier access via range, enumeration). 
+* Improved Range Copy support
+## Version 5.7
+* Support for 'Show data as' on pivot tables data fields.
+* Support for External references in the formula parser. 
+* Enhanced sorting.
+## Version 5.6
+* [Custom styles for Tables and Pivot Table and slicers](Working-with-custom-named-table--or-slicer--styles)
+* Styling for tables.
+* [Pivot table styling via Pivot Areas](Pivot-table-styling-via-Pivot-Areas)
+## Version 5.5
+* Add support for [Form controls](https://github.com/EPPlusSoftware/EPPlus/wiki/Form-Controls) like, buttons and checkboxes
+* Export range to DataTable.
+## Version 5.4
+* Pivot Table Enhancements - Filters, Calculated Columns and Shared Caches
+* [Slicers](https://github.com/EPPlusSoftware/EPPlus/pull/137)
+## Version 5.3
+* [Threaded comments](Threaded-comments)
+* Improve test coverage
+## Version 5.2
+* Add support for Extended chart types, like treemap, sunburst, histogram and more
+* Improve documentation & samples
+* Improve test coverage
+
+
+
+
+
+
 ## Short / mid term
 * Improved formula calc engine (performance, more functions/functionality).
 * Improved support for array formulas
