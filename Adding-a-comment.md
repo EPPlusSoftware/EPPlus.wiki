@@ -1,5 +1,5 @@
-You can add comment either by the ExcelRange class or via the Comment Property of the ExcelWorksheet class.
-Comments can be added using plain text or using richtext as descibed in this example below.
+**You can add Comments (in later Excel versions called Notes) either via the ExcelRange class or via the `Comments` Property on the ExcelWorksheet class.**
+**Comments/Notes can be added using plain text or using richtext as descibed in this example below.**
 ```C#
 using(var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
 {
@@ -9,6 +9,8 @@ using(var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
     comment.Font.Bold = true;
     var rt = comment.RichText.Add("Here is some text that isn't bold...");
     rt.Bold = false;
+    rt.FontName = "Helvetica";
+    rt.Color = Color.Purple;
     comment.AutoFit = true;
 
     //Add a comment using the Comment collection
