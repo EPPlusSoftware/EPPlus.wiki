@@ -26,7 +26,7 @@ using(var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
 }
 ```
 
-[[Images/Comments1.png]]
+[[Images/Comments1a.png]]
 
 [[Images/Comments2.png]]
 
