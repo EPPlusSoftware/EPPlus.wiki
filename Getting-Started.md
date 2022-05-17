@@ -1,4 +1,8 @@
 ## So how do I start?
+
+### Installation
+EPPlus is distributed via Microsofts package manager [Nuget](https://www.nuget.org/). We refer to [this page](https://docs.microsoft.com/en-us/nuget/) for detailed descriptions on how to get started/use Nuget. Here is a link to the [EPPlus Nuget package](https://www.nuget.org/packages/EPPlus/).
+### Getting started with EPPlus
 In most cases you probably have some data that you want to move to an Excel spreadsheet, do some styling, maybe add a formula or a chart.
 
 But before we get started, here's something to keep in mind when you work with EPPlus:  
