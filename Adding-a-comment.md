@@ -13,7 +13,7 @@ using(var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
     rt.Color = Color.Purple;
     comment.AutoFit = true;
 
-    //Add a comment using the Comment collection
+    //Add a comment using the worksheet's Comments collection
     var comment2 = ws.Comments.Add(ws.Cells["B3"],"Jan Källman:", "JK");
 
     //This sets the size and position. (The position is only when the comment is visible)
