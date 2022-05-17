@@ -10,8 +10,9 @@ The sample projects for version 5.0 is available for [.NET Framework](/EPPlusSof
 For source code docs, see the "EPPlus Source code docs" section on [this page](https://www.epplussoftware.com/en/Developers/). We have separate docs for each minor version from version 5.0.
 ### Web samples
 We have created a sample app to demonstrate usage of EPPlus in ASP.NET web applications. You can browse through these samples via [this web app](https://samples.epplussoftware.com) and/or clone the [Github repository](https://github.com/EPPlusSoftware/EPPlus.WebSamples) to explore the code.
-## [Getting Started with EPPlus](Getting-Started)
+## Getting started 
+See this page on how to [get started with EPPlus](Getting-Started)
+If you have a problem or a question, try the [FAQ](FAQ)
 
-## Problem or a Question?  Try the [FAQ](FAQ)
-
-## So where are we heading?... [Roadmap](Roadmap)
+## Roadmap
+Here is a link to our [roadmap](Roadmap).
