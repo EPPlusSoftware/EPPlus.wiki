@@ -12,6 +12,8 @@ When adding/editing comments you will be working with the `OfficeOpenXml.ExcelCo
 |To      |ExcelVmlDrawingPosition|To position. For comments only when Visible=true|
 |Autofit |bool    |Autofits the comment|
 |BackgroundColor|System.Drawing.Color|Background color of the comment|
+## RichText
+RichText is text where you can edit Font face, size, weight, color, etc. This functionality is available via the `ExcelComment.RichText` property, which is of the type `OfficeOpenXml.ExcelRichTextCollection`.
 ## Examples
 ### Add new comments
 ```C#
