@@ -8,11 +8,12 @@ When adding/editing comments you will be working with the `OfficeOpenXml.ExcelCo
 |---     |---     |---        |
 |Author  |string  |Author of the comment|
 |Text    |string  |Plain text of the comment|
-|RichText|ExcelRichTextCollection|Richtext (set Font, Font size/style, Color, etc on the whole text or different parts of it) of the comment, see Richtext below|
+|RichText|[ExcelRichTextCollection](#ExcelRichTextCollection)|Richtext (set Font, Font size/style, Color, etc on the whole text or different parts of it) of the comment, see Richtext below|
 |From    |ExcelVmlDrawingPosition|From position. For comments only when Visible=true|
 |To      |ExcelVmlDrawingPosition|To position. For comments only when Visible=true|
 |Autofit |bool    |Autofits the comment|
 |BackgroundColor|System.Drawing.Color|Background color of the comment|
+
 ## ExcelRichTextCollection
 Available via the `ExcelComment.RichText` property, which is of the type `OfficeOpenXml.ExcelRichTextCollection`.
 
@@ -26,11 +27,28 @@ Available via the `ExcelComment.RichText` property, which is of the type `Office
 #### Methods
 |Method|Return type|Description|
 |---     |---        |---        |
-|Add(string text, bool NewParagraph=false)|ExcelRichText|Adds a rich text string to the collection|
+|Add(string text, bool NewParagraph=false)|[ExcelRichText](#ExcelRichText)|Adds a rich text string to the collection|
 |Clear() |void|Removes all items from the collection|
 |Remove(ExcelRichText item)  |void|Removes an item from the collection|
 |RemoveAt(int index)  |void|Removes an item from the collection by its index|
-|Insert(int index, string text)|ExcelRichText|Inserts an item into the collection|
+|Insert(int index, string text)|[ExcelRichText](#ExcelRichText)|Inserts an item into the collection|
+|this[int index] |[ExcelRichText](#ExcelRichText)|Returns an item by its index|
+
+## ExcelRichText
+
+#### Properties
+|Property|Datatype|Description|
+|---     |---     |---        |
+|Text    |string  |The plain text|
+|HtmlText|string  |Returns the rich text as html|
+|Color|System.Drawing.Color     |Color of the text|
+|Size|float|Size of the font|
+|Bold|bool     |If true the text is bold|
+|Italic|bool     |If true the text is italic|
+|Underline|bool     |If true the text will be underlined|
+|Strike|bool     |If true the text will be striked out|
+|FontName|string|Name of the font|
+|PreserveSpace|bool|Preserves whitespace. Default is true|
 
 ## Examples
 ### Add new comments
