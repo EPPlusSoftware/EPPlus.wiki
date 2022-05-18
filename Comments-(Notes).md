@@ -15,7 +15,7 @@ When adding/editing comments you will be working with the `OfficeOpenXml.ExcelCo
 |BackgroundColor|System.Drawing.Color|Background color of the comment|
 
 ## ExcelRichTextCollection
-Available via the `ExcelComment.RichText` property, which is of the type `OfficeOpenXml.ExcelRichTextCollection`.
+Available via the `ExcelComment.RichText` property, which is of the type `OfficeOpenXml.Style.ExcelRichTextCollection`.
 
 #### Properties
 |Property|Datatype|Description|
@@ -35,7 +35,7 @@ Available via the `ExcelComment.RichText` property, which is of the type `Office
 |this[int index] |[ExcelRichText](#ExcelRichText)|Returns an item by its index|
 
 ## ExcelRichText
-
+Namespace: `OfficeOpenXml.Style`
 #### Properties
 |Property|Datatype|Description|
 |---     |---     |---        |
