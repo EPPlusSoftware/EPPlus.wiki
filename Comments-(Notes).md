@@ -56,7 +56,7 @@ Namespace: `OfficeOpenXml.Style`
 using(var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
 {
     var ws = package.Workbook.Worksheets.Add("comments");
-    //Add Comments using the range class
+    //Adds comments using the range class
     var comment = ws.Cells["A3"].AddComment("Jan Källman:\r\n", "JK");
     comment.Font.Bold = true;
     var rt = comment.RichText.Add("Here is some text that isn't bold...");
@@ -65,10 +65,10 @@ using(var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
     rt.Color = Color.Purple;
     comment.AutoFit = true;
 
-    //Add a comment using the worksheet's Comments collection
+    //Adds a comment using the worksheet's Comments collection
     var comment2 = ws.Comments.Add(ws.Cells["B3"],"Jan Källman:", "JK");
 
-    //This sets the size and position. (The position is only when the comment is visible)
+    //This sets the size and position. (The position is used when the comment is visible and AutoFit isn't set to true)
     comment2.From.Column = 7;
     comment2.From.Row = 3;
     comment2.To.Column = 16;
