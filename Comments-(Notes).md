@@ -31,5 +31,35 @@ using(var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
 
 [[Images/Comments2.png]]
 
+### Editing a comment
+The code below is using the workbook that was created in the [Add new comments](#add-new-comments) section above.
+```csharp
+using (var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
+{
+    var ws = package.Workbook.Worksheets["comments"];
+    // Edit Comment using the range class
+    var comment = ws.Cells["A3"].Comment;
+    comment.RichText[0].Color = Color.DarkGreen;
+    comment.RichText[1].Color = Color.Blue;
+    package.Save();
+}
+```
+
+[[Images/Comments3.png]]
+
+You can also edit comments via the Comments collection on the worksheet.
+```csharp
+using (var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
+{
+    var ws = package.Workbook.Worksheets["comments"];
+    // Edit Comment using the Comments collection on the worksheet
+    var comment = ws.Comments["A3"];
+    comment.RichText[0].Color = Color.DarkRed;
+    comment.RichText[1].Color = Color.Orange;
+    package.Save();
+}
+```
+
+[[Images/Comments4.png]]
 ## See also
 [Sample 20-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/20-CreateFileSystemReport/CreateAFileSystemReport.cs) or [sample 20-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/20-CreateFileSystemReport/CreateAFileSystemReport.cs)
