@@ -1,5 +1,6 @@
 **You can add/edit/delete Comments (in later Excel versions called Notes) either via the ExcelRange class or via the `Comments` Property on the ExcelWorksheet class.**
 **EPPlus supports Comments/Notes with plain as well as richtext, see examples below.**
+## Examples
 ### Add new comments
 ```C#
 using(var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
@@ -61,5 +62,18 @@ using (var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
 ```
 
 [[Images/Comments4.png]]
+
+### Deleting a comment
+The code below is using the workbook that was created in the [Add new comments](#add-new-comments) section above.
+```csharp
+using (var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
+{
+    var ws = package.Workbook.Worksheets["comments"];
+    // Remove comment in cell B3 using the Comments collection on worksheet.
+    ws.Comments.Remove(ws.Comments["B3"]);
+    package.Save();
+}
+```
+
 ## See also
 [Sample 20-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/20-CreateFileSystemReport/CreateAFileSystemReport.cs) or [sample 20-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/20-CreateFileSystemReport/CreateAFileSystemReport.cs)
