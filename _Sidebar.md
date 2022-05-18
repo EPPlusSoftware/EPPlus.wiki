@@ -16,7 +16,7 @@
 * [Data validation](Data-validation)
    * [Data validation exceptions](Data-validation-Exceptions)
 * [Comments](Comments-and-Threaded-Comments)
-   * [Comments/Notes](Adding-a-comment)
+   * [Comments/Notes](Comments-Notes)
    * [Threaded Comments](Threaded-Comments)
 * [Freeze and Split Panes](Freeze-and-Split-Panes)
 * [Header and Footer](Header-and-Footer)
