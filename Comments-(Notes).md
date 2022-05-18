@@ -1,6 +1,7 @@
 **You can add/edit/delete Comments (in later Excel versions called Notes) either via the ExcelRange class or via the `Comments` Property on the ExcelWorksheet class.**
 **EPPlus supports Comments/Notes with plain as well as richtext, see examples below.**
-## The ExcelComment class
+## Classes
+### ExcelComment
 When adding/editing comments you will be working with the `OfficeOpenXml.ExcelComment` class. Here are the most important properties of this class:
 
 |Property|Datatype|Description|
@@ -12,8 +13,25 @@ When adding/editing comments you will be working with the `OfficeOpenXml.ExcelCo
 |To      |ExcelVmlDrawingPosition|To position. For comments only when Visible=true|
 |Autofit |bool    |Autofits the comment|
 |BackgroundColor|System.Drawing.Color|Background color of the comment|
-## RichText
-RichText is text where you can edit Font face, size, weight, color, etc. This functionality is available via the `ExcelComment.RichText` property, which is of the type `OfficeOpenXml.ExcelRichTextCollection`.
+## ExcelRichTextCollection
+Available via the `ExcelComment.RichText` property, which is of the type `OfficeOpenXml.ExcelRichTextCollection`.
+
+#### Properties
+|Property|Datatype|Description|
+|---     |---     |---        |
+|Text    |string  |The plain text|
+|HtmlText|string  |Returns the rich text as html|
+|Count   |int     |Number of items in the collection|
+
+#### Methods
+|Method|Return type|Description|
+|---     |---        |---        |
+|Add(string text, bool NewParagraph=false)|ExcelRichText|Adds a rich text string to the collection|
+|Clear() |void|Removes all items from the collection|
+|Remove(ExcelRichText item)  |void|Removes an item from the collection|
+|RemoveAt(int index)  |void|Removes an item from the collection by its index|
+|Insert(int index, string text)|ExcelRichText|Inserts an item into the collection|
+
 ## Examples
 ### Add new comments
 ```C#
