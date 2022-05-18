@@ -1,5 +1,17 @@
 **You can add/edit/delete Comments (in later Excel versions called Notes) either via the ExcelRange class or via the `Comments` Property on the ExcelWorksheet class.**
 **EPPlus supports Comments/Notes with plain as well as richtext, see examples below.**
+## The ExcelComment class
+When adding/editing comments you will be working with the `OfficeOpenXml.ExcelComment` class. Here are the most important properties of this class:
+
+|Property|Datatype|Description|
+|---     |---     |---        |
+|Author  |string  |Author of the comment|
+|Text    |string  |Plain text of the comment|
+|RichText|ExcelRichTextCollection|Richtext (set Font, Font size/style, Color, etc on the whole text or different parts of it) of the comment, see Richtext below|
+|From    |ExcelVmlDrawingPosition|From position. For comments only when Visible=true|
+|To      |ExcelVmlDrawingPosition|To position. For comments only when Visible=true|
+|Autofit |bool    |Autofits the comment|
+|BackgroundColor|System.Drawing.Color|Background color of the comment|
 ## Examples
 ### Add new comments
 ```C#
