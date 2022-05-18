@@ -13,7 +13,7 @@ var p1 = persons.Add("John Doe");
 //This method call above is using default parameters same as below
 var p2 = persons.Add("John Doe", "John Doe", IdentityProvider.NoProvider);
 ```
-The Persons collection is also available via the worksheet, see code below.
+The Persons collection is also available via the worksheet (this is editing the same underlying data as when you use the property on the worksheet), see code below.
 ```csharp
 var sheet = package.Workbook.Worksheets.First();
 var author = sheet.ThreadedComments.Persons.First();
