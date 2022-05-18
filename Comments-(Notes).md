@@ -1,5 +1,6 @@
-**You can add Comments (in later Excel versions called Notes) either via the ExcelRange class or via the `Comments` Property on the ExcelWorksheet class.**
-**Comments/Notes can be added using plain text or using richtext as descibed in this example below.**
+**You can add/edit/delete Comments (in later Excel versions called Notes) either via the ExcelRange class or via the `Comments` Property on the ExcelWorksheet class.**
+**EPPlus supports Comments/Notes with plain as well as richtext, see examples below.**
+### Add new comments
 ```C#
 using(var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
 {
