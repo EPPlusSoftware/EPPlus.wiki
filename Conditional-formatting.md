@@ -1,6 +1,24 @@
-Conditional formatting is accessable via the ConditionalFormatting property of the ExcelWorksheet class.
+**Conditional formatting is a features that sets various styling on cells/ranges based on their values. It is accessible via the `ConditionalFormatting` property of the ExcelWorksheet class or via ranges. EPPlus supports 45 different types of conditional formatting and provides a strongly typed interface for each type.**
 
-Some examples (more extensive examples are available in the [sample 11-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/11-ConditionalFormatting) and [sample 11-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/11-ConditionalFormatting)) :
+### Add conditional formatting
+Here is a simple example where we add a GreaterThan rule. Cells with a higher value than 1 will get green background with white font color.
+```C#
+sheet.Cells["A1"].Value = 1;
+sheet.Cells["A2"].Value = 2;
+sheet.Cells["A3"].Value = 3;
+
+var cf = sheet.ConditionalFormatting.AddGreaterThan(sheet.Cells["A1:A3"]);
+// alternatively:
+//var cf = sheet.Cells["A1:A3"].ConditionalFormatting.AddGreaterThan();
+cf.Formula = "1";
+cf.Style.Fill.BackgroundColor.Color = Color.Green;
+cf.Style.Font.Color.Color = Color.White;
+```
+Result:
+
+[[/Images/CondFormatting1.png]]
+
+Here is another example from our sample project where we add a TwoColorScale rule.
 ```C#
 // -------------------------------------------------------------------
 // TwoColorScale Conditional Formatting example
@@ -18,7 +36,9 @@ cfRule1.StopIfTrue = true;
 cfRule1.Style.Font.Bold = true;
 ```
 
-To get a the specific typed conditional formatting rule from the ConditionalFormatting collection use the `As` property of the base class
+### Read/edit conditional formatting
+To get a the specific typed conditional formatting rule from the ConditionalFormatting collection use the `As` property of the base class. You can then change the values of the properties of casted object.
+
 Example:
 ```csharp
 if(worksheet.ConditionalFormatting[0].Type==eExcelConditionalFormattingRuleType.ThreeIconSet)
@@ -32,3 +52,16 @@ if (worksheet.ConditionalFormatting[1].Type == eExcelConditionalFormattingRuleTy
     //Do something with the databarRule...
 }
 ```
+
+## Remove conditional formatting
+Use the following methods which are available on the ConditionalFormatting property on worksheets or ranges.
+
+|Method   |Description |
+|---     |---        |
+|Remove(IExcelConditionalFormattingRule item)  |Removes the item from the collection|
+|RemoveAll |Removes all items from the collection |
+|RemoveAt  |Removes an item by its 0-based index |
+|RemoveByPriority | Removes a conditional formatting by its priority |
+
+## See also
+More extensive examples are available in our sample projects, see[sample 11-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/11-ConditionalFormatting) and [sample 11-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/11-ConditionalFormatting)
