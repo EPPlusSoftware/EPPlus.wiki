@@ -1,4 +1,4 @@
-**Conditional formatting is a features that sets various styling on cells/ranges based on their values. It is accessible via the `ConditionalFormatting` property of the ExcelWorksheet class or via ranges. EPPlus supports 45 different types of conditional formatting and provides a strongly typed interface for each type.**
+**Conditional formatting is a feature that sets various styling on cells/ranges based on their values. It is accessible via the `ConditionalFormatting` property of the ExcelWorksheet class or via ranges. EPPlus supports 45 different types of conditional formatting and provides a strongly typed interface for each type.**
 
 ### Add conditional formatting
 Here is a simple example where we add a GreaterThan rule. Cells with a higher value than 1 will get green background with white font color.
