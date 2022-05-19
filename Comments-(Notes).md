@@ -8,11 +8,14 @@ When adding/editing comments you will be working with the `OfficeOpenXml.ExcelCo
 |---     |---     |---        |
 |Author  |string  |Author of the comment|
 |Text    |string  |Plain text of the comment|
-|RichText|[ExcelRichTextCollection](#ExcelRichTextCollection)|Richtext (set Font, Font size/style, Color, etc on the whole text or different parts of it) of the comment, see Richtext below|
+|RichText|[ExcelRichTextCollection](#ExcelRichTextCollection)|Richtext (set Font, Font size/style, Color, etc on the whole text or different parts of it) of the comment, see the [Richtext](#ExcelRichTextCollection) section below|
 |From    |ExcelVmlDrawingPosition|From position. For comments only when Visible=true|
 |To      |ExcelVmlDrawingPosition|To position. For comments only when Visible=true|
 |Autofit |bool    |Autofits the comment|
 |BackgroundColor|System.Drawing.Color|Background color of the comment|
+|LineStyle |eLineStyleVml |Border style|
+|LineColor |System.Drawing.Color |Border color|
+|LineWidth |float |Border width |
 
 ## ExcelRichTextCollection
 Available via the `ExcelComment.RichText` property, which is of the type `OfficeOpenXml.Style.ExcelRichTextCollection`.
