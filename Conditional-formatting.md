@@ -60,8 +60,8 @@ Use the following methods which are available on the ConditionalFormatting prope
 |---     |---        |
 |Remove(IExcelConditionalFormattingRule item)  |Removes the item from the collection|
 |RemoveAll |Removes all items from the collection |
-|RemoveAt  |Removes an item by its 0-based index |
-|RemoveByPriority | Removes a conditional formatting by its priority |
+|RemoveAt(int index)  |Removes an item by its 0-based index |
+|RemoveByPriority(int priority) | Removes a conditional formatting by its priority |
 
 ## See also
 More extensive examples are available in our sample projects, see[sample 11-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/11-ConditionalFormatting) and [sample 11-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/11-ConditionalFormatting)
