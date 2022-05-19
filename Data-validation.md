@@ -1,6 +1,6 @@
+**Data validations is accessed via the `DataValidation` property of the ExcelWorksheet class or via the ExcelRange class. The following types of data validations are supported: Integer ("whole" in Excel), Decimal, List, Date, Time, Any and Custom.**
 ### Add Data validations
-Data validation is accessed via the DataValidation Property of the ExcelWorksheet class or via the ExcelRange class.
-Some examples:
+Here are some examples on how to add data validation to a worksheet.
 The following code adds a data validation to a range that only allows integer values between 1 and 5.
 ```C#
 private static void AddIntegerValidation(ExcelPackage package)
@@ -83,7 +83,7 @@ foreach (var dataValidation in worksheet.DataValidations)
 }
 ```
 ### Search/Modify
-The following functions exposed as members of the worksheet.DataValidations property are useful for searching/modifying data validations:
+The following functions exposed as members of the `worksheet.DataValidations` property are useful for searching/modifying data validations:
 - FindAll(Predicate<IExcelDataValidation> match) - returns all matches
 - Find(Predicate<IExcelDataValidation> match) - returns the first match
 - Clear() - removes all data validations from the worksheet
