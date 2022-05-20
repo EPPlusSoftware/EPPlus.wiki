@@ -24,6 +24,7 @@
 ### Styling
 * [Formatting and styling](Formatting-and-styling)
 * [Conditional formatting](Conditional-formatting)
+   * [Three Color Scale](Three-color-scale-example)
 * [Using Themes](Using-Themes)
 * [Working with custom named table- or slicer- styles](Working-with-custom-named-table--or-slicer--styles)
 ### Import/Export data
