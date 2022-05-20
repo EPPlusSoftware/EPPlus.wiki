@@ -15,8 +15,20 @@ Example `worksheet.Cells["A1:C1,C3"].Style.Font.Bold = true`.
 Numberformats use dot for decimal (.) and comma (,) for thousand separator.  
 Example `worksheet.Cells["B2:B3"].Style.NumberFormat.Format = "#,##0.00";`.
 
-Formulas use comma (,) to separate parameters.  
+Formulas use comma (,) to separate parameters. And you should not add the leading equal sign as you do in spreadsheet applications. 
 Example `worksheet.Cells["C11"].Formula="SUBTOTAL(9,\"C1:C10\")";`.
+
+### Set the LicenseContext
+Before you start to code against EPPlus you need to set the static `ExcelPackage.LicenseContext` property. This can have two different values: `NonCommercial` if you use EPPlus for noncommercial purposes (see the Polyform Noncommercial 1.0 license) or `Commercial` if you have a commercial license. You can set this value directly in the code like this:
+
+```C#
+using OfficeOpenXml;
+// if you have a commercial license
+ExcelPackage.LicenseContext = LicenseContext.Commercial;
+// if you are using epplus for noncommercial purposes, see https://polyformproject.org/licenses/noncommercial/1.0.0/
+ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
+```
+You can also set the LicenseContext via configuration, see [this page](https://www.epplussoftware.com/Developers/LicenseException).
 
 ## ExcelPackage
 The first thing you do is to create an instance to the ExcelPackage class. 
