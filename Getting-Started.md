@@ -2,21 +2,21 @@
 
 ### Installation
 EPPlus is distributed via Microsofts package manager [Nuget](https://www.nuget.org/). We refer to [this page](https://docs.microsoft.com/en-us/nuget/) for detailed descriptions on how to get started/use Nuget. Here is a link to the [EPPlus Nuget package](https://www.nuget.org/packages/EPPlus/).
-### Getting started with EPPlus
+### Good to know
 In most cases you probably have some data that you want to move to an Excel spreadsheet, do some styling, maybe add a formula or a chart.
 
-But before we get started, here's something to keep in mind when you work with EPPlus:  
-Cell addresses, number formats and formulas are culture-insensitive,  meaning things might look a little bit different when you write your code.
+But before we get started, here are some things to keep in mind when you work with EPPlus:  
+- Cell addresses, number formats and formulas are culture-insensitive,  meaning things might look a little bit different when you write your code.
 This is the way OOXML is stored and is then translated to your culture when the workbook is opened in Excel.
 
-Addresses are separated by a comma (,).  
+- Addresses are separated by a comma (,).  
 Example `worksheet.Cells["A1:C1,C3"].Style.Font.Bold = true`.
 
-Numberformats use dot for decimal (.) and comma (,) for thousand separator.  
+- Numberformats use dot for decimal (.) and comma (,) for thousand separator.  
 Example `worksheet.Cells["B2:B3"].Style.NumberFormat.Format = "#,##0.00";`.
 
-Formulas use comma (,) to separate parameters. And you should not add the leading equal sign as you do in spreadsheet applications. 
-Example `worksheet.Cells["C11"].Formula="SUBTOTAL(9,\"C1:C10\")";`.
+- Formulas use comma (,) to separate parameters. And you should not add the leading equal sign as you do in spreadsheet applications. Here is an example:
+`worksheet.Cells["C11"].Formula="SUBTOTAL(9,\"C1:C10\")";`.
 
 ### Set the LicenseContext
 Before you start to code against EPPlus you need to set the static `ExcelPackage.LicenseContext` property. This can have two different values: `NonCommercial` if you use EPPlus for noncommercial purposes (see the Polyform Noncommercial 1.0 license) or `Commercial` if you have a commercial license. You can set this value directly in the code like this:
