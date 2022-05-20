@@ -1,8 +1,9 @@
 **Conditional formatting is a feature that sets various styling on cells/ranges based on their values. It is accessible via the `ConditionalFormatting` property of the ExcelWorksheet class or via ranges. EPPlus supports 45 different types of conditional formatting and provides a strongly typed interface for each type.**
 
-### Add conditional formatting
+## Add conditional formatting
 On the ConditionalFormatting property of worksheets/ranges you will find a number of methods starting with "Add" followed by the type of Conditional formatting you want to use. 
 
+### Basic example
 Here is a simple example where we add a GreaterThan rule, using the `ConditionalFormatting.AddGreaterThan()` method. Cells with a higher value than 1 will get green background with white font color.
 ```C#
 sheet.Cells["A1"].Value = 1;
@@ -20,6 +21,7 @@ Result:
 
 [[/Images/CondFormatting1.png]]
 
+### Three color scale example
 Here is another example where we add a ThreeColorScale rule. Let's start with how the result will look like:
 
 [[/Images/CondFormatting2a.PNG]]
