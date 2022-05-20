@@ -21,28 +21,10 @@ Result:
 
 [[/Images/CondFormatting1.png]]
 
-### Three color scale example
-Here is another example where we add a ThreeColorScale rule. Let's start with how the result will look like:
+## Examples
+- [Three Color Scale](Three-color-scale-example)
 
-[[/Images/CondFormatting2b.png]]
-
-Here is how this rule will look like when edited in Excel:
-
-[[/Images/CondFormatting3a.png]]
-
-And here is the code to achieve it with EPPlus:
-```C#
-// Add TwoColorScale conditional formatting to visualize temperatures
-// ColorTranslator is a utility from System.Drawing.Primitives.
-var cfRule = sheet.ConditionalFormatting.AddThreeColorScale(sheet.Cells["B2:G11"]);
-cfRule.LowValue.Color = ColorTranslator.FromHtml("#FF63BE7B");
-cfRule.MiddleValue.Color = ColorTranslator.FromHtml("#FFFFEB84");
-cfRule.MiddleValue.Type = eExcelConditionalFormattingValueObjectType.Percentile;
-cfRule.MiddleValue.Value = 50;
-cfRule.HighValue.Color = ColorTranslator.FromHtml("#FFF8696B");
-```
-
-### Read/edit conditional formatting
+## Read/edit conditional formatting
 To get a the specific typed conditional formatting rule from the ConditionalFormatting collection use the `As` property of the base class. You can then change the values of the properties of casted object.
 
 Example:
