@@ -59,7 +59,7 @@ You can also specify a workbook directly in the constructor.
            //Get the Worksheet created in the previous codesample. 
            var ws=p.Workbook.Worksheets["MySheet"];
            Set the cell value using row and column.
-           ws.Cells[2, 1].Value = "This is cell A2. It is set to bolds";
+           ws.Cells[2, 1].Value = "This is cell A2. Its font style is now set to bold";
            //The style object is used to access most cells formatting and styles.
            ws.Cells[2, 1].Style.Font.Bold=true;
            //Save and close the package.
@@ -67,3 +67,6 @@ You can also specify a workbook directly in the constructor.
         }
 ```
 EPPlus can also work with workbooks as streams. This can be useful when reading files from a web server or you want to pass workbooks without having a physical file. You can also pass a password to the constructor, if the workbook is encrypted.
+
+## What's next?
+This wiki contains many examples and introductions to EPPlus functionality. Another good way to learn more about the library is to clone one of our [sample projects](The-Sample-Project) and explore the code.
