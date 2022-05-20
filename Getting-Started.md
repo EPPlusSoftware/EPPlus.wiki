@@ -6,16 +6,16 @@ EPPlus is distributed via Microsofts package manager [Nuget](https://www.nuget.o
 In most cases you probably have some data that you want to move to an Excel spreadsheet, do some styling, maybe add a formula or a chart.
 
 But before we get started, here are some things to keep in mind when you work with EPPlus:  
-- Cell addresses, number formats and formulas are culture-insensitive,  meaning things might look a little bit different when you write your code.
+- _**Cell addresses**_, _**number formats**_ and _**formulas**_ are culture-insensitive,  meaning things might look a little bit different when you write your code.
 This is the way OOXML is stored and is then translated to your culture when the workbook is opened in Excel.
 
-- Addresses are separated by a comma (,).  
+- _**Addresses**_ are separated by a comma (,).  
 Example `worksheet.Cells["A1:C1,C3"].Style.Font.Bold = true`.
 
-- Numberformats use dot for decimal (.) and comma (,) for thousand separator.  
+- _**Numberformats**_ use dot for decimal (.) and comma (,) for thousand separator.  
 Example `worksheet.Cells["B2:B3"].Style.NumberFormat.Format = "#,##0.00";`.
 
-- Formulas use comma (,) to separate parameters. And you should not add the leading equal sign as you do in spreadsheet applications. Here is an example:
+- _**Formulas**_ use comma (,) to separate parameters. And you should not add the leading equal sign as you do in spreadsheet applications. Here is an example:
 `worksheet.Cells["C11"].Formula="SUBTOTAL(9,\"C1:C10\")";`.
 
 ### Set the LicenseContext
@@ -31,12 +31,12 @@ ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
 You can also set the LicenseContext via configuration, see [this page](https://www.epplussoftware.com/Developers/LicenseException).
 
 ## ExcelPackage
-The first thing you do is to create an instance to the ExcelPackage class. 
+The first thing you do is to create an instance to the `ExcelPackage` class. 
 To do that you first need to add a using directive to OfficeOpenXml namespace in the top of your file. This is the top namespace in EPPlus;
 
 `using OfficeOpenXml;`
 
-You can now reference the Excelpackage class directly for your class.
+You can now reference the ExcelPackage class directly for your class.
 The ExcelPackage class has few different constructors depending on what you want to do...
 ```C#
         //Creates a blank workbook. Use the using statment, so the package is disposed when we are done.
