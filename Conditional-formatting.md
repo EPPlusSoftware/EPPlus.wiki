@@ -26,11 +26,12 @@ Here is another example where we add a ThreeColorScale rule. Let's start with ho
 
 Here is how this rule will look like in Excel:
 
-[[/Images/CondFormatting3.png]]
+[[/Images/CondFormatting3a.png]]
 
-And here is the code to achieve it:
+And here is the code to achieve it with EPPlus:
 ```C#
 // Add TwoColorScale conditional formatting to visualize temperatures
+// ColorTranslator is a utility from System.Drawing.Primitives.
 var cfRule = sheet.ConditionalFormatting.AddThreeColorScale(sheet.Cells["B2:G11"]);
 cfRule.LowValue.Color = ColorTranslator.FromHtml("#FF63BE7B");
 cfRule.MiddleValue.Color = ColorTranslator.FromHtml("#FFFFEB84");
