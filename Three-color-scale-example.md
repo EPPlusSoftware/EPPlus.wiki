@@ -1,4 +1,4 @@
-Here is another example where we add a ThreeColorScale rule. Let's start with how the result will look like:
+Here is a Conditional Formatting example where we add a ThreeColorScale rule. Let's start with how the result will look like:
 
 [[/Images/CondFormatting2b.png]]
 
