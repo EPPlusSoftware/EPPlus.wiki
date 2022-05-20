@@ -20,22 +20,23 @@ Result:
 
 [[/Images/CondFormatting1.png]]
 
-Here is another example from our sample project where we add a TwoColorScale rule.
-```C#
-// -------------------------------------------------------------------
-// TwoColorScale Conditional Formatting example
-// -------------------------------------------------------------------
-ExcelAddress cfAddress1 = new ExcelAddress("A2:A10");
-var cfRule1 = worksheet.ConditionalFormatting.AddTwoColorScale(cfAddress1);
+Here is another example where we add a ThreeColorScale rule. Let's start with how the result will look like:
 
-// Now, lets change some properties:
-cfRule1.LowValue.Type = eExcelConditionalFormattingValueObjectType.Num;
-cfRule1.LowValue.Value = 4;
-cfRule1.LowValue.Color = ColorTranslator.FromHtml("#FFFFEB84");
-cfRule1.HighValue.Type = eExcelConditionalFormattingValueObjectType.Formula;
-cfRule1.HighValue.Formula = "IF($G$1=\"A</x:&'cfRule>\",1,5)";
-cfRule1.StopIfTrue = true;
-cfRule1.Style.Font.Bold = true;
+[[/Images/CondFormatting2.png]]
+
+Here is how this rule will look like in Excel:
+
+[[/Images/CondFormatting3.png]]
+
+And here is the code to achieve it:
+```C#
+// Add TwoColorScale conditional formatting to visualize temperatures
+var cfRule = sheet.ConditionalFormatting.AddThreeColorScale(sheet.Cells["B2:G11"]);
+cfRule.LowValue.Color = ColorTranslator.FromHtml("#FF63BE7B");
+cfRule.MiddleValue.Color = ColorTranslator.FromHtml("#FFFFEB84");
+cfRule.MiddleValue.Type = eExcelConditionalFormattingValueObjectType.Percentile;
+cfRule.MiddleValue.Value = 50;
+cfRule.HighValue.Color = ColorTranslator.FromHtml("#FFF8696B");
 ```
 
 ### Read/edit conditional formatting
