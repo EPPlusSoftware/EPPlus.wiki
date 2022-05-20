@@ -22,7 +22,7 @@ Result:
 
 Here is another example where we add a ThreeColorScale rule. Let's start with how the result will look like:
 
-[[/Images/CondFormatting2.png]]
+[[/Images/CondFormatting2a.png]]
 
 Here is how this rule will look like in Excel:
 
