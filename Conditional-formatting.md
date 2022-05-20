@@ -21,7 +21,7 @@ Result:
 
 [[/Images/CondFormatting1.png]]
 
-## Examples
+## More examples
 - [Three Color Scale](Three-color-scale-example)
 
 ## Read/edit conditional formatting
