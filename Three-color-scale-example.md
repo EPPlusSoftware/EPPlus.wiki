@@ -17,3 +17,6 @@ cfRule.MiddleValue.Type = eExcelConditionalFormattingValueObjectType.Percentile;
 cfRule.MiddleValue.Value = 50;
 cfRule.HighValue.Color = ColorTranslator.FromHtml("#FFF8696B");
 ```
+---
+
+[Back to Conditional Formatting](Conditional-formatting)
