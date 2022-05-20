@@ -13,7 +13,7 @@ var cf = sheet.ConditionalFormatting.AddGreaterThan(sheet.Cells["A1:A3"]);
 // alternatively:
 //var cf = sheet.Cells["A1:A3"].ConditionalFormatting.AddGreaterThan();
 cf.Formula = "1";
-cf.Style.Fill.BackgroundColor.Color = Color.Green;
+cf.Style.Fill.BackgroundColor.SetColor(Color.Green);
 cf.Style.Font.Color.SetColor(Color.White);
 ```
 Result:
