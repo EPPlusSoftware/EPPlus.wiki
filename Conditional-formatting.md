@@ -24,9 +24,9 @@ Result:
 ### Three color scale example
 Here is another example where we add a ThreeColorScale rule. Let's start with how the result will look like:
 
-[[/Images/CondFormatting2a.PNG]]
+[[/Images/CondFormatting2b.png]]
 
-Here is how this rule will look like in Excel:
+Here is how this rule will look like when edited in Excel:
 
 [[/Images/CondFormatting3a.png]]
 
