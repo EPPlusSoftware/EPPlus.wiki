@@ -22,7 +22,9 @@ Result:
 [[/Images/CondFormatting1.png]]
 
 ## More examples
+Here are some more examples of various types of Conditional Formatting.
 - [Three Color Scale](Three-color-scale-example)
+- [Three Icon Set](Three-Icon-Set-example)
 
 ## Read/edit conditional formatting
 To get a the specific typed conditional formatting rule from the ConditionalFormatting collection use the `As` property of the base class. You can then change the values of the properties of casted object.
