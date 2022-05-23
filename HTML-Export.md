@@ -20,19 +20,21 @@ We will add new features to this export over time, but please note that some Exc
 You can export html/css either from a range or from a a table in your workbook. This is done via the `CreateHtmlExporter()` function, see below:  
 Please note that table styles are not included in the css, if you export a range that contains a table via the `ExcelRangeBase.CreateHtmlExporter()`. 
 
-Export from a range.
+#### Export from a range
 ```csharp
 var exporter = sheet.Cells["B5:M19"].CreateHtmlExporter();
 var html = exporter.GetHtmlString();
 var css = exporter.GetCssString();
 ```
-...or from a table. This export will contain the css for the table style as well as any cell style css. 
+#### Export from a table
+This export will contain the css for the table style as well as any cell style css. 
 ```csharp
 var exporter = sheet.Tables[0].CreateHtmlExporter();
 var html = exporter.GetHtmlString();
 var css = exporter.GetCssString();
 ```
-You can also create an exporter for several ranges at once to get a shared css for multiple ranges over multiple worksheets. 
+#### Export multiple ranges
+You can also create an exporter for several ranges at once to get a shared css for multiple ranges over multiple worksheets. Our [web sample 6](https://samples.epplussoftware.com/HtmlExport/ExportRanges6) shows how to do this in detail.
 ```csharp
 var exporter = package.Workbook.CreateHtmlExporter(
                  package.Workbook.Worksheet[0].Cells["B5:M19"],
@@ -46,7 +48,7 @@ var html2 = exporter.GetHtmlString(1);
 //This gets the combined css for both ranges.
 var css = exporter.GetCssString();
 ```
-
+### Methods
 There are async versions of `GetHtmlString()` and `GetCssString()`, suffixed with "Async".  Other methods renders html and css on a `System.IO.Stream`, see `RenderHtml(stream)`, `RenderHtmlAsync(stream)`, `RenderCss(stream)` and `RenderCssAsync(stream)`.
 ### Table Id and addtional table classes
 Use the properties below to set the id attribute and add additional css classes on the exported html table.
