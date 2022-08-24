@@ -10,7 +10,7 @@
 |SuppressInitializationExceptions|false|The default behaviour of EPPlus is that Exceptions occurring during intialization (in the ExcelPackage constructor) are not caught by EPPlus. If this variable is set to true, these Exceptions will be caught and logged.|||x|
 
 ### The `ExcelPackage.Configure` method
-A static method that should be called before the ExcelPackage constructor is called for the first time. With this method you can specify the location and name of the json configuration file. You can also configure EPPlus to catch Exceptions that are thrown if this file cannot be found or if your process doesn't have previlegies to access the filesystem or environment variables.
+This method - added in EPPlus 6.0.7 - is a static method that should be called before the ExcelPackage constructor is called for the first time. With this method you can specify the location and name of the json configuration file. You can also configure EPPlus to catch Exceptions that are thrown if this file cannot be found or if your process doesn't have previlegies to access the filesystem or environment variables.
 
 These configuration values can only be set via code.
 
