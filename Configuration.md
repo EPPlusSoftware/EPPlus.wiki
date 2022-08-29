@@ -8,6 +8,7 @@
 |JsonConfigBasePath|Current directory of the hosting app|Path to the folder where the json config file is.|||x|
 |JsonConfigFileName|appsettings.json|File name of the json config file.|||x|
 |SuppressInitializationExceptions|false|The default behaviour of EPPlus is that Exceptions occurring during intialization (in the ExcelPackage constructor) are not caught by EPPlus. If this variable is set to true, these Exceptions will be caught and logged.|||x|
+|IsWorksheets1Based|Controls whether the worksheets collection of the ExcelWorkbook class is 1 based or not. Use for backward compatibility reasons only!|0/false|x||x|
 
 ### The `ExcelPackage.Configure` method
 This method - added in EPPlus 6.0.7 - is a static method that should be called before the ExcelPackage constructor is called for the first time. With this method you can specify the location and name of the json configuration file. You can also configure EPPlus to catch Exceptions that are thrown if this file cannot be found or if your process doesn't have previlegies to access the filesystem or environment variables.
@@ -55,3 +56,35 @@ For environments where `System.Configuration.ConfigurationManager.Appsettings` i
 ```
 #### 4. Via environment variable EPPlusLicenseContext
 Set this variable to either NonCommercial or Commercial. The variable should be set on user- or process-level.
+
+### IsWorksheets1Based
+Controls whether the worksheets collection of the ExcelWorkbook class is 1 based or not. Use for backward compatibility reasons only!
+#### 1. Via code
+```csharp
+using(var package = new ExcelPackage())
+{
+   package.Compatibility.IsWorksheets1Based = false;
+}
+```
+#### 2. Via appSettings.json
+```json
+{
+    {
+    "EPPlus": {
+        "ExcelPackage": {
+            "LicenseContext": "Commercial",
+            "Compatibility": {
+                    "IsWorksheets1Based": "1"
+                }
+            }
+        }
+    }
+}
+```
+#### 3. Via app/web.config
+For environments where `System.Configuration.ConfigurationManager.Appsettings` is supported.
+```xml
+<appSettings>
+    <add key="EPPlus:ExcelPackage.Compatibility.IsWorksheets1Based" value="1" />
+</appSettings>
+```
