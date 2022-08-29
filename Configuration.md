@@ -7,7 +7,7 @@
 |LicenseContext |No default value, must be set.| Indicates if EPPlus runs in a commercial or noncommercial context. Value must either be `Commercial` or `NonCommercial`|x|x|x|
 |JsonConfigBasePath|Current directory of the hosting app|Path to the folder where the json config file is.|||x|
 |JsonConfigFileName|appsettings.json|File name of the json config file.|||x|
-|SuppressInitializationExceptions|false|The default behaviour of EPPlus is that Exceptions occurring during intialization (in the ExcelPackage constructor) are not caught by EPPlus. If this variable is set to true, these Exceptions will be caught and logged.|||x|
+|SuppressInitializationExceptions|false|The default behaviour of EPPlus is that Exceptions occurring during intialization (in the ExcelPackage constructor) are not caught by EPPlus. If this variable is set to true, these Exceptions will be caught and logged (unless they are catastrophic).|||x|
 |IsWorksheets1Based|Controls whether the worksheets collection of the ExcelWorkbook class is 1 based or not. Use for backward compatibility reasons only!|0/false|x||x|
 
 ### The `ExcelPackage.Configure` method
