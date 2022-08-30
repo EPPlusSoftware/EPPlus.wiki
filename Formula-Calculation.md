@@ -78,7 +78,7 @@ The default value in EPPlus is PrecisionAndRoundingStrategy.DotNet, so if you wa
   "EPPlus": {
     "ExcelPackage": {
       "LicenseContext": "Commercial",
-      "PrecisionAndRoundingStrategy " :  "Excel"
+      "PrecisionAndRoundingStrategy" :  "Excel"
     }
   }
 }
