@@ -4,6 +4,7 @@
 * [The Sample Project](The-Sample-Project)
 * [EPPlus and Docker](EPPlus-and-Docker)
 * [Security](https://github.com/EPPlusSoftware/EPPlus/blob/develop/SECURITY.md)
+* [Configuration](https://github.com/EPPlusSoftware/EPPlus/wiki/Configuration)
 ### Versions
 * [What is new in EPPlus 5/6](Whats-New)
 * [Breaking Changes in EPPlus 5](Breaking-Changes-in-EPPlus-5)
