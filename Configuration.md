@@ -26,6 +26,16 @@ ExcelPackage.Configure(x => {
     x.JsonConfigFileName = "myappsettings.json";
     x.JsonConfigBasePath = "c:\\config";
 });
+
+using(var package = new ExcelPackage())
+{
+   // if SuppressInitializationExceptions is true you can read logged errors via this property
+   var errors = package.InitializationErrors;
+   foreach(var error in errors)
+   {
+      ...
+   }
+}
 ```
 ### LicenseContext
 This property must be set before the ExcelPackage class is instansiated, if not a LicenseException will be thrown when a debugger is attached.
