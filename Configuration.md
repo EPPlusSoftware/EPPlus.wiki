@@ -38,7 +38,7 @@ using(var package = new ExcelPackage())
 }
 ```
 ### LicenseContext
-This property must be set before the ExcelPackage class is instansiated, if not a LicenseException will be thrown when a debugger is attached.
+This property must be set before the ExcelPackage class is instantiated, if not a LicenseException will be thrown when a debugger is attached.
 #### 1. Via code
 ```C#
 using OfficeOpenXml;
