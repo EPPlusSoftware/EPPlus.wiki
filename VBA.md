@@ -52,5 +52,6 @@ foreach (var cert in store.Certificates)
    }
 }
 ```
-***
+## Sample code
+We have made a sample that implements a BattleShip game using VBA. This sample contains some more details on how to work with VBA via EPPlus.
 See Sample 21 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/21-VBA) or [.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/21-VBA)
