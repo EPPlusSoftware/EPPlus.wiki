@@ -83,7 +83,7 @@ You can use attributes to map a readable header to the properties of the class. 
 Here is how these attributes can be used on the Person class in the example above:
 
 ``` csharp
-public class ToCollectionSamplePersonAttr
+public class Person
 {
     [DisplayName("The persons first name")]
     public string FirstName { get; set; }
