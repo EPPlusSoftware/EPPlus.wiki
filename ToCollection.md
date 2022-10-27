@@ -15,7 +15,7 @@ public class Person
     public DateTime BirthDate { get; set; }
 }
 ```
-Here is how to use the `ToCollection` method to export instances from a range to an `IEnumerable<Person>`:
+Here is how to use the `ToCollection` method to export instances from a range to an `IEnumerable<Person>`, where each instance corresponds to a row of the range:
 
 ``` csharp
 IEnumerable<Person> exportedPersons = worksheet.Cells["A1:D4"].ToCollection<Person>();
