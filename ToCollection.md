@@ -97,7 +97,7 @@ public class ToCollectionSamplePersonAttr
     public DateTime BirthDate { get; set; }
 }
 ```
-_Note that whilst `LoadFromCollection` supports a few more attributes, these are the only ones that `ToCollection` and `ToCollectionWithMappings` currently supports. If you need to map columns to a complex property on the exported type, use the `ToCollectionWithMappings` method._
+_Note that whilst `LoadFromCollection` supports a few more attributes, these are the only ones that `ToCollection` and `ToCollectionWithMappings` currently supports. If you need to map columns to a complex property on the exported type, use the [`ToCollectionWithMappings`](#tocollectionwithmappingst) method._
 
 ## Usage with ExcelTables
 The `ToCollection` and `ToCollectionWithMappings` methods are also available on the `ExcelTable` class. So if you have a table you can use this method like this:
