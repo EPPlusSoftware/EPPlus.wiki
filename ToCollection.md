@@ -104,7 +104,7 @@ The `ToCollection` and `ToCollectionWithMappings` methods are also available on 
 
 ``` csharp
 var myTable = worksheet.Tables["MyTable"];
-var exportedPersons4 = myTable.ToCollection<ToCollectionSamplePerson>();
+var exportedPersons = myTable.ToCollection<ToCollectionSamplePerson>();
 ```
 
 ## See also
