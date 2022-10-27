@@ -22,7 +22,7 @@ IEnumerable<Person> exportedPersons = worksheet.Cells["A1:D4"].ToCollection<Pers
 ```
 
 In this case it is assumed that:
-- The exported range has headers (the first row in the range) that EPPlus can map to the property names of the class.
+- The exported range has headers (the first row in the range) that EPPlus can map to the property names of the class. It does so either by looking for an exact match or a match after having removed whitespace from the column header.
 - The value of each cell is of a data type that can be converted to the corresponding property in the class used.
 
 ### ToCollectionOptions
