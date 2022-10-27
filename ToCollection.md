@@ -1,4 +1,4 @@
-**ToCollection and ToCollectionWithMappings were introduced in EPPlus 6.1. This method allows you to export data from a spreadsheet into an IEnumerable&lt;T&gt; where T is a class.**
+**ToCollection and ToCollectionWithMappings were introduced in EPPlus 6.1. This method allows you to export data from a spreadsheet into an `IEnumerable<T>` where `T` is a class. If you have used the [LoadFromCollection](LoadFromCollection) method of EPPlus previously this is kind of a reversed version of that method**
 
 ## ToCollection&lt;T&gt;
 You can use this method to export data from a spreadshet range into an enumerable of class instances. In this example we will use the class below:
@@ -73,6 +73,32 @@ var exportedPersons2 = ws.Cells["A1:D4"].ToCollectionWithMappings<ToCollectionSa
     }, 
     options => options.HeaderRow = 0);
 ```
+## Usage with attributes
+You can use attributes to map a readable header to the properties of the class. These attributes works the same way as in the [LoadFromCollection](LoadFromCollection) method. These attributes are (in priorityorder from how EPPlus is looking for them): 
+
+1. `OfficeOpenXml.Attributes.EPPlusTableColumnAttribute`
+2. `System.ComponentModel.DescriptionAttribute`
+3. `System.ComponentModel.DisplayNameAttribute`
+
+Here is how these attributes can be used on the Person class in the example above:
+
+``` csharp
+public class ToCollectionSamplePersonAttr
+{
+    [DisplayName("The persons first name")]
+    public string FirstName { get; set; }
+
+    [Description("The persons last name")]
+    public string LastName { get; set; }
+
+    [EpplusTableColumn(Header ="Height of the person")]
+    public int Height { get; set; }
+
+    public DateTime BirthDate { get; set; }
+}
+```
+_Note that whilst `LoadFromCollection` supports a few more attributes, these are the only ones that `ToCollection` and `ToCollectionWithMappings` currently supports. If you need to map columns to a complex property on the exported type, use the `ToCollectionWithMappings` method._
+
 ## Usage with ExcelTables
 The `ToCollection` and `ToCollectionWithMappings` methods are also available on the `ExcelTable` class. So if you have a table you can use this method like this:
 
