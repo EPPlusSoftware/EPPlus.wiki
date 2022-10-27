@@ -74,7 +74,7 @@ var exportedPersons2 = ws.Cells["A1:D4"].ToCollectionWithMappings<ToCollectionSa
     options => options.HeaderRow = 0);
 ```
 ## Usage with ExcelTables
-The `ToCollection` and `ToCollectionWithMappings` methods are also available on the ExcelTable class. So if you have a table you can use this method like this:
+The `ToCollection` and `ToCollectionWithMappings` methods are also available on the `ExcelTable` class. So if you have a table you can use this method like this:
 
 ``` csharp
 var myTable = worksheet.Tables["MyTable"];
@@ -82,4 +82,4 @@ var exportedPersons4 = myTable.ToCollection<ToCollectionSamplePerson>();
 ```
 
 ## See also
-More sample code for these method is available in our sample projects, see sample 33 for [NET Core]() and [.NET Framework]().
+More sample code for these methods is available in our sample projects, see sample 33 for [NET Core]() and [.NET Framework]().
