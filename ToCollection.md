@@ -1,4 +1,4 @@
-**`ToCollection` and `ToCollectionWithMappings` were introduced in EPPlus 6.1. This method allows you to export data from a spreadsheet into an `IEnumerable<T>` where `T` is a class. If you have used the [LoadFromCollection](LoadFromCollection) method of EPPlus previously this is kind of a reversed version of that method**
+**`ToCollection` and `ToCollectionWithMappings` were introduced in EPPlus 6.1. These methods allows you to export data from a spreadsheet into an `IEnumerable<T>` where `T` is a class. If you have used the [LoadFromCollection](LoadFromCollection) method of EPPlus previously this is kind of a reversed version of that method**
 
 ## ToCollection&lt;T&gt;
 You can use this method to export data from a spreadshet range into an enumerable of class instances. In this example we will use the class below:
