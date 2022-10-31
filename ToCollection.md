@@ -73,6 +73,18 @@ var exportedPersons2 = ws.Cells["A1:D4"].ToCollectionWithMappings<ToCollectionSa
     }, 
     options => options.HeaderRow = 0);
 ```
+### ToCollectionRow
+This class represents one row in the exported range - see the lambda parameter `row` in the example above.
+|Member|Returns|Description|
+|----|----|----|
+|index [int]|object|Returns a cell value from the current row by its column index.|
+|index [string]|object|Returns a cell value from the current row by its column name. _Note that options.HeaderRow must be specified, if not an ArgumentException wiill be thrown._|
+|GetValue&lt;T&gt;(int)|an instance of T|Returns a cell value from the current row by its column index.|
+|GetValue&lt;T&gt;(string)|an instance of T|Returns a cell value from the current row by its column name. _Note that options.HeaderRow must be specified, if not an ArgumentException wiill be thrown._|
+|GetText(int)|string|Returns formatted value of the cell at the column index within the row of the range.|
+|GetText(string)|string|_Note that options.HeaderRow must be specified, if not an ArgumentException wiill be thrown._|
+|Automap&lt;T&gt;(T)|void|Maps all properties on the instance of T to values matching the column header with the property name or attibutes without white spaces.|
+
 ## Usage with attributes
 You can use attributes to map a readable header to the properties of the class. These attributes works the same way as in the [LoadFromCollection](LoadFromCollection) method. These attributes are (in priorityorder from how EPPlus is looking for them): 
 
