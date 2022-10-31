@@ -49,7 +49,7 @@ Use this method if you need to define all or some of the mappings yourself. The 
 ``` csharp
 // The code in the lambda below will run once for each exported row in the range. It must return
 // an instance of the class supplied as the generic type argument to the function.
-var exportedPersons2 = ws.Cells["A1:D4"].ToCollectionWithMappings<Person>(
+var exportedPersons = ws.Cells["A1:D4"].ToCollectionWithMappings<Person>(
     row => 
     {
         // this runs once per row in the range
@@ -88,7 +88,7 @@ This class represents one row in the exported range - see the lambda parameter `
 ### Custom headers
 Via the options `SetCustomHeaders` function you can create an alias for each column that you can use when getting the cell values from the row. The list of custom headers (see example below) must be specified in column order.
 ``` csharp
-var persons = sheet.Cells["A2:E3"].ToCollectionWithMappings(row =>
+var exportedPersons = sheet.Cells["A2:E3"].ToCollectionWithMappings(row =>
 {
    var p = new Person();
    p.FirstName = row.GetValue<string>("Fn");
