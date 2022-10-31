@@ -49,13 +49,13 @@ Use this method if you need to define all or some of the mappings yourself. The 
 ``` csharp
 // The code in the lambda below will run once for each exported row in the range. It must return
 // an instance of the class supplied as the generic type argument to the function.
-var exportedPersons2 = ws.Cells["A1:D4"].ToCollectionWithMappings<ToCollectionSamplePerson>(
+var exportedPersons2 = ws.Cells["A1:D4"].ToCollectionWithMappings<Person>(
     row => 
     {
         // this runs once per row in the range
 
         // Create an instance of the exported class
-        var person = new ToCollectionSamplePerson();
+        var person = new Person();
 
         // If some of the cells can be automapped, start by automapping the row data to the class
         row.Automap(person);
@@ -84,6 +84,20 @@ This class represents one row in the exported range - see the lambda parameter `
 |GetText(int)|string|Returns formatted value of the cell at the column index within the row of the range.|
 |GetText(string)|string|Returns formatted value of the cell at the column index within the row of the range. _Note that options.HeaderRow must be specified, if not an ArgumentException wiill be thrown._|
 |Automap&lt;T&gt;(T)|void|Maps all properties on the instance of T to values matching the column header with the property name or attibutes without white spaces.|
+
+### Custom headers
+Via the options `SetCustomHeaders` function you can create an alias for each column that you can use when getting the cell values from the row. The list of custom headers (see example below) must be specified in column order.
+``` csharp
+var persons = sheet.Cells["A2:E3"].ToCollectionWithMappings(row =>
+{
+   var p = new Person();
+   p.FirstName = row.GetValue<string>("Fn");
+   p.LastName = row.GetValue<string>("Fn");
+   p.Height = row.GetValue<int>("H");
+   p.DirthDate = row.GetValue<DateTime>("Bd");
+   return p;
+}, options => options.SetCustomHeaders("Fn", "Ln", "H", "Bd"));
+```
 
 ## Usage with attributes
 You can use attributes to map a readable header to the properties of the class. These attributes works the same way as in the [LoadFromCollection](LoadFromCollection) method. These attributes are (in priorityorder from how EPPlus is looking for them): 
