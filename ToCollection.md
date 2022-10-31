@@ -90,12 +90,13 @@ Via the options `SetCustomHeaders` function you can create an alias for each col
 ``` csharp
 var exportedPersons = sheet.Cells["A2:E3"].ToCollectionWithMappings(row =>
 {
-   var p = new Person();
-   p.FirstName = row.GetValue<string>("Fn");
-   p.LastName = row.GetValue<string>("Fn");
-   p.Height = row.GetValue<int>("H");
-   p.DirthDate = row.GetValue<DateTime>("Bd");
-   return p;
+   return new Person
+   {
+      FirstName = row.GetValue<string>("Fn"),
+      LastName = row.GetValue<string>("Ln"),
+      Height = row.GetValue<int>("H"),
+      BirthDate = row.GetValue<DateTime>("Bd")
+   };
 }, options => options.SetCustomHeaders("Fn", "Ln", "H", "Bd"));
 ```
 
