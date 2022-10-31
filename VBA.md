@@ -53,9 +53,9 @@ foreach (var cert in store.Certificates)
 }
 ```
 
-**From version 6.1, EPPlus also support the Agile and V3 types of code signing. You can also change the hash algorithm used for each version.**  
+**From version 6.1, EPPlus also supports the Agile and V3 types of code signing. You can also change the hash algorithm used for each version.**  
 
-In the code below, we sign the workbook with a certificate stored in a pfx file.We create the v3 signature only and changes the hash algorithem to SHA256:
+In the code below, we sign the workbook with a certificate stored in a pfx file. We create the v3 signature only and changes the hash algorithem to SHA256:
 ```C#
             var cert = new X509Certificate2(FileUtil.GetRootDirectory() + "\\21-VBA\\SampleCertificate.pfx", "EPPlus");     
             
