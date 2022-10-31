@@ -82,7 +82,7 @@ This class represents one row in the exported range - see the lambda parameter `
 |GetValue&lt;T&gt;(int)|an instance of T|Returns a cell value from the current row by its column index.|
 |GetValue&lt;T&gt;(string)|an instance of T|Returns a cell value from the current row by its column name. _Note that options.HeaderRow must be specified, if not an ArgumentException wiill be thrown._|
 |GetText(int)|string|Returns formatted value of the cell at the column index within the row of the range.|
-|GetText(string)|string|_Note that options.HeaderRow must be specified, if not an ArgumentException wiill be thrown._|
+|GetText(string)|string|Returns formatted value of the cell at the column index within the row of the range. _Note that options.HeaderRow must be specified, if not an ArgumentException wiill be thrown._|
 |Automap&lt;T&gt;(T)|void|Maps all properties on the instance of T to values matching the column header with the property name or attibutes without white spaces.|
 
 ## Usage with attributes
