@@ -54,4 +54,6 @@ Use the following methods which are available on the `ConditionalFormatting` pro
 |RemoveByPriority(int priority) | Removes a conditional formatting by its priority |
 
 ## See also
-More extensive examples are available in our sample projects, see[sample 11-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/11-ConditionalFormatting) and [sample 11-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/11-ConditionalFormatting)
+More extensive examples are available in our sample projects, see   
+[Sample 8](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/08-SalesReport) and [Sample 20](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/20-CreateFileSystemReport) for .NET Framework   
+[Sample 8](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/08-SalesReport) and [Sample 20](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/20-CreateFileSystemReport) for .NET Core
