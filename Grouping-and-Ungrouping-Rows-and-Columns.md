@@ -1,4 +1,4 @@
-EPPlus can group rows and columns and add buttons to expand or collape the rows/columns.
+EPPlus can group rows and columns and add buttons to expand or collapse the groups.
 
 Grouping of rows and columns is set by the `OutlineLevel` property. 
 EPPlus 6.1 provides several new methods to group and expand and collapse rows and columns.
