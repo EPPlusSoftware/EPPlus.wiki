@@ -1,5 +1,5 @@
 ### Hyperlinks in cells.
-Hyperlinks can be added to cells using the `ExcelRangeBase.SetHyperlink` method or `ExcelRangeBase.Hyperlink` property. You can set the hyperlink using the standard .NET Uri class or the extended `ExcelHyperLink` class.  
+Hyperlinks can be added to cells using the `ExcelRangeBase.SetHyperlink` method or the `ExcelRangeBase.Hyperlink` property. You can set the hyperlink using the standard .NET Uri class or the extended `ExcelHyperLink` class.  
 
 For example:
 ```C#
