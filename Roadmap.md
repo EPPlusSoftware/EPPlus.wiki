@@ -1,5 +1,5 @@
 ## Future roadmap
-### Version 6.1-
+### Version 6.2-
 * Improvements to the formula parser.
     * Optimized tokenizer
     * Improved handling/performance of shared formulas.
@@ -14,6 +14,12 @@
 * Redesign of the library into a modular architecture
 
 ## History
+### Version 6.1
+* Support for newer VBA signatures - Agile and V3
+* Added ExcelRangeBase.ToCollection to map ranges and tables to a collection of T.
+* New methods for grouping Rows and Columns.
+### Version 5.8
+
 ### Version 6.0
 * Html/css & Json export.
 * Remove dependency to System.Drawing.Common for Non GDI environments.
