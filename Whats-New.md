@@ -1,5 +1,8 @@
 ## What is new in EPPlus 5/6
 For more details see our feature page at our web site, https://www.epplussoftware.com/en/Developers/Features
+# VBA Signatures
+* Newer VBA signatures, EPPlus now supports the Legacy, Agile and V3 signatures.
+* Possibility to set the Hash Algorithm - MD5, SHA1, SHA256, SHA384 or SHA512.
 # [HTML/Css export](HTML-Export)
   * Export html/css from worksheet ranges and tables
 # [JSON export](JSON-Export)
@@ -24,12 +27,13 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 * [Sorting](Sorting-Tables)
 # Ranges
 * [Sorting enhancments](Sorting-ranges)
-* Saving Range To Csv or a Data Table
+* Saving Range To Csv or a Data Table or map to a collection of T
   * [`ExcelRange.ToText`](ToText)
   * [`ExcelRange.ToTextAsync`](ToText)
   * [`ExcelRange.SaveToText`](SaveToText)
   * [`ExcelRange.SaveToTextAsync`](SaveToText)
   * [`ExcelRange.ToDataTable`](ToDataTable)
+  * [`ExcelRange.ToCollection<T>`](ToCollection)
 #  Async support
   * Several new async functions
      * `ExcelPackage.SaveAsync`
@@ -41,7 +45,7 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 #  Theme support
   * Creating and modifying theme properties.
   * Loading and applying theme files (.thmx)
-#  Drawing enhancments
+#  Drawing enhancements
   * New `ColorManger`, that adds support for theme colors, HSL colors, preset colors, rgb colors, rgb percentage colors and system colors.
     Also adds support for color transformations with effects like alpha, shade, hsl, rgb and more.
   * New `FillManager` to support solid fills, gradient fills, pattern fills and blip fills.
