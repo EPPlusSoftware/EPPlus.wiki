@@ -42,6 +42,7 @@
    * [ToText](ToText)
    * [SaveToText](SaveToText)
    * [ToDataTable](ToDataTable)
+   * [ToCollection](ToCollection)
    * [ToJson](JSON-Export)
    * [Html/Css export](HTML-Export)
 ### Formulas and filters
