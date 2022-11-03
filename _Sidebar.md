@@ -22,6 +22,7 @@
 * [Freeze and Split Panes](Freeze-and-Split-Panes)
 * [Header and Footer](Header-and-Footer)
 * [Autofit columns](Autofit-columns)
+* [Grouping and Ungrouping Rows and Columns](Grouping-and-Ungrouping-Rows-and-Columns)
 ### Styling
 * [Formatting and styling](Formatting-and-styling)
 * [Conditional formatting](Conditional-formatting)
