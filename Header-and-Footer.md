@@ -7,8 +7,7 @@ using(var package = new ExcelPackage())
    // add a logo to upper left corner
    using(var fs = new FileStream(@"c:\images\myLogo.jpg", FileMode.Open))
    {
-      var img = Image.FromStream(fs);
-      var drawing = sheet.HeaderFooter.OddHeader.InsertPicture(img, PictureAlignment.Left);
+      var drawing = sheet.HeaderFooter.OddHeader.InsertPicture(fs, ePictureType.Jpg, PictureAlignment.Left);
       // you can use the drawing instance to change Height, Width, etc.
    }
    // add todays date to the upper right corner
