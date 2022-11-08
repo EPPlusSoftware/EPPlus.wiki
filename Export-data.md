@@ -6,7 +6,7 @@
 * [`ToDataTable`](ToDataTable) - Exports data from a range to a System.Data.DataTable
 * [`ToCollection`](ToCollection) - Exports data from a range to an `IEnumerable<T>` where T is a class.
 * [`ToJson`](JSON-Export) - Exports data from a range to Json.
-* [`ToHtml`](HTML-Export) - Exports data from a range to html/css.
+* [`CreateHtmlExporter`](HTML-Export) - Exports data from a range to html/css.
 
 * `GetValue<T>` - Gets a value, with the option to specify a datatype
 * `Value` - Gets or sets the value of the range.
