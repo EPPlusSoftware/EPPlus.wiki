@@ -5,7 +5,7 @@
 * [`SaveToText`](SaveToText) and `SaveToTextAsync` - Writes a range to a text file like csv or tsv.
 * [`ToDataTable`](ToDataTable) - Exports data from a range to a System.Data.DataTable
 * [`ToCollection`](ToCollection) - Exports data from a range to an `IEnumerable<T>` where T is a class.
-* [`ToJson`](ToJson) - Exports data from a range to Json.
+* [`ToJson`](JSON-Export) - Exports data from a range to Json.
 * [`ToHtml`](HTML-Export) - Exports data from a range to html/css.
 
 * `GetValue<T>` - Gets a value, with the option to specify a datatype
