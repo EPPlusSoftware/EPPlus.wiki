@@ -58,5 +58,6 @@ If you open the sort configuration in Excel 2019 (right click the table => Sort 
 
 You can read the Sort state via the _ExcelTable.SortState_ property. Modifying it will not trigger a new sort by EPPlus.
 
+
 ## Samples
 See Sample 28 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/28-Tables/SortingTablesSample.cs)
