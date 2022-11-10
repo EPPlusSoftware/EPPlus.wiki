@@ -78,7 +78,7 @@ With the new sorting functionality added in v 5.7 EPPlus also updates the worksh
 
 You can read the sort state via the _ExcelWorksheet.SortState_ property.
 
-From EPPlus 6.1 there is a Clear() method on the SortState that removes the sort state from the workbook.
+From EPPlus 6.1 there is a Clear() method on the SortState.
 
 ## Samples
 See Sample 30 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/30-WorkingWithRanges)/[.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/30-WorkingWithRanges)
