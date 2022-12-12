@@ -11,8 +11,8 @@ For example:
 | `Table1[[#This Row],[Column2]]` |Reference the row at the same row as the formula cell of column "Column2" within the table Table1.  In Excel this would look like `Table1[@Column2]`. This syntax is often used in the `ExcelTableColumn.CalculatedColumnFormula`|
 | `Table1[[#Data],[#Totals],[Column2]]]]`  |Reference the data and totals part of the column "Column2" within the table Table1|
 | `Table1[[#Headers],[Column1]]` |Reference the header cell of the column "Column1" within the table Table1|
-| `Table1[[Column12]:[Column2]]` |Reference the data part of column "Column1" to "Column2" within the table Table1|
-| `Table1[[#Data],[#Totals],[Column12]:[Column2]]` |Reference the data and totals part of column "Column1" to "Column2" within the table Table1|
+| `Table1[[Column1]:[Column2]]` |Reference the data part of column "Column1" to "Column2" within the table Table1|
+| `Table1[[#Data],[#Totals],[Column1]:[Column2]]` |Reference the data and totals part of column "Column1" to "Column2" within the table Table1|
 
 Using the table column's property, `CalculatedColumnFormula` is useful with this syntax:
 ```C#
