@@ -14,3 +14,9 @@ For example:
 | `Table1[[Column12]:[Column2]]` |Reference the data part of column "Column1" to "Column2" within the table Table1|
 | `Table1[[#Data],[#Totals],[Column12]:[Column2]]` |Reference the data and totals part of column "Column1" to "Column2" within the table Table1|
 
+Using the table column's property, `CalculatedColumnFormula` is useful with this syntax:
+```C#
+tbl.Columns[9].CalculatedColumnFormula = string.Format("SUM(MyDataTable[[#This Row],[{0}]])",tbl.Columns[9].Name);  //Reference within the current row
+tbl.Columns[9].CalculatedColumnFormula = string.Format("MyDataTable[[#Headers],[{0}]]",tbl.Columns[9].Name);  //Reference to a column header
+tbl.Columns[9].CalculatedColumnFormula = string.Format("MyDataTable[[#Totals],[{0}]]",tbl.Columns[9].Name);  //Reference to a column total
+```
