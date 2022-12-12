@@ -4,7 +4,7 @@
 A DataTable can be filled with data from various sources, often a database. In this simple example we will create it and fill it ourselves.
 
 ```csharp
-var table = new DataTable("Astronaut");
+var table = new DataTable("Astronauts");
 table.Columns.Add("Id", typeof(int));
 table.Columns.Add("FirstName", typeof(string));
 table.Columns.Add("LastName", typeof(string));
