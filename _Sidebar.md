@@ -49,6 +49,7 @@
 ### Formulas and filters
 * [Formula Calculation](Formula-Calculation)
    * [Circular references](Circular-references)
+   * [Referencing tables in formulas](Referencing-tables-in-formulas)
    * [Supported Functions](Supported-Functions)
    * [Implementing missing or new Excel functions](Implementing-missing-or-new-Excel-functions)
 * [Working with filters](Working-with-filters)
