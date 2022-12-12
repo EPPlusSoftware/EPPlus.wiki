@@ -8,6 +8,7 @@ For example:
 | `Table1[#all]` |Reference the whole table including headers and totals|
 | `Table1[]` |Reference the data part of the table excluding the headers and totals. This is the same as Table1[#Data]|
 | `Table1[Column1]` |Reference the data part of the column "Column1" within the table Table1|
+| `Table1[[#This Row],[Column2]]` |Reference the row at the same row as the formula cell of column "Column2" within the table Table1.|
 | `Table1[[#Data],[#Totals],[Column2]]]]`  |Reference the data and totals part of the column "Column2" within the table Table1|
 | `Table1[[#Headers],[Column1]]` |Reference the header cell of the column "Column1" within the table Table1|
 | `Table1[[Column12]:[Column2]]` |Reference the data part of column "Column1" to "Column2" within the table Table1|
