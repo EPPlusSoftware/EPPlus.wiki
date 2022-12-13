@@ -18,7 +18,6 @@
 * Support for newer VBA signatures - Agile and V3
 * Added ExcelRangeBase.ToCollection to map ranges and tables to a collection of T.
 * New methods for grouping Rows and Columns.
-### Version 5.8
 
 ### Version 6.0
 * Html/css & Json export.
