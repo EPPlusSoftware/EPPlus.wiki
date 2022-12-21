@@ -78,7 +78,7 @@
 ### VBA & Protection
 * [Encrypt and Protect your workbook](Encrypt-and-Protect-your-workbook)
 * [VBA](VBA)
-### [Branching strategy and CI](Branching-strategy-and-CI)
+### [Branching strategy and CI](wiki/Branching-strategy-and-CI)
 ### [Roadmap](Roadmap)
 ### [License FAQ](https://epplussoftware.com/LicenseOverview/LicenseFAQ)
 ### [Using our develop nuget feed](Using-our-develop-Nuget-feed)
