@@ -11,7 +11,7 @@ For source code docs, see the "EPPlus Source code docs" section on [this page](h
 ### Web samples
 We have created a sample app to demonstrate usage of EPPlus in ASP.NET web applications. You can browse through these samples via [this web app](https://samples.epplussoftware.com) and/or clone the [Github repository](https://github.com/EPPlusSoftware/EPPlus.WebSamples) to explore the code.
 ## Getting started 
-See this page on how to [get started with EPPlus](Getting-Started)
+See this page on how to [get started with EPPlus](wiki/Getting-Started)
 If you have a problem or a question, try the [FAQ](FAQ)
 
 ## Roadmap
