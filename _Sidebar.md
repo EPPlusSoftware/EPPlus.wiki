@@ -3,6 +3,7 @@
 * [Getting Started](Getting-Started)
 * [The Sample Project](The-Sample-Project)
 * [EPPlus and Docker](EPPlus-and-Docker)
+* [EPPlus and Blazor](EPPlus-and-Blazor)
 * [Security](https://github.com/EPPlusSoftware/EPPlus/blob/develop/SECURITY.md)
 * [Configuration](https://github.com/EPPlusSoftware/EPPlus/wiki/Configuration)
 ### Versions
