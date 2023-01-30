@@ -10,7 +10,7 @@
 |SuppressInitializationExceptions|false|The default behaviour of EPPlus is that Exceptions occurring during intialization (in the ExcelPackage constructor) are not caught by EPPlus. If this variable is set to true, these Exceptions will be caught and logged (unless they are catastrophic). If this value is true logged errors will be available in the ExcelPackage's `InitializationErrors` property.|||x|
 |[IsWorksheets1Based](#isworksheets1based)|0/false|Controls whether the worksheets collection of the ExcelWorkbook class is 1 based or not. Use for backward compatibility reasons only!|x||x|
 |PrecisionAndRoundingStrategy|DotNet|Used in calculation, see [this wiki page](https://github.com/EPPlusSoftware/EPPlus/wiki/Formula-Calculation#floating-point-precision) for more details|x||x|
-|AllowCircularReferences|false|Used in calculation, see [this wiki page](https://github.com/EPPlusSoftware/EPPlus/wiki/Circular-references) for more details|x||x|
+|AllowCircularReferences|false|Used in calculation, see [this wiki page](https://github.com/EPPlusSoftware/EPPlus/wiki/Circular-references) for more details|x (json config only for .NET Core, 6, 7)||x|
 
 ### The `ExcelPackage.Configure` method
 This method - added in EPPlus 6.0.7 - is a static method that should be called before the ExcelPackage constructor is called for the first time. With this method you can specify the location and name of the json configuration file. You can also configure EPPlus to catch Exceptions that are thrown if this file cannot be found or if your process doesn't have previlegies to access the filesystem or environment variables.
