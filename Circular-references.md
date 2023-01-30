@@ -17,7 +17,7 @@ __.NET Core__ (appsettings.json)
   }
 }
 ```
-__.NET Framework__ (app.config/web.config)
+__.NET Framework__ (app.config/web.config, not supported in .NET Core, 6, 7)
 ``` xml
 <?xml version="1.0" encoding="utf-8" ?>
 <configuration>
