@@ -1,12 +1,15 @@
 ## What are the requirements for this library? 
-EPPlus supports .NET Framwork 3.5 or higher and .NET Core 2.0 and higher.  
-To use EPPlus with .NET Core on non-Windows systems, libgdiplus is required.
+EPPlus supports .NET Framework 3.5 or higher and .NET Core 2.0 and higher.  
+### EPPlus 5
+To use EPPlus 5 with .NET Core on non-Windows systems, libgdiplus is required.
 
 Homebrew on MacOS:  
 `brew install mono-libgdiplus`
 
 apt-get:  
 `apt-get install libgdiplus`
+### EPPlus 6 and up
+These versions works without System.Drawing.Common/libgdiplus.
 
 ## What features are supported in version 5.0
 * Cell access using ranges (values, formulas, Formula R1C1 format...) 
