@@ -14,7 +14,7 @@ These versions works without calling System.Drawing.Common on non-Windows platfo
 ## What features are supported in the current version?
 See the features list on [this page](https://www.epplussoftware.com/en/Developers/Features)
 ## How do I install this library
-Use Nuget, either from Visual studio or from the console. 
+Use Nuget, either from Visual studio or from the console. See our [Getting Started](/Getting-Started) page for details.
 
 ## How do I get started?
 _Clone or Download_ the sample project and explore the different samples in the console application. The samples show most things you can use the library for. 
