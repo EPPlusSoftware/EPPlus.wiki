@@ -11,36 +11,8 @@ apt-get:
 ### EPPlus 6 and up
 These versions works without System.Drawing.Common/libgdiplus.
 
-## What features are supported in version 5.0
-* Cell access using ranges (values, formulas, Formula R1C1 format...) 
-* Cell styling (Numberformat, Font, Fill, Border, Alignments and more) 
-* Merging cells 
-* Filters (Value filters, Date Time Filters, Top 10 filters, Custom filter and Dynamic filters)
-* Names ranges 
-* In-cell Richtext 
-* Comments 
-* Pictures 
-* Shapes 
-* Charts (From version 5.2 EPPlus supports all Excel 2019 chart types)
-* Hyperlinks 
-* Workbook properties 
-* Header & Footers 
-* Printer settings (like margins, orientation, papersize, printarea, titels) 
-* Freeze panes 
-* Grouping and ungrouping 
-* Encryption (AES128, 192 & 256) both Standard and Agile. 
-* Workbook protection 
-* Worksheet protection 
-* Tables (build in styles) 
-* Enumeration of the cells collection. This makes it possible to use Linq-queries. 
-* Formula calculation (No support for calculating Array formulas). 
-  See supported functions [here](Supported-Functions)...
-* Create Array formulas
-* Pivot tables 
-* Data validation 
-* Conditional formatting 
-* VBA
-* Themes
+## What features are supported in the current version?
+See the features list on [this page](https://www.epplussoftware.com/en/Developers/Features)
 ## How do I install this library
 Use Nuget, either from Visual studio or from the console. 
 
