@@ -9,7 +9,7 @@ Homebrew on MacOS:
 apt-get:  
 `apt-get install libgdiplus`
 ### EPPlus 6 and up
-These versions works without System.Drawing.Common/libgdiplus.
+These versions works without calling System.Drawing.Common on non-Windows platforms and libgdiplus is not required.
 
 ## What features are supported in the current version?
 See the features list on [this page](https://www.epplussoftware.com/en/Developers/Features)
