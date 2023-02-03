@@ -45,6 +45,8 @@ Use Nuget, either from Visual studio or from the console.
 _Clone or Download_ the sample project and explore the different samples in the console application. The samples show most things you can use the library for. 
 The sample project is created in Visual Studio 2019.
 
+Also see our [getting started wiki page](Getting-Started)
+
 
 ## How do I address a range?
 This works pretty much as it works in Excel. Here are a few samples...
