@@ -47,6 +47,9 @@ The sample project is created in Visual Studio 2019.
 
 Also see our [getting started wiki page](Getting-Started)
 
+## EPPlus doesn't read the appsettings.json file in my console app!
+Right click the config file in Visual Studio and change Build Action to Content.
+
 
 ## How do I address a range?
 This works pretty much as it works in Excel. Here are a few samples...
