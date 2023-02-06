@@ -7,7 +7,7 @@ using(var package = new ExcelPackage(@"c:\temp\myWorkbook.xlsx"))
   var sheet = package.Workbook.Worksheets.Add("Example");
   var validation = sheet.DataValidations.AddIntegerValidation("A1");
 
-  validaton.Operator = ExcelDataValidationOperator.lessThan;
+  validation.Operator = ExcelDataValidationOperator.lessThan;
   validation.Formula.ExcelFormula = "1";
   SaveAndCleanup(package);
 }
