@@ -17,6 +17,7 @@
 * [Sorting ranges](Sorting-ranges)
 * [Data validation](Data-validation)
    * [Data validation exceptions](Data-validation-Exceptions)
+   * [Data Validation and ExcelFormula](Data-validation-and-ExcelFormula)
 * [Comments](Comments-and-Threaded-Comments)
    * [Comments/Notes](Comments-(Notes))
    * [Threaded Comments](Threaded-Comments)
