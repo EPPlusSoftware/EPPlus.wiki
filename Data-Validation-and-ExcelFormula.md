@@ -18,7 +18,7 @@ When then loading the package after creation like this:
 using(var package = new ExcelPackage(@"c:\temp\myWorkbook.xlsx"))
 {
   var workSheet = package.Workbook.Worksheets[0];
-  var validation = worksheet.DataValidations[0];
+  var validation = workSheet.DataValidations[0];
 
   var excelFormula = validation.Formula.Excelformula;
   var value = validation.Formula.Value;
