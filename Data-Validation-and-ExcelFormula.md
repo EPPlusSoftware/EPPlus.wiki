@@ -4,7 +4,7 @@ As an example observe the following code:
 ```C#
 using(var package = new ExcelPackage(@"c:\temp\myWorkbook.xlsx"))
 {
-  var sheet = package.Workbook.Worksheets.Add("Example);
+  var sheet = package.Workbook.Worksheets.Add("Example");
   var validation = sheet.DataValidations.AddIntValidation("A1");
 
   validaton.Operator = ExcelDataValidationOperator.lessThan;
