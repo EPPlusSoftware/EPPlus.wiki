@@ -5,7 +5,7 @@ As an example observe the following code:
 using(var package = new ExcelPackage(@"c:\temp\myWorkbook.xlsx"))
 {
   var sheet = package.Workbook.Worksheets.Add("Example");
-  var validation = sheet.DataValidations.AddIntValidation("A1");
+  var validation = sheet.DataValidations.AddIntegerValidation("A1");
 
   validaton.Operator = ExcelDataValidationOperator.lessThan;
   validation.Formula.ExcelFormula = "1";
