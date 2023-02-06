@@ -1,7 +1,7 @@
 A potentially unexpected behaviour of DataValidations in Epplus is that assignment of values in ExcelFormula will be read into Formula.Value if the file is read again.
 
 As an example observe the following code:
-```
+```C#
 using(var package = new ExcelPackage(@"c:\temp\myWorkbook.xlsx"))
 {
   var sheet = package.Workbook.Worksheets.Add("Example);
@@ -14,7 +14,7 @@ using(var package = new ExcelPackage(@"c:\temp\myWorkbook.xlsx"))
 ```
 
 When then loading the package after creation like this:
-```
+```C#
 using(var package = new ExcelPackage(@"c:\temp\myWorkbook.xlsx"))
 {
   var workSheet = package.Workbook.Worksheets[0];
