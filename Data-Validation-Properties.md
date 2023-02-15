@@ -8,7 +8,7 @@ Screenshots in this article are from version 2301 build 16.0 of Excel in Office 
 Each Validation created with Epplus has a unique ID number attached to it.
 
 ## Address
-The cell the DataValidation has been applied to.
+The cell or range the DataValidation has been applied to.
 
 ## ValidationType
 An enum defining what type the current validation is.
