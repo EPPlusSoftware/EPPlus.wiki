@@ -1,0 +1,93 @@
+On this page we bring up a few aspects of adding DataValidations that might be good to know or might seem unexpected at first and explain the function of the base properties.
+
+Screenshots in this article are from version 2301 build 16.0 of Excel in Office 365. And were taken in 2023.
+
+# UID
+Each Validation created with Epplus has a unique ID number attached to it.
+
+# Address
+The cell the DataValidation has been applied to.
+
+# ValidationType
+An enum defining what type the current validation is.
+
+ValidationType represents this field in Excel:
+
+![image](https://user-images.githubusercontent.com/122265629/219050914-d38258b2-7d1b-450b-81e7-7c4ff6bd96ce.png)
+
+# ErrorStyle
+Enum to define type of error to show if input is invalid.
+
+Represents this menu in Excel
+
+![image](https://user-images.githubusercontent.com/122265629/219044242-bf4b4a9f-1929-4333-ae62-f3a703be2a65.png)
+
+# Booleans
+Each data validation contains a few booleans. Namely
+* ShowErrorMessage
+* ShowPrompt
+* Allowblank
+* IsStale (Deprectated as of Epplus 6.2)
+
+Notably the data validation will not stop faulty inputs if ShowErrorMessage is false. It is false by default so in most cases you'll want to set it to true even if you don't specify a unique error message.
+
+ShowErrorMessage represents this checkbox in Excel:
+
+![image](https://user-images.githubusercontent.com/122265629/219044727-c1ac3189-8f9d-4861-8fa2-7e39c1965a09.png)
+
+
+ShowPrompt defines wheter the tooltip prompt when the cell is selected.
+
+it represents this checkbox in Excel:
+
+![image](https://user-images.githubusercontent.com/122265629/219045046-74272a19-5101-493d-99f5-3e5832fe0e5d.png)
+
+
+**As of Epplus 6.2** both of these will be set to true by default.
+
+Allowblank lets you not fill in formulas when true even if the validation will not work with empty fields. Can be used to avoid compilation errors when performing certain unit tests where only some properties of the validation is relevant for example.
+
+It represents this checkbox in Excel:
+
+![image](https://user-images.githubusercontent.com/122265629/219045656-747fe8a5-0610-437a-bfa7-09533877ff5e.png)
+
+In addition ExcelDataValidationList contains a boolean for showing the dropdown menu or not called HideDropDown.
+
+![image](https://user-images.githubusercontent.com/122265629/219047657-a3bf1bd6-3801-4620-905d-0d9cf323efd2.png)
+
+IsStale indicates wheter this validation instance is stale, see: https://github.com/EPPlusSoftware/EPPlus/wiki/Data-validation-Exceptions
+**NOTE:** IsStale is Deprecated as of 6.2 as a Data Validation can no longer become stale. Instead all updates are done upon saving the ExcelPackage.
+
+# Input and Error Messages
+PromptTitle, Prompt, ErrorTitle and Error are all string values for tooltip or error message in excel respectively.
+
+PromptTitle and Prompt represent this field in Excel:
+
+![image](https://user-images.githubusercontent.com/122265629/219048531-72c231c2-5c8a-4a30-bc6a-706d1feb03c9.png)
+
+While ErrorTitle and Error represent this:
+
+![image](https://user-images.githubusercontent.com/122265629/219048968-ea6fa8eb-4010-49aa-a2f1-f4a9c4ac31e4.png)
+
+
+# As
+Ease of use property to cast dataValidation to its child-types easily.
+
+# Formula
+Every data validation (Except the AnyDatavalidation type) has one or two Formula properties
+Each formula has either .Value, .ExcelFormula or both. 
+
+Value is a typed value which is different for each type of validation for ExcelDataValidationInteger its an int for ExcelDataValidationDateTime it's a DateTime and so on.
+
+ExcelFormula however is always a string and is meant to represent choosing cell ranges (especially with the List data validation) or to simply input an excelFormula like ISNUMBER(A1) for a custom formula for example
+
+Formula and Formula2 represent the following fields in Excel:
+
+![image](https://user-images.githubusercontent.com/122265629/219049605-de06708e-ac9e-45b6-9b46-79c3306d5715.png)
+
+# Operator
+Enum that defines the basis of comparison for the validation between, greaterThan, LessThan etc.
+
+Represented by this field in Excel:
+
+![image](https://user-images.githubusercontent.com/122265629/219052224-5c0dcb2d-1966-43e0-97e2-801bb729ae8f.png)
