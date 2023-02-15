@@ -58,7 +58,7 @@ It represents this checkbox in Excel:
 IsStale indicates wheter this validation instance is stale, see: https://github.com/EPPlusSoftware/EPPlus/wiki/Data-validation-Exceptions
 **NOTE:** IsStale is Deprecated as of 6.2 as a Data Validation can no longer become stale. Instead all updates are done upon saving the ExcelPackage.
 
-###HideDropDown
+### HideDropDown
 In addition ExcelDataValidationList contains a boolean for showing the dropdown menu or not called HideDropDown.
 
 ![image](https://user-images.githubusercontent.com/122265629/219047657-a3bf1bd6-3801-4620-905d-0d9cf323efd2.png)
