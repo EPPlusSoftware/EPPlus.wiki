@@ -1,22 +1,29 @@
 ## Future roadmap
-### Version 6.2
+### Short / mid term
+#### Version 6.2
 * New implementation of data validations.
   * Data validations will now be kept in-memory until the workbook is saved (Worksheet xml will not be updated in runtime).
   * Improved performance.
   * Better support for formulas referring to other worksheets.
-### Version 7.0-
-* Improvements to the formula parser.
+#### Version 7.0 and higher
+_Note that **not** all of the below will be introduced in the first version of EPPlus 7._
+* Improvements of the formula calculation engine.
     * Optimized tokenizer
     * Improved handling/performance of shared formulas.
     * Support for array formulas and dynamic array formulas.
+    * Support for more functions.
+* Conditional formatting
+    * Improved performance.
+    * Support for newer formats such as databars with gradient fill.
 * Pivot table enhancements.
-### Short / mid term
-* Improved formula calc engine (performance, more functions/functionality).
-* Improved support for array formulas
-* Improve test coverage
-* Improve documentation & samples
+    * Refresh pivot caches.
+    * Support for the `GetPivotData` function.
+    * Support for newer pivot table properties stored in the extLst element.
 ### Long term
 * Redesign of the library into a modular architecture
+* Improve test coverage
+* Improve documentation & samples
+* Performance improvements and new features.
 
 ## History
 ### Version 6.1
