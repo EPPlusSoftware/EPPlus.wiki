@@ -29,7 +29,7 @@ Each data validation contains a few booleans. Namely
 * ShowErrorMessage
 * ShowPrompt
 * Allowblank
-* IsStale (Deprectated as of Epplus 6.2)
+* IsStale
 
 ### ShowErrorMessage
 Notably the data validation will not stop faulty inputs if ShowErrorMessage is false. It is false by default so in most cases you'll want to set it to true even if you don't specify a unique error message.
@@ -45,8 +45,6 @@ it represents this checkbox in Excel:
 
 ![image](https://user-images.githubusercontent.com/122265629/219045046-74272a19-5101-493d-99f5-3e5832fe0e5d.png)
 
-
-**As of Epplus 6.2** both of these will be set to true by default.
 ### AllowBlank
 Allowblank lets you not fill in formulas when true even if the validation will not work with empty fields. Can be used to avoid compilation errors when performing certain unit tests where only some properties of the validation is relevant for example.
 
@@ -55,8 +53,7 @@ It represents this checkbox in Excel:
 ![image](https://user-images.githubusercontent.com/122265629/219045656-747fe8a5-0610-437a-bfa7-09533877ff5e.png)
 
 ### IsStale
-IsStale indicates wheter this validation instance is stale, see: https://github.com/EPPlusSoftware/EPPlus/wiki/Data-validation-Exceptions
-**NOTE:** IsStale is Deprecated as of 6.2 as a Data Validation can no longer become stale. Instead all updates are done upon saving the ExcelPackage.
+IsStale indicates wheter this validation instance [is Stale](https://github.com/EPPlusSoftware/EPPlus/wiki/Data-validation-Exceptions#example)
 
 ### HideDropDown
 In addition ExcelDataValidationList contains a boolean for showing the dropdown menu or not called HideDropDown.
