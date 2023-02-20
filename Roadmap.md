@@ -4,7 +4,7 @@
   * Data validations will now be kept in-memory until the workbook is saved (Worksheet xml will not be updated in runtime).
   * Improved performance.
   * Better support for formulas referring to other worksheets.
-### 7.0-
+### Version 7.0-
 * Improvements to the formula parser.
     * Optimized tokenizer
     * Improved handling/performance of shared formulas.
