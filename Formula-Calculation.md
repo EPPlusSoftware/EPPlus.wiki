@@ -94,4 +94,4 @@ The default value in EPPlus is PrecisionAndRoundingStrategy.DotNet, so if you wa
   </appSettings>
 </configuration>
 ```
-Here is a [good article](https://www.microsoft.com/en-us/microsoft-365/blog/2008/04/10/understanding-floating-point-precision-aka-why-does-excel-give-me-seemingly-wrong-answers/) on this topic.
+Here is a [good article](https://learn.microsoft.com/en-us/office/troubleshoot/excel/floating-point-arithmetic-inaccurate-result) on this topic.
