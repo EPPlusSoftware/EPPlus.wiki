@@ -38,7 +38,7 @@ using (var package = new ExcelPackage(excelFile))
 }
 ```
 
-The **#NAME** will occur if your formula contains an [unsupported function](Supported-functions). It can also occur due to missing [formula prefixes](Function-prefixes).
+The **#NAME** will occur if your formula contains an [unsupported function](Supported-functions). It can also occur due to missing [function prefixes](Function-prefixes).
 
 ### Excel compatibility
 The Formula calculation capabilities of EPPlus is a subset of Excel's - here are some examples that are currently not supported yet by EPPlus: 
