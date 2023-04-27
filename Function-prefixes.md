@@ -3,7 +3,7 @@
 Here is an example: 
 ```cs
 sheet.Cells["A1"].Formula = "DAYS($B$1+1,H5)";
-sheet.Calculate(); // this will result in a #NAME error in cell A1
+sheet.Calculate(); // this will result in a #NAME error in cell A1 when opened in Excel
 ```
 The DAYS function is one of the functions that needs to have an **_xlfn.** prefix
 ```cs
