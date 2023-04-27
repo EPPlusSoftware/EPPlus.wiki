@@ -56,6 +56,7 @@
    * [Referencing tables in formulas](Referencing-tables-in-formulas)
    * [Supported Functions](Supported-Functions)
    * [Implementing missing or new Excel functions](Implementing-missing-or-new-Excel-functions)
+   * [Function prefixes](Function-prefixes)
 * [Working with filters](Working-with-filters)
 * [Working with slicers](working-with-slicers)
 * [Working with External Workbooks](External-links)
