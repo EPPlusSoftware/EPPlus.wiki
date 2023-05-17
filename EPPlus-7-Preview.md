@@ -11,7 +11,7 @@ The new calculation engine supports:
 - Improved support for using functions in addresses.
 
 ## Legacy array formulas
-EPPlus now supports calculation of legacy array formulas, see example below:
+EPPlus now supports calculation of legacy array formulas. With legacy array formulas you must specify the target range of the array, see example below:
 ```csharp
 sheet.Cells["A1"].Value = 1;
 sheet.Cells["A2"].Value = 2;
@@ -22,7 +22,7 @@ sheet.Calculate();
 // A4:C4 will now contain 1, 2, 3
 ```
 ## Dynamic array formulas
-EPPlus now supports calculation of dynamic array formulas. This will just work under the hood using the existing **Calculate()** function.
+EPPlus 7 supports calculation of dynamic array formulas. This will just work under the hood using the existing **Calculate()** function.
 A dynamic array formula is always set on a single cell and can spill over to neighboring cells when calculated. If the neighboring cells already contains data you will get a #SPILL! error in the cell that contains the formula.
 
 ### Example 1
@@ -53,7 +53,7 @@ Assert.AreEqual("Bob", sheet.Cells["A6"].Value);
 ```
 
 ### Function prefixes
-Most newer functions must have a prefix such as "_xlfn." to work properly in Excel. In previous versions of EPPlus you had to know when to add these attributes to your formulas. EPPlus 7 will handle this for you when the workbook is saved, so you don't have to add these prefixes to your formulas when adding new formulas via EPPlus.
+Most newer functions must have a prefix such as "_xlfn." to work properly in Excel. In previous versions of EPPlus you had to know when to add these attributes to your formulas. EPPlus 7 will handle this for you when the workbook is saved, so you don't have to include these prefixes when adding new formulas via EPPlus.
 
 ### Implicit intersection
 In the Excel user interface you can use the @-operator to specify that implicit intersection should be applied to a range/address/function. When adding formulas via EPPlus you use the SINGLE function for this purpose. So if you see this in Excel
