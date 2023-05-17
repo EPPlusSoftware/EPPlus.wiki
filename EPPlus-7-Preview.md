@@ -1,5 +1,7 @@
 **EPPlus 7 has a new calculation engine with improved performance and many new features/capabilities. The most notable features includes support for arrayformulas/dynamic arrayformulas/spillover and support for several new functions that depends on this functionality. We have also improved the support for handling of complex addresses and usage of operators with ranges/addresses.**
 
+**Note that EPPlus 7 is apreview which means that is still under testing and that it's interfaces still might change. If you test EPPlus 7 and want to report an issue, please do so via our issue tracker here on GitHub.**
+
 ## New functions supported
 - XMATCH 
 - XLOOKUP 
