@@ -22,7 +22,9 @@ sheet.Calculate();
 // A4:C4 will now contain 1, 2, 3
 ```
 ## Dynamic array formulas
-EPPlus now supports calculation of dyncamic array formulas, see example below:
+EPPlus now supports calculation of dynamic array formulas. This will just work under the hood using the existing **Calculate()** function.
+
+### Example 1
 ```csharp
 sheet.Cells["A1"].Value = 1;
 sheet.Cells["A2"].Value = 2;
@@ -31,3 +33,41 @@ sheet.Cells["A5"].Formula = "A1:A3 > 1";
 sheet.Calculate();
 // A5:A6 will now contain 2 and 3
 ```
+### Example 2
+```csharp
+sheet.Cells["A1"].Value = "Bob";
+sheet.Cells["B1"].Value = "Street 1";
+sheet.Cells["A2"].Value = "Steve";
+sheet.Cells["B2"].Value = "Street 2";
+sheet.Cells["A3"].Value = "Phil";
+sheet.Cells["B3"].Value = "Street 3";
+sheet.Cells["C1"].Value = 25;
+sheet.Cells["C2"].Value = 23;
+sheet.Cells["C3"].Value = 21;
+sheet.Cells["A4"].Formula = "SORTBY(A1:B3,C1:C3,1)";
+sheet.Calculate();
+Assert.AreEqual("Phil", sheet.Cells["A4"].Value);
+Assert.AreEqual("Steve", sheet.Cells["A5"].Value);
+Assert.AreEqual("Bob", sheet.Cells["A6"].Value);
+```
+
+### Function prefixes
+Most newer functions must have a prefix such as "_xlfn." to work properly in Excel. In previous versions of EPPlus you had to know when to add these attributes to your formulas. EPPlus 7 will handle this for you when the workbook is saved, so you don't have to add these prefixes to your formulas when adding new formulas via EPPlus.
+
+### Implicit intersection
+In the Excel user interface you can use the @-operator to specify that implicit intersection should be applied to a range/address/function. When adding formulas via EPPlus you use the SINGLE function for this purpose. So if you see this in Excel
+
+@A1:B5
+
+and want to achieve the same result with EPPlus you add this to your formula: 
+
+SINGLE(A1:A5)
+
+### Referencing the output of a dynamic array formula
+In the Excel user interface you can use the #-operator to reference the output range of a dynamic array formula. When adding formulas via EPPlus you use the ANCHORARRAY function for this purpose. So if you see this in Excel
+
+SUM(B3#)
+
+and want to achieve the same result with EPPlus you add this to your formula: 
+
+SUM(ANCHORARRAY(B3))
