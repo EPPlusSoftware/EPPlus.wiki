@@ -23,6 +23,7 @@ sheet.Calculate();
 ```
 ## Dynamic array formulas
 EPPlus now supports calculation of dynamic array formulas. This will just work under the hood using the existing **Calculate()** function.
+A dynamic array formula is always set on a single cell and can spill over to neighboring cells when calculated. If the neighboring cells already contains data you will get a #SPILL! error in the cell that contains the formula.
 
 ### Example 1
 ```csharp
