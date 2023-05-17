@@ -76,7 +76,7 @@ Assert.AreEqual("Bob", sheet.Cells["A6"].Value);
 Most newer functions must have a prefix such as "_xlfn." to work properly in Excel. In previous versions of EPPlus you had to know when to add these attributes to your formulas. EPPlus 7 will handle this for its built in functions when the workbook is saved, so you don't have to include these prefixes when adding new formulas via EPPlus.
 
 ### Implicit intersection
-In the Excel user interface you can use the @-operator to specify that implicit intersection should be applied to a range/address/function. This section describes how to use explicit intersection with EPPlus.
+In the Excel user interface you can use the @-operator to specify that implicit intersection should be applied to a range/address/function. This operator is not a part of the OOXML-standard. This section describes how to use explicit intersection with EPPlus.
 
 #### Inside functions
 Inside functions (see example below) you use the SINGLE function to enforce implicit intersection.
@@ -113,7 +113,7 @@ sheet.Calculate();
 ```
 
 ### Referencing the output of a dynamic array formula
-In the Excel user interface you can use the #-operator to reference the output range of a dynamic array formula. When adding formulas via EPPlus you use the ANCHORARRAY function for this purpose. So if you see this in Excel
+In the Excel user interface you can use the #-operator to reference the output range of a dynamic array formula. This operator is not a part of the OOXML-standard. When adding formulas via EPPlus you use the ANCHORARRAY function for this purpose. So if you see this in Excel
 
 SUM(B3#)
 
