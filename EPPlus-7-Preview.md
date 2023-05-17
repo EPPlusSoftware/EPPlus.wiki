@@ -73,16 +73,44 @@ Assert.AreEqual("Bob", sheet.Cells["A6"].Value);
 ```
 
 ### Function prefixes
-Most newer functions must have a prefix such as "_xlfn." to work properly in Excel. In previous versions of EPPlus you had to know when to add these attributes to your formulas. EPPlus 7 will handle this for you when the workbook is saved, so you don't have to include these prefixes when adding new formulas via EPPlus.
+Most newer functions must have a prefix such as "_xlfn." to work properly in Excel. In previous versions of EPPlus you had to know when to add these attributes to your formulas. EPPlus 7 will handle this for its built in functions when the workbook is saved, so you don't have to include these prefixes when adding new formulas via EPPlus.
 
 ### Implicit intersection
-In the Excel user interface you can use the @-operator to specify that implicit intersection should be applied to a range/address/function. When adding formulas via EPPlus you use the SINGLE function for this purpose. So if you see this in Excel
+In the Excel user interface you can use the @-operator to specify that implicit intersection should be applied to a range/address/function. This section describes how to use explicit intersection with EPPlus.
 
-@A1:B5
+#### Inside functions
+Inside functions (see example below) you use the SINGLE function to enforce implicit intersection.
 
-and want to achieve the same result with EPPlus you add this to your formula: 
+_Example_: in Excel the formula of cell B1 is set to **SUM(@A1:A5)**
 
-SINGLE(A1:A5)
+With EPPlus 7
+```csharp
+sheet.Cells["B1"].Formula = SUM(SINGLE(A1:A5));
+sheet.Calculate();
+```
+#### Output from cells
+Apply implicit intersection on the output from a single cell.
+
+_Example_: In Excel the formulas of cells B1 and B2 are both set to **@A1:A5**
+
+With EPPlus 7
+```csharp
+sheet.Cells["B1"].Formula = "A1:A5";
+sheet.Cells["B2"].Formula = "A1:A5";
+// NB! This property must be set AFTER the formula/formulas has been set.
+sheet.Cells["B1:B2"].UseImplicitIntersection = true;
+sheet.Calculate();
+
+// Note that the default behaviour of EPPlus is that the UseImplicitIntersection property is false which means 
+// that the formula will be calculated as a dynamic array formula.
+```
+#### Shared formulas
+For shared formulas - a formula that references multiple cells - implicit intersection will always be applied. See example below:
+
+```csharp
+sheet.Cells["B1:B5"].Formula = "A1:A5";
+sheet.Calculate();
+```
 
 ### Referencing the output of a dynamic array formula
 In the Excel user interface you can use the #-operator to reference the output range of a dynamic array formula. When adding formulas via EPPlus you use the ANCHORARRAY function for this purpose. So if you see this in Excel
