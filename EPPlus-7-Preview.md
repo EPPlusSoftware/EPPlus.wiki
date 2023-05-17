@@ -92,3 +92,14 @@ SUM(B3#)
 and want to achieve the same result with EPPlus you add this to your formula: 
 
 SUM(ANCHORARRAY(B3))
+
+## Functions handling arrays
+Many functions in EPPlus 7 that in previous versions only supported single arguments and returned a single value can now take an array as input and will then return an array that can be used in legacy or dynamic array formulas. Here is an example:
+
+```csharp
+// legacy array formula
+sheet.Cells["B1:B3"].CreateArrayFormula("YEAR(A1:A3)");
+// dynamic array formula
+sheet.Cells["D1"].Formula = "YEAR(A1:A3)";
+sheet.Calculate();
+```
