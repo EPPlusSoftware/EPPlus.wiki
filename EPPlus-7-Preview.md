@@ -1,7 +1,27 @@
 **EPPlus 7 has a new calculation engine with improved performance and many new features/capabilities. The most notable features includes support for arrayformulas/dynamic arrayformulas/spillover and support for several new functions that depends on this functionality. We have also improved the support for handling of complex addresses and usage of operators with ranges/addresses.**
 
 ## New functions supported
-XMATCH, XLOOKUP, FREQUENCY, FILTER, TRANSPOSE, HSTACK, VSTACK, TAKE, DROP, SINGLE, SORT, SORTBY, UNIQUE, ANCHORARRAY, CHOOSECOLS, CHOOSEROWS, EXPAND, RANDARRAY, SEQUENCE, TOCOL, TOROW
+- XMATCH 
+- XLOOKUP 
+- FREQUENCY
+- FILTER
+- TRANSPOSE
+- HSTACK
+- VSTACK
+- TAKE
+- DROP
+- SINGLE
+- SORT
+- SORTBY
+- UNIQUE
+- ANCHORARRAY
+- CHOOSECOLS
+- CHOOSEROWS
+- EXPAND
+- RANDARRAY
+- SEQUENCE
+- TOCOL
+- TOROW
 
 ## Improved handling of addresses/ranges
 The new calculation engine supports:
