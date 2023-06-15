@@ -1,10 +1,10 @@
-EPPlus supports formula calculation. This means that you can let EPPlus calculate the results of the formulas in a workbook.
+**EPPlus supports formula calculation. This means that you can let EPPlus calculate the results of the formulas in a workbook.**
 
-This is done by calling the Calculate() method, which is available on Workbook, Worksheet and Range level. When Calculate() is called EPPlus will evaluate the result of the formula and store the result as the Value of the cell - just like Excel do.
-Example
+**This is done by calling the Calculate() method, which is available on Workbook, Worksheet and Range level. When Calculate() is called EPPlus will evaluate the result of the formula and store the result as the Value of the cell - just like Excel do.**
 
+### Example
 ```C#
-using(var package = new ExcelPackage(new FileInfo(@"c:\temp\tmp.xlsx")))
+using(var package = new ExcelPackage(@"c:\temp\MyWorkbook.xlsx"))
 {
    // calculate all formulas in the workb+ook
    package.Workbook.Calculate();
@@ -97,3 +97,12 @@ The default value in EPPlus is PrecisionAndRoundingStrategy.DotNet, so if you wa
 </configuration>
 ```
 Here is a [good article](https://learn.microsoft.com/en-us/office/troubleshoot/excel/floating-point-arithmetic-inaccurate-result) on this topic.
+
+### See also
+- [Circular references](Circular-references)
+- [Referencing tables in formulas](Referencing-tables-in-formulas)
+- [Supported functions](Supported-Functions)
+- [Implementing new or missing functions](Implementing-missing-or-new-Excel-functions)
+- [Function prefixes](Function-prefixes)
+
+For code samples, see Sample 6 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/06-FormulaCalculation) or [.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/06-FormulaCalculation)
