@@ -3,6 +3,7 @@
 **Note that EPPlus 7 is a preview which means that is still under testing and that it's interfaces still might change. If you test EPPlus 7 and want to report an issue, please do so via our issue tracker here on GitHub. You can install EPPlus 7 Preview via Nuget, remember to check "Include pre-releases"**
 
 ## New functions supported
+### Preview 1
 - XMATCH 
 - XLOOKUP 
 - FREQUENCY
@@ -24,6 +25,34 @@
 - SEQUENCE
 - TOCOL
 - TOROW
+### Preview 2
+- CHISQ.TEST
+- STEYX
+- T.DIST
+- T.DIST.2T
+- T.INV 
+- T.DIST.RT
+- T.INV.2T
+- ODDFPRICE
+- ODDFYIELD
+- ODDLYIELD
+- ODDLPRICE
+- IMABS
+- IMEXP
+- IMREAL
+- IMSQRT
+- IMAGINARY
+- IMSUB
+- IMTAN
+- IMARGUMENT
+- IMSUB
+- IMCOSH
+- IMCOS
+- IMCSC
+- IMSIN
+- IMCSCH
+- IMCOT
+
 
 ## Improved handling of addresses/ranges
 The new calculation engine supports:
