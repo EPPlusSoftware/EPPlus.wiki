@@ -76,20 +76,20 @@ For example:
 ```C#
 var list = new[] { "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday" };
 ws.SetValue("A1", "FillList-Default");
-FillList repeates the list. By default it starts from the first item at position 0
+// FillList repeats the list. By default it starts from the first item at position 0
 ws.Cells["A2:A20"].FillList(list);
 
-//Starts at position 6 in the list
+// Starts at position 6 in the list
 ws.Cells["B2:B20"].FillList(list,  x=> { x.StartIndex=6; });
 
-//Fill per row
+// Fill per row
 ws.Cells["F1:AA1"].FillList(list, x => 
 { 
   x.Direction = eFillDirection.Row;
 });
 
-//Fill the list of primes starting from the bottom-up.
-//We set the range to the size of the list so it's not repeated.
+// Fill the list of primes starting from the bottom-up.
+// We set the range to the size of the list so it's not repeated.
 var primes = new List<int>{ 2,5,7,11,13,17,19,23,29,997,1009 };
 ws.Cells[2,3,primes.Count+1, 3].FillList(primes, x =>
 {
