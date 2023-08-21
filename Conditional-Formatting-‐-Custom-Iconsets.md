@@ -15,6 +15,8 @@ To do so, try e.g.
 
 This is also available with FourIcon and FiveIcon sets. The OfficeOpenXml.ConditionalFormatting.eExcelconditionalFormattingCustomIcon enum includes an option for all icons available in Excel.
 
+Note that Icons in excel are counted from the bottom up when editing a rule. So Icon1 will be lowest when looking in settings.
+
 Results:
 
 ![image](https://github.com/EPPlusSoftware/EPPlus/assets/122265629/9a3ad535-8bd4-4926-bbd1-a2abad9ed583)
