@@ -9,5 +9,7 @@ Normally this has no larger effect for a user and they can be handled just like 
 We therefore recommend to not rely on this order when writing code after reading files but rather use RulesByPriority, Linq expressions or some other means of reciving your preferred order of ConditionalFormattings if order of conditionalFormattings matters in your project. e.g
 
 ```C#
-
+var sheet = pck.Workbook.Worksheets[0];
+var allBeginsWith = sheet.ConditionalFormatting.ToList().Find(x => x.As.BeginsWith != null);
 ```
+To get all ConditionalFormattings of the BeginsWith type.
