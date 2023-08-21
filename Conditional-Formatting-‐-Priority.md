@@ -28,7 +28,8 @@ using (var pck = new ExcelPackage())
 
     sheet.Cells["A1"].Value = "Danger";
     
-    //Change MYPATH to whatever directory you would like to save in. For example C:\\PriorityTest if you make a folder of that name.
+    //Change MYPATH to whatever directory you would like to save in. 
+    //For example C:\\PriorityTest if you make a folder of that name.
     pck.SaveAs("MYPATH\\priorityTest.xlsx");
 }
 ```
