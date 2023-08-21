@@ -1,0 +1,23 @@
+As of Epplus 7.0 you can create CustomIconSets with EPPlus
+
+To do so, try e.g.
+
+```
+ using (var pck = new ExcelPackage())
+{
+     var threeIcon = wks.ConditionalFormatting.AddThreeIconSet(new ExcelAddress("A1:A20"), eExcelconditionalFormatting3IconsSetType.Triangles);
+
+     threeIcon.Icon1.CustomIcon = eExcelconditionalFormattingCustomIcon.RedFlag;
+     threeIcon.Icon2.CustomIcon = eExcelconditionalFormattingCustomIcon.NoIcon;
+     threeIcon.Icon3.CustomIcon = eExcelconditionalFormattingCustomIcon.GrayDownInclineArrow;
+}
+```
+
+This is also available with FourIcon and FiveIcon sets. The OfficeOpenXml.ConditionalFormatting.eExcelconditionalFormattingCustomIcon enum includes an option for all icons available in Excel.
+
+Results:
+
+![image](https://github.com/EPPlusSoftware/EPPlus/assets/122265629/b0951e26-8753-4a54-b0e7-bd657cd5c711)
+
+![image](https://github.com/EPPlusSoftware/EPPlus/assets/122265629/9a3ad535-8bd4-4926-bbd1-a2abad9ed583)
+
