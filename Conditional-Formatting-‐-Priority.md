@@ -4,7 +4,7 @@ However in some cases two different ConditionalFormattings may affect the look o
 
 When there is no conflict on a certain attribute it will apply the only attribute that can be found even if its from a ConditionalFormatting with lower priority.
 
-For example in this sample, the highPriority.BackgroundColor will be visible in excel due to its priority but the LowPriority will be making the text _italicized_. Since highPriority has no Style.Font value.
+For example in this sample, the highPriority.BackgroundColor will be visible in excel due to its priority but lowPriority will be making the text _italicized_. Since highPriority has no Style.Font value.
 
 ```C#
 using (var pck = new ExcelPackage())
