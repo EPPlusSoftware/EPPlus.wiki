@@ -1,0 +1,42 @@
+Databars when edited in Excel have the following options:
+
+![image](https://github.com/EPPlusSoftware/EPPlus/assets/122265629/2c8cb811-9629-4946-ae9f-6db7043a1af1)
+Type,
+Value
+Fill type,
+FillColor
+BorderType,
+BorderColor
+Bar-Direction
+
+In Epplus Databars need to specify a color when created, like so:
+
+`var bar = sheet.ConditionalFormatting.AddDatabar(new ExcelAddress("A1:A12"), Color.DarkRed);`
+
+In addition a variety of options are accessable via the HighValue and LowValue Properties.
+The value.Type property set by the eExcelConditionalFormattingValueObjectType enum. Represents the Type fields in the image above and can be set e.g. like this:
+
+```C#
+var cfRule = worksheet.ConditionalFormatting.AddDatabar(cfAddress44, Color.DarkBlue);
+
+cfRule.HighValue.Type = eExcelConditionalFormattingValueObjectType.Percent;
+cfRule.LowValue.Type = eExcelConditionalFormattingValueObjectType.Percentile;
+```
+Similarily Value and Formula can be set in the value field using those properties.
+
+The color of the dataBar can also be changed after creation e.g. like this:
+`cfRule.Color = Color.DarkRed`
+
+As of Epplus 7.0 full-support for Databars was added and the following properties can now be changed directly from Epplus using the HighValue or LowValue Properties:
+
+* Gradient
+* Border
+* NegativeBarColorSameAsPositive
+* NegativeBarBorderColorSameAsPositive
+* AxisPosition
+* FillColor
+* BorderColor
+* NegativeFillColor
+* NegativeBorderColor
+* AxisColor
+
