@@ -1,6 +1,8 @@
 As of Epplus 7.0 you can apply multiple ConditionalFormattings to a singular cell/range with Epplus.
 
-However in some cases two different ConditionalFormattings may affect the look of the same style attribute. For example both may be trying to change the background colour of the cell but if there is no conflict it will apply the only attribute that exists to the cell/range. Excel and in turn Epplus resolves this with an integer called Priority where a ConditionalFormattingRule has higher priority the lower the value is and 1 is the lowest possible number.
+However in some cases two different ConditionalFormattings may affect the look of the same style attribute. For example both may be trying to change the background colour of the cell. Excel and in turn Epplus resolves this with an integer called Priority where a ConditionalFormattingRule has higher priority the lower the value is and 1 is the lowest possible number.
+
+When there is no conflict on a certain attribute it will apply the only attribute that can be found even if its from a ConditionalFormatting with lower priority.
 
 For example in this sample, the highPriority.BackgroundColor will be visible in excel due to its priority but the LowPriority will be making the text _italicized_. Since highPriority has no Style.Font value.
 
