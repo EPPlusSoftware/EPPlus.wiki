@@ -40,3 +40,6 @@ As of Epplus 7.0 full-support for Databars was added and the following propertie
 * NegativeBorderColor
 * AxisColor
 
+Which encompases all options in the image above and Advanced Settings
+In addition all color properties can be set to Auto, Index or Theme color instead of only e.g. Color.X
+
