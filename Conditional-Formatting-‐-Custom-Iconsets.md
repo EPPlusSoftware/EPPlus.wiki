@@ -17,5 +17,5 @@ This is also available with FourIcon and FiveIcon sets. The OfficeOpenXml.Condit
 
 Results:
 
-![image](https://github.com/EPPlusSoftware/EPPlus/assets/122265629/b0951e26-8753-4a54-b0e7-bd657cd5c711)![image](https://github.com/EPPlusSoftware/EPPlus/assets/122265629/9a3ad535-8bd4-4926-bbd1-a2abad9ed583)
+![image](https://github.com/EPPlusSoftware/EPPlus/assets/122265629/b0951e26-8753-4a54-b0e7-bd657cd5c711)    ![image](https://github.com/EPPlusSoftware/EPPlus/assets/122265629/9a3ad535-8bd4-4926-bbd1-a2abad9ed583)
 
