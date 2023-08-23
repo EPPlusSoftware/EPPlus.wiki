@@ -75,6 +75,7 @@ The new calculation engine supports:
 - Addresses with multiple colon operators
 - Operators in combination with addresses/ranges. For example "A1:A3 + B1:B3 - 1"
 - Improved support for using functions in addresses.
+- Reduced floating point/improved precision errors in sums, averages, etc.
 
 ## Legacy array formulas
 EPPlus now supports calculation of legacy array formulas. With legacy array formulas you must specify the target range of the array, see example below:
