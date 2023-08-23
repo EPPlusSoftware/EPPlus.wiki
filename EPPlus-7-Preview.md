@@ -167,6 +167,8 @@ and want to achieve the same result with EPPlus you add this to your formula:
 
 SUM(ANCHORARRAY(B3))
 
+Note that the ANCHORARRAY function is an Excel function that is used "behind the scenes" in Excel and not an EPPlus-specific function.
+
 ## Functions handling arrays
 Many functions in EPPlus 7 that in previous versions only supported single arguments and returned a single value can now take an array as input and will then return an array that can be used in legacy or dynamic array formulas. Here is an example:
 
