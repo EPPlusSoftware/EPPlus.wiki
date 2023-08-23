@@ -1,4 +1,4 @@
-**EPPlus 7 has a new calculation engine with improved performance and many new features/capabilities. The most notable features includes support for arrayformulas/dynamic arrayformulas/spillover and support for several new functions that depends on this functionality. We have also improved the support for handling of complex addresses and usage of operators with ranges/addresses.**
+**EPPlus 7 has a new calculation engine with improved performance and many new features/capabilities. The most notable features includes support for arrayformulas/dynamic arrayformulas/spillover and support for several new functions that depends on this functionality. We have also improved the support for handling of complex addresses and usage of operators with ranges/addresses and reduced floating point/improved precision errors in sums, averages, etc.**
 
 **Note that EPPlus 7 is a preview which means that is still under testing and that it's interfaces still might change. If you test EPPlus 7 and want to report an issue, please do so via our issue tracker here on GitHub. You can install EPPlus 7 Preview via Nuget, remember to check "Include pre-releases"**
 
@@ -75,7 +75,6 @@ The new calculation engine supports:
 - Addresses with multiple colon operators
 - Operators in combination with addresses/ranges. For example "A1:A3 + B1:B3 - 1"
 - Improved support for using functions in addresses.
-- Reduced floating point/improved precision errors in sums, averages, etc.
 
 ## Legacy array formulas
 EPPlus now supports calculation of legacy array formulas. With legacy array formulas you must specify the target range of the array, see example below:
