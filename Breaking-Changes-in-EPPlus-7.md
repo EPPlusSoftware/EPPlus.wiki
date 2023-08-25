@@ -13,7 +13,7 @@ Methods
 
 #### Other changes
 * The source code tokenizer now tokenizes in more detail, tokenizing addresses. 
-* The expression handling is totally rewritten and now uses reversed polish notation instead of an expression tree. This change affects internal classes only.
+* The expression handling is totally rewritten and now uses [Reverse Polish Notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation) instead of an expression tree. This change affects internal classes only.
 * The `CompileResult` class has moved to a new namespace: `OfficeOpenXml.FormulaParsing.FormulaExpressions`
 * The `FunctionCompilerFactory` class has changed visibility from public to internal.
 * The `SetGraphBuilder`and `SetExpressionCompiler` methods has been removed from the `ParsingConfiguration` class.
