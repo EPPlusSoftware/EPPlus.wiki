@@ -11,7 +11,8 @@ Methods
 * `CreateDynamicArrayResult` - The result should be treated as a dynamic array.
 * `GetArrayBehaviourConfig` - Sets the index if the parameters that can be arrays. Also see the `ArrayBehaviour` property.
 
-#### Tokenizer, Expressions and CompileResult
+#### Other changes
 * The source code tokenizer now tokenizes in more detail, tokenizing addresses. 
 * The expression handling is totally rewritten and now uses reversed polish notation instead of an expression tree. This change affects internal classes only.
 * The CompileResult class has moved to a new namespace: OfficeOpenXml.FormulaParsing.FormulaExpressions
+* The FunctionCompilerFactory class has changed visibility from public to internal.
