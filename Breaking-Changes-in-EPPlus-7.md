@@ -16,4 +16,5 @@ Methods
 * The expression handling is totally rewritten and now uses [Reverse Polish Notation](https://en.wikipedia.org/wiki/Reverse_Polish_notation) instead of an expression tree. This change affects internal classes only.
 * The `CompileResult` class has moved to a new namespace: `OfficeOpenXml.FormulaParsing.FormulaExpressions`
 * The `FunctionCompilerFactory` class has changed visibility from public to internal.
+* The abstract `FunctionCompiler` class has changed. The `ParsingContext` parameter has moved from the constructor and is now an argument to the `Compile` method instead.
 * The `SetGraphBuilder`and `SetExpressionCompiler` methods has been removed from the `ParsingConfiguration` class.
