@@ -457,4 +457,3 @@
 |**UNICODE**|Returns the number (code point) corresponding to the first character of a supplied text string|5.0
 |**UPPER**|Converts all characters in a supplied text string to upper case|4
 |**VALUE**|Converts a text string into a numeric value|4
-
