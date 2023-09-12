@@ -69,6 +69,33 @@
 - WEIBULL.DIST
 - WEIBULL
 - Z.TEST
+### Beta 1
+- ARABIC
+- MODE.MULT
+- GAMMA.DIST
+- BINOMDIST
+- BINOM.DIST
+- BINOM.INV
+- BINOM.DIST.RANGE
+- GAMMADIST
+- GAMMA.DIST
+- LOGNORM.INV
+- NEGBINOM.DIST
+- NEGBINOMDIST
+- LOGNORM.DIST
+- PROB
+- CHISQ.DIST
+- FDIST
+- F.DIST
+- FTEST
+- F.TEST
+- F.INV
+- F.INV.RT
+- ZTEST
+- PRICEDISC
+- VDB
+- RECEIVED
+- PRICEMAT
 ## Improved handling of addresses/ranges
 The new calculation engine supports:
 - The intersect operator (space)
