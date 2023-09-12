@@ -1,3 +1,6 @@
+| :exclamation:  Note that EPPlus 7 is currently released as a Beta   |
+|-----------------------------------------|
+
 ### The following 428 functions are supported by EPPlus 7.0 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|
