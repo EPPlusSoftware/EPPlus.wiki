@@ -206,3 +206,19 @@ sheet.Cells["B1:B3"].CreateArrayFormula("YEAR(A1:A3)");
 sheet.Cells["D1"].Formula = "YEAR(A1:A3)";
 sheet.Calculate();
 ```
+
+## Conditional Formatting
+All Conditional Formattings capable of doing so now support Formulas including references to cells or external worksheets.
+Extended color options via Theme, Index and Auto instead of just Color.
+Ensured mutliple Conditionalformattings can be applied to one cell or range of cells with correct priority.
+
+#### Databars
+- Added Negative Value And Axis options
+- Added enum to denote direction
+
+#### Iconsets
+- New options: 3Stars, 3triangles, 5Boxes, NoIcons
+- Custom Icons via e.g. `myIconSetVariable.Icon1.CustomIcon = eExcelconditionalFormattingCustomIcon.RedFlag`
+
+For implementation details see [Colors](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Colors), [Custom Iconsets](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Custom-Iconsets),[Databars](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Databars),
+[Priority](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Priority) wiki pages.
