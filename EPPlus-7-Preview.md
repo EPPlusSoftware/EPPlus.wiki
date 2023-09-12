@@ -1,6 +1,6 @@
 **EPPlus 7 has a new calculation engine with improved performance and many new features/capabilities. The most notable features includes support for arrayformulas/dynamic arrayformulas/spillover and support for several new functions that depends on this functionality. We have also improved the support for handling of complex addresses and usage of operators with ranges/addresses and reduced floating point errors/improved precision in sums, averages, etc.**
 
-**Note that EPPlus 7 is a preview which means that is still under testing and that it's interfaces still might change. If you test EPPlus 7 and want to report an issue, please do so via our issue tracker here on GitHub. You can install EPPlus 7 Preview via Nuget, remember to check "Include pre-releases"**
+**Note that EPPlus 7 is a preview which means that is still under testing and that it's interfaces still might change. If you test EPPlus 7 and want to report an issue, please do so via our issue tracker here on GitHub. You can install EPPlus 7 Preview [via Nuget](https://www.nuget.org/packages/EPPlus/7.0.0-beta1), remember to check "Include pre-releases"**
 
 ## New functions supported
 ### Preview 1
