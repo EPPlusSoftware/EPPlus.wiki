@@ -10,6 +10,7 @@
 * [What is new in EPPlus 5/6](Whats-New)
 * [Breaking Changes in EPPlus 5](Breaking-Changes-in-EPPlus-5)
 * [Breaking Changes in EPPlus 6](Breaking-Changes-in-EPPlus-6)
+* [Breaking Changes in EPPlus 7](Breaking-Changes-in-EPPlus-7)
 ### Worksheet & Ranges
 * [Addressing a worksheet](Addressing-a-worksheet)
 * [Copying ranges](Copy-Ranges-or-Entire-Worksheets)
