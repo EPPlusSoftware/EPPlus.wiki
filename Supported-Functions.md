@@ -1,4 +1,4 @@
-### The following 337 functions are supported by EPPlus 6.0 when evaluating formulas:
+### The following 428 functions are supported by EPPlus 7.0 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
@@ -64,9 +64,35 @@
 |**ERF.PRECISE**|Returns the complementary error function integrated between a supplied lower limit and infinity|5.2
 |**ERFC**|Returns the complementary error function integrated between a supplied lower limit and infinity|5.2
 |**ERFC.PRECISE**|Returns the complementary error function integrated between a supplied lower limit and infinity|5.2
+|**GESTEP**|Returns 1 if number ≥ step; returns 0 (zero) otherwise. Use this function to filter a set of values. For example, by summing several GESTEP functions you calculate the count of values that exceed a threshold|7.0
 |**HEX2BIN**|Converts a hexadecimal number to binary|5.1
 |**HEX2DEC**|Converts a hexadecimal number to a decimal|5.1
 |**HEX2OCT**|Converts a hexadecimal number to octal|5.1
+|**IMABS**||7.0
+|**IMAGINARY**|Returns the imaginary coefficient of a complex number in x + yi or x + yj text format.|7.0
+|**IMARGUMENT**|Returns the argument Theta(theta), an angle expressed in radians.|7.0
+|**IMCONJUGATE**||7.0
+|**IMCOS**|Returns the cosine of a complex number in x + yi or x + yj text format.|7.0
+|**IMCOSH**||7.0
+|**IMCOT**|Returns the cotangent of a complex number in x+yi or x+yj text format.|7.0
+|**IMCSC**|Returns the cosecant of a complex number in x+yi or x+yj text format.|7.0
+|**IMCSCH**|Returns the cosecant of a complex number in x+yi or x+yj text format.|7.0
+|**IMDIV**||7.0
+|**IMEXP**|Returns the exponential of a complex number in x + yi or x + yj text format.|7.0
+|**IMLN**|Returns the tangent of a complex number in x+yi or x+yj text format.|7.0
+|**IMLOG10**|Returns the common logarithm (base 10) of a complex number in x + yi or x + yj text format.|7.0
+|**IMLOG2**|Returns the sine of a complex number in x + yi or x + yj text format.|7.0
+|**IMPOWER**|Returns a complex number in x + yi or x + yj text format raised to a power|7.0
+|**IMPRODUCT**||7.0
+|**IMREAL**||7.0
+|**IMSEC**|Returns the secant of a complex number in x+yi or x+yj text format.|7.0
+|**IMSECH**|Returns the hyperbolic secant of a complex number in x+yi or x+yj text format.|7.0
+|**IMSIN**|Returns the sine of a complex number in x + yi or x + yj text format.|7.0
+|**IMSINH**|Returns the hyperbolic sine of a complex number in x + yi or x + yj text format.|7.0
+|**IMSQRT**|Returns the square root of a complex number in x + yi or x + yj text format.|7.0
+|**IMSUB**||7.0
+|**IMSUM**|Returns the sum of two or more complex numbers in x + yi or x + yj text format.|7.0
+|**IMTAN**|Returns the tangent of a complex number in x+yi or x+yj text format.|7.0
 |**OCT2BIN**|Converts octal number to binary|5.1
 |**OCT2DEC**|Converts octal number to a decimal|5.1
 |**OCT2HEX**|Converts octal number to hexadecimal|5.1
@@ -101,18 +127,26 @@
 |**NOMINAL**|Calculates the annual nominal interest rate from a supplied Effective interest rate and number of periods|5.2
 |**NPER**|Returns the number of periods for an investment with periodic constant payments and a constant interest rate|5.2
 |**NPV**|Calculates the net present value of an investment, based on a supplied discount rate, and a series of periodic cash flows|5.2
+|**ODDFPRICE**|Returns the price of a security having an irregular (long or short) first period. Price is per $100 face value.|7.0
+|**ODDFYIELD**|Returns the yield of a bond or other security that has a long or short first period.|7.0
+|**ODDLPRICE**|Returns yield of a security that has an irregular (odd) last period.|7
+|**ODDLYIELD**|Returns yield of a security that has an irregular (odd) last period.|7
 |**PDURATION**|Calculates the number of periods required for an investment to reach a specified value|5.2
 |**PMT**|Calculates the payments required to reduce a loan, from a supplied present value to a specified future value|4
 |**PPMT**|Calculates the payments required to reduce a loan, from a supplied present value to a specified future value|5.2
 |**PRICE**|Calculates the price per $100 face value of a security that pays periodic interest|5.2
+|**PRICEDISC**|Calculates the price per 100$ Face value of a discounted bond or other security.|7.0
+|**PRICEMAT**|Calculates the price of a security that pays interest maturity (per 100 dollars)|7.0
 |**PV**|Calculates the present value of an investment (i.e. the total amount that a series of future periodic constant payments is worth now)|5.2
 |**RATE**|Calculates the interest rate required to pay off a specified amount of a loan, or reach a target amount on an investment over a given period|5.2
+|**RECEIVED**|Calculates amount received at maturity for fully invested bond or other security.|7.0
 |**RRI**|Calculates the interest rate required for an investment to grow to a specified future value|5.2
 |**SLN**|Returns the straight-line depreciation of an asset for one period|5.2
 |**SYD**|Returns the sum-of-years' digits depreciation of an asset for a specified period|5.2
 |**TBILLEQ**|Calculates the bond-equivalent yield for a treasury bill|6.0
 |**TBILLPRICE**|Calculates the price per $100 face value for a treasury bill|6.0
 |**TBILLYIELD**|Calculates the yield for a treasury bill|6.0
+|**VDB**|Calculates the depreciation of an asset over a specific period. Calculates the depreciation with eitherdouble declining method or straight line method.|7.0
 |**XIRR**|Calculates the internal rate of return for a schedule of cash flows occurring at a series of supplied dates|5.2
 |**XNPV**|Calculates the net present value for a schedule of cash flows occurring at a series of supplied dates|5.2
 |**YIELD**|Calculates the yield of a security that pays periodic interest|5.2
@@ -155,10 +189,17 @@
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
 |**ADDRESS**|Returns a reference, in text format, for a supplied row and column number|4
+|**ANCHORARRAY**|Returns the range of the dynamic array starting at the cell-address supplied|7
 |**CHOOSE**|Returns one of a list of values, depending on the value of a supplied index number|4
+|**CHOOSECOLS**|Returns the specified columns from an array.|7
+|**CHOOSEROWS**|Returns the specified rows from an array.|7
 |**COLUMN**|Returns the column number of a supplied range, or of the current cell|4
 |**COLUMNS**|Returns the number of columns in a supplied range|4
+|**DROP**|Excludes a specified number of rows or columns from the start or end of an array|7
+|**EXPAND**|Returns the array in a single column.|7
+|**FILTER**|Allows filtering of a range or array data based on criteria.|7
 |**HLOOKUP**|Looks up a supplied value in the first row of a table, and returns the corresponding value from another row|4
+|**HSTACK**|Combines arrays horizontally into a single array.|7
 |**INDEX**|Returns a reference to a cell (or range of cells) for requested rows and columns within a supplied range|4
 |**INDIRECT**|Returns a cell or range reference that is represented by a supplied text string|4
 |**LOOKUP**|Searches for a specific value in one data vector, and returns a value from the corresponding position of a second data vector|4
@@ -166,7 +207,18 @@
 |**OFFSET**|Returns a reference to a range of cells that is a specified number of rows and columns from an initial supplied range|4
 |**ROW**|Returns the row number of a supplied range, or of the current cell|4
 |**ROWS**|Returns the number of rows in a supplied range|4
+|**SINGLE**|Returns a value using implicit intersection|7
+|**SORT**|Sorts the contents of a range or array in ascending or descending order and returns a dynamic array.|7
+|**SORTBY**|Sorts the contents of a range or array based on the values in a corresponding range or array.|7
+|**TAKE**|Returns a specified number of contiguous rows or columns from the start or end of an array.|7
+|**TOCOL**|Returns the array in a single column.|7
+|**TOROW**|Returns the array in a single row.|7
+|**TRANSPOSE**|Converts a vertical range/array to a horizontal or vice versa.|7
+|**UNIQUE**|Returns a list of unique values in a list or range|7
 |**VLOOKUP**|Looks up a supplied value in the first column of a table, and returns the corresponding value from another column|4
+|**VSTACK**|Combines arrays vertically into a single array.|7
+|**XLOOKUP**|Searches a range or an array, and then returns the item corresponding to the first match it finds.|7
+|**XMATCH**|Looks up a Searches for a specified item in an array or range of cells, and returns the item's relative position.|7
 ## Math and trig
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
@@ -175,6 +227,7 @@
 |**ACOSH**|Returns the inverse hyperbolic cosine of a number|4
 |**ACOT**|Returns the inverse hyperbolic cosine of a number|5.1
 |**ACOTH**|Returns the hyperbolic arccotangent of a number|5.1
+|**ARABIC**|Returns an integer depicting its Roman equivalence.|7.0
 |**ASIN**|Returns the Arcsine of a number|5.1
 |**ASINH**|Returns the Inverse Hyperbolic Sine of a number|4
 |**ATAN**|Returns the Inverse Hyperbolic Sine of a number|4
@@ -215,6 +268,7 @@
 |**QUOTIENT**|Returns the integer portion of a division between two supplied numbers|4
 |**RADIANS**|Converts Degrees to Radians|5.1
 |**RAND**|Returns a random number between 0 and 1|4
+|**RANDARRAY**|Returns an array of random numbers|7
 |**RANDBETWEEN**|Returns a random number between two given integers|4
 |**ROMAN**|Returns a text string depicting the roman numeral for a given number|5.1
 |**ROUND**|Rounds a number up or down, to a given number of digits|4
@@ -222,6 +276,7 @@
 |**ROUNDUP**|Rounds a number away from zero (i.e. rounds a positive number up and a negative number down), to a given number of digits|4
 |**SEC**|Returns the secant of an angle|5.1
 |**SECH**|Returns the hyperbolic secant of an angle|5.1
+|**SEQUENCE**|Returns an array with a sequence of numbers|7
 |**SERIESSUM**|Returns the sum of a power series|5.1
 |**SIGN**|Returns the sign (+1, -1 or 0) of a supplied number|4
 |**SIN**|Returns the Sine of a given angle|4
@@ -253,11 +308,17 @@
 |**BETA.INV**|Calculates the inverse of the beta cumulative probability density function|6.0
 |**BETADIST**|Calculates the cumulative beta probability density function|6.0
 |**BETAINV**|Calculates the inverse of the beta cumulative probability density function|6.0
+|**BINOM.DIST**|Returns the individual term binomial distribution probability|7.0
+|**BINOM.DIST.RANGE**|Returns the probability of a trial result using a binomial distribution.|7.0
+|**BINOM.INV**|Returns the smallest value for which the cumulative binomial distribution is greater than or equal to a criterion value.|7.0
+|**BINOMDIST**|Returns the individual term binomial distribution probability.|7.0
 |**CHIDIST**|Calculates the right-tailed probability of the Chi-Square Distribution. Same implementation as CHISQ.DIST.RT|6.0
 |**CHIINV**|Calculates the inverse of the right-tailed probability of the Chi-Square Distribution. Same implementation as CHISQ.INV.RT|6.0
+|**CHISQ.DIST**|Returns the chi-squared distribution.|7.0
 |**CHISQ.DIST.RT**|Calculates the right-tailed probability of the Chi-Square Distribution|6.0
 |**CHISQ.INV**|Calculates the inverse of the left-tailed probability of the Chi-Square Distribution.|6.0
 |**CHISQ.INV.RT**|Calculates the inverse of the right-tailed probability of the Chi-Square Distribution.|6.0
+|**CHISQ.TEST**|Returns test for independence with help of chi-square statistic and appropriate degrees of freedom.|7.0
 |**CONFIDENCE**|Returns the confidence interval for a population mean, using a normal distribution|5.5
 |**CONFIDENCE.NORM**|Returns the confidence interval for a population mean, using a normal distribution|5.5
 |**CONFIDENCE.T**|Returns the confidence interval for a population mean, using a Student's t distribution|5.5
@@ -273,11 +334,20 @@
 |**DEVSQ**|Returns the sum of the squares of the deviations of a set of data points from their sample mean|5.5
 |**EXPON.DIST**|Returns the value of the exponential distribution for a give value of x.|6.0
 |**EXPONDIST**|Returns the value of the exponential distribution for a give value of x. Same implementation as EXPON.DIST|6.0
+|**F.DIST**|Calculates the F probability distribution. Takes a boolean argument that determines if PDF or CDF is used.|7.0
+|**F.INV**|Returns the inverse of the F probability distribution. If p = F.DIST(x,...), then F.INV(p,...) = x. The F distribution can be used in an F-test that compares the degree of variability in two data sets. For example, you can analyze income distributions in the United States and Canada to determine whether the two countries have a similar degree of income diversity.|7.0
+|**F.INV.RT**|Returns the inverse of the (right-tailed) F probability distribution. If p = F.DIST.RT(x,...), then F.INV.RT(p,...) = x. The F distribution can be used in an F-test that compares the degree of variability in two data sets. For example, you can analyze income distributions in the United States and Canada to determine whether the two countries have a similar degree of income diversity.|7.0
+|**F.TEST**|Calculates the result of the F-test|7.0
+|**FDIST**|Calculates the F probability distribution. Takes a boolean argument that determines if PDF or CDF is used.|7.0
 |**FISHER**|Returns the Fisher transformation at x. This transformation produces a function that is normally distributed rather than skewed.|6.0
 |**FISHERINV**|Returns the inverse of the Fisher transformation|6.0
 |**FORECAST**|Calculate, or predict, a future value by using existing values. The future value is a y-value for a given x-value.|6.0
 |**FORECAST.LINEAR**|Calculate, or predict, a future value by using existing values. The future value is a y-value for a given x-value.|6.0
+|**FREQUENCY**|Calculates how often values occur within a range of values, and then returns a vertical array of numbers|7.0
+|**FTEST**|Calculates the result of the F-test|7.0
 |**GAMMA**|Return the gamma function value for a supplied number|5.5
+|**GAMMA.DIST**|Returns the gamma distribution.|7.0
+|**GAMMADIST**|Returns the gamma distribution.|7.0
 |**GAMMALN**|Calculates the natural logarithm of the gamma function for a supplied value|5.5
 |**GAMMALN.PRECISE**|Calculates the natural logarithm of the gamma function for a supplied value|5.5
 |**GAUSS**|Calculates the probability that a member of a standard normal population will fall between the mean and z standard deviations from the mean.|6.0
@@ -287,13 +357,18 @@
 |**KURT**|Calculates the kurtosis of a data set|6.0
 |**LARGE**|Returns the Kth LARGEST value from a list of supplied numbers, for a given value K|4
 |**LCM**|Returns the Least Common Multiple of two or more supplied numbers|5.1
+|**LOGNORM.DIST**|Returns the lognormal distribution of x|7.0
+|**LOGNORM.INV**|Returns the inverse of the lognormal cumulative distribution function|7.0
 |**MAX**|Returns the largest value from a list of supplied numbers|4
 |**MAXA**|Returns the largest value from a list of supplied values, counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|4
 |**MEDIAN**|Returns the largest value from a list of supplied numbers|4
 |**MIN**|Returns the smallest value from a list of supplied numbers|4
 |**MINA**|Returns the smallest value from a list of supplied values, counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|4
 |**MODE**|Returns the Mode (the most frequently occurring value) of a list of supplied numbers |5.2
+|**MODE.MULT**|Returns a vertical array of the most frequently occurring, or repetitive values in an array or range of data.|7
 |**MODE.SNGL**|Returns the Mode (the most frequently occurring value) of a list of supplied numbers |5.2
+|**NEGBINOM.DIST**|Returns the negative binomial distribution|7.0
+|**NEGBINOMDIST**|Returns the negative binomial distribution|7.0
 |**NORM.DIST**|Calculates the Normal Probability Density Function or the Cumulative Normal Distribution. Function for a supplied set of parameters.|5.8
 |**NORM.INV**|Calculates the inverse of the Cumulative Normal Distribution Function for a supplied value of x, and a supplied distribution mean & standard deviation. Note that this is the same implementation as NORMINV.|5.8
 |**NORM.S.DIST**|Calculates the inverse of the Cumulative Normal Distribution Function for a supplied value of x, and a supplied distribution mean & standard deviation. Note that this is the same implementation as NORMINV.|6.0
@@ -312,6 +387,9 @@
 |**PERMUT**|Returns the number of permutations for a given number of objects|5.5
 |**PERMUTATIONA**|Returns the number of permutations for a given number of objects (with repetitions) that can be selected from the total objects|5.5
 |**PHI**|Calculates the value of the density function for a standard normal distribution for a supplied number.|6.0
+|**POISSON**|Returns the Poisson distribution. This function works the same as POISSON.DIST|7.0
+|**POISSON.DIST**|Returns the Poisson distribution. This function works the same as POISSON|7.0
+|**PROB**|Returns the probability that values in a range are between two limits|7.0
 |**QUARTILE**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.5
 |**QUARTILE.EXC**|Returns the specified quartile of a set of supplied numbers, based on percentile value 0 - 1 (exclusive) |5.5
 |**QUARTILE.INC**|Returns the K'th percentile of values in a supplied range, where K is in the range 0 - 1 (inclusive)|5.5
@@ -321,6 +399,7 @@
 |**RSQ**|Returns the geometric mean of an array or range of positive data.|6.0
 |**SKEW**|Returns the skewness of a distribution|6.0
 |**SKEW.P**|Calculates the skewness of a distribution based on a population|6.0
+|**SLOPE**|Returns the slope of the linear regression line through data points in known_y's and known_x's. The slope is the vertical distance divided by the horizontal distance between any two points on the line, which is the rate of change along the regression line.|7.0
 |**SMALL**|Returns the Kth SMALLEST value from a list of supplied numbers, for a given value K|4
 |**STANDARDIZE**|Returns a normalized value from a distribution characterized by mean and standard_dev.|6.0
 |**STDEV**|Returns the standard deviation of a supplied set of values (which represent a sample of a population) |4
@@ -329,12 +408,24 @@
 |**STDEVA**|Returns the standard deviation of a supplied set of values (which represent a sample of a population), counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|5.5
 |**STDEVP**|Returns the standard deviation of a supplied set of values (which represent an entire population)|4
 |**STDEVPA**|Returns the standard deviation of a supplied set of values (which represent an entire population), counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|5.5
+|**STEYX**|Returns the standard error for each predicted y-value for each x-value in the regression.|7.0
+|**T.DIST**|Returns the left-tailed Students t-distribution. The Students t-distribution is used for hypothesis testing with small samples.|7.0
+|**T.DIST.2T**|Returns the two-tailed Students t-distribution. The Students t-distribution is used for hypothesis testing with small samples.|7.0
+|**T.DIST.RT**|Returns the right-tailed Students t-distribution. The Students t-distribution is used for hypothesis testing with small samples.|7.0
+|**T.INV**|Returns left tailed inverse of Students T-distribution|7.0
+|**T.INV.2T**|Returns two tailed inverse of Students T-distribution|7.0
+|**T.TEST**|Returns the probability for the Student's t-test. Can handle three types of t-tests: Paired, homoscedastic and heteroscedastic.|7.0
+|**TRIMMEAN**|Returns the mean of the interior of a data set. TRIMMEAN calculates the mean taken by excluding a percentage of data points from the top and bottom tails of a data set. You can use this function when you wish to exclude outlying data from your analysis.|7.0
 |**VAR**|Returns the variance of a supplied set of values (which represent a sample of a population) |4
 |**VAR.P**|Returns the variance of a supplied set of values (which represent an entire population) |5.2
 |**VAR.S**|Returns the variance of a supplied set of values (which represent a sample of a population) |5.2
 |**VARA**|Returns the variance of a supplied set of values (which represent a sample of a population), counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|5.5
 |**VARP**|Returns the variance of a supplied set of values (which represent an entire population) |4
 |**VARPA**|Returns the variance of a supplied set of values (which represent a sample of a population), counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|5.5
+|**WEIBULL**|Returns the Weibull distribution. This function works the same as WEIBULL.|7.0
+|**WEIBULL.DIST**|Returns the Weibull distribution. This function works the same as WEIBULL.|7.0
+|**Z.TEST**|Returns the one-tailed P-value of a z-test.|7.0
+|**ZTEST**|Returns the one-tailed P-value of a z-test.|7.0
 ## Text
 |Function|Description|From EPPlus version|
 |:-----|:------------|-----:|
@@ -366,3 +457,4 @@
 |**UNICODE**|Returns the number (code point) corresponding to the first character of a supplied text string|5.0
 |**UPPER**|Converts all characters in a supplied text string to upper case|4
 |**VALUE**|Converts a text string into a numeric value|4
+
