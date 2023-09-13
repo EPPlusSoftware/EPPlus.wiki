@@ -1,4 +1,4 @@
-EPPlus 6 can easily be used in all environments supported by .NET. It will even work in non-GDI environments like Windows Nano Server.
+EPPlus 6 and up can easily be used in all environments supported by .NET. It will even work in non-GDI environments like Windows Nano Server.
 Check out our Docker sample that includes the following images:
 
 ### Linux
