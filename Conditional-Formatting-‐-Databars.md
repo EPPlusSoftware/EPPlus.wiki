@@ -28,8 +28,10 @@ Similarily Value and Formula can be set in the value field using those propertie
 The color of the dataBar can also be changed after creation e.g. like this:
 `cfRule.Color = Color.DarkRed`
 
-> <span style="color:cornflowerblue">🛈 Note</span>
-> Epplus7 or above is required for features below
+```diff
+-🛈 Note
+-Epplus7 or beyond is required for features below
+```
 
 As of Epplus 7.0 full-support for Databars was added and the following properties can now be changed directly from Epplus using the DataBar conditionalFormatting
 
