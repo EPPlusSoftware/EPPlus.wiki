@@ -2,6 +2,9 @@
 > **Important**
 > This is important
 
+> [!NOTE]
+> why is this block but not correctly.
+
 Databars when edited in Excel have the following options:
 
 ![image](https://github.com/EPPlusSoftware/EPPlus/assets/122265629/2c8cb811-9629-4946-ae9f-6db7043a1af1)
