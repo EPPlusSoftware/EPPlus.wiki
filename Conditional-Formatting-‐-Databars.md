@@ -1,10 +1,3 @@
-
-> **Important**
-> This is important
-
-> [!NOTE]
-> why is this block but not correctly.
-
 Databars when edited in Excel have the following options:
 
 ![image](https://github.com/EPPlusSoftware/EPPlus/assets/122265629/2c8cb811-9629-4946-ae9f-6db7043a1af1)
@@ -34,6 +27,9 @@ Similarily Value and Formula can be set in the value field using those propertie
 
 The color of the dataBar can also be changed after creation e.g. like this:
 `cfRule.Color = Color.DarkRed`
+
+> <span style="color:cornflowerblue">🛈 Note</span>
+> Epplus7 or above is required for features below
 
 As of Epplus 7.0 full-support for Databars was added and the following properties can now be changed directly from Epplus using the DataBar conditionalFormatting
 
