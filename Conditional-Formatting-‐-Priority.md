@@ -1,4 +1,6 @@
-As of Epplus 7.0 you can apply multiple ConditionalFormattings to a singular cell/range with Epplus.
+$$\color{#ff4545}\textsf{\Large\&#9432;\kern{0.2cm}\normalsize Below only available from Epplus7 onwards}$$
+
+You can apply multiple ConditionalFormattings to a singular cell/range with Epplus.
 
 However in some cases two different ConditionalFormattings may affect the look of the same style attribute. For example both may be trying to change the background colour of the cell. Excel and in turn Epplus resolves this with an integer called Priority where a ConditionalFormattingRule has higher priority the lower the value is. Highest possible priority is when priority = 1.
 
