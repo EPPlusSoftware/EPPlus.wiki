@@ -1,3 +1,6 @@
+$$\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Below only applicable from Epplus 7.0 onwards}$$
+|-----------------------------------------|
+
 Occasionally when a worksheet is loaded the order in ExcelWorksheet.ConditionalFormatting may be different from the order they were saved in. This is because of how Excel saves the xml and how we read it.
 
 Some conditionalFormattings are a bit special. Any conditionalFormatting referring to an external worksheet, All databars, Iconsets with customIcons or including 3Stars, 3Triangles or 5Boxes. And other special cases are ExtLst conditionalFormattings.
