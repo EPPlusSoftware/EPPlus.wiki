@@ -25,6 +25,13 @@ Result:
 Here are some more examples of various types of Conditional Formatting.
 - [Three Color Scale](Three-color-scale-example)
 - [Three Icon Set](Three-Icon-Set-example)
+- [Databars](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Databars)
+
+Here are some examples and info only applicable from epplus 7.0 forward:
+   * [Custom Iconsets Example](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Custom-Iconsets)
+   * [Advanced Color Options Example](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Colors)
+   * [Priority Example](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Priority)
+   * [Order In the worksheet on Load](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Order-in-the-Worksheet)
 
 ## Read/edit conditional formatting
 To get a the specific typed conditional formatting rule from the ConditionalFormatting collection use the `As` property of the base class. You can then change the values of the properties of casted object.
