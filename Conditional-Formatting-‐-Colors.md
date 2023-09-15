@@ -1,5 +1,6 @@
 $$\color{#ff4545}\textsf{\Large\&#9432;\kern{0.2cm}\normalsize Below only available from Epplus 7.0 onwards}$$
 |-----------------------------------------|
+
 As of Epplus 7.0 several of the ConditionalFormattings have built in support for themeColors
 
 for example here's how to theme color a AboveAverageRule:
