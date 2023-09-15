@@ -1,4 +1,4 @@
-$$\color{#ff4545}\textsf{\Large\&#9432;\kern{0.2cm}\normalsize Below only available from Epplus7 onwards}$$
+$\color{#ff4545}\textsf{\Large\&#9432;\kern{0.2cm}\normalsize Below only available from Epplus7 onwards}$
 
 You can apply multiple ConditionalFormattings to a singular cell/range with Epplus.
 
