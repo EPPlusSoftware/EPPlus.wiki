@@ -33,6 +33,11 @@
 * [Conditional formatting](Conditional-formatting)
    * [Color Scale example](Three-color-scale-example)
    * [Icon Set example](Three-Icon-Set-example)
+   * [Custom Iconsets Example](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Custom-Iconsets)
+   * [Databar Example](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Databars)
+   * [Advanced Color Options Example](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Colors)
+   * [Priority Example](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Priority)
+   * [Order In the worksheet on Load](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Order-in-the-Worksheet)
 * [Using Themes](Using-Themes)
 * [Working with custom named table- or slicer- styles](Working-with-custom-named-table--or-slicer--styles)
 ### Import/Export data
