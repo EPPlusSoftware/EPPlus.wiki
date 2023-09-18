@@ -15,6 +15,7 @@ using (var pck = new ExcelPackage())
    cf.Style.Fill.BackgroundColor.Theme = eThemeSchemeColor.Accent4;
 }
 ```
+(The same logic applies to most other conditional formattings. Except for the following two.)
 
 A databar:
 
@@ -34,4 +35,4 @@ threeColor.MiddleValue.ColorSettings.Theme = eThemeSchemeColor.Accent2;
 threeColor.HighValue.ColorSettings.Theme = eThemeSchemeColor.Accent3;
 ```
 
-Note that there are some differences in how to set the colors due to ensuring backwards compatability. And because Databar has multiple options on one whole whereas colorScale has different needs as these two are more complex and diverse types
+Note that there are some differences in how to set the colors due to ensuring backwards compatability. And because Databar has multiple options on one whole whereas colorScale has different needs as these two are more complex and diverse types.
