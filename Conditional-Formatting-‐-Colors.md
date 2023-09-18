@@ -1,9 +1,6 @@
-$$\color{#ff4545}\textsf{\Large\&#9432;\kern{0.2cm}\normalsize Below only available from Epplus 7.0 onwards}$$
-|-----------------------------------------|
+Conditionalformattings can apply other colors than just `.Color`. You can also apply theme, index or auto color.
 
-As of Epplus 7.0 several of the ConditionalFormattings have built in support for themeColors
-
-for example here's how to theme color a AboveAverageRule:
+Here's an example of applying theme color using `.Theme` instead on a AboveAverageRule:
 
 ```
 using (var pck = new ExcelPackage())
@@ -15,7 +12,14 @@ using (var pck = new ExcelPackage())
    cf.Style.Fill.BackgroundColor.Theme = eThemeSchemeColor.Accent4;
 }
 ```
-(The same logic applies to most other conditional formattings. Except for the following two.)
+The same logic applies to most other conditional formattings. With the exception of Databars and Colorscales.
+
+$$\color{#ff4545}\textsf{\Large\&#9432;\kern{0.2cm}\normalsize Below only available from Epplus 7.0 onwards}$$
+|-----------------------------------------|
+
+As of Epplus 7.0 databars and color scales have built in support for theme, index or auto color options.
+
+Here are some examples of applying theme colors on
 
 A databar:
 
