@@ -49,7 +49,7 @@ Which encompases all options in the image above and in the Negative Colors and A
 In addition all color properties can be set to Auto, Index or Theme color instead of only cfRule.Color.
 See more on the [advanced color options page](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Colors)
 
-They are all accessable from the cfRule itself. For example the AxisPosition(position of the axis between negative and positive databar values) can be changed with the eExcelDatabarAxisPosition enum
+They are all accessible from the cfRule itself. For example the AxisPosition(position of the axis between negative and positive databar values) can be changed with the eExcelDatabarAxisPosition enum
 
 `cfRule.AxisPosition = eExcelDatabarAxisPosition.Middle;`
 
