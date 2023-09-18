@@ -31,7 +31,7 @@ The color of the dataBar can also be changed after creation e.g. like this:
 $$\color{#ff4545}\textsf{\Large\&#9432;\kern{0.2cm}\normalsize Below only available from Epplus 7.0 onwards}$$
 |-----------------------------------------|
 
-As of Epplus 7.0 full-support for Databars was added and the following properties can now be changed directly from Epplus using the DataBar conditionalFormatting
+As of Epplus 7.0 full-support for Databars was added and the following properties can now be changed directly from Epplus using the DataBar conditional formatting rule:
 
 * Direction
 * Gradient
@@ -46,7 +46,8 @@ As of Epplus 7.0 full-support for Databars was added and the following propertie
 * AxisColor
 
 Which encompases all options in the image above and in the Negative Colors and Axis button
-In addition all color properties can be set to Auto, Index or Theme color instead of only e.g. Color.X
+In addition all color properties can be set to Auto, Index or Theme color instead of only cfRule.Color.
+See more on the [advanced color options page](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Colors)
 
 They are all accessable from the cfRule itself. For example the AxisPosition(position of the axis between negative and positive databar values) can be changed with the eExcelDatabarAxisPosition enum
 
