@@ -196,6 +196,23 @@ SUM(ANCHORARRAY(B3))
 
 Note that the ANCHORARRAY function is an Excel function that is used "behind the scenes" in Excel and not an EPPlus-specific function.
 
+From EPPlus 7 Beta 2, if you want use the output of a dynamic array formula as source for a chart, table or pivot table you can use the `ExcelRangeBase.FormulaAddress` on the cell containing the formula:
+```csharp
+            _ws.Cells[2, 2].Formula = "RandArray(5,5)";
+            _ws.Calculate(); //To get the size of the formula you must calculate it.
+
+            var chart = _ws.Drawings.AddBarChart("Dynamic Chart", OfficeOpenXml.Drawing.Chart.eBarChartType.ColumnClustered);
+            chart.StyleManager.SetChartStyle(OfficeOpenXml.Drawing.Chart.Style.ePresetChartStyle.ColumnChartStyle9);
+
+            var address = _ws.Cells[2, 2].FormulaAddress;
+            for (var c = address.Start.Column; c <= address.End.Column; c++)
+            {
+                chart.Series.Add(_ws.Cells[address.Start.Row, c, address.End.Row, c]);
+            }
+
+            chart.SetPosition(1, 0, 10, 0);
+```
+Optionally you can use the `ExcelWorksheet.GetFormulaAddress(int, int)` function
 ## Functions handling arrays
 Many functions in EPPlus 7 that in previous versions only supported single arguments and returned a single value can now take an array as input and will then return an array that can be used in legacy or dynamic array formulas. Here is an example:
 
