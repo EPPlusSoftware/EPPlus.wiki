@@ -196,7 +196,7 @@ SUM(ANCHORARRAY(B3))
 
 Note that the ANCHORARRAY function is an Excel function that is used "behind the scenes" in Excel and not an EPPlus-specific function.
 
-From EPPlus 7 Beta 2, if you want use the output of a dynamic array formula as source for a chart, table or pivot table you can use the `ExcelRangeBase.FormulaAddress` on the cell containing the formula:
+From EPPlus 7 Beta 2, if you want use the output of a dynamic array formula as source for a chart you can use the `ExcelRangeBase.FormulaAddress` on the cell containing the formula:
 ```csharp
             _ws.Cells[2, 2].Formula = "RandArray(5,5)";
             _ws.Calculate(); //To get the size of the formula you must calculate it.
