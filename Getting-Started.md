@@ -70,7 +70,7 @@ You can also specify a workbook directly in the constructor.
         {
            //Get the Worksheet created in the previous codesample. 
            var ws=p.Workbook.Worksheets["MySheet"];
-           Set the cell value using row and column.
+           //Set the cell value using row and column.
            ws.Cells[2, 1].Value = "This is cell A2. Its font style is now set to bold";
            //The style object is used to access most cells formatting and styles.
            ws.Cells[2, 1].Style.Font.Bold=true;
