@@ -1,6 +1,6 @@
 From EPPlus version 5.6 you can create your own custom pivot table styles. Custom named styles are created via the `ExcelPackage.Workbook.Styles` property. Custom styles can either be created from scratch or use a build-in or another custom style as a template.
 
-The samples below are from our sample project - [Custom Pivot Table Styles Sample](https://github.com/EPPlusSoftware/EPPlus/wiki/Custom-Pivot-Table-Styles)
+The samples below are from our sample project - [Sample 27](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/27-CustomNamedStyles)
 ## Samples
 ### Custom pivot table styles
 A custom pivot table style is created via the `CreatePivotTableStyle` or the `CreateTableAndPivotTableStyle` method. 
