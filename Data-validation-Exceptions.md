@@ -1,5 +1,8 @@
 **When working with Data validations EPPlus can under some circumstances throw some specialised Exceptions. These Exceptions resides in the `OfficeOpenXml.DataValidation.Exceptions` namespace.**
 ## DataValidationStaleException
+
+_NB! Below is only relevant for EPPlus versions below 6.2. The `DataValidationStaleException` will not be thrown in newer version._
+
 This Exception is introduced in EPPlus 5.6.2. It inherits `System.InvalidOperationException`.
 
 As you might know EPPlus saves workbooks in the Office Open XML format (which is also used by various spreadsheet applications such as Excel). In this format the formulas of data validations can only refer to the worksheet where they resides. To allow the formulas to refer to other worksheets the data validation must be moved from one part of the xml structure to another. Currently EPPlus 5 supports this for two data validation types: _List_ and _Custom_ validations.
