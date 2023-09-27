@@ -53,6 +53,8 @@ It represents this checkbox in Excel:
 ![image](https://user-images.githubusercontent.com/122265629/219045656-747fe8a5-0610-437a-bfa7-09533877ff5e.png)
 
 ### IsStale
+_NB! This property is deprecated from EPPlus 6.2 (which has a new implementation of Data Validations)._
+
 IsStale indicates wheter this validation instance [is Stale](https://github.com/EPPlusSoftware/EPPlus/wiki/Data-validation-Exceptions#example)
 
 ### HideDropDown
