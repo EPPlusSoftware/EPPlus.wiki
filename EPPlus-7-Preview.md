@@ -148,6 +148,8 @@ Assert.AreEqual("Bob", sheet.Cells["A6"].Value);
 ### Function prefixes
 Most newer functions must have a prefix such as "_xlfn." to work properly in Excel. In previous versions of EPPlus you had to know when to add these attributes to your formulas. EPPlus 7 will handle this for its built in functions when the workbook is saved, so you don't have to include these prefixes when adding new formulas via EPPlus.
 
+See [this wiki page](/EPPlusSoftware/EPPlus/wiki/Function-prefixes) for more info on function prefixes and [our supported function list](/EPPlusSoftware/EPPlus/wiki/Supported-functions) for an overview on which functions/prefixes EPPlus 7 supports.
+
 ### Implicit intersection
 In the Excel user interface you can use the @-operator to specify that implicit intersection should be applied to a range/address/function. This operator is not a part of the OOXML-standard. This section describes how to use explicit intersection with EPPlus.
 
