@@ -96,6 +96,8 @@
 - VDB
 - RECEIVED
 - PRICEMAT
+### RC 1
+- ISREF
 ## Improved handling of addresses/ranges
 The new calculation engine supports:
 - The intersect operator (space)
