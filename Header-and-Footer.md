@@ -16,4 +16,4 @@ using(var package = new ExcelPackage())
 ```
 [[Images/HeaderFooter1.PNG]]
 
-See [Sample 1 for .NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/01-GettingStarted/GettingStartedSample.cs) or [Sample 1 for .NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/01-GettingStarted/GettingStartedSample.cs) for more examples on how to add headers/footers.
+See [Sample 1 for .NET Framework](https://github.com/EPPlusSoftware/EPPlusSample.CSharp/blob/master/01-GettingStarted/GettingStartedSample.cs) or [Sample 1 for .NET Core](https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/01-GettingStarted/GettingStartedSample.cs) for more examples on how to add headers/footers.

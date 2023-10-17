@@ -2,7 +2,7 @@ Conditionalformattings can apply other colors than just `.Color`. You can also a
 
 Here's an example of applying theme color using `.Theme` instead on a AboveAverageRule:
 
-```
+``` C#
 using (var pck = new ExcelPackage())
 {
    var sheet = pck.Workbook.Worksheets.Add("NewWorksheet");
@@ -39,4 +39,4 @@ threeColor.MiddleValue.ColorSettings.Theme = eThemeSchemeColor.Accent2;
 threeColor.HighValue.ColorSettings.Theme = eThemeSchemeColor.Accent3;
 ```
 
-Note that there are some differences in how to set the colors due to ensuring backwards compatability. And because Databar has multiple options on one whole whereas colorScale has different needs as these two are more complex and diverse types.
+Note that there are some differences in how to set the colors due to ensuring backwards compatability, and because Databars has multiple options on one whole whereas colorScale has different needs as these two are more complex and diverse types.

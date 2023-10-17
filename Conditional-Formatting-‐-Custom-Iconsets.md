@@ -5,7 +5,7 @@ As of Epplus 7.0 you can create CustomIconSets with EPPlus
 
 To do so, try e.g.
 
-```
+```C#
  using (var pck = new ExcelPackage())
 {
      var threeIcon = wks.ConditionalFormatting.AddThreeIconSet(new ExcelAddress("A1:A20"), eExcelconditionalFormatting3IconsSetType.Triangles);

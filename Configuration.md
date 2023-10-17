@@ -1,4 +1,5 @@
-**Some properties that controls how EPPlus behaves can be configured via different ways of configuration. This can be done via configuration files, environment variables or via code.**
+**Some properties that controls how EPPlus behaves can be configured via different ways of configuration.  
+This can be done via configuration files, environment variables or via code.**
 
 ### Configurable properties
 

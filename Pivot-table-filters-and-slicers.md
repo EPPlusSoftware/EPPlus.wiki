@@ -37,7 +37,7 @@ var dataField2 = pt2.DataFields.Add(pt2.Fields["OrderId"]);
 dataField2.Function = DataFieldFunctions.CountNums;
 ```
 
-See [Filter Sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/13-Filter) or [Filter Sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/13-Filter)
+See [Filter Sample .NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/13-Filter) or [Filter Sample .NET Core](/EPPlusSoftware/EPPlusSample.VB/blob/master/13-Filter)
 
 ## Pivot table slicers
 Pivot table slicers are drawing objects that map to a Pivot table fields value filter. The slicer can be connected to any item filter in a Pivot table.
@@ -110,5 +110,5 @@ slicer3.SetSize(256, 260);
 [[Images/PivottableSlicer2.png]]
 
 See  
-[Pivot table Sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/18-PivotTables) or [Filter Sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/18-PivotTables)  
-[Slicer Sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/24-Slicers) or [Slicer Sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/24-Slicers)
+[Pivot table Sample .NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/18-PivotTables) or [Filter Sample .NET Core](/EPPlusSoftware/EPPlusSample.VB/blob/master/18-PivotTables)  
+[Slicer Sample .NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/24-Slicers) or [Slicer Sample .NET Core](/EPPlusSoftware/EPPlusSample.VB/blob/master/24-Slicers)

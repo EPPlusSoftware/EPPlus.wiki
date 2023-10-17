@@ -20,4 +20,4 @@ var reference = rf.AutoSort.Conditions.Fields.Add(cf);
 cf.Items.Refresh(); //You must refresh the items to fill the items collection with the correct values.
 reference.Items.AddByValue("Hardware");
 ```
-See [Sample 18-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/18-PivotTables/PivotTablesSample.cs) or [Sample 18-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/18-PivotTables/PivotTablesSample.cs)
+See [Sample 18-.NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/blob/master/18-PivotTables/PivotTablesSample.cs) or [Sample 18-.NET Core](/EPPlusSoftware/EPPlusSample.VB/blob/master/18-PivotTables/PivotTablesSample.cs)

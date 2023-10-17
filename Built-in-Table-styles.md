@@ -1,4 +1,7 @@
-**EPPlus provides approximately 60 different built in Table styles. These are defined in the [_OfficeOpenXml.TableStyles_](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src/EPPlus/Table/enums/TableStyles.cs) enum. The table styles defines background colors, borders, etc for the various elements of a table. This program below generates a workbook where you can see all these table styles - run the program once and then you can explore the different table styles in the workbook.**
+**EPPlus provides approximately 60 different built in Table styles.  
+These are defined in the [_OfficeOpenXml.TableStyles_](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src/EPPlus/Table/enums/TableStyles.cs) enum.  
+The table styles defines background colors, borders, etc for the various elements of a table.  
+This program below generates a workbook where you can see all these table styles - run the program once and then you can explore the different table styles in the workbook.**
 
 The program is a console program that needs to have a reference to the EPPlus nuget package.
 

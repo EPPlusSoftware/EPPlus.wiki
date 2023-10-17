@@ -1,4 +1,4 @@
-**You can add Comments (in later Excel versions called Notes) either via the ExcelRange class or via the `Comments` Property on the ExcelWorksheet class.**
+**You can add Comments (in later Excel versions called Notes) either via the ExcelRange class or via the `Comments` property on the `ExcelWorksheet` class.**  
 **Comments/Notes can be added using plain text or using richtext as descibed in this example below.**
 ```C#
 using(var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
@@ -26,9 +26,9 @@ using(var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
 }
 ```
 
-[[Images/Comments1a.png]]
-
-[[Images/Comments2.png]]
+![Image 1](Images/Comments1a.png)  
+![Image 2](Images/Comments2.png)
 
 ## See also
-[Sample 20-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/20-CreateFileSystemReport/CreateAFileSystemReport.cs) or [sample 20-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/20-CreateFileSystemReport/CreateAFileSystemReport.cs)
+[Sample 3.4-C#](/EPPlusSoftware/EPPlusSample.CSharp/blob/main/03-Styling/04-CreateFileSystemReport/CreateAFileSystemReport.cs) or 
+[Sample 3.4-VB](/EPPlusSoftware/EPPlusSample.CSharp/blob/main/03-Styling/04-CreateFileSystemReport/CreateAFileSystemReport.vb)

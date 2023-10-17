@@ -130,4 +130,4 @@ internal class Actor2 : Actor
 }
 ```
 ## See also
-[Sample for .NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/04-LoadingData/LoadingDataFromCollectionWithAttributes.cs)
+[Sample for .NET Core](https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/04-LoadingData/LoadingDataFromCollectionWithAttributes.cs)

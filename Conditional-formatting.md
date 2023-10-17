@@ -19,7 +19,7 @@ cf.Style.Font.Color.SetColor(Color.White);
 ```
 Result:
 
-[[/Images/CondFormatting1.png]]
+![Conditional Formatting 1](/Images/CondFormatting1.png)
 
 ## More examples
 Here are some more examples of various types of Conditional Formatting.
@@ -61,4 +61,4 @@ Use the following methods which are available on the `ConditionalFormatting` pro
 |RemoveByPriority(int priority) | Removes a conditional formatting by its priority |
 
 ## See also
-More extensive examples are available in our sample projects, see [sample 11-.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/11-ConditionalFormatting) and [sample 11-.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/11-ConditionalFormatting)
+More extensive examples are available in our sample projects, see [Sample 3.2-C#](/EPPlusSoftware/EPPlus.Sample.CSharp/tree/master/03-Styling/02-ConditionalFormatting) and [Sample 3.2-VB](EPPlusSoftware/EPPlus.Sample.CSharp/tree/master/03-Styling/02-ConditionalFormatting)

@@ -11,4 +11,4 @@ chart.Title.Text = "Column Chart 3D";
 //Set style 9 and Colorful Palette 3
 chart.StyleManager.SetChartStyle(ePresetChartStyle.Bar3dChartStyle9, ePresetChartColors.ColorfulPalette3);
 ```
-See [Charts & Themes sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/15-ChartsAndThemes) or [Charts & Themes sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/15-ChartsAndThemes)
+See [Charts & Themes sample .NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/15-ChartsAndThemes) or [Charts & Themes sample .NET Core](/EPPlusSoftware/EPPlusSample.VB/tree/master/15-ChartsAndThemes)

@@ -84,4 +84,4 @@ sheet1.ThreadedComments["A1"].ResolveThread();
 sheet1.ThreadedComments["A1"].ReopenThread();
 ```
 ***
-More detailed examples in our sample projects: [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/23-Comments) and [.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/23-Comments)
+More detailed examples in our sample projects: [.NET Core](https://github.com/EPPlusSoftware/EPPlusSample.VB/tree/master/23-Comments) and [.NET Framework](https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/23-Comments)

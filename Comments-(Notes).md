@@ -1,4 +1,4 @@
-**You can add/edit/delete Comments (in later Excel versions called Notes) either via the ExcelRange class or via the `Comments` Property on the ExcelWorksheet class.**
+**You can add/edit/delete Comments (in later Excel versions called Notes) either via the ExcelRange class or via the `Comments` Property on the ExcelWorksheet class.**  
 **EPPlus supports Comments/Notes with plain as well as richtext, see examples below.**
 ## Classes
 ### ExcelComment
@@ -81,9 +81,9 @@ using(var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
 }
 ```
 
-[[Images/Comments1a.png]]
+![Comment 1](Images/Comments1a.png)
 
-[[Images/Comments2.png]]
+![Comment 1](Images/Comments2.png)
 
 ### Editing a comment
 The code below is using the workbook that was created in the [Add new comments](#add-new-comments) section above.
@@ -99,7 +99,7 @@ using (var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
 }
 ```
 
-[[Images/Comments3.png]]
+![Comment 1](Images/Comments3.png)
 
 You can also edit comments via the Comments collection on the worksheet.
 ```csharp
@@ -114,7 +114,7 @@ using (var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
 }
 ```
 
-[[Images/Comments4.png]]
+![Comment 1](Images/Comments4.png)
 
 ### Deleting a comment
 The code below is using the workbook that was created in the [Add new comments](#add-new-comments) section above.
@@ -129,4 +129,4 @@ using (var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
 ```
 
 ## See also
-[Sample 20-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/20-CreateFileSystemReport/CreateAFileSystemReport.cs) or [sample 20-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/20-CreateFileSystemReport/CreateAFileSystemReport.cs)
+[Sample 3.4-C#](/EPPlusSoftware/EPPlusSample.CSharp/blob/main/03-Styling/04-CreateFileSystemReport/CreateAFileSystemReport.cs) or [Sample 3.4-VB](/EPPlusSoftware/EPPlusSample.VB/blob/main/03-Styling/04-CreateFileSystemReport/CreateAFileSystemReport.vb)

@@ -228,4 +228,4 @@ The output from a table export will look slightly different than a range as it e
 }
 ```
 ## See also
-For more details have a look at sample 32 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore). Also see our [sample web site](https://samples.epplussoftware.com/JsonExport) with EPPlus.
+For more details have a look at sample 32 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlusSample.CSharp) or [Sample-.NET Framework](/EPPlusSoftware/EPPlusSample.VB). Also see our [sample web site](https://samples.epplussoftware.com/JsonExport) with EPPlus.

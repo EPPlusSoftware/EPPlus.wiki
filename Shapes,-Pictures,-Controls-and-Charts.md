@@ -57,9 +57,9 @@ Here's a piece of code from the sample project showing how to add a Sunburst Cha
             sunburstChart.StyleManager.SetChartStyle(ePresetChartStyle.SunburstChartStyle3);
 ```
 ## Shapes
-Supports adding 187 different types of shapes with multiple way of formatting. See [Sample 14](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/14-ShapesAndImages) for more detailed examples.
+Supports adding 187 different types of shapes with multiple way of formatting. See [Sample 14](https://github.com/EPPlusSoftware/EPPlusSample.VB/tree/master/14-ShapesAndImages) for more detailed examples.
 ## Pictures
-EPPlus supports adding images from a file, a stream or via an image object. See [Sample 14](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/14-ShapesAndImages) for more detailed examples.
+EPPlus supports adding images from a file, a stream or via an image object. See [Sample 14](https://github.com/EPPlusSoftware/EPPlusSample.VB/tree/master/14-ShapesAndImages) for more detailed examples.
 
 ### Formats supported by EPPlus 5.x
 * Jpeg
@@ -100,4 +100,4 @@ Supported form controls are:
 * Group Boxes
 For controls can be linked to a cell or connected to a macro. See [Form-Controls](Form-Controls) for more details
 
-For more details have a look at sample 14 & 15 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
+For more details have a look at sample 14 & 15 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlusSample.CSharp) or [Sample-.NET Framework](/EPPlusSoftware/EPPlusSample.VB).

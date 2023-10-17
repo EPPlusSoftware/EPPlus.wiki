@@ -109,4 +109,4 @@ See [this wiki page](Referencing-tables-in-formulas).
 ## See also
 See [Table-filters-and-slicers](Table-filters-and-slicers) for more advanced usage and [Built in Table styles](Built-in-Table-styles)/[custom table styles](Custom-Table-Styles) to explore the table styles.
 
-See sample 4, 5 and 28 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
+See sample 4, 5 and 28 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlusSample.CSharp) or [Sample-.NET Framework](/EPPlusSoftware/EPPlusSample.VB).

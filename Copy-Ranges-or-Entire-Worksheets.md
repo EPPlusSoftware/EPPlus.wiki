@@ -1,7 +1,7 @@
 ## Copy a range of cells
 To copy a range of cells you use the `ExcelRangeBase.Copy` method.  
 The sample below copies a range from the Sales Report generated in Sample 8 into a new workbook.  
-The code comes from sample 30 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/30-WorkingWithRanges)/[.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/30-WorkingWithRanges)
+The code comes from sample 1.4 - [Sample 1.4-C#](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/01-Workbook-Worksheet-and-Ranges/04-Fill-Copy-and-Sort-Ranges)/[Sample 1.4-VB](/EPPlusSoftware/EPPlusSample.VB/tree/master/01-Workbook-Worksheet-and-Ranges/04-Fill-Copy-and-Sort-Ranges)
 ```C#
 //Add a new worksheet
 var ws = p.Workbook.Worksheets.Add("CopyValues");
@@ -60,4 +60,4 @@ This can easily be done by supplying the template worksheet when adding the new 
 p.Workbook.Worksheets.Add("CopySalesReport", sourceWs);
 ```
 ## Samples
-See Sample 30 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/30-WorkingWithRanges)/[.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/30-WorkingWithRanges)
+See [Sample 1.4-C#](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/01-Workbook-Worksheet-and-Ranges/04-Fill-Copy-and-Sort-Ranges)/[Sample 1.4-VB](/EPPlusSoftware/EPPlusSample.VB/tree/master/01-Workbook-Worksheet-and-Ranges/04-Fill-Copy-and-Sort-Ranges)

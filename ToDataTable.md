@@ -103,4 +103,4 @@ sheet.Cells["A1:F11"].ToDataTable(o =>
 
 You can also use this method on an [Excel Table](Tables#export-the-table-data-to-a-systemdatadatatable).
 
-See our sample projects for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/25-ImportAndExportDataTable/DataTableSample.cs) and [.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/25-ImportAndExportDataTable/DataTableSample.cs)
+See our sample projects for [.NET Core](https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/25-ImportAndExportDataTable/DataTableSample.cs) and [.NET Framework](https://github.com/EPPlusSoftware/EPPlusSample.CSharp/blob/master/25-ImportAndExportDataTable/DataTableSample.cs)

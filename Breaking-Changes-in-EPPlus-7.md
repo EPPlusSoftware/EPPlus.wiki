@@ -1,5 +1,5 @@
-### Breaking Change From EPPlus 7.0
-#### ExcelFunction class
+## Breaking Change From EPPlus 7.0
+### ExcelFunction class
 The formula parser has changed significantly in EPPlus 7, requiring all custom functions that are inherited from the `ExcelFunction` class to be reviewed. 
 The `ExcelFunction` class has changed, now exposes new properties used to handle array results and condition behaviour. 
 * The `Execute` method has changed signature changing the `IEnumarable` in the first parameter to `IList`. New signature is: Execute(IList, ParsingContext).
@@ -23,13 +23,14 @@ The ExcelFunctionArgument class
  * The `IsEnumerableOfFuncArgs` and `ValueAsEnumerableOfFuncArgs` properties and  has been removed.
  * The `SetExcelStateFlag` and `ExcelStateFlagIsSet` methods has been removed.
 Misspelled property `ExcelIgnoreError.CalculatedColumm` has been renamed `CalculatedColumn`
-#### Tokenizer, Expressions and Compile result
+### Tokenizer, Expressions and Compile result
 * The source code tokenizer now tokenizes in more detail, tokenizing addresses. 
 * The expression handling is totally rewritten and now uses reversed polish notation instead of an expression tree. This change affects internal classes only.
 * The `CompileResult` class has moved to a new namespace: OfficeOpenXml.FormulaParsing.FormulaExpressions
 * Adding defined names referencing addresses will now be added as fixed addresses (i.e $A$1), unless the `allowRelativeAddress` parameter of the `ExcelNamedRangeCollection.Add` method is set to true.
-#### Autofilter
-* `ExcelWorksheet.AutofilterAddress` is now obsolete. Use `ExcelWorksheet.Autofilter.Address` instead. `ExcelWorksheet.Autofilter` will now always be set instead of being null if no autofilter was present.
-#### ConditionalFormatting
+### Autofilter & Table filter
+*  Added `ExcelPackageSettings.ApplyFiltersOnSave` to decide if Filters will be applied on Saving the workbook. Default is True. If set to false, you will call the `ApplyFilter` method manually to show/hide rows the matches the filters criterias.
+*  `ExcelWorksheet.AutofilterAddress` is now obsolete. Use `ExcelWorksheet.Autofilter.Address` instead. `ExcelWorksheet.Autofilter` will now always be set instead of being null if no autofilter was present.
+### ConditionalFormatting
 * Updating ConditionalFormatting via the XML DOM will not work as read and write is performed on load/save.
 * The base class `ConditionalFormattingRule` and all derived classes no longer contain the Node property.

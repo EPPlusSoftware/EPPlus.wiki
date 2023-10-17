@@ -60,4 +60,4 @@ You can read the Sort state via the _ExcelTable.SortState_ property. Modifying i
 
 
 ## Samples
-See Sample 28 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/28-Tables/SortingTablesSample.cs)
+See Sample 28 for [.NET Core](https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/28-Tables/SortingTablesSample.cs)

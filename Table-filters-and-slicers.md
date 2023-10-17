@@ -31,7 +31,7 @@ range.AutoFitColumns(0);
 ```
 Table filters work similar to auto filters.
 
-See [Filter Sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/13-Filter) or [Filter Sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/13-Filter)
+See [Filter Sample .NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/13-Filter) or [Filter Sample .NET Core](/EPPlusSoftware/EPPlusSample.VB/blob/master/13-Filter)
 
 ## Table slicers
 A slicer is a drawing object connected to a value filter of a table column and is supported from EPPlus 5.4.
@@ -58,4 +58,4 @@ slicer3.SetPosition(0, 384);
 ```
 [[Images/Tableslicers2.PNG]]
 
-See [Slicers Sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/24-Slicers) or [Slicers Sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/24-Slicers)
+See [Slicers Sample .NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/24-Slicers) or [Slicers Sample .NET Core](/EPPlusSoftware/EPPlusSample.VB/blob/master/24-Slicers)

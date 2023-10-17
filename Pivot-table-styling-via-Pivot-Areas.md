@@ -3,7 +3,7 @@ As an option to custom styling for individual pivot tables you can create your o
 EPPlus from version 5.6 supports this custom styling. 
 
 ## Samples
-The samples below are taken from our sample project, [18-PivotTables/PivotTablesStylingSample.cs](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/18-PivotTables/PivotTablesStylingSample.cs)
+The samples below are taken from our sample project, [18-PivotTables/PivotTablesStylingSample.cs](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/18-PivotTables/PivotTablesStylingSample.cs)
 
 ### Styling the entire pivot table
 A pivot area defines an area within the pivot table.
@@ -100,4 +100,4 @@ This is the output of the first worksheet in sample 18.
 
 [[Images/PivotTableStyling1.PNG]]
 
-See [Pivot Table Sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/18-PivotTables) or [Pivot Table Sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/18-PivotTables)
+See [Pivot Table Sample .NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/18-PivotTables) or [Pivot Table Sample .NET Core](/EPPlusSoftware/EPPlusSample.VB/blob/master/18-PivotTables)

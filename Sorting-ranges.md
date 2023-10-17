@@ -84,4 +84,4 @@ You can read the sort state via the _ExcelWorksheet.SortState_ property.
 From EPPlus 6.1 there is a Clear() method on the SortState.
 
 ## Samples
-See Sample 30 for [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/30-WorkingWithRanges)/[.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/30-WorkingWithRanges)
+See Sample 30 for [.NET Core](https://github.com/EPPlusSoftware/EPPlusSample.VB/tree/master/30-WorkingWithRanges)/[.NET Framework](https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/30-WorkingWithRanges)

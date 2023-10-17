@@ -1,6 +1,6 @@
 From EPPlus version 5.6 you can create your own custom named table via the `ExcelPackage.Workbook.Styles` property. Custom styles can either be created from scratch or use a build-in or another custom style as a template.
 
-The samples below are from our sample project - [Sample 27](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/versions/master/27-CustomNamedStyles)
+The samples below are from our sample project - [Sample 7.4-C#](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/07-Tables-Pivot-Tables-and-Slicers/04-CustomNamedStyles) or [Sample 7.4-VB](/EPPlusSoftware/EPPlusSample.VB/tree/master/07-Tables-Pivot-Tables-and-Slicers/04-CustomNamedStyles)
 ## Samples
 Custom table styles can be created with the `CreateTableStyle` or the `CreateTableAndPivotTableStyle` method. The `CreateTableStyle` method will return a styling object with elements that only applies to table. The `CreateTableAndPivotTableStyle` will create a styling object that can be used both for tables and pivot tables.
 ```C#
@@ -60,7 +60,7 @@ In the same way as you create custom table style you can create named styles fro
             style.WholeTable.Style.Font.Name = "Stencil";
             slicer.StyleName = styleName;
 ```
-[[Images/CustomSlicerStyle1.PNG]]
+![Custom Slicer Style 1](Images/CustomSlicerStyle1.PNG)
 
 The slicer styles contains slicer unique elements, like `SelectedItemWithData` in the code below, that can have different styles.
 ```C#
@@ -76,4 +76,4 @@ customSlicerStyle.SelectedItemWithData.Style.Fill.BackgroundColor.SetColor(Color
 customSlicerStyle.SelectedItemWithData.Style.Border.BorderAround(ExcelBorderStyle.Thin, Color.DarkGray);
 ```
 
-See [Custom Named Styles sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/27-CustomNamedStyles) or [Custom Named Styles  sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/27-CustomNamedStyles)
+See [Sample 7.4-C#](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/07-Tables-Pivot-Tables-and-Slicers/04-CustomNamedStyles) or [Sample 7.4-VB](/EPPlusSoftware/EPPlusSample.VB/tree/master/07-Tables-Pivot-Tables-and-Slicers/04-CustomNamedStyles)
