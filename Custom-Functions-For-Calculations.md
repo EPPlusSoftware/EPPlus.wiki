@@ -69,6 +69,7 @@ Here is how to return an InMemoryRange from a function:
 ```C#
 return CreateDynamicArrayResult(range, DataType.ExcelRange);
 ```
+Use the `CreateDynamicArrayResult` for dynamic array formulas. This will make sure the result will be a dynamic array formula even if the return array is empty or only covers one cell.
 
 ## Add a new function in runtime
 Here is how you can add a custom function to your ExcelPackage instance in runtime.
