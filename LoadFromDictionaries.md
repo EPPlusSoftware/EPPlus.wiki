@@ -127,4 +127,4 @@ using (var package = new ExcelPackage(excelFile)))
 ```
 The resulting worksheet will look like this:
 
-[[Images/ImportExport/LoadFromDictionaries6.png]]
+![LoadFromDictionaries6](Images/ImportExport/LoadFromDictionaries6.png)

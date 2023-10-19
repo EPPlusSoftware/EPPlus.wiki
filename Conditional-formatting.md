@@ -61,4 +61,4 @@ Use the following methods which are available on the `ConditionalFormatting` pro
 |RemoveByPriority(int priority) | Removes a conditional formatting by its priority |
 
 ## See also
-More extensive examples are available in our sample projects, see [Sample 3.2-C#](/EPPlusSoftware/EPPlus.Sample.CSharp/tree/master/03-Styling/02-ConditionalFormatting) and [Sample 3.2-VB](EPPlusSoftware/EPPlus.Sample.CSharp/tree/master/03-Styling/02-ConditionalFormatting)
+More extensive examples are available in our sample projects, see [Sample 3.2-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/03-Styling/02-Conditional formatting>) and [Sample 3.2-VB](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/03-Styling/02-Conditional formatting>)

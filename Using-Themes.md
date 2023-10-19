@@ -11,6 +11,5 @@ The theme can then be altered via the `ThemeManager.CurrentTheme` property
 package.Workbook.ThemeManager.CurrentTheme.ColorScheme.Accent1.SetRgbColor(Color.FromArgb(32, 78, 224));
 ```
 ### See also
-See [Charts & Themes sample .NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/15-ChartsAndThemes) or [Charts & Themes sample .NET Core](/EPPlusSoftware/EPPlusSample.VB/tree/master/15-ChartsAndThemes). 
-
+See [Sample 5.3-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/05-Drawings charts and themes/03-Charts and themes>) or [[Sample 5.3-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/tree/master/05-Drawings charts and themes/03-Charts and themes>)  
 Our [web sample 1](https://samples.epplussoftware.com/HtmlExport/ExportTable1) also shows how to change themes on a workbook using exported thmx-files.

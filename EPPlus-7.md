@@ -1,9 +1,6 @@
 **EPPlus 7 has a new calculation engine with improved performance and many new features/capabilities. The most notable features includes support for arrayformulas/dynamic arrayformulas/spillover and support for several new functions that depends on this functionality. We have also improved the support for handling of complex addresses and usage of operators with ranges/addresses and reduced floating point errors/improved precision in sums, averages, etc.**
 
-**Note that the current release of EPPlus 7 is a Beta version. If you test EPPlus 7 and want to report an issue, please do so via our issue tracker here on GitHub. You can install EPPlus 7 Preview [via Nuget](https://www.nuget.org/packages/EPPlus/7.0.0-beta1), remember to check "Include pre-releases"**
-
 ## New functions supported
-### Preview 1
 - XMATCH 
 - XLOOKUP 
 - FREQUENCY
@@ -25,7 +22,6 @@
 - SEQUENCE
 - TOCOL
 - TOROW
-### Preview 2
 - CHISQ.TEST
 - GESTEP
 - IMAGINARY
@@ -69,7 +65,6 @@
 - WEIBULL.DIST
 - WEIBULL
 - Z.TEST
-### Beta 1
 - ARABIC
 - MODE.MULT
 - GAMMA.DIST
@@ -96,7 +91,6 @@
 - VDB
 - RECEIVED
 - PRICEMAT
-### RC 1
 - ISREF
 ## Improved handling of addresses/ranges
 The new calculation engine supports:
@@ -156,7 +150,7 @@ See [this wiki page](/EPPlusSoftware/EPPlus/wiki/Function-prefixes) for more inf
 In the Excel user interface you can use the @-operator to specify that implicit intersection should be applied to a range/address/function. This operator is not a part of the OOXML-standard. This section describes how to use explicit intersection with EPPlus.
 
 #### Inside functions
-Inside functions (see example below) you use the SINGLE function to enforce implicit intersection.
+Inside functions you use the SINGLE function to enforce implicit intersection.
 
 _Example_: in Excel the formula of cell B1 is set to **SUM(@A1:A5)**
 

@@ -9,4 +9,4 @@
 * [`LoadFromDictionaries`](LoadFromDictionaries) - Loads data into a range from an IEnumerable of ExpandoObject/dynamic objects (via their IDictionary<string, object> interface. Useful for importing json data, example provided.
 * `LoadFromArrays` - Loads data into a range from an IEnumerable of object[] where each object array becomes a row in the worksheet.
 
-You can optionally specify a parameter to create an ExcelTable when you use these methods. For more detailed examples, have a look at sample 4 & 5 the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlusSample.CSharp) or [Sample-.NET Framework](/EPPlusSoftware/EPPlusSample.VB).
+You can optionally specify a parameter to create an ExcelTable when you use these methods. For more detailed examples, have a look at sample 2 the sample project [Sample-C#](https://github.com/EPPlusSoftware/EPPlusSample.CSharp) or [Sample-VB](https://github.com/EPPlusSoftware/EPPlusSample.VB).

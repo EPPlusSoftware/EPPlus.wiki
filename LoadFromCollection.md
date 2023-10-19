@@ -31,7 +31,7 @@ using (var pck = new ExcelPackage())
 ```
 This will load the following data into the worksheet.
 
-[[Images/ImportExport/LoadFromColl2.png]]
+![LoadFromColl2](Images/ImportExport/LoadFromColl2.png)
 
 ## Print headers
 LoadFromCollection has several method signatures and argument number 2 specifies if we should have a row with headers above the data. In this case the headers will have the same values as the names of the class properties, i.e. "Id", "Name" and "Number".
@@ -45,7 +45,7 @@ sheet.Cells["C1"].LoadFromCollection(items, c => c.PrintHeaders = true);
 ```
 This will load the following data into the worksheet.
 
-[[Images/ImportExport/LoadFromColl3.png]]
+![LoadFromColl3](Images/ImportExport/LoadFromColl3.png)
 
 ## Table style
 The third argument - TableStyle - gives you the possibility to style the range as a table.
@@ -66,7 +66,7 @@ var table = sheet.Tables.GetFromRange(tableRange);
 ```
 ...and this gives us the following result:
 
-[[Images/ImportExport/LoadFromColl4.png]]
+![LoadFromColl4](Images/ImportExport/LoadFromColl4.png)
 
 The [TableStyles enum](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src/EPPlus/Table/enums/TableStyles.cs) gives you over [60 different table styles](Built-in-Table-styles) to pick from!
 

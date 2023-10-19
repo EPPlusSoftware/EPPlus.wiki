@@ -36,5 +36,6 @@ df3.ShowDataAs.SetDifference(rowField1, ePrevNextPivotItem.Previous);
 df3.Function = DataFieldFunctions.Count;
 df3.Format = "#,##0";
 ```
-![PivotTableShowAs](Images/PivotTableShowDataAs.png)
-See [Sample 7.2-C#](/EPPlusSoftware/EPPlusSample.CSharp/blob/master/07-Tables-Pivot-Tables-and-Slicers/02-PivotTables/PivotTablesSample.cs) or [Sample 7.2-VB](/EPPlusSoftware/EPPlusSample.VB/blob/master/07-Tables-Pivot-Tables-and-Slicers/02-PivotTables/PivotTablesSample.vb)
+![PivotTableShowAs](Images/PivotTableShowDataAs.png)  
+
+See [Sample 7.2-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/blob/master/07-Tables pivot tables and slicers/02-Pivot tables/PivotTablesSample.cs>) or [Sample 7.2-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/07-Tables pivot tables and slicers/02-Pivot tables/PivotTablesSample.vb>)

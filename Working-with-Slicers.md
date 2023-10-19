@@ -24,9 +24,9 @@ slicer3.FilterValues.Add(new ExcelFilterDateGroupItem(2017, 7));
 slicer3.FilterValues.Add(new ExcelFilterDateGroupItem(2017, 8));
 slicer3.SetPosition(0, 384);
 ```
-[[Images/Tableslicers2.PNG]]
+![Tableslicers2](Images/Tableslicers2.PNG)
 
-See [Slicers Sample .NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/24-Slicers) or [Slicers Sample .NET Core](/EPPlusSoftware/EPPlusSample.VB/blob/master/24-Slicers)
+See [Slicer Sample 7.3-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/07-Tables pivot tables and slicers/03-Slicers>) or [Slicer Sample 7.3-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/07-Tables pivot tables and slicers/03-Slicers>)
 
 ## Pivot table slicers
 Pivot table slicers works in a very similar way. The slicer can be added via the pivot table field or via the worksheets Drawing collection.
@@ -98,4 +98,4 @@ slicer3.ChangeCellAnchor(eEditAs.Absolute);
 slicer3.SetPosition(0, 448);
 slicer3.SetSize(256, 260);
 ```
-[[Images/PivottableSlicer2.png]]
+![PivottableSlicer2](Images/PivottableSlicer2.png)

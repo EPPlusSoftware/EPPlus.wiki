@@ -37,7 +37,7 @@ var dataField2 = pt2.DataFields.Add(pt2.Fields["OrderId"]);
 dataField2.Function = DataFieldFunctions.CountNums;
 ```
 
-See [Filter Sample .NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/13-Filter) or [Filter Sample .NET Core](/EPPlusSoftware/EPPlusSample.VB/blob/master/13-Filter)
+See [Sample 4.2-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/04-Filters and validations/02-Filter>) or [Sample 4.2-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/04-Filters and validations/02-Filter>)
 
 ## Pivot table slicers
 Pivot table slicers are drawing objects that map to a Pivot table fields value filter. The slicer can be connected to any item filter in a Pivot table.
@@ -64,7 +64,7 @@ slicer1.StartItem = 3;   //First visible item is 3
 slicer1.Cache.Data.CrossFilter = eCrossFilter.ShowItemsWithNoData;
 slicer1.Cache.Data.SortOrder = eSortOrder.Descending;
 ```
-[[Images/PivottableSlicer1.png]]
+![PivottableSlicer1](Images/PivottableSlicer1.png)
 
 A slicer can also be connected to multiple Pivot tables if the Pivot table share the same cache. In the sample below we add three slicers, one connected to both Pivot tables and the other two just connected to one Pivot table each.
 
@@ -107,8 +107,8 @@ slicer3.ChangeCellAnchor(eEditAs.Absolute);
 slicer3.SetPosition(0, 448);
 slicer3.SetSize(256, 260);
 ```
-[[Images/PivottableSlicer2.png]]
+![PivottableSlicer2](Images/PivottableSlicer2.png)
 
 See  
-[Pivot table Sample .NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/18-PivotTables) or [Filter Sample .NET Core](/EPPlusSoftware/EPPlusSample.VB/blob/master/18-PivotTables)  
-[Slicer Sample .NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/24-Slicers) or [Slicer Sample .NET Core](/EPPlusSoftware/EPPlusSample.VB/blob/master/24-Slicers)
+[Pivot Table Sample 7.2](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/07-Tables pivot tables and slicers/02-Pivot tables>) or [Pivot Table Sample 7.2-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/07-Tables pivot tables and slicers/02-Pivot tables>)  
+[Slicer Sample 7.3-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/07-Tables pivot tables and slicers/03-Slicers>) or [Slicer Sample 7.3-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/07-Tables pivot tables and slicers/03-Slicers>)

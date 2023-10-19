@@ -1,6 +1,6 @@
 **EPPlus supports Creating, Reading and Writing VBA. Execution/Interpretation of VBA code is not supported. Remember that the package must be saved with the extension `xlsm`.** 
 
-A VBA project is created by the `CreateVBAProject()` method of the ExcelWorkbook class. This enables you to write VBA code to the project as shown in [Sample 21-.NET Framework](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/21-VBA) or [Sample 21-.NET Core](/EPPlusSoftware/EPPlusSample.VB/tree/master/21-VBA).
+A VBA project is created by the `CreateVBAProject()` method of the ExcelWorkbook class. This enables you to write VBA code to the project as shown in [Sample 21-.NET Framework](https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/21-VBA) or [Sample 21-.NET Core](https://github.com/EPPlusSoftware/EPPlusSample.VB/tree/master/21-VBA).
 ```C#
         private static void VBASample1(DirectoryInfo outputDir)
         {

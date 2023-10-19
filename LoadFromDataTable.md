@@ -89,4 +89,4 @@ using(var package = new ExcelPackage())
 ```
 This results in the following worksheet:
 
-[[/Images/ImportExport/LoadFromDataTable5.png]]
+![LoadFromDataTable5](/Images/ImportExport/LoadFromDataTable5.png)

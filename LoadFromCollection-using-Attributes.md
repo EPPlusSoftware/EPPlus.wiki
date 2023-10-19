@@ -53,7 +53,7 @@ using (var package = new ExcelPackage())
 ```
 And you will get this result:
 
-[[Images/ImportExport/LoadFromCollAttr1.png]]
+![LoadFromCollAttr1](Images/ImportExport/LoadFromCollAttr1.png)
 
 ## Attributes
 
@@ -130,4 +130,4 @@ internal class Actor2 : Actor
 }
 ```
 ## See also
-[Sample for .NET Core](https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/04-LoadingData/LoadingDataFromCollectionWithAttributes.cs)
+[Sample 2.1-C#](https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/02-Import and export/01-Load-data-from-collection/LoadingDataFromCollectionWithAttributes.cs) or [Sample 2.1-VB](https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/02-Import and export/01-Load-data-from-collection/LoadingDataFromCollectionWithAttributes.vb)

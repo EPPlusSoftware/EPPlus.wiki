@@ -79,4 +79,4 @@ p.Workbook.ExternalLinks.RemoveAt(0);
 * DDE and OLE links are only retained and can not be added or changed. 
 
 ## Samples
-See [Sample 1.9-C#](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/01-Workbook-Worksheet-and-Ranges/09-ExternalLinks) or [Sample 1.9-VB](/EPPlusSoftware/EPPlusSample.VB/tree/master/01-Workbook-Worksheet-and-Ranges/09-ExternalLinks)
+See [Sample 1.9-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/01-Workbook worksheet and ranges/09-External links>) or [Sample 1.9-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/tree/master/01-Workbook worksheet and ranges/09-External links>)

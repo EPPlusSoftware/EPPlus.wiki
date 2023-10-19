@@ -92,4 +92,4 @@ The following functions exposed as members of the `worksheet.DataValidations` pr
 ### Performance
 Due to how Data validations are implemented in Excel/Office Open Xml it is always better to use a shared range rather than adding the validations on each row. For example: if you have 50 000 cells and wants to add a data validation on each one of them try - if feasible - to define a common validation for the cells (i.e. Worksheet.AddListValidation("C1:C50000")) rather than setting them per row.
 
-More samples can be found in [Sample 4.1-C#](/EPPlusSoftware/EPPlusSample.CSharp/tree/master/04-Filters-and-Validations/01-DataValidation) or [sample 4.1-VB](/EPPlusSoftware/EPPlusSample.VB/tree/master/04-Filters-and-Validations/01-DataValidation)
+More samples can be found in [Sample 4.1-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/04-Filters and validations/01-Data validation>) or [sample 4.1-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/tree/master/04-Filters and validations/01-Data validation>)
