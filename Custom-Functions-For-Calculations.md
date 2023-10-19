@@ -118,7 +118,7 @@ class SumAddTwo : ExcelFunction
     }
 }
 /// <summary>
-/// This function converts EU shoe size to US shoe size.
+/// This function converts EU shoe size to US shoe size and vice versa.
 /// </summary>
 class ShoeSizeConvert : ExcelFunction
 {
@@ -140,16 +140,18 @@ class ShoeSizeConvert : ExcelFunction
         }
 
         // Calculate the result
-        var result = double.NaN;
-        if(convertType == 1)
+        double result;
+        switch(convertType)
         {
-            // EU to US, the only conversion supported...
-            return size - 33;
-        }
-        // If we couldn't convert, return a #VALUE! error.
-        if(result == double.NaN)
-        {
-            return CompileResult.GetErrorResult(eErrorType.Value);
+            case 1:
+                // EU to US
+                result = size - 33;
+            case 2:
+                // US to EU
+                result = size + 33;
+            default:
+                // not supported conversion type, return a #VALUE! error.
+                return CreateResult(eErrorType.Value);
         }
         return CreateResult(result, DataType.Decimal);
     }
