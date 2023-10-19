@@ -75,9 +75,14 @@ public override ExcelFunctionParametersInfo ParametersInfo => new ExcelFunctionP
     return FunctionParameterInformation.Normal;
 }));
 ```
+### NamespacePrefix
+Should only be used if Excel (or whatever spreadsheet application you are using) requires a [namespace prefix](Function-prefixes).
+```C#
+public override string NamespacePrefix => "_xlfn.";
+```
 
 ## Returning arrays/ranges from functions
-As shown in the previous chapter you can configure your function to return arrays based on input parameters. In this case EPPlus will calculate the size of the result range and fill it by calling the function once for each cell in the range. However, you can also let the function return an array of any height/with by using the new `OfficeOpenXml.FormulaParsing.Ranges.InMemoryRange` class.
+As shown in the [previous chapter](#arraybehaviour) you can configure your function to return arrays based on input parameters. In this case EPPlus will calculate the size of the result range and fill it by calling the function once for each cell in the range. However, you can also let the function return an array of any height/with by using the new `OfficeOpenXml.FormulaParsing.Ranges.InMemoryRange` class.
 
 ```C#
 var range = new InMemoryRange(nRows, nCols);
@@ -88,14 +93,12 @@ var col = 0;
 range.SetValue(row, col, v);
 
 ```
-
-Here is how to return an InMemoryRange from a function:
+### Returning an InMemoryRange from a function
+Use the `CreateDynamicArrayResult` for dynamic array formulas. This will make sure the result will be a dynamic array formula even if the return array is empty or only covers one cell.
 ```C#
 return CreateDynamicArrayResult(range, DataType.ExcelRange);
 ```
-Use the `CreateDynamicArrayResult` for dynamic array formulas. This will make sure the result will be a dynamic array formula even if the return array is empty or only covers one cell.
-
-You can also use the `CreateResult` method, but then single cell results will not be stored as a dynamic array.
+You can also use the `CreateResult` method, but then empty/single cell results will not be stored as a dynamic array.
 ```C#
 return CreateResult(range, DataType.ExcelRange);
 ```
