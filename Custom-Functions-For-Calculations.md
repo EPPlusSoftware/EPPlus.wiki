@@ -63,6 +63,7 @@ var v = 1;
 var row = 0;
 var col = 0;
 range.SetValue(row, col, v);
+
 ```
 
 Here is how to return an InMemoryRange from a function:
@@ -70,6 +71,11 @@ Here is how to return an InMemoryRange from a function:
 return CreateDynamicArrayResult(range, DataType.ExcelRange);
 ```
 Use the `CreateDynamicArrayResult` for dynamic array formulas. This will make sure the result will be a dynamic array formula even if the return array is empty or only covers one cell.
+
+You can also use the `CreateResult` method, but then single cell results will not be stored as a dynamic array.
+```C#
+return CreateResult(range, DataType.ExcelRange);
+```
 
 ## Add a new function in runtime
 Here is how you can add a custom function to your ExcelPackage instance in runtime.
@@ -121,7 +127,7 @@ class ShoeSizeConvert : ExcelFunction
     public override CompileResult Execute(IEnumerable<FunctionArgument> arguments, ParsingContext context)
     {
         // The first argument is the shoe size to convert
-        var size1 = ArgToDecimal(arguments, 0, out ExcelErrorValue e1);
+        var size = ArgToDecimal(arguments, 0, out ExcelErrorValue e1);
         if(e1 != null) return CompileResult.GetErrorResult(e1.Type); 
 
         // The second argument is convert type, an optional parameter.
@@ -138,7 +144,7 @@ class ShoeSizeConvert : ExcelFunction
         if(convertType == 1)
         {
             // EU to US, the only conversion supported...
-            return size1 - 33;
+            return size - 33;
         }
         // If we couldn't convert, return a #VALUE! error.
         if(result == double.NaN)
