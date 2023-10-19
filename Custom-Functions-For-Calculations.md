@@ -3,7 +3,7 @@
 See [this wiki page](Implementing-missing-or-new-Excel-functions) for how to add custom functions in version 6 and below.
 
 ## The ExcelFunction class
-Every function in Epplus must inherit the abstract _OfficeOpenXml.FormulaParsing.Excel.Functions.ExcelFunction_. Here is an example of how to implement a function, using the existing Cos function in EPPlus:
+Every function in Epplus must inherit the abstract `OfficeOpenXml.FormulaParsing.Excel.Functions.ExcelFunction`. Here is an example of how to implement a function, using the existing Cos function in EPPlus:
 
 ```C#
 public class Cos : ExcelFunction
