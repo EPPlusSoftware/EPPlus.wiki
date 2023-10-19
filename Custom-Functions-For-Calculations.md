@@ -53,6 +53,29 @@ public override void ConfigureArrayBehaviour(ArrayBehaviourConfig config)
 ### ArgumentMinLength
 Must be overridden from the `ExcelFunction` base class. Specifies the minimum number of required arguments. If the function is called with a smaller number of arguments than the specified value a #VALUE! error will be returned.
 
+### ParametersInfo
+You can configure how errors, addresses, conditions, etc, is handled for your function by overriding the ParametersInfo property. See this example:
+
+```C#
+// This example shows how to instruct the calculation engine to pass errors (#VALUE!, #REF, etc) on to the function.
+public override ExcelFunctionParametersInfo ParametersInfo => new ExcelFunctionParametersInfo(new Func<int, FunctionParameterInformation>((argumentIndex) =>
+{
+    // since we don't test against the argument index, errors in any argument will be ignored and passed to the function.
+    return FunctionParameterInformation.IgnoreErrorInPreExecute;
+}));
+
+// This example shows how to instruct the calculation engine to ignore an address 
+// in the second function argument (to avoid circular reference checks, etc).
+public override ExcelFunctionParametersInfo ParametersInfo => new ExcelFunctionParametersInfo(new Func<int, FunctionParameterInformation>((argumentIndex) =>
+{
+    if(argumentIndex == 1)
+    {
+        return FunctionParameterInformation.IgnoreAddress;
+    }
+    return FunctionParameterInformation.Normal;
+}));
+```
+
 ## Returning arrays/ranges from functions
 As shown in the previous chapter you can configure your function to return arrays based on input parameters. In this case EPPlus will calculate the size of the result range and fill it by calling the function once for each cell in the range. However, you can also let the function return an array of any height/with by using the new `OfficeOpenXml.FormulaParsing.Ranges.InMemoryRange` class.
 
