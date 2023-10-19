@@ -109,5 +109,5 @@ sheet.Calculate();
 
 ## See also
 
-[Sample 6.2-C#](https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/main/06-Formula-Calculation/02-DynamicArrayFormulas) or 
-[Sample 6.2-VB](https://github.com/EPPlusSoftware/EPPlusSample.VB/tree/main/06-Formula-Calculation/02-DynamicArrayFormulas)
+[Sample 6.2-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/main/06-Formula-Calculation/02-DynamicArrayFormulas) or 
+[Sample 6.2-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/main/06-Formula-Calculation/02-DynamicArrayFormulas)

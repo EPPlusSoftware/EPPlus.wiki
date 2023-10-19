@@ -1,5 +1,11 @@
-## What is new in EPPlus 5/6
+## What is new in EPPlus 5/6/7
 For more details see our feature page at our web site, https://www.epplussoftware.com/en/Developers/Features
+# Formula calculation update.
+ * Improved performance.
+ * Dynamic/legacy array formula calculation.
+ * Implicit intersection
+ * Better support for the colon operator.
+ * Support for intersect operator (space).
 # VBA Signatures
 * Newer VBA signatures, EPPlus now supports the Legacy, Agile and V3 signatures.
 * Possibility to set the Hash Algorithm - MD5, SHA1, SHA256, SHA384 or SHA512.

@@ -11,7 +11,7 @@ You can read and write data from and to your spreadsheet in a few different ways
 * [`LoadFromDictionaries`](LoadFromDictionaries) - Loads data into a range from an IEnumerable of ExpandoObject/dynamic objects (via their IDictionary<string, object> interface. Useful for importing json data, example provided.
 * `LoadFromArrays` - Loads data into a range from an IEnumerable of object[] where each object array becomes a row in the worksheet.
 
-You can optionally specify a parameter to create an ExcelTable when you use these methods. For more detailed examples, have a look at sample 4 & 5 the sample project [Sample-.NET Framework](https://github.com/EPPlusSoftware/EPPlusSample.CSharp) or [Sample-.NET Framework](https://github.com/EPPlusSoftware/EPPlusSample.VB).
+You can optionally specify a parameter to create an ExcelTable when you use these methods. For more detailed examples, have a look at sample 4 & 5 the sample project [Sample-.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp) or [Sample-.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Samples.VB).
 
 ### Export data from a spreadsheet
 

@@ -100,4 +100,4 @@ Supported form controls are:
 * Group Boxes
 For controls can be linked to a cell or connected to a macro. See [Form-Controls](Form-Controls) for more details
 
-For more details have a look at sample 5 in the sample project [Sample 5-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/05-Drawings charts and themes>) or [Sample 5-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/tree/master/05-Drawings charts and themes>).
+For more details have a look at sample 5 in the sample project [Sample 5-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings charts and themes>) or [Sample 5-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/05-Drawings charts and themes>).

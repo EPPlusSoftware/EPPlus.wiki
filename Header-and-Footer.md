@@ -16,4 +16,4 @@ using(var package = new ExcelPackage())
 ```
 ![HeaderFooter1](Images/HeaderFooter1.PNG)
 
-See [Sample 1.1-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.cs>) or [sample 1.1-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.vb>) for more examples on how to add headers/footers.
+See [Sample 1.1-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.cs>) or [sample 1.1-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.vb>) for more examples on how to add headers/footers.

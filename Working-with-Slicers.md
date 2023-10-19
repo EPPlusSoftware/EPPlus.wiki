@@ -26,7 +26,7 @@ slicer3.SetPosition(0, 384);
 ```
 ![Tableslicers2](Images/Tableslicers2.PNG)
 
-See [Slicer Sample 7.3-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/07-Tables pivot tables and slicers/03-Slicers>) or [Slicer Sample 7.3-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/07-Tables pivot tables and slicers/03-Slicers>)
+See [Slicer Sample 7.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables pivot tables and slicers/03-Slicers>) or [Slicer Sample 7.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/07-Tables pivot tables and slicers/03-Slicers>)
 
 ## Pivot table slicers
 Pivot table slicers works in a very similar way. The slicer can be added via the pivot table field or via the worksheets Drawing collection.

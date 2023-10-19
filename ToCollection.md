@@ -136,4 +136,4 @@ var exportedPersons = myTable.ToCollection<ToCollectionSamplePerson>();
 
 ## See also
 More sample code for these methods is available in our sample projects:  
-[Sample 2.2-C#](<https://github.com/EPPlusSoftware/EPPlusSample.VB/tree/master/02-Import and export/02-Export data to collection>) and [Sample 2.2-VB](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master02-Import and export/02-Export data to collection>)
+[Sample 2.2-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import and export/02-Export data to collection>) and [Sample 2.2-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master02-Import and export/02-Export data to collection>)

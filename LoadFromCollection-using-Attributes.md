@@ -130,4 +130,4 @@ internal class Actor2 : Actor
 }
 ```
 ## See also
-[Sample 2.1-C#](https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/02-Import and export/01-Load-data-from-collection/LoadingDataFromCollectionWithAttributes.cs) or [Sample 2.1-VB](https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/02-Import and export/01-Load-data-from-collection/LoadingDataFromCollectionWithAttributes.vb)
+[Sample 2.1-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/02-Import and export/01-Load-data-from-collection/LoadingDataFromCollectionWithAttributes.cs) or [Sample 2.1-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/02-Import and export/01-Load-data-from-collection/LoadingDataFromCollectionWithAttributes.vb)

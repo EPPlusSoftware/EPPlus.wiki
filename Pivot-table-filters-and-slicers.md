@@ -37,7 +37,7 @@ var dataField2 = pt2.DataFields.Add(pt2.Fields["OrderId"]);
 dataField2.Function = DataFieldFunctions.CountNums;
 ```
 
-See [Sample 4.2-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/04-Filters and validations/02-Filter>) or [Sample 4.2-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/04-Filters and validations/02-Filter>)
+See [Sample 4.2-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/04-Filters and validations/02-Filter>) or [Sample 4.2-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/04-Filters and validations/02-Filter>)
 
 ## Pivot table slicers
 Pivot table slicers are drawing objects that map to a Pivot table fields value filter. The slicer can be connected to any item filter in a Pivot table.
@@ -110,5 +110,5 @@ slicer3.SetSize(256, 260);
 ![PivottableSlicer2](Images/PivottableSlicer2.png)
 
 See  
-[Pivot Table Sample 7.2](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/07-Tables pivot tables and slicers/02-Pivot tables>) or [Pivot Table Sample 7.2-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/07-Tables pivot tables and slicers/02-Pivot tables>)  
-[Slicer Sample 7.3-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/07-Tables pivot tables and slicers/03-Slicers>) or [Slicer Sample 7.3-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/07-Tables pivot tables and slicers/03-Slicers>)
+[Pivot Table Sample 7.2](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables pivot tables and slicers/02-Pivot tables>) or [Pivot Table Sample 7.2-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/07-Tables pivot tables and slicers/02-Pivot tables>)  
+[Slicer Sample 7.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables pivot tables and slicers/03-Slicers>) or [Slicer Sample 7.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/07-Tables pivot tables and slicers/03-Slicers>)

@@ -228,5 +228,5 @@ The output from a table export will look slightly different than a range as it e
 }
 ```
 ## See also
-For more details have a look at 2.6 in the sample project [Sample 2.6-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/tree/master/02-Import and export/06-Export to Json>) or [Sample 2.6-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/tree/master/02-Import and export/06-Export to Json>).  
+For more details have a look at 2.6 in the sample project [Sample 2.6-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import and export/06-Export to Json>) or [Sample 2.6-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import and export/06-Export to Json>).  
 Also see our [sample web site](https://samples.epplussoftware.com/JsonExport) with EPPlus.

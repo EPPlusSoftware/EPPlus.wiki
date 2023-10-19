@@ -13,9 +13,9 @@ using (var range = worksheet.Cells[1, 1, 5, 1])  //Address "A1:A5"
     range.Style.Font.Color.SetColor(Color.White);
 }
 ```
-To see the some real code showing cell access and styling, look into the sample project, for example [Sample 1.1-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.cs>) or [sample 1-.NET Core](<https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.vb>)
+To see the some real code showing cell access and styling, look into the sample project, for example [Sample 1.1-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.cs>) or [sample 1-.NET Core](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.vb>)
 
-You can also create your own named styles, using the Workbook.Style.CreateNamedStyle method and the ExcelRange.StyleName property. As shown in [Sample 3.4-C#](<https://github.com/EPPlusSoftware/EPPlusSample.CSharp/blob/master/03-Styling/04-Create file system report>) or [Sample 3.4-VB](<https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/03-Styling/04-Create file system report>)...
+You can also create your own named styles, using the Workbook.Style.CreateNamedStyle method and the ExcelRange.StyleName property. As shown in [Sample 3.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/03-Styling/04-Create file system report>) or [Sample 3.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/03-Styling/04-Create file system report>)...
 ```C#      
             //Add a HyperLink to the statistics sheet. 
             var namedStyle = pck.Workbook.Styles.CreateNamedStyle("HyperLink");  
@@ -72,4 +72,4 @@ OOXml has several build in number formats:
 
 Always use the number format. EPPlus will translate formats to the corresponding number format id.
 See our styling samples here: 
- [Styling Sample-C#](https://github.com/EPPlusSoftware/EPPlusSample.CSharp/blob/master/03-Styling) or [Styling Sample-VB](https://github.com/EPPlusSoftware/EPPlusSample.VB/blob/master/03-Styling)
+ [Styling Sample-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/03-Styling) or [Styling Sample-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/03-Styling)
