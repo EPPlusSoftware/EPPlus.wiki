@@ -46,7 +46,10 @@ As of Epplus 7.0 full-support for Databars was added and the following propertie
 * NegativeBorderColor
 * AxisColor
 
-Which encompases all options in the image above and in the Negative Colors and Axis button
+Which encompases all options in the image above and in the Negative Colors and Axis button. As seen in this menu:
+
+![image](Images/CondFormatting6.png)
+
 In addition all color properties can be set to Auto, Index or Theme color instead of only cfRule.Color.
 See more on the [advanced color options page](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Colors)
 
