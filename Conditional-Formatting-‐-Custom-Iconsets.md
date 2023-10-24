@@ -16,7 +16,7 @@ using (var pck = new ExcelPackage())
 }
 ```
 
-This is also available with FourIcon and FiveIcon sets. The OfficeOpenXml.ConditionalFormatting.eExcelconditionalFormattingCustomIcon enum includes an option for all icons available in Excel. Note that Icons in excel are counted from the bottom up when editing a rule. So Icon1 will be lowest when looking in settings. Unless you apply reverse icon order
+This is also available with FourIcon and FiveIcon sets. The `OfficeOpenXml.ConditionalFormatting.eExcelconditionalFormattingCustomIcon` enum includes an option for all icons available in Excel. Note that Icons in excel are counted from the bottom up when editing a rule. So Icon1 will be lowest when looking in settings. Unless you apply reverse icon order
 
 Results:
 
