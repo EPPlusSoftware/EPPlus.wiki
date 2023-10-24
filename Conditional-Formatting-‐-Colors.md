@@ -2,7 +2,7 @@ Conditionalformattings can apply other colors than just `.Color`. You can also a
 
 Here's an example of applying theme color using `.Theme` instead on a AboveAverageRule:
 
-```
+```C#
 using (var pck = new ExcelPackage())
 {
    var sheet = pck.Workbook.Worksheets.Add("NewWorksheet");
@@ -23,7 +23,7 @@ Here are some examples of applying theme colors on
 
 A databar:
 
-```
+```C#
 var cfDatabar = sheet.ConditionalFormatting.AddDatabar("A1:B5", Color.Red);
 
 cfDatabar.FillColor.Theme = eThemeSchemeColor.Accent1;
@@ -31,7 +31,7 @@ cfDatabar.FillColor.Theme = eThemeSchemeColor.Accent1;
 
 A ThreeColorScale:
 
-```
+```C#
 var threeColor = sheet.ConditionalFormatting.AddThreeColorScale("A1:B5");
 
 threeColor.LowValue.ColorSettings.Theme = eThemeSchemeColor.Background1;
