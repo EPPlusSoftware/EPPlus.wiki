@@ -32,6 +32,7 @@ Here are some examples and info only applicable from epplus 7.0 forward:
    * [Advanced Color Options Example](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Colors)
    * [Priority Example](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Priority)
    * [Order In the worksheet on Load](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Order-in-the-Worksheet)
+   * [Specific-Text-Formulas](Conditional-Formatting---Specific-Text-Formulas)
 
 ## Read/edit conditional formatting
 To get a the specific typed conditional formatting rule from the ConditionalFormatting collection use the `As` property of the base class. You can then change the values of the properties of casted object.
