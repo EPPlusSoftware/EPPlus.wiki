@@ -41,7 +41,7 @@ To add a chart use the AddChart method or even better its typed variant...
 From EPPlus 5.2, all chart types are supported, even newer types like Sunburst Charts and Region Maps. 
 
 Here's a piece of code from the sample project showing how to add a Sunburst Chart:
-```
+```C#
             var ws = package.Workbook.Worksheets.Add("Sunburst & Treemap Chart");
             var range = await LoadSalesFromDatabase(connectionString, ws);
 
