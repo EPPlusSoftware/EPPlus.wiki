@@ -22,7 +22,7 @@ var serie = chart.Series.Add(range.TakeSingleColumn(1), range.TakeSingleColumn(0
 |`TakeRowsBetween(int offset, int count)`|Returns a new range, created by taking a specific number of rows based on the offset parameter.|
 |`TakeSingleCell(int rowOffset, int columnOffset)`|Returns a single cell within a range|
 
-### Example with dynamic array formula
+### Example with dynamic array formula and chart
 ```c#
 sheet.Cells["A6"].Formula = $"FILTER(currencyTable[], currencyTable[To Currency]=B3)";
 // Dynamic array formulas must always be calculated before saving the workbook.
