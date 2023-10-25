@@ -17,9 +17,9 @@ var serie = chart.Series.Add(range.TakeSingleColumn(1), range.TakeSingleColumn(0
 |`TakeColumns(int count)`|Returns a new range, created by taking a number of columns from the start. If `count` is greater than number of columns in the source range the entire source range will be returned.|
 |`TakeRows(int count`)|Returns a new range, created by taking a number of rows from the start. If `count` is greater than number of rows in the source range the entire source range will be returned.|
 |`TakeSingleColumn(int offset)`|Returns a single column as a new range by the zero-based offset from the start column of the source range.|
-|`TakeColumnsBetween(int offset, int count)`|Returns a new range, created by taking a specific number of columns between from the offset parameter.|
 |`TakeSingleRow(int offset)`|Returns a single row as a new range by the zero-based offset from the start row of the source range.|
-|`TakeRowsBetween(int offset, int count)`|Returns a new range, created by taking a specific number of rows based on the offset parameter.|
+|`TakeColumnsBetween(int offset, int count)`|Returns a new range, created by taking a specific number of columns starting from the offset parameter.|
+|`TakeRowsBetween(int offset, int count)`|Returns a new range, created by taking a specific number of rows starting from the offset parameter.|
 |`TakeSingleCell(int rowOffset, int columnOffset)`|Returns a single cell within a range|
 
 ### Example with dynamic array formula and chart
