@@ -1,6 +1,6 @@
 From EPPlus version 5.6 you can create your own custom named table via the `ExcelPackage.Workbook.Styles` property. Custom styles can either be created from scratch or use a build-in or another custom style as a template.
 
-The samples below are from our sample project - [Sample 7.4-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables pivot tables and slicers/04-Custom named styles) or [Sample 7.4-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/07-Tables pivot tables and slicers/04-Custom named styles)
+The samples below are from our sample project - [Sample 7.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables pivot tables and slicers/04-Custom named styles>) or [Sample 7.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/07-Tables pivot tables and slicers/04-Custom named styles>)
 ## Samples
 Custom table styles can be created with the `CreateTableStyle` or the `CreateTableAndPivotTableStyle` method. The `CreateTableStyle` method will return a styling object with elements that only applies to table. The `CreateTableAndPivotTableStyle` will create a styling object that can be used both for tables and pivot tables.
 ```C#
@@ -60,7 +60,7 @@ In the same way as you create custom table style you can create named styles fro
             style.WholeTable.Style.Font.Name = "Stencil";
             slicer.StyleName = styleName;
 ```
-![Custom Slicer Style 1](Images/CustomSlicerStyle1.PNG)
+![CustomSlicerStyle1](Images/CustomSlicerStyle1.PNG)
 
 The slicer styles contains slicer unique elements, like `SelectedItemWithData` in the code below, that can have different styles.
 ```C#
