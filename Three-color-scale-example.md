@@ -1,10 +1,10 @@
 Here is a Conditional Formatting example where we add a ThreeColorScale rule. Let's start with how the result will look like:
 
-![CondFormatting2b](/Images/CondFormatting2b.png)
+![CondFormatting2b](Images/CondFormatting2b.png)
 
 Here is how this rule will look like when edited in Excel:
 
-![CondFormatting3a](/Images/CondFormatting3a.png)
+![CondFormatting3a](Images/CondFormatting3a.png)
 
 And here is the code to achieve it with EPPlus:
 ```C#
