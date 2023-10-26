@@ -2,7 +2,8 @@
 
 ### Example
 ```C#
-var fullRange = await LoadFromDatabase(ws);
+// Load an IEnumerable of class instances into the worksheet (see the LoadFromCollection method for details).
+var fullRange = worksheet.Cells["A1"].LoadFromCollection(myCollection, true, OfficeOpenXml.Table.TableStyles.Medium1);;
 var range = fullRange.SkipRows(1); // remove the headers row
 //Add a line chart
 var chart = ws.Drawings.AddLineChart("LineChartWithDroplines", eLineChartType.Line);
