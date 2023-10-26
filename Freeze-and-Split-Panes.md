@@ -25,7 +25,7 @@ This sample will split the windows in two panes after the fourth visible row and
 ```C#
 ws.View.SplitPanes(4, 3);
 ```
-![SplitPanes4_3](/Images/SplitPanes4_3.PNG)
+![SplitPanes4_3](Images/SplitPanes4_3.PNG)
 If you only want to split horizontally or vertically you set visible row/column to zero.
 ```C#
 ws.View.SplitPanes(4, 0);
