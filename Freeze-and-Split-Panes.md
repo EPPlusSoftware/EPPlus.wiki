@@ -15,7 +15,7 @@ ws.View.FreezePanes(2, 1);
 ```
 This example will freeze the panes above and to the left of cell A2 in the worksheet, in this case freezing row one.
 
-![FreezePanes](/Images/FreezePanes.PNG)
+![FreezePanes](Images/FreezePanes.PNG)
 ## Split panes
 You can also split the spreadsheet window in two or four panes that are scrollable and resizable. 
 EPPlus can to this by using the `worksheet.View.SplitPanes` or `worksheet.View.SplitPanesPixel` methods.
@@ -31,4 +31,4 @@ If you only want to split horizontally or vertically you set visible row/column 
 ws.View.SplitPanes(4, 0);
 ```
 
-![SplitPanes4](/Images/SplitPanes4_0.PNG)
+![SplitPanes4](Images/SplitPanes4_0.PNG)
