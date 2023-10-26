@@ -1,5 +1,12 @@
-## What is new in EPPlus 5/6
+## What is new in EPPlus version 5+
 For more details see our feature page at our web site, https://www.epplussoftware.com/en/Developers/Features
+# Formula calculation supporting array formulas.
+* Dynamic array formulas.
+* Legacy array formulas
+* Implicit intersection
+* Intersect operator.
+* Better support for colon operator with functions.
+* 272 new [functions](Supported-Functions) since EPPlus 4.
 # VBA Signatures
 * Newer VBA signatures, EPPlus now supports the Legacy, Agile and V3 signatures.
 * Possibility to set the Hash Algorithm - MD5, SHA1, SHA256, SHA384 or SHA512.
@@ -78,7 +85,7 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 # Formula calculation
 * Improved functionality for [circular references](Circular-references)
 * More Excel compatible handling of floatnumbers/rounding, see [this wiki page](Formula-Calculation#floating-point-precision)
-* 181 new functions: See full list [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Supported-Functions)
+* 272 new functions: See full list [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Supported-Functions)
 # Form controls
 * See [this wiki page](Form-Controls)
 # Creating custom named table styles
