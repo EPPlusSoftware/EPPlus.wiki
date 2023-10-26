@@ -3,7 +3,7 @@ EPPlus 5.8 adds three methods to the ExcelRangeBase class to fill values.
 - `FillDateTime`
 - `FillList`  
 
-The code below comes from our sample project. See [C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)/[Visual Basic](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
+The code below comes from our sample project. See [C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>) / [Visual Basic](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
 ## FillNumber
 `FillNumber` fills a range with numbers. 
 ```C#
