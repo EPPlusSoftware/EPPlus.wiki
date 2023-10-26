@@ -48,13 +48,13 @@ table.Sort(x => x.SortBy.ColumnNamed("Size").UsingCustomList("S", "M", "L", "XL"
                     .ThenSortBy.ColumnNamed("Price", eSortOrder.Descending)
                     .ThenSortBy.Column(2).UsingCustomList("Blue", "Yellow"));
 ```
-![TableSort_2](/Images/TableSort_2.png)
+![TableSort_2](Images/TableSort_2.png)
 
 _Screenshot from Excel 2019_
 
 If you open the sort configuration in Excel 2019 (right click the table => Sort => Custom sort), the sort set by EPPlus will be filled in.
 
-![TableSort_1](/Images/TableSort_1.png)
+![TableSort_1](Images/TableSort_1.png)
 
 You can read the Sort state via the _ExcelTable.SortState_ property. Modifying it will not trigger a new sort by EPPlus.
 
