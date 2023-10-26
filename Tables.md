@@ -50,7 +50,7 @@ using(var package = new ExcelPackage(file))
 ```
 This will result in the following table
 
-[[Images/Tables1.png]]
+![Tables1](Images/Tables1.png)
 
 ## Change an existing table
 ```csharp
@@ -68,7 +68,7 @@ using(var package = new ExcelPackage(file))
 ```
 This will result in the following table
 
-[[Images/Tables2.png]]
+![Tables2](Images/Tables2.png)
 
 ## Insert rows/cols
 From EPPlus 5 you can add rows/cols to an existing table, references in affected cells will be updated/shifted. Here is an example where we add a row to an existing table.
@@ -109,4 +109,4 @@ See [this wiki page](Referencing-tables-in-formulas).
 ## See also
 See [Table-filters-and-slicers](Table-filters-and-slicers) for more advanced usage and [Built in Table styles](Built-in-Table-styles)/[custom table styles](Custom-Table-Styles) to explore the table styles.
 
-See sample 4, 5 and 28 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore).
+See sample 4.1, 7.1 and 7.3 in the sample project [Sample-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp) or [Sample-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB).

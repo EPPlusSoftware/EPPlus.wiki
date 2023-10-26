@@ -1,10 +1,10 @@
 Here is a Conditional Formatting example where we add a Three Icon Set rule. Let's start with how the result will look like:
 
-[[/Images/CondFormatting5.PNG]]
+![CondFormatting5](/Images/CondFormatting5.PNG)
 
 Here is how this rule will look like when edited in Excel:
 
-[[/Images/CondFormatting4.PNG]]
+![CondFormatting4](/Images/CondFormatting4.PNG)
 
 And here is the code to achieve it with EPPlus:
 ```C#

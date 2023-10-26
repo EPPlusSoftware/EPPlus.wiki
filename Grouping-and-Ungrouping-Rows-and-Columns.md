@@ -33,4 +33,4 @@ Sample:
 
   worksheet.Cells["A3"].EntireRow.CollapseChildren(true); //Collapses the children rows of row 3. True means sub levels are also collapsed.
 ```
-[[Images/RowGroupOutline1.png]]
+![RowGroupOutline1](Images/RowGroupOutline1.png)

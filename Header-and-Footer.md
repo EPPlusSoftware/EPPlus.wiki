@@ -14,6 +14,6 @@ using(var package = new ExcelPackage())
    sheet.HeaderFooter.OddHeader.RightAlignedText = ExcelHeaderFooter.CurrentDate;
 }
 ```
-[[Images/HeaderFooter1.PNG]]
+![HeaderFooter1](Images/HeaderFooter1.PNG)
 
-See [Sample 1 for .NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/01-GettingStarted/GettingStartedSample.cs) or [Sample 1 for .NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/01-GettingStarted/GettingStartedSample.cs) for more examples on how to add headers/footers.
+See [Sample 1.1-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.cs>) or [sample 1.1-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.vb>) for more examples on how to add headers/footers.

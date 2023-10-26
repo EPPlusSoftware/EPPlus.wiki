@@ -1,6 +1,6 @@
 From EPPlus version 5.6 you can create your own custom pivot table styles. Custom named styles are created via the `ExcelPackage.Workbook.Styles` property. Custom styles can either be created from scratch or use a build-in or another custom style as a template.
 
-The samples below are from our sample project - [Sample 27](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/27-CustomNamedStyles)
+The samples below are from our sample project - [Sample 7.4-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables pivot tables and slicers/04-Custom named styles) or [Sample 7.4-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/07-Tables pivot tables and slicers/04-Custom named styles)
 ## Samples
 ### Custom pivot table styles
 A custom pivot table style is created via the `CreatePivotTableStyle` or the `CreateTableAndPivotTableStyle` method. 
@@ -60,4 +60,4 @@ customSlicerStyle.SelectedItemWithData.Style.Fill.BackgroundColor.SetColor(Color
 customSlicerStyle.SelectedItemWithData.Style.Border.BorderAround(ExcelBorderStyle.Thin, Color.DarkGray);
 ```
 
-See [Custom Named Styles sample .NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/27-CustomNamedStyles) or [Custom Named Styles  sample .NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/27-CustomNamedStyles)
+See [Sample 7.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables pivot tables and slicers/04-Custom named styles>) or [Sample 7.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/07-Tables pivot tables and slicers/04-Custom named styles>)

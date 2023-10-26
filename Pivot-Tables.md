@@ -26,9 +26,9 @@ chart.StyleManager.SetChartStyle(ePresetChartStyle.Pie3dChartStyle6);
 Here we create a 3D exploded pie chart on the data, setting the style to preset style 6.
 Pivot charts are added as normal charts via the AddChart method in the Drawings Collection as described [here](Shapes,-Pictures,-Controls-and-Charts). The pivot table is added as argument three of this method.  
 
-[[Images/Pivottable.PNG]]
+![Pivottable](Images/Pivottable.PNG)
 
-See [Sample 18-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework/blob/master/18-PivotTables/PivotTablesSample.cs) or [Sample 18-.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore/blob/master/18-PivotTables/PivotTablesSample.cs)
+ [Pivot Table Sample 7.2-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables pivot tables and slicers/02-Pivot tables>) or [Pivot Table Sample 7.2-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/07-Tables pivot tables and slicers/02-Pivot tables>)
 
 ### Restrictions of pivot tables sources.
 EPPlus only supports updating worksheet internal data sources like ranges or tables.  

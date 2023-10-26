@@ -19,7 +19,7 @@ cf.Style.Font.Color.SetColor(Color.White);
 ```
 Result:
 
-[[/Images/CondFormatting1.png]]
+![Conditional Formatting 1](/Images/CondFormatting1.png)
 
 ## More examples
 Here are some more examples of various types of Conditional Formatting.
@@ -32,6 +32,7 @@ Here are some examples and info only applicable from epplus 7.0 forward:
    * [Advanced Color Options Example](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Colors)
    * [Priority Example](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Priority)
    * [Order In the worksheet on Load](https://github.com/EPPlusSoftware/EPPlus/wiki/Conditional-Formatting-%E2%80%90-Order-in-the-Worksheet)
+   * [Specific-Text-Formulas](Conditional-Formatting---Specific-Text-Formulas)
 
 ## Read/edit conditional formatting
 To get a the specific typed conditional formatting rule from the ConditionalFormatting collection use the `As` property of the base class. You can then change the values of the properties of casted object.
@@ -61,4 +62,4 @@ Use the following methods which are available on the `ConditionalFormatting` pro
 |RemoveByPriority(int priority) | Removes a conditional formatting by its priority |
 
 ## See also
-More extensive examples are available in our sample projects, see [sample 11-.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/11-ConditionalFormatting) and [sample 11-.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/11-ConditionalFormatting)
+More extensive examples are available in our sample projects, see [Sample 3.2-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/03-Styling/02-Conditional formatting>) and [Sample 3.2-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/03-Styling/02-Conditional formatting>)

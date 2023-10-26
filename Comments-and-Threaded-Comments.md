@@ -4,4 +4,4 @@
 - [[Threaded Comments|Threaded Comments]]
 
 ***
-More detailed examples in our sample projects: [.NET Core](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/23-Comments) and [.NET Framework](https://github.com/EPPlusSoftware/EPPlus.Sample.NetFramework/tree/master/23-Comments)
+More detailed examples in our sample projects: [Sample 1.05-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/05-Notes and threaded comments>) and [Sample 1.05-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/05-Notes and threaded comments>)

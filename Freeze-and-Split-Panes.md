@@ -2,7 +2,7 @@ In Excel you can Freeze or Split the worksheet in separate panes to either freez
 To freeze a row/column to fix the the headings you use the `worksheet.View.FreezePanes` method.
 
 ## Freeze panes
-This sample is taken from [Sample 20](https://github.com/EPPlusSoftware/EPPlus.Sample.NetCore/tree/master/20-CreateFileSystemReport) :
+This sample is taken from Sample 3.4. See [Sample 3.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/03-Styling/04-Create file system report>) or [Sample 3.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/03-Styling/04-Create file system report>) :
 ```C#
 //Headers
 ws.Cells["B1"].Value = "Name";
@@ -15,8 +15,7 @@ ws.View.FreezePanes(2, 1);
 ```
 This example will freeze the panes above and to the left of cell A2 in the worksheet, in this case freezing row one.
 
-[[/Images/FreezePanes.PNG]]
-
+![FreezePanes](/Images/FreezePanes.PNG)
 ## Split panes
 You can also split the spreadsheet window in two or four panes that are scrollable and resizable. 
 EPPlus can to this by using the `worksheet.View.SplitPanes` or `worksheet.View.SplitPanesPixel` methods.
@@ -26,11 +25,10 @@ This sample will split the windows in two panes after the fourth visible row and
 ```C#
 ws.View.SplitPanes(4, 3);
 ```
-[[/Images/SplitPanes4_3.PNG]]
-
+![SplitPanes4_3](/Images/SplitPanes4_3.PNG)
 If you only want to split horizontally or vertically you set visible row/column to zero.
 ```C#
 ws.View.SplitPanes(4, 0);
 ```
 
-[[/Images/SplitPanes4_0.PNG]]
+![SplitPanes4](/Images/SplitPanes4_0.PNG)

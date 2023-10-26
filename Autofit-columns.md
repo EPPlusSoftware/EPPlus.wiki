@@ -18,11 +18,11 @@ tableRange.AutoFitColumns();
 
 _1. Before autofit columns_
 
-[[/Images/AutofitCol1.png]]
+![Autofit columns 1](/Images/AutofitCol1.png)
 
 _2. After autofit columns_
 
-[[/Images/AutofitCol2.png]]
+![Autofit columns 1](/Images/AutofitCol2.png)
 
 ### Accuracy and Excel compatibility
 In spreadsheet applications like Excel, you would autofit the column width by double-clicking the gridline between two column labels. Please note this is a client-side technology that might render different results on different computers. For this reason it is impossible to achieve a perfect column width that will appear the same on all types of clients, regardless if the System.Drawing classes are used or not.

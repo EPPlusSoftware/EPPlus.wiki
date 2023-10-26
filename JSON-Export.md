@@ -1,7 +1,7 @@
 **EPPlus 6 provides a new functionality to export JSON directly from a range or a table. The .NET datatypes from EPPlus will be translated to a more generic format and both the raw value and the formatted value from the cells will be included. JSON export for ranges and table looks slightly different as tables contains a more structured format.**
 
 ### Sample
-[[/Images/ImportExport/JsonExport1.png]]
+![JsonExport1](/Images/ImportExport/JsonExport1.png)
 
 _Json export can be used for many purposes, one example is to export spreadsheet data to a front end ui library. See our [sample site](https://samples.epplussoftware.com/JsonExport)._
 
@@ -228,4 +228,5 @@ The output from a table export will look slightly different than a range as it e
 }
 ```
 ## See also
-For more details have a look at sample 32 in the sample project [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [Sample-.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetCore). Also see our [sample web site](https://samples.epplussoftware.com/JsonExport) with EPPlus.
+For more details have a look at 2.6 in the sample project [Sample 2.6-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import and export/06-Export to Json>) or [Sample 2.6-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import and export/06-Export to Json>).  
+Also see our [sample web site](https://samples.epplussoftware.com/JsonExport) with EPPlus.

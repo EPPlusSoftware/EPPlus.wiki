@@ -1,5 +1,5 @@
 ## What are the requirements for this library? 
-EPPlus supports .NET Framework 3.5 or higher and .NET Core 2.0 and higher.  
+EPPlus supports .NET Framework 3.5 or higher and .NET standard 2.0 and higher.  
 ### EPPlus 5
 To use EPPlus 5 with .NET Core on non-Windows systems, libgdiplus is required.
 

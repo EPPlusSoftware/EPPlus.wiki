@@ -5,7 +5,7 @@
 The wiki is frequently updated and extended as we improve the docs and add new functionality. Use the menu of the wiki to navigate through the content.
 ### Sample projects
 A good way to learn how to use this library is to clone one of the [sample projects](https://github.com/EPPlusSoftware/EPPlus/wiki/The-Sample-Project) and explore the code.
-The sample projects for version 6 is available for [.NET Framework](/EPPlusSoftware/EPPlus.Sample.NetFramework) or [.NET Core](/EPPlusSoftware/EPPlus.Sample.NetCore).
+The sample projects for version 7 is available for [C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp) or [VB.NET](https://github.com/EPPlusSoftware/EPPlus.Samples.VB).
 ### Source code docs
 For source code docs, see the "EPPlus Source code docs" section on [this page](https://www.epplussoftware.com/en/Developers/). We have separate docs for each minor version from version 5.0.
 ### Web samples
