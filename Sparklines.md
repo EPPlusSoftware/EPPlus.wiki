@@ -6,7 +6,7 @@ EPPlus supports sparklines of the following types:
 - Column
 - Stacked (Called Win/Loss in Excel)
 You can highlight different points like high, low, first, last or negative values.  
-The `Stacked` sparkline uses some random data to shows up in the last cell of row 17.
+The `Stacked` sparkline uses some random data to shows up in the last cell of row 17.  
 The below code is from sample 5.4 [C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/05-Drawings charts and themes/04-Sparklines>)/[Visual Basic](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings charts and themes/04-Sparklines>).
 
 As sample data we use FX rates:
