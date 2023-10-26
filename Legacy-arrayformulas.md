@@ -13,3 +13,8 @@ sheet.Cells["A4:C4"].CreateArrayFormula("TRANSPOSE(A1:A3)");
 sheet.Calculate();
 // A4:C4 will now contain 1, 2, 3
 ```
+
+## See also
+
+[Sample 6.2-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/06-Formula%20calculation/02-Array%20formulas/UsingArrayformulas.cs#L76) or 
+[Sample 6.2-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/06-Formula%20calculation/02-Array%20formulas/UsingArrayformulas.cs#L76)
