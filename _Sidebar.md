@@ -16,6 +16,7 @@
 * [Copying ranges](Copy-Ranges-or-Entire-Worksheets)
 * [Filling ranges](Fill-ranges)
 * [Sorting ranges](Sorting-ranges)
+* [Taking and skipping columns/rows](Taking-and-skipping-columns-from-a-range)
 * [Data validation](Data-validation)
    * [Data validation Examples](Data-Validation-Examples)
    * [Data validation Properties](Data-Validation-Properties)
