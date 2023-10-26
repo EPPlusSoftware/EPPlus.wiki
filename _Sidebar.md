@@ -64,7 +64,7 @@
    * [Supported Functions](Supported-Functions)
    * [Dynamic array formulas](Dynamic-arrayformulas)
    * [Legacy array formulas](Legacy-arrayformulas)
-   * [Implementing missing or new Excel functions](Implementing-missing-or-new-Excel-functions)
+   * [Implementing missing or new Excel functions](Custom-Functions-For-Calculations)
    * [Function prefixes](Function-prefixes)
 * [Working with filters](Working-with-filters)
 * [Working with slicers](working-with-slicers)
