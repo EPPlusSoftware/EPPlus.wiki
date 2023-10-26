@@ -61,6 +61,8 @@
    * [Circular references](Circular-references)
    * [Referencing tables in formulas](Referencing-tables-in-formulas)
    * [Supported Functions](Supported-Functions)
+   * [Dynamic array formulas](Dynamic-arrayformulas)
+   * [Legacy array formulas](Legacy-arrayformulas)
    * [Implementing missing or new Excel functions](Implementing-missing-or-new-Excel-functions)
    * [Function prefixes](Function-prefixes)
 * [Working with filters](Working-with-filters)
