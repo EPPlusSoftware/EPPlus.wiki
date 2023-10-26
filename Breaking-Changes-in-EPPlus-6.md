@@ -221,3 +221,5 @@ Static class 'FontSize' has splitted width and heights into two dictionaries. Fo
 - Misspelled method `ExcelNamedRangeCollection.AddFormla` has been removed. Please use `ExcelNamedRangeCollection.AddFormula`
 - Method `OfficeOpenXml.FormulaParsing.FormulaParser.Configure()` removed/made internal.
 - Method `OfficeOpenXml.FormulaParsing.ParsingConfiguration.SetGraphBuilder()` removed/made internal.
+
+Also see [Breaking Changes in EPPlus 5](Breaking-Changes-in-EPPlus-5)
