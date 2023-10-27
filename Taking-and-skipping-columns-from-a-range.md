@@ -28,22 +28,24 @@ var serie = chart.Series.Add(range.TakeSingleColumn(1), range.TakeSingleColumn(0
 sheet.Cells["A6"].Formula = $"FILTER(currencyTable[], currencyTable[To Currency]=B3)";
 // Dynamic array formulas must always be calculated before saving the workbook.
 sheet.Calculate();
+// or if you only want to calculate this formula:
+//sheet.Cells["A6"].Calculate();
 
 // The FormulaAddress property contains the range used by the dynamic
-// array formula after calculation. The variable fa will be used to refer
+// array formula after calculation. The variable fr will be used to refer
 // to address of the dynamic array formulas result range.
-var fa = sheet.Cells["A6"].FormulaRange;
+var fr = sheet.Cells["A6"].FormulaRange;
 
 // set date format for the data in column 3 of the dynamic array.
 // we are using the new TakeSingleColumn function which provides easier
 // access to entire columns.
-fa.TakeSingleColumn(2).Style.Numberformat.Format = "yyyy-MM-dd";
+fr.TakeSingleColumn(2).Style.Numberformat.Format = "yyyy-MM-dd";
 // Now let's add a chart for the filtered array
 var chart = sheet.Drawings.AddLineChart("Dynamic Chart", eLineChartType.Line);
 chart.Title.LinkedCell = sheet2.Cells["B3"];
 var series = chart.Series.Add(
-    fa.TakeSingleColumn(3),
-    fa.TakeSingleColumn(2)
+    fr.TakeSingleColumn(3),
+    fr.TakeSingleColumn(2)
 );
 ```
 
