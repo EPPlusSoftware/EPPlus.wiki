@@ -1,8 +1,8 @@
 ## What is new in EPPlus version 5+
 For more details see our feature page at our web site, https://www.epplussoftware.com/en/Developers/Features
-# Formula calculation supporting array formulas.
-* Dynamic array formulas.
-* Legacy array formulas
+# Formula calculation supporting array formulas
+* [Dynamic array formulas](Dynamic-arrayformulas)
+* [Legacy array formulas](Legacy-arrayformulas)
 * Implicit intersection
 * Intersect operator.
 * Better support for colon operator with functions.
@@ -10,6 +10,8 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 # VBA Signatures
 * Newer VBA signatures, EPPlus now supports the Legacy, Agile and V3 signatures.
 * Possibility to set the Hash Algorithm - MD5, SHA1, SHA256, SHA384 or SHA512.
+# Removed System.Drawing.Common dependency on non-windows platforms
+* From EPPlus 6 EPPlus will use internal functionality that replaces System.Drawing.Common/libgdiplus on non windows platforms.
 # [HTML/Css export](HTML-Export)
   * Export html/css from worksheet ranges and tables
 # [JSON export](JSON-Export)
@@ -83,6 +85,8 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 # External links
 * See [this wiki page](External-links)
 # Formula calculation
+* [Dynamic array formulas](Dynamic-arrayformulas)
+* [Legacy array formulas](Legacy-arrayformulas)
 * Improved functionality for [circular references](Circular-references)
 * More Excel compatible handling of floatnumbers/rounding, see [this wiki page](Formula-Calculation#floating-point-precision)
 * 272 new functions: See full list [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Supported-Functions)
