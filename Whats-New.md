@@ -43,6 +43,7 @@ For more details see our feature page at our web site, https://www.epplussoftwar
   * [`ExcelRange.SaveToTextAsync`](SaveToText)
   * [`ExcelRange.ToDataTable`](ToDataTable)
   * [`ExcelRange.ToCollection<T>`](ToCollection)
+* [Take and Skip column/rows from a range](Taking-and-skipping-columns-from-a-range)
 ##  Async support
   * Several new async functions
      * `ExcelPackage.SaveAsync`
