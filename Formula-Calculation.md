@@ -38,15 +38,14 @@ using (var package = new ExcelPackage(excelFile))
 }
 ```
 
-The **#NAME** will occur if your formula contains an [unsupported function](Supported-functions). It can also occur due to missing [function prefixes](Function-prefixes).
+The **#NAME** will occur if your formula contains an [unsupported function](Supported-functions). In versions prior to EPPlus 7 it can also occur due to missing [function prefixes](Function-prefixes).
 
 ### Excel compatibility
 The Formula calculation capabilities of EPPlus is a subset of Excel's - here are some examples that are currently not supported yet by EPPlus: 
-- Array Formulas (applying operators and conditions on combinations of ranges and so called spill over)
-- The Intersect operator (space between addresses)
-- Addresses in A1-format with more than two parts (> 1 colon)
+- Iterative calculation
+- Calculate pivottables
 
-We are are trying to keep EPPlus compatible with the most common functions in Excel, but it does not support all functions. See this page - [[Supported functions]]. You can also [[add your own implementation|Implementing missing or new Excel functions]] of functions in runtime, see the Samples project (available in a separate repository).
+See this page for a list of supported functions in calculations - [[Supported functions]]. You can also [[add your own implementation|Custom-Functions-For-Calculations]] of functions in runtime, see the Samples project (available in a separate repository).
 
 ### Floating point precision
 Internally Excel stores numbers in the IEEE 754 binary 64-bit floating point format. In EPPlus we use the [.NET double](https://docs.microsoft.com/en-us/dotnet/api/system.double) struct, which is same size and conforms to the same standard. Since some decimal numbers can't be exactly represented with a float number, these might look like a small error when you see the result of a calculation.
