@@ -8,7 +8,7 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 * Better support for colon operator with functions.
 * 272 new [functions](Supported-Functions) since EPPlus 4.
 ## VBA Signatures
-* Newer VBA signatures, EPPlus now supports the Legacy, Agile and V3 signatures.
+* [Newer VBA signatures](VBA#sign-your-vba-code), EPPlus now supports the Legacy, Agile and V3 signatures.
 * Possibility to set the Hash Algorithm - MD5, SHA1, SHA256, SHA384 or SHA512.
 ## System.Drawing.Common dependency removed (non-Windows)
 * From EPPlus 6 EPPlus will use internal functionality that replaces `System.Drawing.Common/libgdiplus` on non windows platforms.
