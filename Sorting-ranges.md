@@ -33,7 +33,9 @@ Note that if you sort using a custom list a sort order argument (ascending/desce
 A custom list can be used when you want to define your own sort order. In this case we use a list for T-shirt sizes with sort order from S to XL.
 ```csharp
 // The Column function takes the zero based column index in the range
-worksheet.Cells["A1:D15"].Sort(x => x.SortBy.Column(0).ThenSortBy.Column(2).UsingCustomList("S", "M", "L", "XL").ThenSortBy.Column(3));
+worksheet.Cells["A1:D15"].Sort(x => x.SortBy.Column(0)
+                                     .ThenSortBy.Column(2).UsingCustomList("S", "M", "L", "XL")
+                                     .ThenSortBy.Column(3));
 ```
 ### Adding sort conditions without the fluent syntax.
 Using the previous example.
@@ -58,7 +60,9 @@ worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0, eSortOrder.Descen
 ### Sort on three rows, the two first ascending, the last descending
 ```csharp
 // The Rowfunction takes the zero based row index in the range
-worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0).ThenSortBy.Row(2).ThenSortBy.Row(3, eSortOrder.Descending));
+worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0)
+                                     .ThenSortBy.Row(2)
+                                     .ThenSortBy.Row(3, eSortOrder.Descending));
 ```
 ### Sort on one row using a custom list
 A custom list can be used when you want to define your own sort order. In this case we use a list for T-shirt sizes with sort order from S to XL.
