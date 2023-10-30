@@ -17,7 +17,9 @@ table.Sort(x => x.SortBy.Column(0, eSortOrder.Descending));
 ### Sort on three columns, the two first ascending, the last descending
 ```csharp
 // The Column function takes the zero based column index in the range
-table.Sort(x => x.SortBy.Column(0).ThenSortBy.Column(2).ThenSortBy.ColumnNamed("Price", eSortOrder.Descending));
+table.Sort(x => x.SortBy.Column(0)
+                 .ThenSortBy.Column(2)
+                 .ThenSortBy.ColumnNamed("Price", eSortOrder.Descending));
 ```
 ### Sort on one column using a custom list
 A custom list can be used when you want to define your own sort order. In this case we use a list for T-shirt sizes with sort order from S to XL.
@@ -30,7 +32,9 @@ Note that if you sort using a custom list a sort order argument (ascending/desce
 A custom list can be used when you want to define your own sort order. In this case we use a list for T-shirt sizes with sort order from S to XL.
 ```csharp
 // The Column function takes the zero based column index in the range
-table.Sort(x => x.SortBy.Column(0).ThenSortBy.Column(2).UsingCustomList("S", "M", "L", "XL").ThenSortBy.ColumnNamed("Price"));
+table.Sort(x => x.SortBy.Column(0)
+                 .ThenSortBy.Column(2).UsingCustomList("S", "M", "L", "XL")
+                 .ThenSortBy.ColumnNamed("Price"));
 ```
 ## Ignore case
 Here is an example of configure your sort to ignore case. In Excel this is set once for the entire sort, so it works the same with EPPlus for compatibility reasons. The SortState´s _CaseSensitive_ property will be set to true if CompareOptions is either _IgnoreCase_ or _OrdinalIgnoreCase_.
