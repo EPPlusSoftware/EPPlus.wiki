@@ -11,7 +11,7 @@ git branch -u origin/develop6 develop6
 git remote set-head origin -a
 ```
 
-The active branch of our repository is always the latest major version.
+The active branch of our repository is always the develop branch for the latest major version.
 
 ### feature/bug branches 
 These are separate branches that will be merged into the develop branch when they are ready (via pull request). These branches should be named `feature/[name]` or `bug/[name]`. If these branches are related to an issue the issue number with a #-prefix should be mentioned in the description.
