@@ -19,7 +19,7 @@ These are separate branches that will be merged into the develop branch when the
 After the pull request has been closed these branches are deleted.
 
 ### release branches
-There is one release branch created for each [release](https://github.com/EPPlusSoftware/EPPlus/releases). These branches are named release/epplus[Major].[Minor].[Patch]
+There is one release branch created for each [release](https://github.com/EPPlusSoftware/EPPlus/releases). These branches are named `release/epplus[Major].[Minor].[Patch]`
 
 ## Continous integration
 The develop branch is automatically built with Appveyor for every new commit. This build runs all the unit tests and, if successful, deploys the build in our [Appveyor Nuget feed](https://ci.appveyor.com/nuget/epplus).  
