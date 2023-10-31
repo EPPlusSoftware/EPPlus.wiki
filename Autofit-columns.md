@@ -1,4 +1,4 @@
-**The ability to adjust column widths to fit the widest text of the column has been around in EPPlus for a long time, but it has been rewritten from EPPlus 6 and up. In previous versions this functionality, which requires measurements of text strings, has been relying on the System.Drawing library which is the graphics library that is included in .NET). From .NET 6 Microsoft has deprecated this library on non-Windows platforms which is the main reason for the new implementation.**
+**The ability to adjust column widths to fit the widest text of the column has been around in EPPlus for a long time, but it has been rewritten from EPPlus 6 and up. In previous versions this functionality, which requires measurements of text strings, has been relying on the `System.Drawing` library which is the graphics library that is included in .NET). From .NET 6 Microsoft has deprecated this library on non-Windows platforms which is the main reason for the new implementation.**
 
 ### Simple example
 Here is a simple visualization of the autofit column functionality.
@@ -30,7 +30,7 @@ In spreadsheet applications like Excel, you would autofit the column width by do
 EPPlus is aiming to make the column widths wide enough to fit everywhere, which means that the auto-fitted column widths can appear just a little bit too wide in some environments.
 
 ### EPPlus 6+ implementation
-The new implementation for text measurements in EPPlus does not rely on the underlying O/S. Instead it is built on approximations of the width of each character in a number of fonts in combination with scaling factors. Based on our own testing this gives similar results as the previous functionality based on System.Drawing. On Windows platforms with GDI support System.Drawing will still be used. For other platforms EPPlus will use its internal text measurer.
+The new implementation for text measurements in EPPlus does not rely on the underlying O/S. Instead it is built on approximations of the width of each character in a number of fonts in combination with scaling factors. Based on our own testing this gives similar results as the previous functionality based on System.Drawing. On Windows platforms with GDI support `System.Drawing` will still be used. For other platforms EPPlus will use its internal text measurer.
 
 ### TextSettings
 There is a new property in EPPlus 6 and up that you can use to configure the text measurements functionality. Here is how you access this property:
@@ -38,7 +38,7 @@ There is a new property in EPPlus 6 and up that you can use to configure the tex
 using var package = new ExcelPackage();
 var textSettings = package.Settings.TextSettings;
 ```
-This property is of the class ExcelTextSettings and it has a few properties where some of them are of the type `OfficeOpenXml.Interfaces.Drawing.Text.ITextMeasurer`. The ITextMeasurer interface is from a new Nuget package that contains interfaces and abstract classes used in EPPlus, see https://www.nuget.org/packages/EPPlus.Interfaces/
+This property is of the class `ExcelTextSettings` and it has a few properties where some of them are of the type `OfficeOpenXml.Interfaces.Drawing.Text.ITextMeasurer`. The `ITextMeasurer` interface is from a new Nuget package that contains interfaces and abstract classes used in EPPlus, see https://www.nuget.org/packages/EPPlus.Interfaces/
 
 Here is a list of properties on ExcelTextSettings:
 
