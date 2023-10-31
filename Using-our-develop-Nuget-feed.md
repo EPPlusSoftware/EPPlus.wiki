@@ -1,5 +1,5 @@
 All builds in our 'develop' branch are build and published on our Nuget feed at AppVeyor.  
-The link is https://ci.appveyor.com/nuget/epplus.  
+The link is https://ci.appveyor.com/nuget/epplus6 for version 6 and https://ci.appveyor.com/nuget/epplus7 for version 7.  
 
 To add the feed to Visual Studio, follow these steps:
 
@@ -11,6 +11,7 @@ To add the feed to Visual Studio, follow these steps:
 
 The actual Nuget package can also be downloaded locally to setup a local feed using this URL:
 
-https://ci.appveyor.com/project/EPPlusSoftware/epplus/build/artifacts
+https://ci.appveyor.com/project/EPPlusSoftware/epplus6/build/artifacts  
+https://ci.appveyor.com/project/EPPlusSoftware/epplus7/build/artifacts
 
 
