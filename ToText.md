@@ -25,19 +25,21 @@ var format = new ExcelOutputTextFormat{
 };
 var content = sheet.Cells["A1:B2"].ToText(format);
 ```
-The ExcelOutputTextFormat has the following properties:
-- **Delimiter** (char) - Delimiter character. Default is comma.
-- **TextQualifier** (char) - A character that encapsulates text. Default is not TextQualifier (\0).
-- **EOL** (string) - End of line characters. Default is CRLF.
-- **Culture** (CultureInfo) - Culture used when parsing cell values. Default is CultureInfo.InvariantCulture.
-- **SkipLinesBeginning** (int) - Number of lines skpped in the beginning.
-- **SkipLinesEnd** (int) - Number of lines skipped at the end.
-- **Encoding** (Encoding) - Only used when reading/writing files from disk using a FileInfo object. Default is ASCII.
-- **Header** - A text written at the start of the content
-- **Footer** - A text written at the end of the content
-- **FirstRowIsHeader** (bool) - First row of the range contains the headers. All header cells will be treated as strings.
-- **UseCellFormat** (bool) - Use the cells Text property with the applied culture. This only applies to columns with no format set in the Formats collection. If _SkipLinesBeginning_ (see above) is larger than zero, headers will still be read from the first row in the range. If a _TextQualifier_ (see above) is set, non numeric and date columns will be wrapped with the TextQualifier.
-- **Formats** (string[]) - A specific .NET format for the column. Format is applied with the used culture. For a text column use $ as format.
-- **DecimalSeparator** (string) - Decimal separator, if other than the used culture.
-- **ThousandsSeparator** (string) - Thousands separator, if other than the used culture
-- **EncodedTextQualifiers** - What to replace the TextQualifier with inside a text when TextQualifier is set. Default is two TextQualifier characters, for example " is replaced with "".
+
+|Property |Datatype |Default value |Description |
+|:----|:----|:----|:----|
+|`Delimiter` |`char`|`,` (comma)| Delimiter character |
+|`TextQualifier`|`char`|`\0` (null)|A character that encapsulates text|
+|`EOL`|`string`|`CRLF`|End of line characters|
+|`Culture`|`CultureInfo`|`CultureInfo.InvariantCulture`|Culture used when parsing cell values|
+|`SkipLinesBeginning`|`int`|0|Number of lines skipped at the end|
+|`SkipLinesEnd`|`int`|0|Number of lines skipped at the end|
+|`Encoding`|`Encoding`|ASCII|Only used when reading/writing files from disk using a FileInfo object|
+|`Header`|`string`||A text written at the start of the content|
+|`Footer`|`string`||A text written at the start of the content|
+|`FirstRowIsHeader`|`bool`||First row of the range contains the headers. All header cells will be treated as strings|
+|`UseCellFormat`|`bool`||Use the cells Text property with the applied culture. This only applies to columns with no format set in the Formats collection. If `SkipLinesBeginning` (see above) is larger than zero, headers will still be read from the first row in the range. If a `TextQualifier` (see above) is set, non numeric and date columns will be wrapped with the TextQualifier.|
+|`Formats`|`string[]`||A specific .NET format for the column. Format is applied with the used culture. For a text column use $ as format.|
+|`DecimalSeparator`|`string`||Decimal separator, if other than the used culture.|
+|`ThousandsSeparator`|`string`||Thousands separator, if other than the used culture|
+|`EncodedTextQualifier`|||What to replace the TextQualifier with inside a text when TextQualifier is set. Default is two TextQualifier characters, for example " is replaced with ""|
