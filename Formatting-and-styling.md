@@ -17,12 +17,12 @@ To see the some real code showing cell access and styling, look into the sample 
 
 You can also create your own named styles, using the Workbook.Style.CreateNamedStyle method and the ExcelRange.StyleName property. As shown in [Sample 3.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/03-Styling/04-Create a file system report>) or [Sample 3.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/03-Styling/04-Create a file system report>)...
 ```C#      
-            //Add a HyperLink to the statistics sheet. 
-            var namedStyle = pck.Workbook.Styles.CreateNamedStyle("HyperLink");  
-            namedStyle.Style.Font.UnderLine = true;
-            namedStyle.Style.Font.Color.SetColor(Color.Blue);
-            ws.Cells["K13"].Hyperlink = new ExcelHyperLink("Statistics!A1", "Statistics");
-            ws.Cells["K13"].StyleName = "HyperLink";
+//Add a HyperLink to the statistics sheet. 
+var namedStyle = pck.Workbook.Styles.CreateNamedStyle("HyperLink");  
+namedStyle.Style.Font.UnderLine = true;
+namedStyle.Style.Font.Color.SetColor(Color.Blue);
+ws.Cells["K13"].Hyperlink = new ExcelHyperLink("Statistics!A1", "Statistics");
+ws.Cells["K13"].StyleName = "HyperLink";
 ```
 
 ## Number formats
