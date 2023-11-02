@@ -1,5 +1,5 @@
 ## Charts
-EPPlus 5 supports over 100 new chart styles introduced in Excel 2016. These styles can be easily set by the new StyleManager either using the ePresetChartStyle enum or the Excel ChartStyle number. 
+**EPPlus 5 supports over 100 new chart styles introduced in Excel 2016. These styles can be easily set by the new `StyleManager` either using the `ePresetChartStyle` enum or the Excel ChartStyle number.**
 ```CSharp
 //Add a column chart
 var chart = ws.Drawings.AddBarChart("column3dChart", eBarChartType.ColumnClustered3D);
@@ -11,4 +11,6 @@ chart.Title.Text = "Column Chart 3D";
 //Set style 9 and Colorful Palette 3
 chart.StyleManager.SetChartStyle(ePresetChartStyle.Bar3dChartStyle9, ePresetChartColors.ColorfulPalette3);
 ```
+
+## See also
 See [Sample 5.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings charts and themes/03-Charts and themes>) or [[Sample 5.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/05-Drawings charts and themes/03-Charts and themes>)
