@@ -28,18 +28,18 @@ var content = sheet.Cells["A1:B2"].ToText(format);
 
 |Property |Datatype |Default value |Description |
 |:----|:----|:----|:----|
-|`Delimiter` |`char`|`,` (comma)| Delimiter character |
-|`TextQualifier`|`char`|`\0` (null)|A character that encapsulates text|
-|`EOL`|`string`|`CRLF`|End of line characters|
+|`Delimiter` |`char`|`','` (comma)| Delimiter character |
+|`TextQualifier`|`char`|`'\0'` (null)|A character that encapsulates text|
+|`EOL`|`string`|`"\r\n"`|End of line characters|
 |`Culture`|`CultureInfo`|`CultureInfo.InvariantCulture`|Culture used when parsing cell values|
 |`SkipLinesBeginning`|`int`|0|Number of lines skipped at the end|
 |`SkipLinesEnd`|`int`|0|Number of lines skipped at the end|
-|`Encoding`|`Encoding`|ASCII|Only used when reading/writing files from disk using a FileInfo object|
-|`Header`|`string`||A text written at the start of the content|
-|`Footer`|`string`||A text written at the start of the content|
-|`FirstRowIsHeader`|`bool`||First row of the range contains the headers. All header cells will be treated as strings|
-|`UseCellFormat`|`bool`||Use the cells `Text` property with the applied culture. This only applies to columns with no format set in the `Formats` collection. If `SkipLinesBeginning` (see above) is larger than zero, headers will still be read from the first row in the range. If a `TextQualifier` (see above) is set, non numeric and date columns will be wrapped with the TextQualifier.|
-|`Formats`|`string[]`||A specific .NET format for the column. Format is applied with the used culture. For a text column use $ as format.|
-|`DecimalSeparator`|`string`||Decimal separator, if other than the used culture.|
-|`ThousandsSeparator`|`string`||Thousands separator, if other than the used culture|
-|`EncodedTextQualifier`|||What to replace the TextQualifier with inside a text when TextQualifier is set. Default is two TextQualifier characters, for example " is replaced with ""|
+|`Encoding`|`Encoding`|`Encoding.ASCII`|Only used when reading/writing files from disk using a FileInfo object|
+|`Header`|`string`|`null`|A text written at the start of the content|
+|`Footer`|`string`|`null`|A text written at the start of the content|
+|`FirstRowIsHeader`|`bool`|`true`|First row of the range contains the headers. All header cells will be treated as strings|
+|`UseCellFormat`|`bool`|`true`|Use the cells `Text` property with the applied culture. This only applies to columns with no format set in the `Formats` collection. If `SkipLinesBeginning` (see above) is larger than zero, headers will still be read from the first row in the range. If a `TextQualifier` (see above) is set, non numeric and date columns will be wrapped with the TextQualifier.|
+|`Formats`|`string[]`|`null`|A specific .NET format for the column. Format is applied with the used culture. For a text column use $ as format.|
+|`DecimalSeparator`|`string`|`null`|Decimal separator, if other than the used culture.|
+|`ThousandsSeparator`|`string`|`null`|Thousands separator, if other than the used culture|
+|`EncodedTextQualifier`|`string`|`null`|What to replace the TextQualifier with inside a text when TextQualifier is set. Default is two TextQualifier characters, for example " is replaced with ""|
