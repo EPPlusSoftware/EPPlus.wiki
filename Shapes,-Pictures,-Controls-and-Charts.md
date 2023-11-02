@@ -52,8 +52,7 @@ pic.Effect.SetPresetSoftEdges(ePresetExcelSoftEdgesType.SoftEdge5Pt);
 * webp
 
 ## Charts
-Supports all Excel 2019 chart types with modern chart styling.
-See this [list of supported charts](Supported-Charts) and [our charts samples](Chart-samples).
+EPPlus supports all Excel 2019 chart types with modern chart styling. See this [list of supported charts](Supported-Charts) and [our charts samples](Chart-samples).
 
 ### Example 1 - add a Pie chart
 To add a chart use the `AddChart` method or even better its typed variant...
