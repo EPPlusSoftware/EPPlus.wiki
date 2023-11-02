@@ -27,6 +27,7 @@ A databar:
 var cfDatabar = sheet.ConditionalFormatting.AddDatabar("A1:B5", Color.Red);
 
 cfDatabar.FillColor.Theme = eThemeSchemeColor.Accent1;
+cfDatabar.BorderColor.SetColor(eThemeSchemeColor.Accent2);
 ```
 
 A ThreeColorScale:
