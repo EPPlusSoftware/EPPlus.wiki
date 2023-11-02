@@ -1,6 +1,6 @@
 ## Shapes, Pictures, Controls and Charts
-Shapes, Pictures, Form Controls and Charts are all added via the Drawings collection of the ExcelWorksheet class.
-EPPlus 5 supports several new [styling features](Styling-Charts) for Drawing objects like shadows, glows, blurs and 3D effects.
+Shapes, Pictures, Form Controls and [Charts](#charts) are all added via the `Drawings` collection of the ExcelWorksheet class.
+EPPlus 5 and up supports several new [styling features](Styling-Charts) for Drawing objects like shadows, glows, blurs and 3D effects.
 For example 
 ```C#
 //Add the textbox
