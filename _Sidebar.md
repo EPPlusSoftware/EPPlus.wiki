@@ -74,6 +74,7 @@
    * [Styling Charts](Styling-Charts)
    * [Using chart templates](Using-chart-templates)
    * [Supported Charts](Supported-Charts)
+   * [Chart samples](Chart-samples)
    * [Form Controls](Form-Controls)
 * [Sparklines](Sparklines)
 ### Tables & Pivot Tables
