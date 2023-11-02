@@ -128,3 +128,6 @@ using (var package = new ExcelPackage(excelFile)))
 The resulting worksheet will look like this:
 
 ![LoadFromDictionaries6](Images/ImportExport/LoadFromDictionaries6.png)
+
+## See also
+[Sample 2.1 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/02-Import%20and%20export/01-Load%20data%20from%20collection/LoadingDataWithDynamicObjects.cs) or [Sample 2.1 (Vb)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/02-Import%20and%20export/01-Load%20data%20from%20collection/LoadingDataWithDynamicObjects.vb)
