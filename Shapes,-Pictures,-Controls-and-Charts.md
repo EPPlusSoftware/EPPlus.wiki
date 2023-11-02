@@ -84,7 +84,7 @@ EPPlus supports adding images from a file, a stream or via an image object.
 
 ## Charts
 Supports all Excel 2019 chart types with modern chart styling.
-Also see [Supported-Charts](Supported-Charts)  
+See this [list of supported charts](Supported-Charts) and [our charts samples](Chart-samples).
 
 ## Form Controls
 From EPPlus 5.5 adding, removing and modifying form controls is supported.  
