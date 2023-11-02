@@ -18,14 +18,14 @@ var content = sheet.Cells["A1:B2"].ToText();
 ```
 The value of the string content will be "1,2\r\n3,4";
 ### ExcelOutputTextFormat
-An instance of this class can be sent in as a parameter to the ToText method.
+An instance of this class can be sent in as a parameter to the `ToText` method.
 ```csharp
 var format = new ExcelOutputTextFormat{
     TextQualifier = '\''
 };
 var content = sheet.Cells["A1:B2"].ToText(format);
 ```
-
+The ExcelOutputTextFormat class has the following properties:
 |Property |Datatype |Default value |Description |
 |:----|:----|:----|:----|
 |`Delimiter` |`char`|`','` (comma)| Delimiter character |
