@@ -17,6 +17,9 @@ pieChart.DataLabel.ShowPercent = true;
 pieChart.DataLabel.ShowLeaderLines = true;
 pieChart.Legend.Remove();
 ```
+
+![Piechart](Images/Charts/Piechart1.png)
+
 ### Example 2 - add a Sunburst chart
 From EPPlus 5.2, all chart types are supported, even newer types like Sunburst Charts and Region Maps. 
 
