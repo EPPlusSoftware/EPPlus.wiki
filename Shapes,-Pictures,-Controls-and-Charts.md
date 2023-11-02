@@ -103,7 +103,8 @@ Supported form controls are:
 * Scroll Bars
 * Labels
 * Group Boxes
-For controls can be linked to a cell or connected to a macro. See [Form-Controls](Form-Controls) for more details
+
+Form controls can be linked to a cell or connected to a macro. See [Form-Controls](Form-Controls) for more details
 
 ## See also
 For more details have a look at sample 5 in the sample project [Sample 5-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings charts and themes>) or [Sample 5-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/05-Drawings charts and themes>).
