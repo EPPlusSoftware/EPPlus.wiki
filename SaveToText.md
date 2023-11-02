@@ -1,4 +1,4 @@
-**This method exports a range in a worksheet to a csv file. You can configure the format of the file content by using the ExcelOutputTextFormat class as input parameter. This method generates the same output as the [[ToText]] method, but sends the output to a file instead of a string. You can also let the method send its output to any Stream of your choice.**
+**This method exports a range in a worksheet to a text file (*.csv, *.txt, etc). You can configure the format of the file content by using the ExcelOutputTextFormat class as input parameter. This method generates the same output as the [[ToText]] method, but sends the output to a file instead of a string. You can also let the method send its output to any Stream of your choice.**
 
 ### Basic usage
 Lets create a worksheet and add some values to the cells:
@@ -38,7 +38,7 @@ The `ExcelOutputTextFormat` class has the following properties:
 |`Culture`|`CultureInfo`|`CultureInfo.InvariantCulture`|Culture used when parsing cell values|
 |`SkipLinesBeginning`|`int`|0|Number of lines skipped at the end|
 |`SkipLinesEnd`|`int`|0|Number of lines skipped at the end|
-|`Encoding`|`Encoding`|`Encoding.ASCII`|Only used when reading/writing files from disk using a FileInfo object|
+|`Encoding`|`Encoding`|`Encoding.ASCII`|Only used when reading/writing files from disk using a `FileInfo` object|
 |`Header`|`string`|`null`|A text written at the start of the content|
 |`Footer`|`string`|`null`|A text written at the start of the content|
 |`FirstRowIsHeader`|`bool`|`true`|First row of the range contains the headers. All header cells will be treated as strings|
@@ -46,4 +46,4 @@ The `ExcelOutputTextFormat` class has the following properties:
 |`Formats`|`string[]`|`null`|A specific .NET format for the column. Format is applied with the used culture. For a text column use $ as format.|
 |`DecimalSeparator`|`string`|`null`|Decimal separator, if other than the used culture.|
 |`ThousandsSeparator`|`string`|`null`|Thousands separator, if other than the used culture|
-|`EncodedTextQualifier`|`string`|`null`|What to replace the TextQualifier with inside a text when TextQualifier is set. Default is two TextQualifier characters, for example " is replaced with ""|
+|`EncodedTextQualifier`|`string`|`null`|What to replace the `TextQualifier` with inside a text when `TextQualifier` is set. Default is two TextQualifier characters, for example " is replaced with ""|
