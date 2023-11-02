@@ -37,3 +37,6 @@ sparklineStacked.Negative = true;
 sparklineStacked.ColorNegative.SetColor(Color.Blue);
 ```
 ![Sparklines](Images/Sparklines/Sparklines.PNG)
+
+## See also
+[Sample 5.4 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings%20charts%20and%20themes/04-Sparklines) or [Sample 5.4 (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/05-Drawings%20charts%20and%20themes/04-Sparklines)
