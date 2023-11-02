@@ -70,12 +70,14 @@
 * [Working with slicers](working-with-slicers)
 * [Working with External Workbooks](External-links)
 ### Charts & Drawing objects
-* [Shapes, Pictures, Controls and Charts](Shapes,-Pictures,-Controls-and-Charts)
+* [Shapes](Shapes)
+* [Pictures](Pictures)
+* [Charts](Charts)
    * [Styling Charts](Styling-Charts)
    * [Using chart templates](Using-chart-templates)
    * [Supported Charts](Supported-Charts)
    * [Chart samples](Chart-samples)
-   * [Form Controls](Form-Controls)
+* [Form Controls](Form-Controls)
 * [Sparklines](Sparklines)
 ### Tables & Pivot Tables
 * [Tables](Tables)
