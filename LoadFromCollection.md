@@ -74,7 +74,7 @@ The [TableStyles enum](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src
 The default behaviour of the LoadFromCollection method is to replace underscores with a space - "My_property" will be "My property". But there are a few options to configure this.
 
 ### Attributes ###
-If you decorate the members of your class with the _System.ComponentModel.DescriptionAttribute_ the value of this attribute will be used instead of the name of the property. If this attribute is not present EPPlus will look for the _System.ComponentModel.DisplayNameAttribute_. If none of this is present it will use the default behaviour (see above).
+If you decorate the members of your class with the `System.ComponentModel.DescriptionAttribute` the value of this attribute will be used instead of the name of the property. If this attribute is not present EPPlus will look for the `System.ComponentModel.DisplayNameAttribute`. If none of this is present it will use the default behaviour (see above).
 
 ```csharp
 public class MyClass
@@ -96,7 +96,7 @@ sheet.Cells["C1"].LoadFromCollection(items, c => {
     c.HeaderParsingType = HeaderParsingTypes.CamelCaseToSpace;;
 });
 ```
-If you set HeaderParsingType to _HeaderParsingTypes.Preserve_ the header will be exactly like the member name. If you set it to _HeaderParsingTypes.CamelCaseToSpace_ it will put a space before each capital letter in the property name ("MyProperty" to "My Property").
+If you set `HeaderParsingType` to `HeaderParsingTypes.Preserve` the header will be exactly like the member name. If you set it to `HeaderParsingTypes.CamelCaseToSpace` it will put a space before each capital letter in the property name ("MyProperty" to "My Property").
 
 ## Filtering members ##
 The default behaviour is to import all members of a class, but you can specify which members to import with the Members argument. See the following example:
@@ -122,7 +122,7 @@ sheet.Cells["C1"].LoadFromCollection(items, c => {
 });
 ```
 ## Hyperlinks ##
-From EPPlus version 5.6.1 a class exposing an property of type `Uri` or `ExcelHyperLink` will set the hyperlink property for cells in that column.  
+From EPPlus version 5.6.1 a class exposing an property of type `System.Uri` or `OfficeOpenXml.ExcelHyperLink` will set the hyperlink property for cells in that column.  
 This example shows how to add a 'Mail To' property, setting the displayed text to the Name:
 ```csharp
 public ExcelHyperLink MailTo
@@ -135,7 +135,7 @@ public ExcelHyperLink MailTo
     }
 }
 ```
-The ExcelHyperLink class can also be used to create links to cells inside the workbook.
+The `ExcelHyperLink` class can also be used to create links to cells inside the workbook.
 
 To add a column with url's, just create a property of type `Uri` in your class:
 ```csharp
