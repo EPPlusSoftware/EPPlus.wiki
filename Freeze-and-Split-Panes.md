@@ -2,7 +2,7 @@ In Excel you can Freeze or Split the worksheet in separate panes to either freez
 To freeze a row/column to fix the the headings you use the `worksheet.View.FreezePanes` method.
 
 ## Freeze panes
-This sample is taken from Sample 3.4. See [Sample 3.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/03-Styling/04-Create a file system report>) or [Sample 3.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/03-Styling/04-Create a file system report>) :
+This sample is taken from Sample 3.4. See [Sample 3.4-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/03-Styling/04-Create%20a%20file%20system%20report) or [Sample 3.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/03-Styling/04-Create a file system report>) :
 ```C#
 //Headers
 ws.Cells["B1"].Value = "Name";
@@ -32,3 +32,6 @@ ws.View.SplitPanes(4, 0);
 ```
 
 ![SplitPanes4](Images/SplitPanes4_0.PNG)
+
+## See also
+[Sample 3.4 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/03-Styling/04-Create%20a%20file%20system%20report) or [Sample 3.4 (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/03-Styling/04-Create%20a%20file%20system%20report)
