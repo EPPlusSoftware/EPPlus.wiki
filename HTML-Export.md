@@ -64,33 +64,33 @@ settings.AdditionalTableClassNames.Add("table-borderless");
 Via the Settings property on the exporter you can control how the html is exported. This class has the following properties:
 | Property                | Data type        | Default value          | Description            |
 |:------------------------|:-----------------|:-----------------------|:-----------------------|
-|TableId                  | string           | null                   | id of the table html element |
-|Minify                   | bool             | true                   | If true the html will not contain indents and linebreaks.|
-|HiddenRows               | eHiddenState     |Exclude    | Controls how hidden cells are exported. One of the following: `Exclude`, `IncludeButHide`, `Include`|
-| HorizontalAlignmentWhenGeneral|eHtmlGeneral-AlignmentHandling | CellDataType | Controls alignment when a cells style is set to General. One of the following: `DontSet`, `ColumnDataType` (if the cell value data type is numeric or date, alignment will be right otherwise left), `CellDataType` (if the cell value data type is numeric or date, alignment will be right otherwise left)|
-|Accessibility            | AccessibilitySettings| N/A                | See [Accessibility attributes](#accessibility-attributes) below |
-|AdditionalTableClassNames | List<string>   | The list is empty       | Here you can add additional class names that will be added to the exported tables class attribute |
-|Culture                 | CultureInfo      |CurrentCulture|The culture used when formatting the cell output.|
-|Encoding                | Encoding|Encoding.UTF8          | Encoding for the output |
-|SetColumnWidth          |bool                |false                  | Set the column width for columns in the table via the columngroup/col element. Columns with the default width will have the default column width class set. Columns with custom column width will have the width set directly via the style attribute.|
-|SetRowHeight            |bool                 |false                 |Set the row height for rows in the table. Rows with the default height will have the default row height class set. Rows with custom row height will have the height set directly via the style attribute.|
-|StyleClassPrefix        |string               |epp-                  |Prefix for style classes added by EPPlus.
-|CellStyleClassName      |string               |s                     |Then name used for cell style css classes. Cell style css classes will be named `{StyleClassPrefix}{CellStyleClassName}{index}`|
-|IncludePictures         |bool                 |false                 |If pictures in cells should be included |
-|IncludeCssClassNames    |bool                 |true                  |If true the exported html will include css class names that refers to exported css.|
-|RenderDataAttributes    |bool                 |true                  |If true raw cell data values will be included in the [data-value](#data-value) attribute|
-|RenderDataTypes         |bool                 |true                  |If true data types will be included in the [data-datatype](#data-datatype) attribute|
+|`TableId`                  | `string`           | `null`                   | id of the table html element |
+|`Minify`                   | `bool`             | `true`                   | If true the html will not contain indents and linebreaks.|
+|`HiddenRows`               | `eHiddenState`     |`Exclude`    | Controls how hidden cells are exported. One of the following: `Exclude`, `IncludeButHide`, `Include`|
+| `HorizontalAlignmentWhenGeneral`|eHtmlGeneral-AlignmentHandling | CellDataType | Controls alignment when a cells style is set to General. One of the following: `DontSet`, `ColumnDataType` (if the cell value data type is numeric or date, alignment will be right otherwise left), `CellDataType` (if the cell value data type is numeric or date, alignment will be right otherwise left)|
+|`Accessibility`            | `AccessibilitySettings`| N/A                | See [Accessibility attributes](#accessibility-attributes) below |
+|`AdditionalTableClassNames` | `List<string>`   | The list is empty       | Here you can add additional class names that will be added to the exported tables class attribute |
+|`Culture`                 | `CultureInfo`      |CurrentCulture|The culture used when formatting the cell output.|
+|`Encoding`                | `Encoding`|`Encoding.UTF8`          | Encoding for the output |
+|`SetColumnWidth`          |`bool`                |`false`                  | Set the column width for columns in the table via the columngroup/col element. Columns with the default width will have the default column width class set. Columns with custom column width will have the width set directly via the style attribute.|
+|`SetRowHeight`            |`bool`                 |`false`                 |Set the row height for rows in the table. Rows with the default height will have the default row height class set. Rows with custom row height will have the height set directly via the style attribute.|
+|`StyleClassPrefix`        |`string`               |epp-                  |Prefix for style classes added by EPPlus.
+|`CellStyleClassName`      |`string`               |s                     |The name used for cell style css classes. Cell style css classes will be named `{StyleClassPrefix}{CellStyleClassName}{index}`|
+|`IncludePictures`         |`bool`                 |`false`                 |If pictures in cells should be included |
+|`IncludeCssClassNames`    |`bool`                 |`true`                  |If true the exported html will include css class names that refers to exported css.|
+|`RenderDataAttributes`    |`bool`                 |`true`                  |If true raw cell data values will be included in the [data-value](#data-value) attribute|
+|`RenderDataTypes`         |`bool`                 |`true`                  |If true data types will be included in the [data-datatype](#data-datatype) attribute|
 
 ## Exporter.Settings.Css
 Settings controling the css output.
 | Property                | Data type        | Default value          | Description            |
 |:------------------------|:-----------------|:-----------------------|:-----------------------|
-|CssExclude               |CssExclude        |                        |Properties to exclude specific styles from the css.|
-|AdditionalCssElements    |Dictionary<string,string>|empty            |Add additional css elements to the default table style. For example                 `exporter.Settings.Css.AdditionalCssElements.Add("font-family", "verdana");`|
-|IncludeSharedClasses     |bool              |true                    |If the css should include shared styles used for the exported table.|
-|IncludeNormalFont        |bool              |true                    |If the normal font name and size should be included in the css for the table.|
-|IndentValue              |float             |2                       |The value for indented cells.|
-|IndentUnit               |string            |em                      |The unit for indented cells.|
+|`CssExclude`               |`CssExclude `       |                        |Properties to exclude specific styles from the css.|
+|`AdditionalCssElements `   |`Dictionary<string,string>`|empty            |Add additional css elements to the default table style. For example                 `exporter.Settings.Css.AdditionalCssElements.Add("font-family", "verdana");`|
+|`IncludeSharedClasses`     |`bool`              |`true`                    |If the css should include shared styles used for the exported table.|
+|`IncludeNormalFont`        |`bool`              |`true`                    |If the normal font name and size should be included in the css for the table.|
+|`IndentValue`             |`float`             |2                       |The value for indented cells.|
+|`IndentUnit`               |`string`            |em                      |The unit for indented cells.|
 ## Exporter.Settings.Pictures
 Pictures/images are not exported per default, but this can be enabled like this:
 ```csharp
@@ -101,12 +101,12 @@ The `ePictureInclude` enum has three members: `Exclude` (pictures will not be in
 Here are the parameters you can set via the Exporter.Settings.Picture property.
 | Property                | Data type        | Default value          | Description            |
 |:------------------------|:-----------------|:-----------------------|:-----------------------|
-|Include                  |ePictureInclude   |Exclude                 |Sets if and how pictures should be included.|
-|Position                 |ePicturePosition  |Relative                |Possible values: `DontSet`, `Absolute` or `Relative`|
-|AddMarginTop             |bool              |false                   |If the margin in pixels from the left corner should be used.|
-|AddMarginLeft            |bool              |false                   |If the margin in pixels from the top corner should be used|
-|KeepOriginalSize         |bool              |false                   |If set to true the original size of the image is used, otherwise the size in the workbook is used|
-|CssExclude               |PictureCssExclude |N/A                     |With this property you can exclude certain parts from the exported css, such as border and alignment|
+|`Include`                  |`ePictureInclude`   |`Exclude`                 |Sets if and how pictures should be included.|
+|`Position`                 |`ePicturePosition`  |`Relative`                |Possible values: `DontSet`, `Absolute` or `Relative`|
+|`AddMarginTop`             |`bool`              |`false`                   |If the margin in pixels from the left corner should be used.|
+|`AddMarginLeft`            |`bool`              |`false`                   |If the margin in pixels from the top corner should be used|
+|`KeepOriginalSize`         |`bool`              |`false`                   |If set to true the original size of the image is used, otherwise the size in the workbook is used|
+|`CssExclude`               |`PictureCssExclude` |N/A                     |With this property you can exclude certain parts from the exported css, such as border and alignment|
 ## The data-* attributes
 In html you can add [custom attributes](https://developer.mozilla.org/en-US/docs/Learn/HTML/Howto/Use_data_attributes) that is prefixed with "data-". In EPPlus we have added two attributes to the exported table elements: _data-value_ and _data-datatype_.
 
@@ -162,14 +162,19 @@ If you don't want to include accessibility attributes in the html set the below 
 ```csharp
 exporter.Settings.Accessibility.TableSettings.AddAccessibilityAttributes = false;
 ```
-Via the exporter's Settings.Accessibility.TableSettings property you can set the following attributes:
+Via the exporter's `Settings.Accessibility.TableSettings` property you can set the following attributes:
 | EPPlus attribute                 | Html attribute          | Html element           | Default value    |
 |:-------------------------------|:--------------------------|:-----------------------|:-----------------|
-|AriaLabel                       | aria-label                | table                  |null               |
-|AriaLabelledBy                  | aria-labelledby           | table                  |null               |
-|AriaDescribedBy                 | aria-describedby          | table                  |null               |
-|TableRole                       | role                      | table                  |table              |
-|TheadRole                       | role                      | table.thead            |rowgroup           |
-|TbodyRole                       | role                      | table.tbody            |rowgroup           |
-|TfootRole                       | role                      | table.tfoot            |rowgroup           |
-|TableHeaderCellRole             | role                      | table.thead.tr.th      |columnheader       |
+|`AriaLabel`                       | aria-label                | table                  |null               |
+|`AriaLabelledBy`                  | aria-labelledby           | table                  |null               |
+|`AriaDescribedBy`                 | aria-describedby          | table                  |null               |
+|`TableRole`                       | role                      | table                  |table              |
+|`TheadRole `                      | role                      | table.thead            |rowgroup           |
+|`TbodyRole`                       | role                      | table.tbody            |rowgroup           |
+|`TfootRole`                       | role                      | table.tfoot            |rowgroup           |
+|`TableHeaderCellRole`             | role                      | table.thead.tr.th      |columnheader       |
+
+## See also
+[Sample 2.5 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import%20and%20export/05-Export%20to%20html) and [Sample 2.5 (VB.NET)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import%20and%20export/05-Export%20to%20html)
+
+[EPPlus Web samples](https://samples.epplussoftware.com/HtmlExport/)
