@@ -1,11 +1,11 @@
-**This method loads data from a collection of IDictionary<string, object> or [ExpandoObject](https://docs.microsoft.com/en-us/dotnet/api/system.dynamic.expandoobject) (which implements the IDictionary<string, object> interface) into a spreadsheet.**
+**This method loads data from a collection of `IDictionary<string, object>` or [`ExpandoObject`](https://docs.microsoft.com/en-us/dotnet/api/system.dynamic.expandoobject) (which implements the `IDictionary<string, object>` interface) into a spreadsheet.**
 
 **The LoadFromDictionaries method is available from version 5.2.1 and higher. You can see this method in action in our [Blazor sample](https://samples.epplussoftware.com/BlazorSamples/Sample1)**
 
 ### Basic usage
 The main purpose of this method is to support IEnumerables of ExpandoObjects, so that it what we will use in these examples. But you can also create your own dictionaries to load the data.
 
-First, let us create a list of System.Dynamic.ExpandoObject's:
+First, let us create a list of `System.Dynamic.ExpandoObject`:
 
 ```csharp
 dynamic o1 = new ExpandoObject();
@@ -22,7 +22,7 @@ var items = new List<ExpandoObject>()
     o2
 };
 ```
-Now we can import these objects to a spreadsheet using the LoadFromDictionaries method.
+Now we can import these objects to a spreadsheet using the `LoadFromDictionaries` method.
 
 ```csharp
 using (var package = new ExcelPackage())
@@ -32,7 +32,7 @@ using (var package = new ExcelPackage())
 }
 ```
 ### Headers
-By supplying the parameter PrintHeaders to the LoadFromDictionaries method you can add headers to the first row above the data. EPPlus will use the property names/Dictionary keys as header names.
+By supplying the parameter `PrintHeaders` to the LoadFromDictionaries method you can add headers to the first row above the data. EPPlus will use the property names/Dictionary keys as header names.
 ```csharp
 sheet.Cells["A1"].LoadFromDictionaries(items, c => c.PrintHeaders = true);
 ```
@@ -47,7 +47,7 @@ sheet.Cells["A1"].LoadFromDictionaries(_items, c =>
 ```
 
 ### TableStyle
-If you supply the parameter TableStyle EPPlus will create a table for the data in the worksheet. The TableStyles enum contains over [60 different table styles](Built-in-Table-styles) to choose from.
+If you supply the parameter `TableStyle` EPPlus will create a table for the data in the worksheet. The `TableStyles` enum contains over [60 different table styles](Built-in-Table-styles) to choose from.
 ```csharp
 sheet.Cells["A1"].LoadFromDictionaries(items, true, TableStyles.Dark1);
 // alternatively
