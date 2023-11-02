@@ -1,4 +1,4 @@
-EPPlus supports all Excel 2019 chart types with modern chart styling. See this [list of supported charts](Supported-Charts) and [our charts samples](Chart-samples).
+You can create/modify/remove all types of Excel charts with EPPlus. It supports all Excel 2019 chart types with modern chart styling.
 
 ### Example 1 - add a Pie chart
 To add a chart use the `AddChart` method or even better its typed variant (in this case `AddPieChart`).
