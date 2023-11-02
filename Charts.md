@@ -30,7 +30,9 @@ var ws = package.Workbook.Worksheets.Add("Sunburst & Treemap Chart");
 var range = await LoadSalesFromDatabase(connectionString, ws);
 
 var sunburstChart = ws.Drawings.AddSunburstChart("SunburstChart1");
-var sbSerie = sunburstChart.Series.Add(ws.Cells[2, 4, range.Rows, 4], ws.Cells[2, 1, range.Rows, 3]);
+var r1 = range.SkipRows(1).SkipColumns(3);
+var r2 = range.SkipRows(1).TakeColumns(3);
+var sbSerie = sunburstChart.Series.Add(r1, r2);
 sbSerie.HeaderAddress = ws.Cells["D1"];
 sunburstChart.SetPosition(1, 0, 6, 0);
 sunburstChart.SetSize(800, 800);
