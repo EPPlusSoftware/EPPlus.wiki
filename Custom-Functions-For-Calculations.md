@@ -27,16 +27,16 @@ Must be overridden from the `ExcelFunction` base class. This is where you write 
 
 |Argument |Type | Description |
 |:----|:----|:----|
-|arguments|List&lt;FunctionArgument&gt;|The arguments of the function. The `Value` property of the `FunctionArgument` argument class contains the argument.|
-|context|ParsingContext|Contains information about the ongoing calculation, such as the address of the cell in which your function is executing.|
+|arguments|`List<FunctionArgument>`|The arguments of the function. The `Value` property of the `FunctionArgument` argument class contains the argument.|
+|context|`ParsingContext`|Contains information about the ongoing calculation, such as the address of the cell in which your function is executing.|
 
 ### ArrayBehaviour
 Can be (virtual) overridden from the `ExcelFunction` base class. Use this property to indicate if your function can return an array. This property can have the following values:
 |Value| Description |
 |:----|:----|
-|None (default)|The function does not support arrays (returns single values only)|
-|Custom|The function supports arrays, but not according to any of the options in this enum. If a function returns this value should also implement the ExcelFunction.ConfigureArrayBehaviour(ArrayBehaviourConfig) function.|
-|FirstArgCouldBeARange|The function supports arrays and the first argument could be a range. No further configuration will be needed (as for the Custom option) and if the first argument is a range (ex. A1:C5) of cell values the function will be called once for each cell and the result will be an array of values.|
+|`None` (default)|The function does not support arrays (returns single values only)|
+|`Custom`|The function supports arrays, but not according to any of the options in this enum. If a function returns this value should also implement the ExcelFunction.ConfigureArrayBehaviour(ArrayBehaviourConfig) function.|
+|`FirstArgCouldBeARange`|The function supports arrays and the first argument could be a range. No further configuration will be needed (as for the Custom option) and if the first argument is a range (ex. A1:C5) of cell values the function will be called once for each cell and the result will be an array of values.|
 
 #### ConfigureArrayBehaviour
 Here is an example on how to configure a function where the first three arguments can be ranges/arrays:
