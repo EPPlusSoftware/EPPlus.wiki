@@ -12,7 +12,7 @@ using(var package = new ExcelPackage())
     sheet.Cells["B2"].Value = 4;
 }
 ```
-...and then call the ToText method:
+...and then call the `ToText` method:
 ```csharp
 var content = sheet.Cells["A1:B2"].ToText();
 ```
