@@ -36,7 +36,7 @@ sunburstChart.Legend.Position = eLegendPosition.Bottom;
 sbSerie.DataLabel.Add(true, true);
 sunburstChart.StyleManager.SetChartStyle(ePresetChartStyle.SunburstChartStyle3);
 ```
-![Sunburst](Images/Charts/Sunburst1.PNG)
+![SourceData](Images/Sparklines/SourceData.PNG)
 
 ## See also
 - [Styling charts](Styling-charts)
