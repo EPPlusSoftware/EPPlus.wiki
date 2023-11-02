@@ -15,6 +15,7 @@ pic.Effect.SetPresetShadow(ePresetExcelShadowType.OuterBottomRight);
 pic.Effect.OuterShadow.Distance = 10;
 pic.Effect.SetPresetSoftEdges(ePresetExcelSoftEdgesType.SoftEdge5Pt);
 ```
+![Landscape](Images/Pictures/Landscape1.png)
 ### The `ExcelImage` class
 From EPPlus 6, the `ExcelImage` class replaces all `System.Drawing.Common.Image` properties (see list above). 
 |Properties|Description
