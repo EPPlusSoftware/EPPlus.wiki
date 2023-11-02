@@ -2,6 +2,7 @@
 **[Shapes](#shapes), [Pictures](#pictures), [Form Controls](#form-controls) and [Charts](#charts) are all added via the `Drawings` collection of the ExcelWorksheet class.**
 **EPPlus 5 and up supports several new [styling features](Styling-Charts) for Drawing objects like shadows, glows, blurs and 3D effects.**
 
+---
 ## Shapes
 Supports adding 187 different types of shapes with multiple ways of formatting. 
 ### Example
@@ -15,6 +16,7 @@ shape.Effect.OuterShadow.Distance = 10;
 shape.Effect.SetPresetSoftEdges(ePresetExcelSoftEdgesType.SoftEdge5Pt);
 shape.Text = "This is a rectangular shape.";
 ```
+---
 ## Pictures
 EPPlus supports adding pictures/images from a file, a stream or via an image object. 
 
@@ -50,11 +52,12 @@ pic.Effect.SetPresetSoftEdges(ePresetExcelSoftEdgesType.SoftEdge5Pt);
 * svg
 * webp
 
+---
 ## Charts
 EPPlus supports all Excel 2019 chart types with modern chart styling. See this [list of supported charts](Supported-Charts) and [our charts samples](Chart-samples).
 
 ### Example 1 - add a Pie chart
-To add a chart use the `AddChart` method or even better its typed variant...
+To add a chart use the `AddChart` method or even better its typed variant (in this case `AddPieChart`).
 ```C#
 //Add the piechart
 var pieChart = worksheet.Drawings.AddPieChart("crtExtensionsSize", ePieChartType.PieExploded3D);
@@ -89,7 +92,7 @@ sunburstChart.Legend.Position = eLegendPosition.Bottom;
 sbSerie.DataLabel.Add(true, true);
 sunburstChart.StyleManager.SetChartStyle(ePresetChartStyle.SunburstChartStyle3);
 ```
-
+---
 ## Form Controls
 From EPPlus 5.5 adding, removing and modifying form controls is supported.  
 Supported form controls are:
