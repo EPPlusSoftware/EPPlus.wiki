@@ -39,5 +39,6 @@ sunburstChart.StyleManager.SetChartStyle(ePresetChartStyle.SunburstChartStyle3);
 
 ## See also
 - [Styling charts](Styling-charts)
+- [Using chart templates](Using-chart-templates)
 - [Chart samples](Chart-samples)
 - [List of supported charts](Supported-Charts)
