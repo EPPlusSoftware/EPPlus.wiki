@@ -8,7 +8,8 @@ var pieChart = worksheet.Drawings.AddPieChart("crtExtensionsSize", ePieChartType
 //Set top left corner to row 1 column 2
 pieChart.SetPosition(1, 0, 2, 0);
 pieChart.SetSize(400, 400);
-pieChart.Series.Add(ExcelRange.GetAddress(3, 2, row-1, 2), ExcelRange.GetAddress(3, 1, row-1, 1));
+// chartRange is the range used for the series, in this case ws.Cells["A3:B14]
+pieChart.Series.Add(chartRange.TakeSingleColumn(1), chartRange.TakeSingleColumn(0));
 
 pieChart.Title.Text = "Extension Size";
 //Set datalabels and remove the legend
