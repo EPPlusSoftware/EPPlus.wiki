@@ -19,4 +19,6 @@ colCompany.Filters.Add("Harber-Goldner");
 // ApplyFilter() will set the rows that don't match the filters to hidden.
 ws.AutoFilter.ApplyFilter();
 ```
+
+## See also
 See [Sample 4.2-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/04-Filters and validations/02-Filter>) or [Sample 4.2-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/04-Filters and validations/02-Filter>)
