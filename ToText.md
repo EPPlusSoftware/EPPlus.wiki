@@ -25,7 +25,7 @@ var format = new ExcelOutputTextFormat{
 };
 var content = sheet.Cells["A1:B2"].ToText(format);
 ```
-The ExcelOutputTextFormat class has the following properties:
+The `ExcelOutputTextFormat` class has the following properties:
 |Property |Datatype |Default value |Description |
 |:----|:----|:----|:----|
 |`Delimiter` |`char`|`','` (comma)| Delimiter character |
