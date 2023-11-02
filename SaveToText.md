@@ -12,7 +12,7 @@ using(var package = new ExcelPackage())
     sheet.Cells["B2"].Value = 4;
 }
 ```
-...and then call the SaveToText method:
+...and then call the `SaveToText` method:
 ```csharp
 // the output file
 var file = new FileInfo(@"c:\myCsvFile.txt");
