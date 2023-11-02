@@ -18,8 +18,8 @@ The outline can also be set to be on top or bellow a group of rows or to the lef
 This is set by the following methods on the `ExcelWorksheet`
 |Member|Description|
 |------|------------|
-|OutLineSummaryBelow|If true the expand/collapse buttons are below the row group, otherwise on-top.
-|OutLineSummaryRight|If true the expand/collapse buttons are to the right of the column group, otherwise to the left.
+|`OutLineSummaryBelow`|If true the expand/collapse buttons are below the row group, otherwise on-top.
+|`OutLineSummaryRight`|If true the expand/collapse buttons are to the right of the column group, otherwise to the left.
 
 Sample:
 ```C#
