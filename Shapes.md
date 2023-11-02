@@ -17,5 +17,6 @@ shape.TextAnchoringControl=false;
 shape.Effect.SetPresetShadow(ePresetExcelShadowType.OuterRight);
 shape.Effect.SetPresetGlow(ePresetExcelGlowType.Accent3_8Pt);
 ```
+![Shape](Images/Shapes/Shape1.png)
 ## See also
 [Sample 5.1 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings%20charts%20and%20themes/01-Shapes%20and%20images) or [Sample 5.1 (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/05-Drawings%20charts%20and%20themes/01-Shapes%20and%20images)
