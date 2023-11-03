@@ -50,7 +50,7 @@ All charts on a worksheet is stored in the `Drawings` collection. The `As` prope
 
 ```C#
 // As.Chart.Chart means that we cast all the charts to ExcelChart which is the common base class for all charts
-var charts = ws.Drawings.Where(x => x.DrawingType == eDrawingType.Chart).Select(x => x.As.Chart.Chart);
+var charts = worksheet.Drawings.Where(x => x.DrawingType == eDrawingType.Chart).Select(x => x.As.Chart.Chart);
 foreach(var chart in charts)
 {
     var name = chart.Name;
