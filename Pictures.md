@@ -4,6 +4,8 @@
 Pictures are added to worksheets via the `AddPicture` method, which is accessed via the `Drawings` property on `ExcelWorksheet`. This method has many overloads and returns an `ExcelPicture` instance. Via the properties of `ExcelPicture` you can set properties like size, border, fill and other effects.
 
 The `ExcelPicture` class also has an `Image` property that represents the actual image. See [the ExcelImage class](#the-excelimage-class) below.
+
+There are async versions of `AddPicture`, these are named `AddPictureAsync`.
 ### Example
 Adding a picture/image to the workbook will work in a very similar way as adding a [Shape](Shapes)
 ```C#
