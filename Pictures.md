@@ -1,5 +1,4 @@
-## Pictures
-EPPlus supports adding pictures/images from a file, a stream or via an image object. 
+EPPlus supports adding pictures/images from a file, a stream or via an `ExcelImage` object. 
 
 ### The AddPicture method
 Pictures are added to worksheets via the `AddPicture` method, which is accessed via the `Drawings` property on `ExcelWorksheet`. This method has many overloads and returns an `ExcelPicture` instance. Via the properties of `ExcelPicture` you can set properties like size, border, fill and other effects.
@@ -16,6 +15,15 @@ pic.Effect.OuterShadow.Distance = 10;
 pic.Effect.SetPresetSoftEdges(ePresetExcelSoftEdgesType.SoftEdge5Pt);
 ```
 ![Landscape](Images/Pictures/Landscape1.png)
+
+### Re-arrange vertically
+As with any other `Drawing` you can use the `SendToBack` and `BringToFront` methods to adjust how a Picture is located vertically compared with other `Drawings`.
+```C#
+pic.BringToFront();
+// or
+pic.SendToBack();
+```
+
 ### The `ExcelImage` class
 From EPPlus 6, the `ExcelImage` class replaces all `System.Drawing.Common.Image` properties (see list above).
 #### Properties
