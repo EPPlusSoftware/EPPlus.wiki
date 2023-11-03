@@ -1,4 +1,4 @@
-**EPPlus supports adding pictures/images from a file path, a `FileInfo` instance or a `Stream`. You can also add a hyperlink to a picture by supplying an `Uri` or an `ExcelHyperlink` to the `AddPicture` method.** 
+**EPPlus supports adding/modifying/removing pictures on worksheets. Pictures are accessed via `ExcelWorksheet`'s `Drawings` property and you can add them via a file path, a `FileInfo` instance or a `Stream`. You can also add a hyperlink to a picture by supplying an `Uri` or an `ExcelHyperlink` to the `AddPicture` method.** 
 
 ### The AddPicture method
 Pictures are added to worksheets via the `AddPicture` method, which is accessed via the `Drawings` property on `ExcelWorksheet`. This method has many overloads and returns an `ExcelPicture` instance. Via the properties of `ExcelPicture` you can set properties like size, border, fill and other effects.
