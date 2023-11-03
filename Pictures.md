@@ -35,7 +35,23 @@ pic.BringToFront();
 // or
 pic.SendToBack();
 ```
+### Remove a Picture
+You can remove a shape from a worksheet via the `Drawings.Remove` method.
 
+```C#
+// remove by instance
+var itemToRemove = worksheet.Drawings.Where(x => x.Name == "myPic").FirstOrDefault();
+if(itemToRemove != null)
+{
+    worksheet.Drawings.Remove(itemToRemove);
+}
+
+// remove by index
+worksheet.Drawings.Remove(0);
+
+// remove by name
+worksheet.Drawings.Remove("myPic");
+```
 ### The `ExcelImage` class
 From EPPlus 6, the `ExcelImage` class replaces all `System.Drawing.Common.Image` properties (see list above).
 #### Properties
