@@ -18,7 +18,7 @@ pic.Effect.SetPresetSoftEdges(ePresetExcelSoftEdgesType.SoftEdge5Pt);
 
 ### Read existing pictures
 ```C#
-var pics = ws.Drawings.Where(x => x.DrawingType == eDrawingType.Picture).Select(x => x.As.Picture);
+var pics = worksheet.Drawings.Where(x => x.DrawingType == eDrawingType.Picture).Select(x => x.As.Picture);
 foreach(var pic in pics)
 {
     var name = pic.Name;
