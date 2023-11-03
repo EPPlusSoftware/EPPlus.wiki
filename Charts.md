@@ -42,7 +42,27 @@ sunburstChart.Legend.Position = eLegendPosition.Bottom;
 sbSerie.DataLabel.Add(true, true);
 sunburstChart.StyleManager.SetChartStyle(ePresetChartStyle.SunburstChartStyle3);
 ```
+
 ![Sunburst](Images/Charts/Sunburst1.png)
+
+### Reading existing charts
+All charts on a worksheet is stored in the `Drawings` collection. The `As` properties on Drawing objects helps you to cast the Drawing to its specialized subclass.
+
+```C#
+// As.Chart.Chart means that we cast all the charts to ExcelChart which is the common base class for all charts
+var charts = ws.Drawings.Where(x => x.DrawingType == eDrawingType.Chart).Select(x => x.As.Chart.Chart);
+foreach(var chart in charts)
+{
+    var name = chart.Name;
+    var chartType = chart.ChartType;
+    if(chartType == eChartType.PieExploded3D)
+    {
+        var myPieChart = chart.As.Chart.PieChart;
+        var series = myPieChart.Series;
+    }
+    // etc
+}
+```
 
 ## See also
 - [Styling charts](Styling-charts)
