@@ -100,6 +100,8 @@ Here is a [good article](https://learn.microsoft.com/en-us/office/troubleshoot/e
 ### See also
 - [Circular references](Circular-references)
 - [Referencing tables in formulas](Referencing-tables-in-formulas)
+- [Dynamic array formulas](Dynamic-arrayformulas)
+- [Legacy array formulas](Legacy-arrayformulas)
 - [Supported functions](Supported-Functions)
 - [Implementing new or missing functions](Implementing-missing-or-new-Excel-functions)
 - [Function prefixes](Function-prefixes)
