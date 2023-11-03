@@ -1,4 +1,4 @@
-**This method exports a range in a worksheet to a text file (\*.csv, \*.txt, etc). You can configure the format of the file content by using the ExcelOutputTextFormat class as input parameter. This method generates the same output as the [[ToText]] method, but sends the output to a file instead of a string. You can also let the method send its output to any Stream of your choice.**
+**This method exports a range in a worksheet to a text file (\*.csv, \*.tsv, \*.txt, etc). You can configure the format of the file content by using the ExcelOutputTextFormat class as input parameter. This method generates the same output as the [[ToText]] method, but sends the output to a file instead of a string. You can also let the method send its output to any Stream of your choice.**
 
 ### Basic usage
 Lets create a worksheet and add some values to the cells:
