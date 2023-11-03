@@ -37,7 +37,7 @@ drawing.Font.Bold = true;
 drawing.Text = "Smiley With Pattern Fill";
 ```
 
-![Shape2](Images/Shapes/Shape2a.png)
+![Shape2](Images/Shapes/Shape2a.PNG)
 
 ### Read existing shapes
 The `Drawings` collection can contain different type of objects (beside Shapes it might also contain [Pictures](Pictures), [Charts](Charts) and [Form Controls](Form-Controls)).Here is how you can filter out the Shapes for a worksheet and cast them to the specialized `ExcelShape` type:
