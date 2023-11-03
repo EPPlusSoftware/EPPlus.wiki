@@ -16,6 +16,18 @@ pic.Effect.SetPresetSoftEdges(ePresetExcelSoftEdgesType.SoftEdge5Pt);
 ```
 ![Landscape](Images/Pictures/Landscape1.png)
 
+### Read existing pictures
+```C#
+var pics = ws.Drawings.Where(x => x.DrawingType == eDrawingType.Picture).Select(x => x.As.Picture);
+foreach(var pic in pics)
+{
+    var name = pic.Name;
+    var imageType = pic.Image.Type;
+    var width = pic.Image.Bounds.Width;
+    // etc
+}
+```
+
 ### Re-arrange vertically
 As with any other `Drawing` you can use the `SendToBack` and `BringToFront` methods to adjust how a Picture is located vertically compared with other `Drawings`.
 ```C#
