@@ -1,6 +1,6 @@
 ## Shapes
 Supports adding 187 different types of shapes with multiple ways of formatting. 
-### Add a Shape (textbox)
+### Example 1 - add a textbox
 ```C#
 var shape = ws.Drawings.AddShape("txtDesc", eShapeStyle.Rect);
 shape.SetPosition(1, 5, 6, 5);  //Position Row, RowOffsetPixels, Column, ColumnOffsetPixels
@@ -18,6 +18,26 @@ shape.Effect.SetPresetShadow(ePresetExcelShadowType.OuterRight);
 shape.Effect.SetPresetGlow(ePresetExcelGlowType.Accent3_8Pt);
 ```
 ![Shape](Images/Shapes/Shape1.png)
+
+### Example 2 - add a smiley face
+```C#
+//Drawing with a pattern fill
+drawing = worksheet.Drawings.AddShape("PatternFill", eShapeStyle.SmileyFace);
+drawing.SetPosition(0, 5, 4, 5);
+drawing.SetSize(250, 250);
+drawing.Fill.Style = eFillStyle.PatternFill;
+drawing.Fill.PatternFill.PatternType = eFillPatternStyle.DiagBrick;
+drawing.Fill.PatternFill.BackgroundColor.SetPresetColor(ePresetColor.Yellow);
+drawing.Fill.PatternFill.ForegroundColor.SetSystemColor(eSystemColor.GrayText);
+drawing.Border.Width = 2;
+drawing.Border.Fill.Style = eFillStyle.SolidFill;
+drawing.Border.Fill.SolidFill.Color.SetHslColor(90, 50, 25);
+drawing.Font.Fill.Color = Color.Black;
+drawing.Font.Bold = true;
+drawing.Text = "Smiley With Pattern Fill";
+```
+
+![Shape](Images/Shapes/Shape2.png)
 
 ### Read existing shapes
 The `Drawings` collection can contain different type of objects (beside Shapes it might also contain [Pictures](Pictures), [Charts](Charts) and [Form Controls](Form-Controls)).Here is how you can filter out the Shapes for a worksheet and cast them to the specialized `ExcelShape` type:
