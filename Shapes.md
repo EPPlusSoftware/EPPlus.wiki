@@ -1,4 +1,4 @@
-**EPPlus supports adding 187 different types of shapes (defined by the `eShapeStyle` enum) with multiple ways of formatting. **
+**EPPlus supports adding 187 different types of shapes (defined by the `eShapeStyle` enum) with multiple ways of formatting.**
 ### Example 1 - add a textbox
 ```C#
 var shape = ws.Drawings.AddShape("txtDesc", eShapeStyle.Rect);
