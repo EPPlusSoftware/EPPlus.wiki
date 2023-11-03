@@ -20,7 +20,7 @@ shape.Effect.SetPresetGlow(ePresetExcelGlowType.Accent3_8Pt);
 ![Shape](Images/Shapes/Shape1.png)
 
 ### Read existing shapes
-The Drawings collection can contain different type of objects (beside Shapes it might also contain [Pictures](Pictures), [Charts](Charts) and [Form Controls](Form-Controls)).Here is how you can filter out the Shapes for a worksheet and cast them to the specialized `ExcelShape` type:
+The `Drawings` collection can contain different type of objects (beside Shapes it might also contain [Pictures](Pictures), [Charts](Charts) and [Form Controls](Form-Controls)).Here is how you can filter out the Shapes for a worksheet and cast them to the specialized `ExcelShape` type:
 
 ```C#
 var shapes = worksheet.Drawings.Where(x => x.DrawingType == eDrawingType.Shape).Select(x => x.As.Shape);
