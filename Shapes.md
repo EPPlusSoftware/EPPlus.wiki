@@ -22,19 +22,19 @@ shape.Effect.SetPresetGlow(ePresetExcelGlowType.Accent3_8Pt);
 ### Example 2 - add a smiley face
 ```C#
 //Drawing with a pattern fill
-drawing = worksheet.Drawings.AddShape("PatternFill", eShapeStyle.SmileyFace);
-drawing.SetPosition(0, 5, 4, 5);
-drawing.SetSize(250, 250);
-drawing.Fill.Style = eFillStyle.PatternFill;
-drawing.Fill.PatternFill.PatternType = eFillPatternStyle.DiagBrick;
-drawing.Fill.PatternFill.BackgroundColor.SetPresetColor(ePresetColor.Yellow);
-drawing.Fill.PatternFill.ForegroundColor.SetSystemColor(eSystemColor.GrayText);
-drawing.Border.Width = 2;
-drawing.Border.Fill.Style = eFillStyle.SolidFill;
-drawing.Border.Fill.SolidFill.Color.SetHslColor(90, 50, 25);
-drawing.Font.Fill.Color = Color.Black;
-drawing.Font.Bold = true;
-drawing.Text = "Smiley With Pattern Fill";
+var shape = worksheet.Drawings.AddShape("PatternFill", eShapeStyle.SmileyFace);
+shape .SetPosition(0, 5, 4, 5);
+shape .SetSize(250, 250);
+shape .Fill.Style = eFillStyle.PatternFill;
+shape .Fill.PatternFill.PatternType = eFillPatternStyle.DiagBrick;
+shape .Fill.PatternFill.BackgroundColor.SetPresetColor(ePresetColor.Yellow);
+shape .Fill.PatternFill.ForegroundColor.SetSystemColor(eSystemColor.GrayText);
+shape .Border.Width = 2;
+shape .Border.Fill.Style = eFillStyle.SolidFill;
+shape .Border.Fill.SolidFill.Color.SetHslColor(90, 50, 25);
+shape .Font.Fill.Color = Color.Black;
+shape .Font.Bold = true;
+shape .Text = "Smiley With Pattern Fill";
 ```
 
 ![Shape2](Images/Shapes/Shape2a.PNG)
@@ -51,7 +51,13 @@ foreach(var shape in shapes)
     // etc
 }
 ```
-
+### Re-arrange vertically
+As with any other `Drawing` you can use the `SendToBack` and `BringToFront` methods to adjust how a Shape is located vertically compared with other `Drawings`.
+```C#
+shape.BringToFront();
+// or
+shape.SendToBack();
+```
 ### Remove a Shape
 You can remove a shape from a worksheet via the `Drawings.Remove` method.
 
