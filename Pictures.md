@@ -54,6 +54,14 @@ worksheet.Drawings.Remove("myPic");
 ```
 ### The `ExcelImage` class
 From EPPlus 6, the `ExcelImage` class replaces all `System.Drawing.Common.Image` properties (see list above).
+#### Constructors
+|Name|Description
+| ----------- | ----------- |
+| `ExcelImage()`| Creates an `ExcelImage` to be used as template for adding images. Use the `SetImage` methods to load the image after initialization|
+| `ExcelImage(string imagePath)`  | Creates an `ExcelImage` and loads an image from file. |
+| `ExcelImage(FileInfo imageFile)`  | Creates an `ExcelImage` and loads an image from file. |
+| `ExcelImage(Stream imageStream, ePictureType pictureType)`  | Creates an `ExcelImage` from a stream. |
+| `ExcelImage(byte[] imageBytes, ePictureType pictureType)`  | Creates an `ExcelImage` from a byte array. |
 #### Properties
 These properties are all readonly.
 |Name|Data type|Description|
