@@ -34,3 +34,6 @@ Sample:
   worksheet.Cells["A3"].EntireRow.CollapseChildren(true); //Collapses the children rows of row 3. True means sub levels are also collapsed.
 ```
 ![RowGroupOutline1](Images/RowGroupOutline1.png)
+
+### See also
+- Group/Ungroup is used in our [Sample 3.4 (C#) ](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/03-Styling/04-Create%20a%20file%20system%20report) and [Sample 3.4 (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/03-Styling/04-Create%20a%20file%20system%20report/Readme.md)
