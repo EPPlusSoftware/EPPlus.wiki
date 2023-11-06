@@ -20,3 +20,6 @@ tbl.Columns[9].CalculatedColumnFormula = string.Format("SUM(MyDataTable[[#This R
 tbl.Columns[9].CalculatedColumnFormula = string.Format("MyDataTable[[#Headers],[{0}]]",tbl.Columns[9].Name);  //Reference to a column header
 tbl.Columns[9].CalculatedColumnFormula = string.Format("MyDataTable[[#Totals],[{0}]]",tbl.Columns[9].Name);  //Reference to a column total
 ```
+
+### See also
+[Formula calculation](Formula-Calculation)
