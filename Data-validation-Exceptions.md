@@ -46,3 +46,6 @@ Please note that the above only is relevant if your formula changes from referin
 This Exception was introduced in EPPlus 5.6.2, in previous versions this was a `System.InvalidOperationException`. The DataValidationFormulaTooLongException inherits the `System.InvalidOperationException`.
 
 The length of a data validation formula must not exceed 255 characters.
+
+### See also
+- [Data validation](Data-validation)
