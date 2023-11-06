@@ -77,3 +77,5 @@ See [our charts samples](Chart-samples) for how to add charts to a workbook with
 | **Waterfall Chart**|All Excel 2019 chart styles
 | **Funnel Chart**|All Excel 2019 chart styles
 | **Region Map Chart**|All Excel 2019 chart styles|EPPlus relies on Excel to create the map data.
+### See also
+- [Charts start page](Charts)
