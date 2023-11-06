@@ -186,3 +186,6 @@ using (ExcelPackage package = new ExcelPackage())
    package.SaveAs("C:/temp/CustomExample.xlsx");
 }
 ```
+
+### See also
+- [Data validations](Data-validation)
