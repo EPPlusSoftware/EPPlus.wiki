@@ -42,3 +42,6 @@ and
 value = 1. 
 
 To avoid confusion it is recommended to always assign to Formula.Value when assigning a valid value and to use ExcelFormula for addresses and potential other use-cases.
+
+### See also
+- [Data validation](Data-validation)
