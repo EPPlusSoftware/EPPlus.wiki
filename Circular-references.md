@@ -28,3 +28,6 @@ __.NET Framework__ (app.config/web.config, not supported in .NET Core, 6, 7)
   </appSettings>
 </configuration>
 ```
+
+### See also
+[Formula calculation](Formula-Calculation)
