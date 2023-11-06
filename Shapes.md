@@ -22,18 +22,18 @@ shape.Effect.SetPresetGlow(ePresetExcelGlowType.Accent3_8Pt);
 ```C#
 //Drawing with a pattern fill
 var shape = worksheet.Drawings.AddShape("PatternFill", eShapeStyle.SmileyFace);
-shape .SetPosition(0, 5, 4, 5);
-shape .SetSize(250, 250);
-shape .Fill.Style = eFillStyle.PatternFill;
-shape .Fill.PatternFill.PatternType = eFillPatternStyle.DiagBrick;
-shape .Fill.PatternFill.BackgroundColor.SetPresetColor(ePresetColor.Yellow);
-shape .Fill.PatternFill.ForegroundColor.SetSystemColor(eSystemColor.GrayText);
-shape .Border.Width = 2;
-shape .Border.Fill.Style = eFillStyle.SolidFill;
-shape .Border.Fill.SolidFill.Color.SetHslColor(90, 50, 25);
-shape .Font.Fill.Color = Color.Black;
-shape .Font.Bold = true;
-shape .Text = "Smiley With Pattern Fill";
+shape.SetPosition(0, 5, 4, 5);
+shape.SetSize(250, 250);
+shape.Fill.Style = eFillStyle.PatternFill;
+shape.Fill.PatternFill.PatternType = eFillPatternStyle.DiagBrick;
+shape.Fill.PatternFill.BackgroundColor.SetPresetColor(ePresetColor.Yellow);
+shape.Fill.PatternFill.ForegroundColor.SetSystemColor(eSystemColor.GrayText);
+shape.Border.Width = 2;
+shape.Border.Fill.Style = eFillStyle.SolidFill;
+shape.Border.Fill.SolidFill.Color.SetHslColor(90, 50, 25);
+shape.Font.Fill.Color = Color.Black;
+shape.Font.Bold = true;
+shape.Text = "Smiley With Pattern Fill";
 ```
 
 ![Shape2](Images/Shapes/Shape2a.PNG)
