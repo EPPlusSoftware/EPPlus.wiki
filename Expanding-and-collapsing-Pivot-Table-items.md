@@ -11,3 +11,5 @@ You can also collapse or expand individual items after the items cache has been 
 ```C#
 pivotTable.ColumnFields[0].Items[0].ShowDetails = false;
 ```
+### See also
+- [Pivot tables](Pivot-Tables)
