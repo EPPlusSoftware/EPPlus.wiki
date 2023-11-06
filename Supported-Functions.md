@@ -458,3 +458,6 @@
 |**UNICODE**|Returns the number (code point) corresponding to the first character of a supplied text string|5.0|_xlfn.
 |**UPPER**|Converts all characters in a supplied text string to upper case|4|
 |**VALUE**|Converts a text string into a numeric value|4|
+
+### See also
+[Formula calculation](Formula-Calculation)
