@@ -129,4 +129,5 @@ using (var package = new ExcelPackage(@"c:\temp\commentstest.xlsx"))
 ```
 
 ## See also
-[Sample 3.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/03-Styling/04-Create a file system report/CreateAFileSystemReport.cs>) or [Sample 3.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/03-Styling/04-Create a file system report/CreateAFileSystemReport.vb>)
+- [Sample 3.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/03-Styling/04-Create a file system report/CreateAFileSystemReport.cs>) or [Sample 3.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/03-Styling/04-Create a file system report/CreateAFileSystemReport.vb>)
+- [Threaded comments](Threaded-Comments)
