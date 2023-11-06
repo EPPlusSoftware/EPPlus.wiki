@@ -16,5 +16,6 @@ sheet.Calculate();
 
 ## See also
 
-[Sample 6.2-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/06-Formula%20calculation/02-Array%20formulas/UsingArrayformulas.cs#L76) or 
+- [Sample 6.2-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/06-Formula%20calculation/02-Array%20formulas/UsingArrayformulas.cs#L76) or 
 [Sample 6.2-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/06-Formula%20calculation/02-Array%20formulas/UsingArrayformulas.vb#L65)
+- [Formula calculation](Formula-Calculation)
