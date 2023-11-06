@@ -64,4 +64,5 @@ You can read the Sort state via the _ExcelTable.SortState_ property. Modifying i
 
 
 ## Samples
-See [Sample 7.1-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/07-Tables pivot tables and slicers/01-Tables/SortingTablesSample.cs>) or [Sample 7.1-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/07-Tables pivot tables and slicers/01-Tables/SortingTablesSample.vb>)
+- [Sample 7.1-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/07-Tables pivot tables and slicers/01-Tables/SortingTablesSample.cs>) or [Sample 7.1-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/07-Tables pivot tables and slicers/01-Tables/SortingTablesSample.vb>)
+- [Tables](Tables)
