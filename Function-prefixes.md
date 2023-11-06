@@ -16,3 +16,6 @@ sheet.Calculate(); // this will work
 ### Epplus 7
 From version 7 and up, EPPlus will add the prefixes for you if they are not included. You can see which functions EPPlus adds prefixes to in [our supported functions list](Supported-Functions) (column _Prefix_).
 
+### See also
+[Formula calculation](Formula-Calculation)
+
