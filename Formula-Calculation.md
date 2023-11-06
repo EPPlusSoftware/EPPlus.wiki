@@ -106,4 +106,4 @@ Here is a [good article](https://learn.microsoft.com/en-us/office/troubleshoot/e
 - [Implementing new or missing functions](Implementing-missing-or-new-Excel-functions)
 - [Function prefixes](Function-prefixes)
 
-For code samples, see Sample 6 for [.NET Core](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/06-Formula calculation>) or [.NET Framework](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/06-Formula calculation>)
+For code samples, see [Sample 6 (C#)](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/06-Formula calculation](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/06-Formula%20calculation)>) or [Sample 6 (VB)](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/06-Formula calculation>)
