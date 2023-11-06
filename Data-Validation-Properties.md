@@ -95,3 +95,6 @@ Enum that defines the basis of comparison for the validation between, greaterTha
 Represented by this field in Excel:
 
 ![image](https://user-images.githubusercontent.com/122265629/219052224-5c0dcb2d-1966-43e0-97e2-801bb729ae8f.png)
+
+### See also
+- [Data validation](Data-validation)
