@@ -187,3 +187,6 @@ Then you can add the module to EPPlus in runtime:
 ```C#
 package.Workbook.FormulaParserManager.LoadFunctionModule(new MyFunctionModule());
 ```
+
+### See also
+[Formula calculation](Formula-Calculation)
