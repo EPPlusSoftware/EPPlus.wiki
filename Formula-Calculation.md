@@ -103,7 +103,7 @@ Here is a [good article](https://learn.microsoft.com/en-us/office/troubleshoot/e
 - [Dynamic array formulas](Dynamic-arrayformulas)
 - [Legacy array formulas](Legacy-arrayformulas)
 - [Supported functions](Supported-Functions)
-- [Implementing new or missing functions](Implementing-missing-or-new-Excel-functions)
+- [Custom functions for calculations](Custom-Functions-For-Calculations)
 - [Function prefixes](Function-prefixes)
 
 For code samples, see [Sample 6 (C#)](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/06-Formula calculation](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/06-Formula%20calculation)>) or [Sample 6 (VB)](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/06-Formula calculation>)
