@@ -38,21 +38,21 @@ format.DataTypes = new eDataTypes[] { eDataTypes.String, eDataTypes.String, eDat
 sheet.Cells["C1"].LoadFromText(file, format);
 ```
 ### TextQualifier
-The _TextQualifier_ is a character used for defining a string/block of text in a row. The default value is null which means that you must specify this if you need it.
+The `TextQualifier` is a character used for defining a string/block of text in a row. The default value is null which means that you must specify this if you need it.
 
 Input:
 ```
 'One apple, one orange',2,3%
 'Look, a bird!',3,5%
 ```
-Set the _TextQualifier_ to parse this input correctly:
+Set the `TextQualifier` to parse this input correctly:
 ```csharp
 var format = new ExcelTextFormat();
 format.TextQualifier = '\'';
 sheet.Cells["C1"].LoadFromText(file, format);
 ```
 ### Skipping lines
-You can make LoadFromText skip a number of lines in the beginning and/or in the end:
+You can make `LoadFromText` skip a number of lines in the beginning and/or in the end:
 ```csharp
 var format = new ExcelTextFormat();
 // will ignore the first line
@@ -73,7 +73,7 @@ sheet.Cells["C1"].LoadFromText(file, format, TableStyles.Dark1);
 The [TableStyles enum](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src/EPPlus/Table/enums/TableStyles.cs) gives you over 60 different table styles to pick from!
 
 ## Headers
-If the first row of the content should be used as headers in the range, set the bool argument _FirstRowIsHeader_ to true.
+If the first row of the content should be used as headers in the range, set the bool argument `FirstRowIsHeader` to true.
 
 Given this input:
 ```
