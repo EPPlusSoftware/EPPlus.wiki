@@ -30,4 +30,5 @@ var table = sheet.Tables.GetFromRange(filledRange);
 ```
 
 ### See also
+- [LoadFromDataReaderAsync](LoadFromDataReaderAsync)
 - [Import data](Import)
