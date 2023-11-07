@@ -90,3 +90,6 @@ using(var package = new ExcelPackage())
 This results in the following worksheet:
 
 ![LoadFromDataTable5](Images/ImportExport/LoadFromDataTable5.png)
+### See also
+- [Sample 2.4 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import%20and%20export/04-Import%20export%20DataTable) or [Sample 2.4 (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import%20and%20export/04-Import%20export%20DataTable)
+- [Import data](Import)
