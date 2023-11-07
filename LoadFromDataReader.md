@@ -1,9 +1,9 @@
-**This method loads data from a [System.Data.IDataReader](https://docs.microsoft.com/en-us/dotnet/api/system.data.idatareader) into a spreadsheet.**
+**This method loads data from a [`System.Data.IDataReader`](https://docs.microsoft.com/en-us/dotnet/api/system.data.idatareader) into a spreadsheet.**
 
 ### Basic usage
-The IDataReader can be used for reading data from many different types of databases, in this sample we are using an SQLite database.
+The `IDataReader` can be used for reading data from many different types of databases, in this sample we are using an SQLite database.
 ```csharp
- // lets connect to the sample database for some data
+ // lets connect to the sample database for some data``
  using (var sqlConn = new SQLiteConnection(connectionString))
  { 
      sqlConn.Open(); 
@@ -22,7 +22,7 @@ The IDataReader can be used for reading data from many different types of databa
  }
 ``` 
 ### TableStyle
-If you supply the parameter TableStyle EPPlus will create a table for the data in the worksheet. The TableStyles enum contains over [60 different table styles](Built-in-Table-styles) to choose from.
+If you supply the parameter `TableStyle` EPPlus will create a table for the data in the worksheet. The `TableStyles` enum contains over [60 different table styles](Built-in-Table-styles) to choose from.
 ```csharp
 var filledRange = sheet.Cells["A1"].LoadFromDataReader(sqlReader, true, TableStyles.Dark1);
 // if you want to get access to the created table:
