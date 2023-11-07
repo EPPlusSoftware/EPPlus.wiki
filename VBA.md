@@ -76,6 +76,6 @@ using (var p = new ExcelPackage(FileUtil.GetFileInfo("21.3-CreateABattleShipsGam
 }
 ```
 
-## Sample code
+## See also
 We have made a sample that implements a BattleShip game using VBA. This sample contains some more details on how to work with VBA via EPPlus.
 See [Sample 8.2-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/08-Encryption protection and VBA/02-VBA>) or [Sample 8.2-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/08-Encryption protection and VBA/02-VBA>)
