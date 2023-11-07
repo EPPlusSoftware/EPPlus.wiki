@@ -1,8 +1,8 @@
-**EPPlus has a new interface and extended functionality for sorting ranges from version 5.7. With this interface you can either sort the rows of a range on one or multiple columns (top-down) or sort the columns of a range on one or multiple rows - in both cases sorting is based on cell values. Ascending as well as descending sort direction is supported. You can also use a custom list to define the sort order. EPPlus will also update the _SortState_ in the Office Open Xml, so the configuration of your last sort operation on a worksheet will be visible in your spreadsheet program.**
+**EPPlus has a new interface and extended functionality for sorting ranges from version 5.7. With this interface you can either sort the rows of a range on one or multiple columns (top-down) or sort the columns of a range on one or multiple rows - in both cases sorting is based on cell values. Ascending as well as descending sort direction is supported. You can also use a custom list to define the sort order. EPPlus will also update the `SortState` in the Office Open Xml, so the configuration of your last sort operation on a worksheet will be visible in your spreadsheet program.**
 
 **When EPPlus sorts a range hyperlinks, comments, formulas and metadata of the cells will be adjusted to the new cell address in the spreadsheet.**
 ## The Sort function
-A range in EPPlus has a Sort function - this function has several different signatures but in this examples we will use the variant that takes a lambda (_Action&lt;RangeSortOptions&gt;_) as a parameter.
+A range in EPPlus has a `Sort` function - this function has several different signatures but in this examples we will use the variant that takes a lambda (`Action<RangeSortOptions>`) as a parameter.
 ## Examples sort rows by columns (top-down)
 ### Sort on one column ascending
 ```csharp
@@ -72,7 +72,7 @@ worksheet.Cells["A1:D15"].Sort(x => x.SortLeftToRightBy.Row(0).UsingCustomList("
 ```
 Note that if you sort using a custom list a sort order argument (ascending/descending) will be ignored if present. When using a custom list the set will always be sorted by the custom list in ascending order and non matching items will be sorted in ascending order to the right of the items that matches the custom list.
 ## Ignore case
-Here is an example of configure your sort to ignore case. In Excel this is set once for the entire sort, so it works the same with EPPlus for compatibility reasons. The SortState´s _CaseSensitive_ property will be set to true if CompareOptions is either _IgnoreCase_ or _OrdinalIgnoreCase_.
+Here is an example of configure your sort to ignore case. In Excel this is set once for the entire sort, so it works the same with EPPlus for compatibility reasons. The `SortState`´s `CaseSensitive` property will be set to true if `CompareOptions` is either `IgnoreCase` or `OrdinalIgnoreCase`.
 ```csharp
 sheet.Cells["A1:E2"].Sort(x =>
 {
@@ -81,11 +81,11 @@ sheet.Cells["A1:E2"].Sort(x =>
 });
 ```
 ## Sort state
-With the new sorting functionality added in v 5.7 EPPlus also updates the worksheet's SortState. This means that the sort configuration will be visible in Excel - if you have autofilters on the row directly above the sorted range there will be arrows on the filter showing the sort direction.
+With the new sorting functionality added in v 5.7 EPPlus also updates the worksheet's `SortState`. This means that the sort configuration will be visible in Excel - if you have autofilters on the row directly above the sorted range there will be arrows on the filter showing the sort direction.
 
-You can read the sort state via the _ExcelWorksheet.SortState_ property.
+You can read the sort state via the `ExcelWorksheet.SortState` property.
 
-From EPPlus 6.1 there is a Clear() method on the SortState.
+From EPPlus 6.1 there is a `Clear()` method on the `SortState`.
 
 ## Samples
 See [Sample 1.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>) or [Sample 1.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
