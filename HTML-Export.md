@@ -115,11 +115,11 @@ Our [web sample 4](https://samples.epplussoftware.com/HtmlExport/ExportTable4) d
 This attribute is added either on the _table.thead.tr.th_ element or on the _table.tbody.tr.td_ element. See the table below for how the .NET datatypes from EPPlus are mapped to the exported html.
 | .NET data type                 | Exported datatype name        | Comment                |
 |:-------------------------------|:--------------------------|:-----------------------|
-|bool                            | boolean                   | Exported as 1/0        |
-|Byte, Sbyte, UInt16, UInt32, UInt64, Int16, Int32, Int64, Decimal, Double, Single (float) | number | All types mapped to the single number datatype |
-|DateTime                        | datetime                  | Exported to milliseconds before/after January 1, 1970. |
-|TimeSpan                        | timespan                  | Exported as a numeric value, total milliseconds after midnight  |
-|string (and all other datatypes) | string                    | Exported as-is         |
+|`bool`                            | boolean                   | Exported as 1/0        |
+|`Byte`, `Sbyte`, `UInt16`, `UInt32`, `UInt64`, `Int16`, `Int32`, `Int64`, `Decimal`, `Double`, `Single` (float) | number | All types mapped to the single number datatype |
+|`DateTime`                        | datetime                  | Exported to milliseconds before/after January 1, 1970. |
+|`TimeSpan`                        | timespan                  | Exported as a numeric value, total milliseconds after midnight  |
+|`string` (and all other datatypes) | string                    | Exported as-is         |
 
 See below how the data-datatype attribute is included in the html of an exported table.
 
