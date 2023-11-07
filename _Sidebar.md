@@ -13,7 +13,7 @@
 * [Breaking Changes in EPPlus 7](Breaking-Changes-in-EPPlus-7)
 ### Worksheet & Ranges
 * [Addressing a worksheet](Addressing-a-worksheet)
-* [Copying ranges](Copy-Ranges-or-Entire-Worksheets)
+* [Copying ranges/sheets](Copy-Ranges-or-Entire-Worksheets)
 * [Filling ranges](Fill-ranges)
 * [Sorting ranges](Sorting-ranges)
 * [Taking and skipping columns/rows](Taking-and-skipping-columns-from-a-range)
