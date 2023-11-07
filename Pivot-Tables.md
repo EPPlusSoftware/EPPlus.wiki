@@ -1,4 +1,4 @@
-**EPPlus supports both creating new and updating existing pivot tables in a workbook. Pivot tables are created and altered via the PivotTables collection in the `ExcelWorksheet` class. **
+**EPPlus supports both creating new and updating existing pivot tables in a workbook. Pivot tables are created and altered via the PivotTables collection in the `ExcelWorksheet` class.**
 
 ### Add a pivot table
 Here is an example of how a pivot table can be added to a workbook:
