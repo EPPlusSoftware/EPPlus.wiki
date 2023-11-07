@@ -1,6 +1,6 @@
 ### Export data from a spreadsheet
 
-**From the Cells property (ExcelRange) you can access these methods to write:**
+**From the `Cells` property (`ExcelRange`) you can access these methods to write:**
 * [`ToText`](ToText) and `ToTextAsync` - Writes a range to a csv string.
 * [`SaveToText`](SaveToText) and `SaveToTextAsync` - Writes a range to a text file like csv or tsv.
 * [`ToDataTable`](ToDataTable) - Exports data from a range to a System.Data.DataTable
