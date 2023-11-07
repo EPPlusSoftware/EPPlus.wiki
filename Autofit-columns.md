@@ -25,12 +25,12 @@ _2. After autofit columns_
 ![Autofit columns 1](Images/AutofitCol2.png)
 
 ### Accuracy and Excel compatibility
-In spreadsheet applications like Excel, you would autofit the column width by double-clicking the gridline between two column labels. Please note this is a client-side technology that might render different results on different computers. For this reason it is impossible to achieve a perfect column width that will appear the same on all types of clients, regardless if the System.Drawing classes are used or not.
+In spreadsheet applications like Excel, you would autofit the column width by double-clicking the gridline between two column labels. Please note this is a client-side technology that might render different results on different computers. For this reason it is impossible to achieve a perfect column width that will appear the same on all types of clients, regardless if the `System.Drawing` classes are used or not.
 
 EPPlus is aiming to make the column widths wide enough to fit everywhere, which means that the auto-fitted column widths can appear just a little bit too wide in some environments.
 
 ### EPPlus 6+ implementation
-The new implementation for text measurements in EPPlus does not rely on the underlying O/S. Instead it is built on approximations of the width of each character in a number of fonts in combination with scaling factors. Based on our own testing this gives similar results as the previous functionality based on System.Drawing. On Windows platforms with GDI support `System.Drawing` will still be used. For other platforms EPPlus will use its internal text measurer.
+The new implementation for text measurements in EPPlus does not rely on the underlying O/S. Instead it is built on approximations of the width of each character in a number of fonts in combination with scaling factors. Based on our own testing this gives similar results as the previous functionality based on `System.Drawing`. On Windows platforms with GDI support `System.Drawing` will still be used. For other platforms EPPlus will use its internal text measurer.
 
 ### TextSettings
 There is a new property in EPPlus 6 and up that you can use to configure the text measurements functionality. Here is how you access this property:
@@ -45,14 +45,14 @@ Here is a list of properties on ExcelTextSettings:
 | Property                | Data type        | Default value          | Description            |
 |:------------------------|:-----------------|:-----------------------|:-----------------------|
 |`AutofitScaleFactor`       | `float`            | 1f                     | Can be used to adjust the results of AutofitColumns(). A value of 1.1f will make all measurements 10% wider, a value of 0.9f will make them 10% narrower. |
-|`PrimaryTextMeasurer`      |`ITextMeasurer`     |                        |The primary text measurer, i.e. the ITextMeasurer that EPPlus will use first. For windows platforms with support for GDI this is per default using System.Drawing. For other platforms (Linux, Blazor, Windows Nanoserver, etc) the FallbackTextMeasurer will be used.|
+|`PrimaryTextMeasurer`      |`ITextMeasurer`     |                        |The primary text measurer, i.e. the `ITextMeasurer` that EPPlus will use first. For windows platforms with support for GDI this is per default using System.Drawing. For other platforms (Linux, Blazor, Windows Nanoserver, etc) the FallbackTextMeasurer will be used.|
 |`FallbackTextMeasurer`      |`ITextMeasurer`     |                        |Will be used by EPPlus if the primary text measurer fails. This is per default EPPlus internal text measurer|
-|`DefaultTextMeasurer`      |`ITextMeasurer`     |                        |Will be used by EPPlus if both the PrimaryTextMeasurer and FallbackTextMeasurer fails. This is per default a text measurer that uses the new internal functionality in EPPlus 6 and Excels default font to measure the text.|
+|`DefaultTextMeasurer`      |`ITextMeasurer`     |                        |Will be used by EPPlus if both the `PrimaryTextMeasurer` and `FallbackTextMeasurer` fails. This is per default a text measurer that uses the new internal functionality in EPPlus 6 and Excels default font to measure the text.|
 
 ### Use a custom ITextMeasurer
 In some cases it might be useful to create a custom text measurer for EPPlus. One scenario could be that you are on a non-GDI platform and have a set of fonts that EPPlus doesn't provide accurate measurements for with its internal measurer. Here is an example using the SkiaSharp library (just a sample, provided "as-is").
 #### 1. Create the text measurer implementation
-1. Add a reference to the EPPlus.Interfaces Nuget package. 
+1. Add a reference to the `EPPlus.Interfaces` Nuget package. 
 2. Add a reference to the SkiaSharp Nuget package.
 3. Create a class that implements the `OfficeOpenXml.Interfaces.Drawing.Text.ITextMeasurer` interface.
 ```csharp
