@@ -82,8 +82,8 @@ sheet.Cells[newRowIx, 3].Formula = $"B{newRowIx} * 0.25";
 sheet.Cells[newRowIx, 4].Formula = $"B{newRowIx} + C{newRowIx}";
 rowRange.Style.Numberformat.Format = "€#,##0.00";
 ```
-## Export the table data to a System.Data.DataTable
-You can export the data in the table range to a DataTable. See the [ToDataTable](ToDataTable) method to explore the possibilities. 
+## Export the table data to a DataTable
+You can export the data in the table range to a `System.Data.DataTable`. See the [ToDataTable](ToDataTable) method to explore the possibilities. 
 
 _This method was introduced in EPPlus 5.4.1_.
 ```csharp
