@@ -20,8 +20,13 @@ The `IDataReader` can be used for reading data from many different types of data
          } 
      } 
  }
-``` 
-### TableStyle
+```
+### Arguments 
+#### PrintHeaders
+Indicates if the column names from the data reader should be used as headers in the spreadsheet.
+#### TableName
+Name of the table in the spreadsheet.
+#### TableStyle
 If you supply the parameter `TableStyle` EPPlus will create a table for the data in the worksheet. The `TableStyles` enum contains over [60 different table styles](Built-in-Table-styles) to choose from.
 ```csharp
 var filledRange = sheet.Cells["A1"].LoadFromDataReader(sqlReader, true, TableStyles.Dark1);
