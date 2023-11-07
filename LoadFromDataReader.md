@@ -28,3 +28,6 @@ var filledRange = sheet.Cells["A1"].LoadFromDataReader(sqlReader, true, TableSty
 // if you want to get access to the created table:
 var table = sheet.Tables.GetFromRange(filledRange);
 ```
+
+### See also
+- [Import data](Import)
