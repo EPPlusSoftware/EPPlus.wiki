@@ -26,7 +26,7 @@ sheet.Cells["A:XFD"].Style.Locked = true;          //Set Locked to true on all c
 sheet.Cells["B3,C7,C9,C11"].Style.Locked = false;  //Unlock these cells
 ```
 ## Encryption
-To encrypt a workbook simply save the workbook with your password using the Save or SaveAs methods:
+To encrypt a workbook simply save the workbook with your password using the `Save` or `SaveAs` methods:
 ```csharp
 using (ExcelPackage package = new ExcelPackage())
 {
@@ -44,4 +44,5 @@ using (ExcelPackage package = new ExcelPackage(new FileInfo("MyEncryptedFile.xls
     Console.WriteLine(package.Workbook.Worksheets["MyWorksheet"].Cells["A1"]);
 }
 ```
+### See also
 Encryption and protection of your workbook is shown in [Sample 8.1-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/08-Encryption protection and VBA/01-Encryption and protection/EncryptionAndProtectionSample.cs>) or [Sample 8.1-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/08-Encryption protection and VBA/01-Encryption and protection/EncryptionAndProtectionSample.vb>)
