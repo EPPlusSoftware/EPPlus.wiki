@@ -175,6 +175,6 @@ Via the exporter's `Settings.Accessibility.TableSettings` property you can set t
 |`TableHeaderCellRole`             | role                      | table.thead.tr.th      |columnheader       |
 
 ## See also
-[Sample 2.5 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import%20and%20export/05-Export%20to%20html) and [Sample 2.5 (VB.NET)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import%20and%20export/05-Export%20to%20html)
-
-[EPPlus Web samples](https://samples.epplussoftware.com/HtmlExport/)
+- [Sample 2.5 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import%20and%20export/05-Export%20to%20html) and [Sample 2.5 (VB.NET)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import%20and%20export/05-Export%20to%20html)
+- [EPPlus Web samples](https://samples.epplussoftware.com/HtmlExport/)
+- [Export data](Export-data)
