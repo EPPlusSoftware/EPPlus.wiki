@@ -57,7 +57,7 @@ Note that in this sample the formatted value (t) uses a comma as decimal separat
 }
 ```
 ## Export a range
-To export a range you use the `ToJson `method or the `SaveToJson` method. The `ToJson` method returns a JSON string, while the `SaveToJson` saves to a file or a stream. Exporting to a range will by default set the data type on the cell level. You can alter this by using the `AddDataTypesOn` property in the settings argument. 
+To export a range you use the `ToJson` method or the `SaveToJson` method. The `ToJson` method returns a JSON string, while the `SaveToJson` saves to a file or a stream. Exporting to a range will by default set the data type on the cell level. You can alter this by using the `AddDataTypesOn` property in the settings argument. 
 The json export will export values, data types, texts, comments and hyperlinks. For table it will also export some table properties like the table column data, name, showHeader and showTotals.
 To see how you can use the JSON export, have a look at our [sample web site](https://samples.epplussoftware.com/JsonExport)
 ```C#
