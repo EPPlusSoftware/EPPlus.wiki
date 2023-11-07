@@ -147,4 +147,5 @@ public Uri Url
 ```
 
 ## See also
-[Sample 2.1 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import%20and%20export/01-Load%20data%20from%20collection) or [Sample 2.1 (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import%20and%20export/01-Load%20data%20from%20collection)
+- [Sample 2.1 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import%20and%20export/01-Load%20data%20from%20collection) or [Sample 2.1 (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import%20and%20export/01-Load%20data%20from%20collection)
+- [Import data](Import)
