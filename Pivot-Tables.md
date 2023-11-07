@@ -1,4 +1,6 @@
-EPPlus supports both creating new and updating existing pivot tables in a workbook. Pivot tables are created and altered via the PivotTables collection in the ExcelWorksheet class. 
+**EPPlus supports both creating new and updating existing pivot tables in a workbook. Pivot tables are created and altered via the PivotTables collection in the `ExcelWorksheet` class. **
+
+### Add a pivot table
 Here is an example of how a pivot table can be added to a workbook:
 ```C#
 var wsPivot = pck.Workbook.Worksheets.Add("PivotSimple");
@@ -12,6 +14,7 @@ pivotTable1.DataOnRows = true;
 In this example a pivot table will be created starting from cell A1. One row field and one data field is added. 
 You can also add column fields and page fields.
 
+### Add a pivot chart
 When you have created a pivot table you can easily create a pivot chart on the pivot table:
 
 ```C#
