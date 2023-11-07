@@ -87,5 +87,6 @@ var format = new ExcelTextFormat();
 sheet.Cells["C1"].LoadFromText(file, format, TableStyles.Dark1, true);
 ```
 
-## Samples
-[Sample 2.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/02-Import and export/03-Import-export-csv-files>) or [Sample 2.3 VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import and export/03-Import-export-csv-files>)
+## See also
+- [Sample 2.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/02-Import and export/03-Import-export-csv-files>) or [Sample 2.3 VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import and export/03-Import-export-csv-files>)
+- [Import data](Import)
