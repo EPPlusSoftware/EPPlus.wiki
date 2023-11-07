@@ -9,11 +9,11 @@ _Json export can be used for many purposes, one example is to export spreadsheet
 See the table below for how .NET datatypes are mapped to the export.
 | .NET data type                 | JSON datatype name        | Comment                |
 |:-------------------------------|:--------------------------|:-----------------------|
-|bool                            | boolean                   | Exported as 1/0        |
-|Byte, Sbyte, UInt16, UInt32, UInt64, Int16, Int32, Int64, Decimal, Double, Single (float) | number | All types mapped to the single number datatype |
-|DateTime                        | datetime                  | Exported to milliseconds before/after January 1, 1970 (Unix time). |
-|TimeSpan                        | timespan                  | Exported as a numeric value, total milliseconds after midnight.  |
-|string (and all other datatypes) | string                    | Exported as-is         |
+|`bool`                            | boolean                   | Exported as 1/0        |
+|`Byte`, `Sbyte`, `UInt16`, `UInt32`, `UInt64`, `Int16`, `Int32`, `Int64`, `Decimal`, `Double`, `Single` (float) | number | All types mapped to the single number datatype |
+|`DateTime`                        | datetime                  | Exported to milliseconds before/after January 1, 1970 (Unix time). |
+|`TimeSpan`                        | timespan                  | Exported as a numeric value, total milliseconds after midnight.  |
+|`string` (and all other datatypes) | string                    | Exported as-is         |
 
 Datatypes are exported in the field **_dt_** (see examples below) and is either present on the column or the cell level.
 
@@ -57,7 +57,7 @@ Note that in this sample the formatted value (t) uses a comma as decimal separat
 }
 ```
 ## Export a range
-To export a range you use the `ToJson `method or the `SaveToJson` method. The ToJson method returns a JSON string, while the SaveToJson saves to a file or a stream. Exporting to a range will by default set the data type on the cell level. You can alter this by using the AddDataTypesOn property in the settings argument. 
+To export a range you use the `ToJson `method or the `SaveToJson` method. The `ToJson` method returns a JSON string, while the `SaveToJson` saves to a file or a stream. Exporting to a range will by default set the data type on the cell level. You can alter this by using the `AddDataTypesOn` property in the settings argument. 
 The json export will export values, data types, texts, comments and hyperlinks. For table it will also export some table properties like the table column data, name, showHeader and showTotals.
 To see how you can use the JSON export, have a look at our [sample web site](https://samples.epplussoftware.com/JsonExport)
 ```C#
