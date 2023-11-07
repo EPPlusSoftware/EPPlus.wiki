@@ -1,4 +1,4 @@
-**This method lets you export data from a range or a table into a _System.Data.DataTable_. It can be used to move data from a spreadsheet into a database, but also for export to other formats supported by the .NET DataSet/DataTable classes. This functionality is available from version 5.4.1**
+**This method lets you export data from a range or a table into a `System.Data.DataTable`. It can be used to move data from a spreadsheet into a database, but also for export to other formats supported by the .NET `DataSet`/`DataTable` classes. This functionality is available from version 5.4.1**
 
 ## Default behaviour
 You can call this method without arguments, in this case the method will execute with its default behaviour.
