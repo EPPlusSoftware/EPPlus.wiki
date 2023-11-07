@@ -56,19 +56,25 @@ sheet.Cells["A1"].LoadFromDataTable(table, c =>
 ```
 ### Import XML with System.Data.DataSet
 You can use this method to import XML data to a spreadsheet.
+
+Content of astronauts.xml:
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<Astronauts>
+   <Astronaut Id="1">
+      <FirstName>Bob</FirstName>
+      <LastName>Behnken</LastName>
+   </Astronaut>
+   <Astronaut Id="2">
+      <FirstName>Doug</FirstName>
+      <LastName>Hurley</LastName>
+   </Astronaut>
+</Astronauts>
+```
+
 ```csharp
 var dataSet = new DataSet();
-var xml = "<?xml version=\"1.0\" encoding=\"utf-8\"?>" +
-            "<Astronauts>" +
-            "<Astronaut Id=\"1\">" +
-            "<FirstName>Bob</FirstName>" +
-            "<LastName>Behnken</LastName>" +
-            "</Astronaut>" +
-            "<Astronaut Id=\"2\">" +
-            "<FirstName>Doug</FirstName>" +
-            "<LastName>Hurley</LastName>" +
-            "</Astronaut>" +
-            "</Astronauts>";
+var xml = File.ReadAllText(@"c:\Temp\astronauts.xml");
 var reader = XmlReader.Create(new StringReader(xml));
 dataSet.ReadXml(reader);
 using(var package = new ExcelPackage())
