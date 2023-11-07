@@ -51,3 +51,4 @@ The `ExcelOutputTextFormat` class has the following properties:
 ## See also
 See [Sample 2.3 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import%20and%20export/03-Import%20export%20csv%20files) or
 [Sample 2.3 (VB.NET)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import%20and%20export/03-Import%20export%20csv%20files)
+- [Export data](Export-data)
