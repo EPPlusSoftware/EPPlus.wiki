@@ -8,5 +8,6 @@ using (var pck = new ExcelPackage())
     await sheet.Cells["C1"].LoadFromTextAsync(file);
 }
 ```
-
-See the [LoadFromText](LoadFromText) method for a detailed description.
+### See also
+- See the [LoadFromText](LoadFromText) method for a detailed description.
+- [Import data](Import)
