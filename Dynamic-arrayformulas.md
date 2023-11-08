@@ -80,12 +80,14 @@ Note that the ANCHORARRAY function is an Excel function that is used "behind the
 #### Using a dynamic array as source for a chart
 From EPPlus 7, if you want use the output of a dynamic array formula as source for a chart you can use the `ExcelRangeBase.FormulaRange` on the cell containing the formula:
 ```csharp
- _ws.Cells[2, 2].Formula = "RandArray(5,5)";
-_ws.Calculate(); //To get the size of the formula you must calculate it.
+sheet.Cells[2, 2].Formula = "RANDARRAY(5,5)";
+sheet.Calculate(); //To get the size of the formula you must calculate it.
+// Alternatively, to calculate this cell only:
+//sheet.Cells[2, 2].Calculate()";
 
-var chart = _ws.Drawings.AddBarChart("Dynamic Chart", eBarChartType.ColumnClustered);
+var chart = sheet.Drawings.AddBarChart("Dynamic Chart", eBarChartType.ColumnClustered);
 
-var range = _ws.Cells[2, 2].FormulaRange;
+var range = sheet.Cells[2, 2].FormulaRange;
 for (var c = range.Start.Column; c <= range.End.Column; c++)
 {
    chart.Series.Add(range.TakeSingleColumn(c));
