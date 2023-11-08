@@ -30,7 +30,9 @@ Assert.AreEqual("Bob", sheet.Cells["A6"].Value);
 ```
 
 ### Implicit intersection
-In the Excel user interface you can use the @-operator to specify that implicit intersection should be applied to a range/address/function. This operator is not a part of the OOXML-standard. This section describes how to use explicit intersection with EPPlus.
+In the Excel user interface you can use the @-operator to specify that implicit intersection should be applied to a range/address/function. This operator is not a part of the OOXML-standard. This section describes how to use implicit intersection with EPPlus.
+
+Read more about implicit intersection [here](https://support.microsoft.com/en-us/office/implicit-intersection-operator-ce3be07b-0101-4450-a24e-c1c999be2b34) (at Microsoft, external link).
 
 #### Inside functions
 Inside functions (see example below) you use the SINGLE function to enforce implicit intersection.
