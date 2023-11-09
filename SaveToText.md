@@ -40,7 +40,7 @@ The `ExcelOutputTextFormat` class has the following properties:
 |`SkipLinesEnd`|`int`|0|Number of lines skipped at the end|
 |`Encoding`|`Encoding`|`Encoding.ASCII`|Only used when reading/writing files from disk using a `FileInfo` object|
 |`Header`|`string`|`null`|A text written at the start of the content|
-|`Footer`|`string`|`null`|A text written at the start of the content|
+|`Footer`|`string`|`null`|A text written at the end of the content|
 |`FirstRowIsHeader`|`bool`|`true`|First row of the range contains the headers. All header cells will be treated as strings|
 |`UseCellFormat`|`bool`|`true`|Use the cells `Text` property with the applied culture. This only applies to columns with no format set in the `Formats` collection. If `SkipLinesBeginning` (see above) is larger than zero, headers will still be read from the first row in the range. If a `TextQualifier` (see above) is set, non numeric and date columns will be wrapped with the TextQualifier.|
 |`Formats`|`string[]`|`null`|A specific .NET format for the column. Format is applied with the used culture. For a text column use $ as format.|
