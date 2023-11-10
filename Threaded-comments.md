@@ -2,8 +2,8 @@
 
 **For backward compatibility cells with a threaded comments also contains a "legacy comment", that replicates the content of the thread. This comment will be overwritten with new content when opened in a spreadsheet program that supports threaded comments.**
 
-## Persons
-When a user adds a threaded comment in Excel/Office 365 the user is added to a collection of Persons in the workbook. With EPPlus 5 you can read/edit/delete these users, see code below.
+## ThreadedCommentPersons
+When a user adds a threaded comment in Excel/Office 365 the user is added to the `ThreadedCommentPersons` collection in the workbook. With EPPlus 5 and up you can read/edit/delete these persons, see code below.
 ```csharp
 var persons = package.Workbook.ThreadedCommentPersons;
 ```
@@ -13,21 +13,21 @@ var p1 = persons.Add("John Doe");
 //This method call above is using default parameters same as below
 var p2 = persons.Add("John Doe", "John Doe", IdentityProvider.NoProvider);
 ```
-The Persons collection is also available via the worksheet (this is editing the same underlying data as when you use the property on the worksheet), see code below.
+The collection of `ThreadedCommentPerson` is also available via the worksheet (this is editing the same underlying data as when you use the property on the worksheet), see code below.
 ```csharp
 var sheet = package.Workbook.Worksheets.First();
 var author = sheet.ThreadedComments.Persons.First();
 ```
-The Persons collection exposes functions for an indexer (numeric index and id (string)) and properties/methods such as Count, Find, Remove.
+The `Persons` collection exposes functions for an indexer (numeric index and id (string)) and properties/methods such as `Count`, `Find`, `Remove`.
 
 ### IdentityProvider enum
 This enum represent the for different sources that are supported:
 
-* **NoProvider** - The person is not represented in a catalog outside the workbook
-* **ActiveDirectory** - The person corresponds to  an Active directory user. Person's userId should be an ActiveDirectory Security Identifier (SID).
-* **WindowsLiveId** - The person corresponds to a Windows Live user. Person's userId should be a 64-bit signed decimal that uniquely identifies a user on Windows Live.
-* **Office365** - The person corresponds to an Office 365 user. The Person's userId should be a string that uniquely identifies a user. It SHOULD be comprised of three individual values separated by a &quot;::&quot; delimiter.
-* **PeoplePicker** - The person corresponds to a People Picker user. The Persons userId should be an email address provided by People Picker.
+* `NoProvider` - The person is not represented in a catalog outside the workbook
+* `ActiveDirectory` - The person corresponds to  an Active directory user. Person's userId should be an ActiveDirectory Security Identifier (SID).
+* `WindowsLiveId` - The person corresponds to a Windows Live user. Person's userId should be a 64-bit signed decimal that uniquely identifies a user on Windows Live.
+* `Office365` - The person corresponds to an Office 365 user. The Person's userId should be a string that uniquely identifies a user. It SHOULD be comprised of three individual values separated by a &quot;::&quot; delimiter.
+* `PeoplePicker` - The person corresponds to a People Picker user. The Persons userId should be an email address provided by People Picker.
 
 Read more about managing persons here: https://docs.microsoft.com/en-us/openspecs/office_standards/ms-xlsx/6274371e-7c5c-46e3-b661-cbeb4abfe968
 
@@ -55,9 +55,9 @@ You can mention one or more persons in a comment. Continuing with the code above
 var person3 = sheet.ThreadedComments.Persons.Add("IT Support");
 thread.AddComment(person3.Id, "Hello {0} and {1}, do you need any assistance today?", person, person2);
 ```
-As you can see, the way of inserting mentions works similar to the .NET string.Format method. You can mention a person more than once in a comment, but only the first occurance will be a "proper" mention.
+As you can see, the way of inserting mentions works similar to the .NET `string.Format` method. You can mention a person more than once in a comment, but only the first occurance will be a "proper" mention.
 
-The mentions in a comment can be read using the comments _Mentions_ property.
+The mentions in a comment can be read using the comments `Mentions` property.
 ```csharp
 foreach(var mention in c2.Mentions)
 {
@@ -68,17 +68,17 @@ foreach(var mention in c2.Mentions)
 }
 ```
 ### Notifications
-In Office 365, when a user inserts a mention in a comment an email is sent as a notification to the mentioned person. Please note that EPPlus doesn't send notifications. If you want to send notifications when you create a mention you need to use data from the Persons collection, connect to your IdentityProvider and retrieve the information needed to send a notification.
+In Office 365, when a user inserts a mention in a comment an email is sent as a notification to the mentioned person. Please note that EPPlus doesn't send notifications. If you want to send notifications when you create a mention you need to use data from the `Persons` collection, connect to your IdentityProvider and retrieve the information needed to send a notification.
 
 ### Edit a comment
-The Text property of a comment is readonly. Use the _EditText_ function to change the text of an existing comment. With the _EditText_ function you can set a new text on the comment with or without mentions.
+The `Text` property of a comment is readonly. Use the `EditText` function to change the text of an existing comment. With the `EditText` function you can set a new text on the comment with or without mentions.
 ```csharp
 c2.EditText("Hello");
 c2.EditText("Hello {0}, I have edited your comment!", person);
 ```
 
 ## Resolve/Re-open a thread
-You can resolve (lock the thread for new comments) and re-open a thread by using the _ResolveThread_ and _ReopenThread_ methods.
+You can resolve (lock the thread for new comments) and re-open a thread by using the `ResolveThread` and `ReopenThread` methods.
 ```csharp
 sheet1.ThreadedComments["A1"].ResolveThread();
 sheet1.ThreadedComments["A1"].ReopenThread();
