@@ -45,7 +45,7 @@ Here is a list of properties on ExcelTextSettings:
 | Property                | Data type        | Default value          | Description            |
 |:------------------------|:-----------------|:-----------------------|:-----------------------|
 |`AutofitScaleFactor`       | `float`            | 1f                     | Can be used to adjust the results of AutofitColumns(). A value of 1.1f will make all measurements 10% wider, a value of 0.9f will make them 10% narrower. |
-|`PrimaryTextMeasurer`      |`ITextMeasurer`     |                        |The primary text measurer, i.e. the `ITextMeasurer` that EPPlus will use first. For windows platforms with support for GDI this is per default using System.Drawing. For other platforms (Linux, Blazor, Windows Nanoserver, etc) the FallbackTextMeasurer will be used.|
+|`PrimaryTextMeasurer`      |`ITextMeasurer`     |                        |The primary text measurer, i.e. the `ITextMeasurer` that EPPlus will use first. For windows platforms with support for GDI this is per default using `System.Drawing`. For other platforms (Linux, Blazor, Windows Nanoserver, etc) the `FallbackTextMeasure`r will be used.|
 |`FallbackTextMeasurer`      |`ITextMeasurer`     |                        |Will be used by EPPlus if the primary text measurer fails. This is per default EPPlus internal text measurer|
 |`DefaultTextMeasurer`      |`ITextMeasurer`     |                        |Will be used by EPPlus if both the `PrimaryTextMeasurer` and `FallbackTextMeasurer` fails. This is per default a text measurer that uses the new internal functionality in EPPlus 6 and Excels default font to measure the text.|
 
