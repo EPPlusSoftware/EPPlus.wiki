@@ -35,7 +35,7 @@ Can be (virtual) overridden from the `ExcelFunction` base class. Use this proper
 |Value| Description |
 |:----|:----|
 |`None` (default)|The function does not support arrays (returns single values only)|
-|`Custom`|The function supports arrays, but not according to any of the options in this enum. If a function returns this value should also implement the ExcelFunction.ConfigureArrayBehaviour(ArrayBehaviourConfig) function.|
+|`Custom`|The function supports arrays, but not according to any of the options in this enum. If a function returns this value should also implement the `ExcelFunction.ConfigureArrayBehaviour(ArrayBehaviourConfig)` function.|
 |`FirstArgCouldBeARange`|The function supports arrays and the first argument could be a range. No further configuration will be needed (as for the Custom option) and if the first argument is a range (ex. A1:C5) of cell values the function will be called once for each cell and the result will be an array of values.|
 
 #### ConfigureArrayBehaviour
@@ -54,7 +54,7 @@ public override void ConfigureArrayBehaviour(ArrayBehaviourConfig config)
 Must be overridden from the `ExcelFunction` base class. Specifies the minimum number of required arguments. If the function is called with a smaller number of arguments than the specified value a #VALUE! error will be returned.
 
 ### ParametersInfo
-You can configure how errors, addresses, conditions, etc, is handled for your function by overriding the ParametersInfo property. See this example:
+You can configure how errors, addresses, conditions, etc, is handled for your function by overriding the `ParametersInfo` property. See this example:
 
 ```C#
 // This example shows how to instruct the calculation engine to pass errors (#VALUE!, #REF, etc) on to the function.
@@ -159,7 +159,7 @@ class ShoeSizeConvert : ExcelFunction
         // The second argument is convert type, an optional parameter.
         // 1 is the default value.
         var convertType = 1;
-        if(arguments.Count > 1)
+        if(arguments.Count() > 1)
         {
             convertType = ArgToInt(arguments, 2, out ExcelErrorValue e3);
             if(e3 != null) return CompileResult.GetErrorResult(e3.Type)
