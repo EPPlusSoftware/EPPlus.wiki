@@ -4,6 +4,7 @@
 * [The Sample Project](The-Sample-Project)
 * [EPPlus and Docker](EPPlus-and-Docker)
 * [EPPlus and Blazor](EPPlus-and-Blazor)
+* [EPPlus and Linux](EPPlus-and-Linux)
 * [Security](https://github.com/EPPlusSoftware/EPPlus/blob/develop/SECURITY.md)
 * [Configuration](https://github.com/EPPlusSoftware/EPPlus/wiki/Configuration)
 ### Versions
