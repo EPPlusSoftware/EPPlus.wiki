@@ -13,7 +13,7 @@ In this case it is assumed that:
 * The data type of each `DataColumn` in the `DataTable` will be determined by the first non blank cell in the corresponding column in the range.
 
 ## ToDataTableOptions
-You can control the behaviour of the ToDataTable method by setting values on a `ToDataTableOptions` instance. This can be done either by using the method signature with an `Action<ToDataTableOptions>` argument:
+You can control the behaviour of the `ToDataTable` method by setting values on a `ToDataTableOptions` instance. This can be done either by using the method signature with an `Action<ToDataTableOptions>` argument:
 ```csharp
 // set the DataTable's Name property to "dt2"
 var dt2 = sheet.Cells["A1:F11"].ToDataTable(o => o.DataTableName = "dt2");
