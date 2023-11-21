@@ -1,6 +1,6 @@
-**From EPPlus 5.5 you can decorate your classes with a new set of attributes from the namespace OfficeOpenXml.Attributes instead of using function parameters. These attributes provides a richer functionality than the previous versions of the functions - you can for example access more of the tables properties, control in which order the columns are mapped to the properties of the class and add calculated columns.**
+**From EPPlus 5.5 you can decorate your classes with a new set of attributes from the namespace `OfficeOpenXml.Attributes` instead of using function parameters. These attributes provides a richer functionality than the previous versions of the functions - you can for example access more of the tables properties, control in which order the columns are mapped to the properties of the class and add calculated columns.**
 ## Important
-This attributes are only used by the method signature _LoadFromCollection(items)_, i.e. with no other argument than the collection itself. The reason for this is that all the subsequent parameters (like PrintHeaders, TableStyle, etc) can be set via the attributes instead (see below).
+This attributes are only used by the method signature `LoadFromCollection(items)`, i.e. with no other argument than the collection itself. The reason for this is that all the subsequent parameters (like `PrintHeaders`, `TableStyle`, etc) can be set via the attributes instead (see below).
 ## Usage
 Here is an example that shows most of the functionality:
 
@@ -41,7 +41,7 @@ var actors = new List<Actor>
     new Actor{ Salary = 315.34, Tax = 0.28, FirstName = "Lisa", MiddleName = "Maria", LastName = "Gonzales", Birthdate = new DateTime(1971, 10, 2)}
 };
 ```
-Now, the only thing you need to do is to call LoadFromCollection with no other arguments than this list:
+Now, the only thing you need to do is to call `LoadFromCollection` with no other arguments than this list:
 ```csharp
 using (var package = new ExcelPackage())
 {
@@ -58,13 +58,13 @@ And you will get this result:
 ## Attributes
 
 ### EPPlusTable
-This attribute should be set on class/interface level and has properties to control the layout of the table. It also provides properties that indicates if EPPlus should autofit column width and/or calculate formulas in the table range after the data has been imported. Please note that this attribute only will be used by _LoadFromCollection_'s method signature with one argument (the Enumerable of class instances). If you supply more arguments to the function, such as _PrintHeaders_ and _TableStyle_, the EPPlusTable attribute will be ignored.
+This attribute should be set on class/interface level and has properties to control the layout of the table. It also provides properties that indicates if EPPlus should autofit column width and/or calculate formulas in the table range after the data has been imported. Please note that this attribute only will be used by `LoadFromCollection`'s method signature with one argument (the Enumerable of class instances). If you supply more arguments to the function, such as `PrintHeaders` and `TableStyle`, the EPPlusTable attribute will be ignored.
 
 ### EpplusFormulaTableColumn
-This attribute should be set on class/interface level and allows you to add additional columns that are based on a formula instead of data from your class instances. As shown in the example above the R1C1 format is useful here. The formula will be set as a shared formula for the entire column, so if you want to use the A1 format you need to set the formula with the first row of the table (EPPlus/Excel will then apply the formula for each row). The _Order_ property controls which of the table's column (sort order starting from the left) should be used.
+This attribute should be set on class/interface level and allows you to add additional columns that are based on a formula instead of data from your class instances. As shown in the example above the R1C1 format is useful here. The formula will be set as a shared formula for the entire column, so if you want to use the A1 format you need to set the formula with the first row of the table (EPPlus/Excel will then apply the formula for each row). The `Order` property controls which of the table's column (sort order starting from the left) should be used.
 
 ### EpplusIgnore
-This attribute should be set on property/member level. Any member decorated with this attribute will be ignored by the LoadFromCollection method and not included in the table.
+This attribute should be set on property/member level. Any member decorated with this attribute will be ignored by the `LoadFromCollection` method and not included in the table.
 
 ### EpplusTableColumn
 This attribute should be set on property/member level and allows you to set Order, header, NumberFormat, TotalsRowFormula, etc.
@@ -73,7 +73,7 @@ This attribute should be set on property/member level and allows you to set Orde
 This attribute should be set on property/member level and allows you include a property of a complex type (see sample below). This attribute was added in EPPlus 5.8.1.
 
 ## Complex type properties
-This functionality was added in EPPlus 5.8.1. If you want a property that is of a complex type to be included you should decorate that property with the _EpplusNestedTableColumn_ attribute. This attribute has an _Order_ property and this will define the order compared with the other properties in the class. In the sample below the Actor3 class has a property _Name_ of type ActorName. Since this property´s attribute has _Order = 1_ it will be placed between _Birthdate_ and _Salary_. The column order of the properties of the Actor Name class will be defined by its EpplusTableColumn attributes.
+This functionality was added in EPPlus 5.8.1. If you want a property that is of a complex type to be included you should decorate that property with the `EpplusNestedTableColumn` attribute. This attribute has an `Order` property and this will define the order compared with the other properties in the class. In the sample below the Actor3 class has a property `Name` of type ActorName. Since this property´s attribute has _Order = 1_ it will be placed between _Birthdate_ and _Salary_. The column order of the properties of the Actor Name class will be defined by its EpplusTableColumn attributes.
 
 You can nest complex types, i.e. the ActorName class can in its turn also have one or more complex type property/properties.
 ```csharp
