@@ -19,7 +19,7 @@ cf.Style.Font.Color.SetColor(Color.White);
 ```
 Result:
 
-![Conditional Formatting 1](/Images/CondFormatting1.png)
+![Conditional Formatting 1](Images/CondFormatting1.png)
 
 ## More examples
 Here are some more examples of various types of Conditional Formatting.
