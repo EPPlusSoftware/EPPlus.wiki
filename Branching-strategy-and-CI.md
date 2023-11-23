@@ -25,3 +25,6 @@ There is one release branch created for each [release](https://github.com/EPPlus
 The develop branches are automatically built with Appveyor for every new commit. This build runs all the unit tests and, if successful, deploys the build in our Appveyor Nuget feed for [version 6](https://ci.appveyor.com/nuget/epplus6) and [version 7](https://ci.appveyor.com/nuget/epplus7).  .  
 
 Also see [Using our develop Nuget feed](Using-our-develop-Nuget-feed)
+
+## See also
+- [Using our development nuget feed](Using-our-develop-Nuget-feed)
