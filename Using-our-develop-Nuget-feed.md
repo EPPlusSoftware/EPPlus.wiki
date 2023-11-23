@@ -14,4 +14,7 @@ The actual Nuget package can also be downloaded locally to setup a local feed us
 https://ci.appveyor.com/project/EPPlusSoftware/epplus6/build/artifacts  
 https://ci.appveyor.com/project/EPPlusSoftware/epplus7/build/artifacts
 
+### See also
+- [Branching strategy and CI](Branching-strategy-and-CI)
+
 
