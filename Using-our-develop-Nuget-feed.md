@@ -9,10 +9,10 @@ To add the feed to Visual Studio, follow these steps:
 1. In the Nuget package install window, select the source added.
 1. Check the Include pre-release checkbox. Search for EPPlus and install the package.
 
-The actual Nuget package can also be downloaded locally to setup a local feed using this URL:
+The actual Nuget package can also be downloaded locally to setup a local feed using these URLs:
 
-https://ci.appveyor.com/project/EPPlusSoftware/epplus6/build/artifacts  
-https://ci.appveyor.com/project/EPPlusSoftware/epplus7/build/artifacts
+- https://ci.appveyor.com/project/EPPlusSoftware/epplus6/build/artifacts  
+- https://ci.appveyor.com/project/EPPlusSoftware/epplus7/build/artifacts
 
 ### See also
 - [Branching strategy and CI](Branching-strategy-and-CI)
