@@ -1,4 +1,4 @@
-EPPlus can insert rows/columns in a worksheet - formulas, styling, etc will be shifted.
+**EPPlus can insert new rows/columns in a worksheet - formulas, styling, etc will be shifted.**
 
 ### Insert columns
 We start by creating a workbook, and add a sheet with some numbers and formulas
