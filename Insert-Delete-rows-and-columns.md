@@ -36,3 +36,4 @@ Works as InsertColumns, but you use eShiftTypeInsert.EntireRow instead.
 ```csharp
 sheet.Cells["A2"].Insert(eShiftTypeInsert.EntireRow);
 ```
+![InsertCols1](Images/InsertDelete/InsertRows1.png)
