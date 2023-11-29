@@ -29,3 +29,10 @@ As you can see EPPlus has inserted a new column before column B. The formula in 
 sheet.Cells["A1:C1"].Insert(eShiftTypeInsert.EntireColumn);
 ```
 ![InsertCols1](Images/InsertDelete/InsertCols3.1.png)
+
+### Insert rows
+Works as InsertColumns, but you use eShiftTypeInsert.EntireRow instead.
+
+```csharp
+sheet.Cells["A2"].Insert(eShiftTypeInsert.EntireRow);
+```
