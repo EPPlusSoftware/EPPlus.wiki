@@ -23,11 +23,9 @@ sheet.Cells["B1"].Insert(eShiftTypeInsert.EntireColumn);
 
 As you can see EPPlus has inserted a new column before column B. The formula in cell D1 (that previously referred to column B1) has been shifted so it still refer to its neightboring column. The styling (lightyellow background) has also been extended to the right.
 
-Note that EPPlus always will add the new column to the left of the range, so if you do this:
+#### Insert multiple columns
 
 ```csharp
-sheet.Cells["A1"].Insert(eShiftTypeInsert.EntireColumn);
+sheet.Cells["A1:C1"].Insert(eShiftTypeInsert.EntireColumn);
 ```
-the result will be this:
-
-![InsertCols1](Images/InsertDelete/InsertCols3.png)
+![InsertCols1](Images/InsertDelete/InsertCols3.1.png)
