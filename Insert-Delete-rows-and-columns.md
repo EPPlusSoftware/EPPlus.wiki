@@ -1,0 +1,16 @@
+EPPlus can insert rows/columns in a worksheet - formulas, styling, etc will be shifted.
+
+### Insert columns
+We start by creating a workbook, and add a sheet with some numbers and formulas
+
+```csharp
+using var package = new ExcelPackage();
+var sheet = package.Workbook.Worksheets.Add("Sheet 1");
+// FillNumber will add 1, 2, 3, etc in each cell of the range
+sheet.Cells["A1:A5"].FillNumber(x => x.StartValue = 1);
+// Add two more columns with shared formula that refers to eachother.
+sheet.Cells["B1:B5"].Formula = "A1:A5 + 1";
+sheet.Cells["C1:C5"].Formula = "B1:B5 + 1";
+sheet.Cells["A1:C5"].Style.Fill.SetBackground(Color.LightYellow);
+```
+![[Images/InsertCols1.png]]
