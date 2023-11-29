@@ -13,4 +13,4 @@ sheet.Cells["B1:B5"].Formula = "A1:A5 + 1";
 sheet.Cells["C1:C5"].Formula = "B1:B5 + 1";
 sheet.Cells["A1:C5"].Style.Fill.SetBackground(Color.LightYellow);
 ```
-![[Images/InsertCols1.png]]
+![InsertCols1](Images/InsertDelete/InsertCols1.png)
