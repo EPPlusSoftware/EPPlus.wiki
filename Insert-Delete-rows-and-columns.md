@@ -14,3 +14,7 @@ sheet.Cells["C1:C5"].Formula = "B1:B5 + 1";
 sheet.Cells["A1:C5"].Style.Fill.SetBackground(Color.LightYellow);
 ```
 ![InsertCols1](Images/InsertDelete/InsertCols1.png)
+Now we can use the `Insert` method to insert a column.
+```csharp
+sheet.Cells["B1"].Insert(eShiftTypeInsert.EntireColumn);
+```
