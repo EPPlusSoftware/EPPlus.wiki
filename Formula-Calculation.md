@@ -48,6 +48,8 @@ The Formula calculation capabilities of EPPlus is a subset of Excel's - here are
 See this page for a list of supported functions in calculations - [[Supported functions]]. You can also [[add your own implementation|Custom-Functions-For-Calculations]] of functions in runtime, see the Samples project (available in a separate repository).
 
 ### Floating point precision
+_From **EPPlus 7** we have improved the precision in sums, averages, etc in functions in order to minimize floating point errors on largers number series._
+
 Internally Excel stores numbers in the IEEE 754 binary 64-bit floating point format. In EPPlus we use the [.NET double](https://docs.microsoft.com/en-us/dotnet/api/system.double) struct, which is same size and conforms to the same standard. Since some decimal numbers can't be exactly represented with a float number, these might look like a small error when you see the result of a calculation.
 
 Here is a simple example where two doubles are added that you can try yourself in Visual Studios Immediate Window:
@@ -72,7 +74,7 @@ using(var package = new ExcelPackage())
     Assert.AreEqual(120253.87, sheet.Cells["A2"].Value);
 }
 ```
-The default value in EPPlus is PrecisionAndRoundingStrategy.DotNet, so if you want to use the Excel value you need to set it explicitly. You can also configure this behaviour via your application configuration file:
+The default value in EPPlus is `PrecisionAndRoundingStrategy.DotNet`, so if you want to use the Excel value you need to set it explicitly. You can also configure this behaviour via your application configuration file:
 
 **.NET Core/5+** - appsettings.json
 ```
