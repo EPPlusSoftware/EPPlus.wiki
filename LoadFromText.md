@@ -62,7 +62,7 @@ format.SkipLinesEnd = 2;
 sheet.Cells["C1"].LoadFromText(file, format);
 ```
 ### Culture/Encoding
-You can configure these via properties on the ExcelTextFormat class. Default Culture is _InvariantCulture_ and default encoding is _ASCII_.
+You can configure these via properties on the `ExcelTextFormat` class. Default Culture is `InvariantCulture` and default encoding is _ASCII_.
 ## Table style
 The third argument - TableStyle - gives you the possibility to style the range as a table.
 
