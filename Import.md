@@ -2,7 +2,7 @@
 
 **From the `Cells` property (`ExcelRange`) you can access these methods to loads data from various sources:**
 * [`LoadFromText`](LoadFromText) and [`LoadFromTextAsync`](LoadFromTextAsync)- Read a text file (csv, tsv, etc) and load the data into a range on a worksheet.
-* [`LoadFromDataReader`](LoadFromDataReader) and [`LoadFromDataReaderAsync`](LoadFromDataReaderAsync) - Loads data into a range from a DataReader
+* [`LoadFromDataReader`](LoadFromDataReader) and [`LoadFromDataReaderAsync`](LoadFromDataReaderAsync) - Loads data into a range from an `System.Data.IDataReader`
 * [`LoadFromDataTable`](LoadFromDataTable) - Loads data into a range from a `System.Data.DataTable`. Can be used for importing data from a range of sources, like XML (example provided) and databases.
 * [`LoadFromCollection`](LoadFromCollection) - Loads data into a range from an `IEnumerable` using reflection.
 * [`LoadFromCollection using attributes`](LoadFromCollection-using-Attributes) - Loads data into a range/table from an `IEnumerable` using reflection. Uses attributes that specifies styling, number formats, formulas, etc.
