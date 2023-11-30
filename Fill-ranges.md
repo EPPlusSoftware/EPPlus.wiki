@@ -5,10 +5,9 @@ EPPlus 5.8 adds three methods to the ExcelRangeBase class to fill values.
 
 The code below comes from our sample project. See [C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>) / [Visual Basic](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
 ## FillNumber
-`FillNumber` fills a range with numbers. 
+`FillNumber` fills a range with numbers. `FillNumber()` (no parameters) will fill the range using the value in the top-left cell as start value and increment it by 1 for each cell in the column. If the range has multiple columns the first value in the column will be used as start value.
 ```C#
 ws.SetValue("A1",50);
-//FillNumber with no parameters will fill the range using the value in the top-left cell as start value and increment it by 1 for each cell in the column. If the range has multiple columns the first value in the column will be used as start value.
 ws.Cells["A1:A20"].FillNumber();
 ```
 You can add a number of parameters to this method like initial value, increment and more. 
