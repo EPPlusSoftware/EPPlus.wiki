@@ -36,7 +36,7 @@ Works as [insert columns](#insert-columns), but you use `eShiftTypeInsert.Entire
 ```csharp
 sheet.Cells["A2"].Insert(eShiftTypeInsert.EntireRow);
 ```
-![InsertCols1](Images/InsertDelete/InsertRows1.png)
+![InsertRows1](Images/InsertDelete/InsertRows1.png)
 
 ### Delete columns
 This is similar to the example in [insert columns](#insert-columns), but we add an extra column B that we will delete.
@@ -49,8 +49,11 @@ sheet.Cells["C1:C5"].Formula = "A$1:A$5 + 1";
 sheet.Cells["D1:D5"].Formula = "C$1:C$5 + 1";
 sheet.Cells["A1:D5"].Style.Fill.SetBackground(Color.LightYellow);
 ```
-![InsertCols1](Images/InsertDelete/DeleteCols1.png)
+![DeleteCols1](Images/InsertDelete/DeleteCols1.png)
+
 Now let's remove column B.
 ```csharp
 sheet.Cells["B1"].Delete(eShiftTypeDelete.EntireColumn);
 ```
+![DeleteCols2](Images/InsertDelete/DeleteCols2.png)
+Column B has now been deleted from the worksheet and the former columns C and D has been moved left. The formulas in column C (previously column D) has been shifted so they still refer to its neighboring column.
