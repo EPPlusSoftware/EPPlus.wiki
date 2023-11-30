@@ -56,4 +56,5 @@ Now let's remove column B.
 sheet.Cells["B1"].Delete(eShiftTypeDelete.EntireColumn);
 ```
 ![DeleteCols2](Images/InsertDelete/DeleteCols2.png)
+
 Column B has now been deleted from the worksheet and the former columns C and D has been moved left. The formulas in column C (previously column D) has been shifted so they still refer to its neighboring column.
