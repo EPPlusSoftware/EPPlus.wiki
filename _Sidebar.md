@@ -51,6 +51,7 @@
    * [LoadFromCollection](LoadFromCollection)
    * [LoadFromCollection (attributes)](LoadFromCollection-using-Attributes)
    * [LoadFromDictionaries](LoadFromDictionaries)
+   * [LoadFromArrays](LoadFromArrays)
 * [Export](Export-data)
    * [ToText](ToText)
    * [SaveToText](SaveToText)
