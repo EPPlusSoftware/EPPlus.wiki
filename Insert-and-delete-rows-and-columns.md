@@ -9,8 +9,8 @@ var sheet = package.Workbook.Worksheets.Add("Sheet 1");
 // FillNumber will add 1, 2, 3, etc in each cell of the range
 sheet.Cells["A1:A5"].FillNumber(x => x.StartValue = 1);
 // Add two more columns with shared formula that refers to eachother.
-sheet.Cells["B1:B5"].Formula = "A1:A5 + 1";
-sheet.Cells["C1:C5"].Formula = "B1:B5 + 1";
+sheet.Cells["B1:B5"].Formula = "A$1:A$5 + 1";
+sheet.Cells["C1:C5"].Formula = "B$1:B$5 + 1";
 sheet.Cells["A1:C5"].Style.Fill.SetBackground(Color.LightYellow);
 ```
 ![InsertCols1](Images/InsertDelete/InsertCols1.png)
