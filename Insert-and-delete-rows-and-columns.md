@@ -19,7 +19,7 @@ Now we can use the `Insert` method to insert a column.
 ```csharp
 sheet.Cells["B1"].Insert(eShiftTypeInsert.EntireColumn);
 ```
-![InsertCols2](Images/InsertDelete/InsertCols2.1.png)
+![InsertCols2](Images/InsertDelete/InsertCols2.2.png)
 
 As you can see EPPlus has inserted a new column B and moved the former B and C columns to the right. The formula in cell D1 (that previously referred to column B1) has been shifted so it still refer to its neighboring column. The styling (lightyellow background) has also been extended to the right.
 
