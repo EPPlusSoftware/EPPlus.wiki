@@ -1,10 +1,5 @@
 ## Future roadmap
 ### Short / mid term
-#### Version 6.2
-* New implementation of data validations.
-  * Data validations will now be kept in-memory until the workbook is saved (Worksheet xml will not be updated in runtime).
-  * Improved performance.
-  * Better support for formulas referring to other worksheets.
 #### Version 7.0 and higher
 _Note that **not** all of the below will be introduced in the first version of EPPlus 7._
 * Improvements of the formula calculation engine.
@@ -26,6 +21,11 @@ _Note that **not** all of the below will be introduced in the first version of E
 * Performance improvements and new features.
 
 ## History
+### Version 6.2
+* New implementation of data validations.
+  * Data validations will now be kept in-memory until the workbook is saved (Worksheet xml will not be updated in runtime).
+  * Improved performance.
+  * Better support for formulas referring to other worksheets.
 ### Version 6.1
 * Support for newer VBA signatures - Agile and V3
 * Added ExcelRangeBase.ToCollection to map ranges and tables to a collection of T.
