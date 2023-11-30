@@ -1,4 +1,4 @@
-**EPPlus can insert new rows/columns in a worksheet - formulas, styling, etc will be shifted.**
+**From version 5 EPPlus can insert and delete rows/columns in a worksheet. Formulas/references in the workbook affected by the change will be adjusted, EPPlus does this for formulas, styles, tables, pivot tables, data validations, filters, conditional formatting, sparklines and drawings.**
 
 ### Insert columns
 We start by creating a workbook, and add a sheet with some numbers and formulas
