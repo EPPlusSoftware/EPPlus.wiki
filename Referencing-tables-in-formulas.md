@@ -22,4 +22,5 @@ tbl.Columns[9].CalculatedColumnFormula = string.Format("MyDataTable[[#Totals],[{
 ```
 
 ### See also
-[Formula calculation](Formula-Calculation)
+- [Formula calculation](Formula-Calculation)
+- [Tables](Tables)
