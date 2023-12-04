@@ -30,7 +30,7 @@ sheet.Cells["A1:C1"].Insert(eShiftTypeInsert.EntireColumn);
 ```
 ![InsertCols1](Images/InsertDelete/InsertCols3.1.png)
 
-### Insert rows
+### Insert entire rows
 Works as [insert columns](#insert-columns), but you use `eShiftTypeInsert.EntireRow` instead.
 
 ```csharp
@@ -59,8 +59,27 @@ sheet.Cells["B1"].Delete(eShiftTypeDelete.EntireColumn);
 
 Column B has now been deleted from the worksheet and the former columns C and D has been moved left. The formulas in column C (previously column D) has been shifted so they still refer to its neighboring column.
 
+### Insert ranges/cells
+To insert specfic cell/range you use the `Insert` function, but use `eShiftTypeInsert.Down` or `eShiftTypeDelete.Right`
+
+#### Example
+```csharp
+using var package = new ExcelPackage();
+var sheet = package.Workbook.Worksheets.Add("Sheet 1");
+sheet.Cells["A1:A5"].FillNumber(x => x.StartValue = 1);
+sheet.Cells["B1:B5"].FillNumber(x => x.StartValue = 1);
+sheet.Cells["C1:C5"].Formula = "A$1:A$5 + 1";
+sheet.Cells["D1:D5"].Formula = "C$1:C$5 + 1";
+sheet.Cells["A1:D5"].Style.Fill.SetBackground(Color.LightYellow);
+```
+![InsertRange1](Images/InsertDelete/InsertRange1.png)
+```csharp
+sheet.Cells["B2:C2"].Insert(eShiftTypeInsert.Down);
+```
+![InsertRange2](Images/InsertDelete/InsertRange2.png)
+
 ### Delete ranges/cells
-To delete a specfic cell/range you use the Delete function, bug use `eShiftTypeDelete.Up` or `eShiftTypeDelete.Left`
+To delete a specfic cell/range you use the `Delete` function, bug use `eShiftTypeDelete.Up` or `eShiftTypeDelete.Left`
 
 #### Example
 ```csharp
