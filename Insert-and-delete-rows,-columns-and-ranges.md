@@ -68,10 +68,12 @@ Column B has now been deleted from the worksheet and the former columns C and D 
 ### Delete entire rows
 Works as [delete columns](#delete-columns), but you use `eShiftTypeInsert.EntireRow` instead.
 
+![DeleteRows1](Images/InsertDelete/DeleteRows1.png)
+
 ```csharp
 sheet.Cells["A2"].Delete(eShiftTypeDelete.EntireRow);
 ```
-![DeleteRows1](Images/InsertDelete/DeleteRows1.png)
+![DeleteRows2](Images/InsertDelete/DeleteRows2.png)
 
 ### Insert ranges/cells
 To insert specfic cell/range you use the `Insert` function, but use `eShiftTypeInsert.Down` or `eShiftTypeDelete.Right`
