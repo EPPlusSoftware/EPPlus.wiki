@@ -4,7 +4,9 @@
 - [Insert entire columns](#insert-entire-columns)
 - [Insert entire rows](#insert-entire-rows)
 - [Delete entire columns](#delete-entire-columns)
-- [Delete entire rows]()
+- [Delete entire rows](#delete-entire-rows)
+- [Insert ranges/cells](#insert-rangescells)
+- [Delete ranges/cells](#delete-rangescells)
 
 ### Insert entire columns
 We start by creating a workbook, and add a sheet with some numbers and formulas
