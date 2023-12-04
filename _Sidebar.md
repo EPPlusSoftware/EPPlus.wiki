@@ -15,6 +15,7 @@
 ### Worksheet & Ranges
 * [Addressing a worksheet](Addressing-a-worksheet)
 * [Copying ranges/sheets](Copy-Ranges-or-Entire-Worksheets)
+* [Insert/Delete](Insert-and-delete-rows,-columns-and-ranges)
 * [Filling ranges](Fill-ranges)
 * [Sorting ranges](Sorting-ranges)
 * [Taking and skipping columns/rows](Taking-and-skipping-columns-from-a-range)
