@@ -3,8 +3,8 @@ There is one nuget feed per active major version of EPPlus:
 
 |EPPlus version|Nuget feed url|
 |:---- |:---- |
-|EPPlus 7|https://ci.appveyor.com/nuget/epplus7|
-|EPPlus 6|https://ci.appveyor.com/nuget/epplus6|
+|EPPlus 7|https://ci.appveyor.com/nuget/epplus-5bts77qk2spj|
+|EPPlus 6|https://ci.appveyor.com/nuget/epplus|
 
 To add the feed to Visual Studio, follow these steps:
 
