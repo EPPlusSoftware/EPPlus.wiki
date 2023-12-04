@@ -1,5 +1,7 @@
 **From version 5 EPPlus can insert and delete rows, columns and ranges in a worksheet. Formulas/references in the workbook affected by the change will be adjusted, EPPlus does this for formulas, styles, tables, pivot tables, data validations, filters, conditional formatting, sparklines and drawings.**
 
+**If you need to refresh the cell values after the insert/delete operation you can call the [`Calculate()`](Formula-Calculation) method.**
+
 ### On this page
 - [Insert entire columns](#insert-entire-columns)
 - [Insert entire rows](#insert-entire-rows)
