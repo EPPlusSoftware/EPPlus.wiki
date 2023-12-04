@@ -98,7 +98,7 @@ sheet.Cells["B2:C2"].Insert(eShiftTypeInsert.Down);
 ```
 ![InsertRange2](Images/InsertDelete/InsertRange2.png)
 
-_Since the two rows affected by the insertion have been shifted a row "down" the formula in  now refers to A<span>$</span>1:A<span>$</span>5 via implicit intersection, which generates a #VALUE! error_
+_Since the two rows affected by the insertion have been shifted a row "down" the formula in C6 now refers to A<span>$</span>1:A<span>$</span>5 via implicit intersection, which generates a #VALUE! error_
 
 ### Delete ranges/cells
 To delete a specfic cell/range you use the `Delete` function, but use `eShiftTypeDelete.Up` or `eShiftTypeDelete.Left`
@@ -119,7 +119,7 @@ sheet.Cells["B2:C2"].Delete(eShiftTypeDelete.Up);
 ```
 ![DeleteRange2](Images/InsertDelete/DeleteRange2.png)
 
-_Since the row affected by the deletion hasbeen shifted a row "up" the formula in D5 now refers to C<span>$</span>1:C<span>$</span>4 via implicit intersection, which generates a #VALUE! error_
+_Since the row affected by the deletion has been shifted a row "up" the formula in D5 now refers to C<span>$</span>1:C<span>$</span>4 via implicit intersection, which generates a #VALUE! error_
 
 ## See also
 - [Copy ranges or entire worksheets](Copy-Ranges-or-Entire-Worksheets)
