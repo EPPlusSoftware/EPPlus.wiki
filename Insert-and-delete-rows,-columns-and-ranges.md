@@ -1,6 +1,6 @@
 **From version 5 EPPlus can insert and delete rows/columns in a worksheet. Formulas/references in the workbook affected by the change will be adjusted, EPPlus does this for formulas, styles, tables, pivot tables, data validations, filters, conditional formatting, sparklines and drawings.**
 
-### Insert columns
+### Insert entire columns
 We start by creating a workbook, and add a sheet with some numbers and formulas
 
 ```csharp
@@ -38,7 +38,7 @@ sheet.Cells["A2"].Insert(eShiftTypeInsert.EntireRow);
 ```
 ![InsertRows1](Images/InsertDelete/InsertRows1.png)
 
-### Delete columns
+### Delete entire columns
 This is similar to the example in [insert columns](#insert-columns), but we add an extra column B that we will delete.
 ```csharp
 using var package = new ExcelPackage();
@@ -58,3 +58,22 @@ sheet.Cells["B1"].Delete(eShiftTypeDelete.EntireColumn);
 ![DeleteCols2](Images/InsertDelete/DeleteCols2.png)
 
 Column B has now been deleted from the worksheet and the former columns C and D has been moved left. The formulas in column C (previously column D) has been shifted so they still refer to its neighboring column.
+
+### Delete ranges/cells
+To delete a specfic cell/range you use the Delete function, bug use `eShiftTypeDelete.Up` or `eShiftTypeDelete.Left`
+
+#### Example
+```csharp
+using var package = new ExcelPackage();
+var sheet = package.Workbook.Worksheets.Add("Sheet 1");
+sheet.Cells["A1:A5"].FillNumber(x => x.StartValue = 1);
+sheet.Cells["B1:B5"].FillNumber(x => x.StartValue = 1);
+sheet.Cells["C1:C5"].Formula = "A$1:A$5 + 1";
+sheet.Cells["D1:D5"].Formula = "C$1:C$5 + 1";
+sheet.Cells["A1:D5"].Style.Fill.SetBackground(Color.LightYellow);
+```
+![DeleteRange1](Images/InsertDelete/DeleteRange1.png)
+```csharp
+sheet.Cells["B2:C2"].Delete(eShiftTypeDelete.Up);
+```
+![DeleteRange2](Images/InsertDelete/DeleteRange2.png)
