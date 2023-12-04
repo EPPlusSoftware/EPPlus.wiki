@@ -10,3 +10,7 @@
 
 * `GetValue<T>` - Gets a value, with the option to specify a datatype
 * `Value` - Gets or sets the value of the range.
+
+### See also
+- [Sample 2 - C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import%20and%20export) or [Sample 2 - VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import%20and%20export).
+- [Import/Export data overview](Reading-and-Writing-Data)
