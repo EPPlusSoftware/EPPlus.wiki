@@ -97,7 +97,7 @@ sheet.Cells["B2:C2"].Insert(eShiftTypeInsert.Down);
 ![InsertRange2](Images/InsertDelete/InsertRange2.png)
 
 ### Delete ranges/cells
-To delete a specfic cell/range you use the `Delete` function, bug use `eShiftTypeDelete.Up` or `eShiftTypeDelete.Left`
+To delete a specfic cell/range you use the `Delete` function, but use `eShiftTypeDelete.Up` or `eShiftTypeDelete.Left`
 
 #### Example
 ```csharp
@@ -114,3 +114,6 @@ sheet.Cells["A1:D5"].Style.Fill.SetBackground(Color.LightYellow);
 sheet.Cells["B2:C2"].Delete(eShiftTypeDelete.Up);
 ```
 ![DeleteRange2](Images/InsertDelete/DeleteRange2.png)
+
+## See also
+- [Copy ranges or entire worksheets](Copy-Ranges-or-Entire-Worksheets)
