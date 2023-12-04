@@ -97,6 +97,7 @@ sheet.Cells["A1:D5"].Style.Fill.SetBackground(Color.LightYellow);
 sheet.Cells["B2:C2"].Insert(eShiftTypeInsert.Down);
 ```
 ![InsertRange2](Images/InsertDelete/InsertRange2.png)
+Since the two rows affected by the insertion have been shifted down
 
 ### Delete ranges/cells
 To delete a specfic cell/range you use the `Delete` function, but use `eShiftTypeDelete.Up` or `eShiftTypeDelete.Left`
