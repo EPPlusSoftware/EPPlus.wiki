@@ -60,4 +60,5 @@ This can easily be done by supplying the template worksheet when adding the new 
 p.Workbook.Worksheets.Add("CopySalesReport", sourceWs);
 ```
 ## See also
-See [Sample 1.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>) or [Sample 1.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
+- See [Sample 1.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>) or [Sample 1.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
+- [Insert/Delete rows, columns and ranges](Insert-and-delete-rows,-columns-and-ranges)
