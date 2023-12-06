@@ -36,6 +36,7 @@ Here are the properties you can set on the `ToDataTableOptions` class:
 | `ExcelErrorParsingStrategy`  | `ExcelErrorParsingStrategy` (enum) | HandleExcelErrorsAsBlankCells  | Sets how Excel error values are handled when detected. `HandleExcelErrorsAsBlankCells` - Excel Errors in cells will be handled as blank cells, `ThrowException` - An exception will be thrown when an error occurs in a cell, `IgnoreRowWithErrors` - If an error is detected, the entire row will be ignored |
 | `EmptyRowStrategy` | `EmptyRowStrategy` (enum) | Ignore|  Controls how rows where all cells are blank should be handled.  `Ignore `- Ignore the empty row and continue with next, `StopAtFirst` - Stop reading data into the DataTable when the first empty row occurs. |
 | `Mappings` |  |   | A collection of mappings that overrides the default behaviour for a specific column. |
+|`AlwaysAllowNull`|`bool`|`false`|If true null values will be allowed in all mappings per default. Added in v6.2.14 and v7.0.3|
 | `PredefinedMappingsOnly`  | `bool`  | false| If true all columns that are not present in the `Mappings` collection will be ignored. |
 | `ColumnNamePrefix`  | `string`| "column"  | If column names are not read from the first row, column names will be generated using this prefix followed by a number (1..n) |
 | `DataTableName`  | `string`  | "dataTable1"  | Name of the `DataTable` |
