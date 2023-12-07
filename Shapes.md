@@ -62,7 +62,7 @@ You can remove a shape from a worksheet via the `Drawings.Remove` method.
 
 ```C#
 // remove by instance
-var itemToRemove = worksheet.Drawings.Where(x => x.Name == "myShape").FirstOrDefault();
+var itemToRemove = worksheet.Drawings.FirstOrDefault(x => x.Name == "myShape");
 if(itemToRemove != null)
 {
     worksheet.Drawings.Remove(itemToRemove);
