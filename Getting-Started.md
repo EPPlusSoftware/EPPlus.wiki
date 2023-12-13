@@ -5,7 +5,7 @@ EPPlus is distributed via Microsofts package manager [Nuget](https://www.nuget.o
 
 ### Set the LicenseContext
 Before you start to code against EPPlus you need to set the static `ExcelPackage.LicenseContext` property. This can have two different values: `NonCommercial` if you use EPPlus for noncommercial purposes (see the Polyform Noncommercial 1.0 license) or `Commercial` if you have a commercial license. If the `LicenseContext` is not set EPPlus will throw a `LicenseException`, this happens only when a debugger is attached.
-
+Commercial licenses can be purchased at our website: [https://epplussoftware.com](https://epplussoftware.com/)
 For more details on how to configure EPPlus see our [Configuration](Configuration) wiki page.
 
 Here are the options for how you can set the license context.
