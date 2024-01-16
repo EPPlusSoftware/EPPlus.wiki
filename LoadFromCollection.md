@@ -21,7 +21,7 @@ var items = new List<MyClass>()
     new MyClass(){ Id = "456", Name = "Item 2", Number = 6}
 };
 ```
-Now let's create a workbook with a worksheet and add this data into it using the LoadFromCollection method. The method returns the range to which data was imported.
+Now let's create a workbook with a worksheet and add this data into it using the `LoadFromCollection` method. The method returns the range to which data was imported.
 ```csharp
 using (var pck = new ExcelPackage())
 {
@@ -34,7 +34,7 @@ This will load the following data into the worksheet.
 ![LoadFromColl2](Images/ImportExport/LoadFromColl2.png)
 
 ## Print headers
-LoadFromCollection has several method signatures and argument number 2 specifies if we should have a row with headers above the data. In this case the headers will have the same values as the names of the class properties, i.e. "Id", "Name" and "Number".
+`LoadFromCollection` has several method signatures and argument number 2 specifies if we should have a row with headers above the data. In this case the headers will have the same values as the names of the class properties, i.e. "Id", "Name" and "Number".
 
 ```csharp
 sheet.Cells["C1"].LoadFromCollection(items, true);
@@ -48,7 +48,7 @@ This will load the following data into the worksheet.
 ![LoadFromColl3](Images/ImportExport/LoadFromColl3.png)
 
 ## Table style
-The third argument - TableStyle - gives you the possibility to style the range as a table.
+The third argument - `TableStyle` - gives you the possibility to style the range as a table.
 
 ```csharp
 var tableRange = sheet.Cells["C1"].LoadFromCollection(items, true, TableStyles.Dark1);
@@ -71,7 +71,7 @@ var table = sheet.Tables.GetFromRange(tableRange);
 The [TableStyles enum](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src/EPPlus/Table/enums/TableStyles.cs) gives you over [60 different table styles](Built-in-Table-styles) to pick from!
 
 ## Headers ##
-The default behaviour of the LoadFromCollection method is to replace underscores with a space - "My_property" will be "My property". But there are a few options to configure this.
+The default behaviour of the `LoadFromCollection` method is to replace underscores with a space - "My_property" will be "My property". But there are a few options to configure this.
 
 ### Attributes ###
 If you decorate the members of your class with the `System.ComponentModel.DescriptionAttribute` the value of this attribute will be used instead of the name of the property. If this attribute is not present EPPlus will look for the `System.ComponentModel.DisplayNameAttribute`. If none of this is present it will use the default behaviour (see above).
@@ -89,7 +89,7 @@ public class MyClass
 ### HeaderParsingType ###
 **Available from version 5.2.1 and higher**
 
-The HeaderParsingType argument is available on the following method signature:
+The `HeaderParsingType` argument is available on the following method signature:
 ```csharp
 sheet.Cells["C1"].LoadFromCollection(items, c => {
     c.PrintHeaders = true;
@@ -99,7 +99,7 @@ sheet.Cells["C1"].LoadFromCollection(items, c => {
 If you set `HeaderParsingType` to `HeaderParsingTypes.Preserve` the header will be exactly like the member name. If you set it to `HeaderParsingTypes.CamelCaseToSpace` it will put a space before each capital letter in the property name ("MyProperty" to "My Property").
 
 ## Filtering members ##
-The default behaviour is to import all members of a class, but you can specify which members to import with the Members argument. See the following example:
+The default behaviour is to import all members of a class, but you can specify which members to import with the `Members` argument. See the following example:
 ```csharp
 var t = typeof(MyClass);
 sheet.Cells["C1"].LoadFromCollection(items, true, TableStyles.Dark1, LoadFromCollectionParams.DefaultBindingFlags, 
