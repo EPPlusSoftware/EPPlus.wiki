@@ -1,6 +1,6 @@
-**EPPlus has a new interface for sorting tables from version 5.7. With this interface you can sort a table on one or multiple columns based on cell values in ascending or descending order. You can also use a custom list to define the sort order. EPPlus will also update the table's _SortState_ in the Office Open Xml, so the configuration of your last sort operation on a worksheet will be visible in your spreadsheet program.**
+**EPPlus has a new interface for sorting tables from version 5.7. With this interface you can sort a table on one or multiple columns based on cell values in ascending or descending order. You can also use a custom list to define the sort order. EPPlus will also update the table's `SortState` in the Office Open Xml, so the configuration of your last sort operation on a worksheet will be visible in your spreadsheet program.**
 ## The Sort function
-A table (the _ExcelTable_ class) in EPPlus has a Sort function - this function has different signatures but in this example we will use the variant that takes a lambda (_Action&lt;TableSortOptions&gt;_) as a parameter.
+A table (the `ExcelTable` class) in EPPlus has a `Sort` function - this function has different signatures but in this example we will use the variant that takes a lambda (`Action<TableSortOptions>`) as a parameter.
 ## Examples
 ### Sort on one column ascending
 ```csharp
@@ -37,7 +37,7 @@ table.Sort(x => x.SortBy.Column(0)
                  .ThenSortBy.ColumnNamed("Price"));
 ```
 ## Ignore case
-Here is an example of configure your sort to ignore case. In Excel this is set once for the entire sort, so it works the same with EPPlus for compatibility reasons. The SortState´s _CaseSensitive_ property will be set to true if CompareOptions is either _IgnoreCase_ or _OrdinalIgnoreCase_.
+Here is an example of configure your sort to ignore case. In Excel this is set once for the entire sort, so it works the same with EPPlus for compatibility reasons. The SortState´s `CaseSensitive` property will be set to true if `CompareOptions` is either `IgnoreCase` or `OrdinalIgnoreCase`.
 ```csharp
 table.Sort(x =>
 {
@@ -46,7 +46,7 @@ table.Sort(x =>
 });
 ```
 ## Sort state
-With the new sorting functionality added in v 5.7 EPPlus also updates the table's SortState. This means that the sort configuration will be visible in Excel. In this example we use the following sort:
+With the new sorting functionality added in v 5.7 EPPlus also updates the table's `SortState`. This means that the sort configuration will be visible in Excel. In this example we use the following sort:
 ```csharp
 table.Sort(x => x.SortBy.ColumnNamed("Size").UsingCustomList("S", "M", "L", "XL")
                     .ThenSortBy.ColumnNamed("Price", eSortOrder.Descending)
@@ -60,7 +60,7 @@ If you open the sort configuration in Excel 2019 (right click the table => Sort 
 
 ![TableSort_1](Images/TableSort_1.png)
 
-You can read the Sort state via the _ExcelTable.SortState_ property. Modifying it will not trigger a new sort by EPPlus.
+You can read the Sort state via the `ExcelTable.SortState` property. Modifying it will not trigger a new sort by EPPlus.
 
 
 ## Samples
