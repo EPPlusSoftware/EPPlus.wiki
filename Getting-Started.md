@@ -49,8 +49,8 @@ To do that you first need to add a using directive to `OfficeOpenXml` namespace 
 using OfficeOpenXml;
 ```
 
-You can now reference the ExcelPackage class directly for your class.
-The ExcelPackage class has few different constructors depending on what you want to do...
+You can now reference the `ExcelPackage` class directly for your class.
+The `ExcelPackage` class has few different constructors depending on what you want to do...
 ```C#
         //Creates a blank workbook. Use the using statment, so the package is disposed when we are done.
 	using (var p = new ExcelPackage())
