@@ -1,7 +1,7 @@
 **Headers and Footers of printed worksheets are set via the `ExcelWorksheet.HeaderFooter` property.**
 
 ### Set a header
-If you want the same header when printing the worksheet, use the `ExcelWorksheet.HeaderFooter.OddHeader` property.
+If you want the same header on all pages when printing the worksheet, use the `ExcelWorksheet.HeaderFooter.OddHeader` property only.
 ```csharp
 using(var package = new ExcelPackage())
 {
@@ -34,6 +34,9 @@ sheet.HeaderFooter.EvenHeader.InsertPicture(fs2, ePictureType.Jpg, PictureAlignm
 sheet.HeaderFooter.OddHeader.RightAlignedText = ExcelHeaderFooter.CurrentDate;
 sheet.HeaderFooter.EvenHeader.LeftAlignedText = ExcelHeaderFooter.CurrentDate;
 ```
+
+### Footers
+Works as headers (see above), but use `ExcelWorksheet.HeaderFooter.OddFooter` and `ExcelWorksheet.HeaderFooter.EvenFooter` instead.
 
 ### See also
 - [Sample 1.1-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.cs>) and [sample 1.1-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.vb>) has more examples on how to add headers/footers.
