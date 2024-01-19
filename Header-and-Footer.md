@@ -24,15 +24,12 @@ When setting values both `ExcelWorksheet.HeaderFooter.OddHeader` and `ExcelWorks
 ```csharp
 // for odd page numbers - add a logo to upper left corner
 using var fs1 = new FileStream(imgPath1, FileMode.Open);
-var img = sheet.HeaderFooter.OddHeader.InsertPicture(fs1, ePictureType.Jpg, PictureAlignment.Left);
-img.Height = 20;
-img.Width = 100;
+sheet.HeaderFooter.OddHeader.InsertPicture(fs1, ePictureType.Jpg, PictureAlignment.Left);
 
 // for even page numbers - add a logo to upper left corner
 using var fs2 = new FileStream(imgPath2, FileMode.Open);
-var img2 = sheet.HeaderFooter.EvenHeader.InsertPicture(fs2, ePictureType.Jpg, PictureAlignment.Right);
-img2.Height = 20;
-img2.Width = 100;
+sheet.HeaderFooter.EvenHeader.InsertPicture(fs2, ePictureType.Jpg, PictureAlignment.Right);
+
 
 sheet.HeaderFooter.OddHeader.RightAlignedText = ExcelHeaderFooter.CurrentDate;
 sheet.HeaderFooter.EvenHeader.LeftAlignedText = ExcelHeaderFooter.CurrentDate;
