@@ -35,6 +35,23 @@ sheet.HeaderFooter.OddHeader.RightAlignedText = ExcelHeaderFooter.CurrentDate;
 sheet.HeaderFooter.EvenHeader.LeftAlignedText = ExcelHeaderFooter.CurrentDate;
 ```
 
+### Insert auto text
+As demonstrated in the examples above you can insert various values by using static constants from the `ExcelHeaderFooter` class. See table below:
+
+|Field | Description |
+|:----|:----|
+|`PageNumber` | Page number of the current printed page|
+|`NumberOfPages` | Total number of printed pages|
+|`FontColor` |Text font color|
+|`SheetName` |The name of the printed worksheet |
+|`FilePath` |File path of the workbook|
+|`FileName` |File name of the workbook|
+|`CurrentDate`|The current date|
+|`CurrentTime` | The current time |
+|`Image` |Background image of the printed sheet|
+|`OutlineStyle`|Outline style|
+|`ShadowStyle` |Shadow style|
+
 ### Footers
 Works as headers (see above), but use `ExcelWorksheet.HeaderFooter.OddFooter` and `ExcelWorksheet.HeaderFooter.EvenFooter` instead.
 
