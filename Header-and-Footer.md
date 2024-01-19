@@ -22,11 +22,11 @@ using(var package = new ExcelPackage())
 When setting values both `ExcelWorksheet.HeaderFooter.OddHeader` and `ExcelWorksheet.HeaderFooter.EvenHeader` these will be used on every second page respectively, starting with OddHeader. See example below
 
 ```csharp
-// for odd page numbers - add a logo to upper left corner
+// for odd page numbers - add an image in the upper left corner
 using var fs1 = new FileStream(imgPath1, FileMode.Open);
 sheet.HeaderFooter.OddHeader.InsertPicture(fs1, ePictureType.Jpg, PictureAlignment.Left);
 
-// for even page numbers - add a logo to upper left corner
+// for even page numbers - add an image in the upper right corner
 using var fs2 = new FileStream(imgPath2, FileMode.Open);
 sheet.HeaderFooter.EvenHeader.InsertPicture(fs2, ePictureType.Jpg, PictureAlignment.Right);
 
