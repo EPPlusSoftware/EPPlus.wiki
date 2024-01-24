@@ -5,12 +5,12 @@ This can be done via configuration files, environment variables or via code.**
 
 |Name | Default value|Description |Via config file| Via environment variable| Via code|
 |--- |---  |---|--- |---  |---|
-|[LicenseContext](#licensecontext) |No default value, must be set.| Indicates if EPPlus runs in a commercial or noncommercial context. Value must either be `Commercial` or `NonCommercial`|x|x|x|
+|[LicenseContext](#licensecontext) |No default value, must be set.| Indicates if EPPlus is used in a commercial or noncommercial context. Value must either be `Commercial` or `NonCommercial`|x|x|x|
 |JsonConfigBasePath|Current directory of the hosting app|Path to the folder where the json config file is located.|||x|
 |JsonConfigFileName|appsettings.json|File name of the json config file.|||x|
 |SuppressInitializationExceptions|false|The default behaviour of EPPlus is that Exceptions occurring during intialization (in the `ExcelPackage` constructor) are not caught by EPPlus. If this variable is set to true, these Exceptions will be caught and logged (unless they are catastrophic). If this value is true logged errors will be available in the `ExcelPackage.InitializationErrors` property.|||x|
 |[IsWorksheets1Based](#isworksheets1based)|0/false|Controls whether the worksheets collection of the `ExcelWorkbook` class is 1 based or not. Use for backward compatibility reasons only!|x||x|
-|PrecisionAndRoundingStrategy|DotNet|Used in calculation, see [this wiki page](https://github.com/EPPlusSoftware/EPPlus/wiki/Formula-Calculation#floating-point-precision) for more details|x||x|
+|PrecisionAndRoundingStrategy|`Excel` (v7 and up) `DotNet` (v6 and below)|Used in calculation, see [this wiki page](https://github.com/EPPlusSoftware/EPPlus/wiki/Formula-Calculation#floating-point-precision) for more details|x||x|
 |AllowCircularReferences|false|Used in calculation, see [this wiki page](https://github.com/EPPlusSoftware/EPPlus/wiki/Circular-references) for more details|x (json config only for .NET Core, 6, 7)||x|
 
 ### The `ExcelPackage.Configure` method
