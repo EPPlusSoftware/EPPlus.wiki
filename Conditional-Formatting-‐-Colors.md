@@ -41,3 +41,7 @@ threeColor.HighValue.ColorSettings.Theme = eThemeSchemeColor.Accent3;
 ```
 
 Note that there are some differences in how to set the colors due to ensuring backwards compatability, and because Databars has multiple options on one whole whereas colorScale has different needs as these two are more complex and diverse types.
+
+---
+
+[Back to Conditional Formatting](Conditional-formatting)
