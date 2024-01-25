@@ -77,7 +77,7 @@ using(var package = new ExcelPackage())
 The default value From EPPlus 7 and up is `PrecisionAndRoundingStrategy.Excel`, for previous versions it is `PrecisionAndRoundingStrategy.DotNet`. You can also configure this behaviour via your application configuration file:
 
 **.NET Core/5+** - appsettings.json
-```
+```json
 {
   "EPPlus": {
     "ExcelPackage": {
