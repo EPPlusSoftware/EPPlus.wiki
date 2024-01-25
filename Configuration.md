@@ -34,7 +34,9 @@ using(var package = new ExcelPackage())
    var errors = package.InitializationErrors;
    foreach(var error in errors)
    {
-      ...
+      var t = error.TimestampUtc;
+      var m = error.ErrorMessage;
+      var e = error.Exception;
    }
 }
 ```
