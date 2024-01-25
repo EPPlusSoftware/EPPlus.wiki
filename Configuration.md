@@ -51,13 +51,11 @@ ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
 #### 2. Via appSettings.json
 ```json
 {
-    {
-    "EPPlus": {
-        "ExcelPackage": {
-            "LicenseContext": "Commercial"
-            }
-        }
-    }
+   "EPPlus": {
+      "ExcelPackage": {
+      "LicenseContext": "Commercial"
+      }
+   }
 }
 ```
 #### 3. Via app/web.config
@@ -82,22 +80,20 @@ using(var package = new ExcelPackage())
 #### 2. Via appSettings.json
 ```json
 {
-    {
-    "EPPlus": {
-        "ExcelPackage": {
-            "LicenseContext": "Commercial",
-            "Compatibility": {
-                    "IsWorksheets1Based": "1"
-                }
-            }
-        }
-    }
+   "EPPlus": {
+      "ExcelPackage": {
+         "LicenseContext": "Commercial",
+         "Compatibility": {
+            "IsWorksheets1Based": "true"
+         }
+      }
+   }
 }
 ```
 #### 3. Via app/web.config
 For environments where `System.Configuration.ConfigurationManager.Appsettings` is supported.
 ```xml
 <appSettings>
-    <add key="EPPlus:ExcelPackage.Compatibility.IsWorksheets1Based" value="1" />
+    <add key="EPPlus:ExcelPackage.Compatibility.IsWorksheets1Based" value="true" />
 </appSettings>
 ```
