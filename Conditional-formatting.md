@@ -56,10 +56,10 @@ Use the following methods which are available on the `ConditionalFormatting` pro
 
 |Method   |Description |
 |---     |---        |
-|Remove(IExcelConditionalFormattingRule item)  |Removes the item from the collection|
-|RemoveAll |Removes all items from the collection |
-|RemoveAt(int index)  |Removes an item by its 0-based index |
-|RemoveByPriority(int priority) | Removes a conditional formatting by its priority |
+|`Remove(IExcelConditionalFormattingRule item)`  |Removes the item from the collection|
+|`RemoveAll` |Removes all items from the collection |
+|`RemoveAt(int index)`  |Removes an item by its 0-based index |
+|`RemoveByPriority(int priority)` | Removes a conditional formatting by its priority |
 
 ## See also
 More extensive examples are available in our sample projects, see [Sample 3.2-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/03-Styling/02-Conditional formatting>) and [Sample 3.2-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/03-Styling/02-Conditional formatting>)
