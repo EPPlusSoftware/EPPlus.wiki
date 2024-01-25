@@ -15,3 +15,6 @@ Here is an example on how you can read a specific type of conditional formats wi
 var sheet = pck.Workbook.Worksheets[0];
 var allBeginsWith = sheet.ConditionalFormatting.ToList().Find(x => x.As.BeginsWith != null);
 ```
+### See also
+- [Conditional formatting](Conditional-formatting)
+- [Conditional formatting - priority](Conditional-Formatting-‐-Priority)
