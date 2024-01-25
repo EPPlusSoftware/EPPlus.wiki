@@ -13,7 +13,9 @@ Here is an example on how you can read a specific type of conditional formats wi
 
 ```C#
 var sheet = pck.Workbook.Worksheets[0];
-var allBeginsWith = sheet.ConditionalFormatting.ToList().Find(x => x.As.BeginsWith != null);
+var allBeginsWith = sheet.ConditionalFormatting
+                        .Where(x => x.Type == eExcelConditionalFormattingRuleType.BeginsWith)
+                        .Select(x => x.As.BeginsWith);
 ```
 ### See also
 - [Conditional formatting](Conditional-formatting)
