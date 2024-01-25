@@ -3,7 +3,7 @@ $$\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Below only appli
 
 **Occasionally when a worksheet is loaded the order in `ExcelWorksheet.ConditionalFormatting` may be different from the order they were saved in. This is because of how Excel saves the xml and how EPPlus reads it.**
 
-Some conditional formattings are a bit special. This includes conditional formatting referring to an external worksheet, databars, Iconsets with customIcons or including 3Stars, 3Triangles or 5Boxes.
+Some conditional formattings types might not be read in the same order as they were saved. This includes (but not limited to) conditional formats referring to an external worksheet, databars, iconsets with custom icons or including 3Stars, 3Triangles or 5Boxes.
 
 Normally this has no larger effect for a user and they can be handled just like any other conditional formatting. But these special cases will always be read in last in `ExcelWorksheet.ConditionalFormatting`. So for example even if `ExcelWorksheet.ConditionalFormatting` has the order { Databar, BeginsWith, EndsWith } when the file is saved. It will be read in from file in order { BeginsWith, EndsWith, Databar } as long as BeginsWith and EndsWith does not refer to any external worksheets.
 
