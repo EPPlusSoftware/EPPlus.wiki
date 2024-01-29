@@ -22,6 +22,10 @@ worksheet.Columns[2, 3].Width = 18;
 worksheet.Cells["B1:C1"].EntireColumn.Width = 18; //Access column properties for a range, in this case column B:C
 ```
 ### Relative references in a sub-range
+The EPPlus range indexer use worksheet full row/column references, so if you want to use relative addresses to an address, use the `Offset` method.
+```C#
 var relRange1 = worksheet.Cells["A3:B4"].Offset(1, 1); //Returns a relative range to the range with 1 row and 1 column, B4:C5
 var relRange2 = worksheet.Cells["C3:D4"].Offset(-1, -1); //Returns a relative range to the range with -1 row and -1 column, B2:C3;
 var relRange3 = worksheet.Cells["C3:D4"].Offset(1, 1, 1, 1); //Returns a relative range to the range 1 row and 1 column, but only the first cell of the, D4;
+```
+Also see [Taking and skipping columns from a range](/EPPlusSoftware/EPPlus/wiki/Taking-and-skipping-columns-from-a-range)
