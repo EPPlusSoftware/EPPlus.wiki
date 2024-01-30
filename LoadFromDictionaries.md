@@ -32,11 +32,11 @@ using (var package = new ExcelPackage())
 }
 ```
 ### Headers
-By supplying the parameter `PrintHeaders` to the LoadFromDictionaries method you can add headers to the first row above the data. EPPlus will use the property names/Dictionary keys as header names.
+By supplying the parameter `PrintHeaders` to the `LoadFromDictionaries` method you can add headers to the first row above the data. EPPlus will use the property names/Dictionary keys as header names.
 ```csharp
 sheet.Cells["A1"].LoadFromDictionaries(items, c => c.PrintHeaders = true);
 ```
-The default behaviour is that underscores in the keys will be replaced by a space, the header for a key named "First_name" will be "First name". You can change the behaviour by setting the HeaderParsingType on the parameters as below:
+The default behaviour is that underscores in the keys will be replaced by a space, the header for a key named "First_name" will be "First name". You can change the behaviour by setting the `HeaderParsingType` on the parameters as below:
 ```csharp
 sheet.Cells["A1"].LoadFromDictionaries(_items, c =>
     {
