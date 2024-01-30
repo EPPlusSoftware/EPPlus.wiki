@@ -1,4 +1,4 @@
-**Some newer functions in Excel needs to have prefixes when added to the Formula property via EPPlus. The most common prefix is "**_xlfn.**". EPPlus will handle these attribute when calculating workbook that already contains them (as the workbook most likely was created by Excel), but when you add your own formulas via EPPlus v6 and below you need to be aware of this.**
+**Some newer functions in Excel needs to have prefixes when added to the Formula property via EPPlus. The most common prefix is "**_xlfn.**". EPPlus 7 and up will handle these attribute when calculating workbook that already contains them (as the workbook most likely was created by Excel), but when you add your own formulas via EPPlus v6 and below you need to be aware of this.**
 
 Here is an example: 
 ```cs
