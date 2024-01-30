@@ -57,7 +57,7 @@ The `ExcelPackage` class has few different constructors depending on what you wa
         //Creates a blank workbook. Use the using statment, so the package is disposed when we are done.
 	using (var p = new ExcelPackage())
         {
-           //A workbook must have at least on cell, so lets add one... 
+           //A workbook must have at least one worksheet, so lets add one... 
            var ws=p.Workbook.Worksheets.Add("MySheet");
            //To set values in the spreadsheet use the Cells indexer.
            ws.Cells["A1"].Value = "This is cell A1";
