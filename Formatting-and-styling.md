@@ -71,5 +71,5 @@ OOXml has several build in number formats:
 |49|@|
 
 Always use the number format. EPPlus will translate formats to the corresponding number format id.
-See our styling samples here: 
- [Styling Sample-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/03-Styling) or [Styling Sample-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/03-Styling)
+### See also
+- [Styling Sample-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/03-Styling) or [Styling Sample-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/03-Styling)
