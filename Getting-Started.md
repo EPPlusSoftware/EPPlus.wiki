@@ -83,15 +83,21 @@ using (var p = new ExcelPackage(@"c:\workbooks\myworkbook.xlsx"))
 }
 ```
 #### Working with streams
-EPPlus can also work with workbooks as streams. This can be useful when reading files from a web server or you want to pass workbooks without having a physical file. 
+Besides reading/writing files, EPPlus can also handle workbooks as streams. This can be useful when creating workbooks on a web server 
+or whenever you want to create/read workbooks without having a physical file. 
 
 ```csharp
+// Create a new workbook and save it to a System.IO.MemoryStream
 using var ms = new MemoryStream();
 using var p = new ExcelPackage(ms);
 var sheet = p.Workbook.Worksheets.Add("Sheet1");
 sheet.Cells["A1"].Value = "Hello world!";
 // write the workbook bytes to the stream
 p.Save();
+
+// Open a new ExcelPackage from the MemoryStream...
+using var p2 = new ExcelPackage(ms);
+var helloWorld = p2.Workbook.Worksheets[0].Cells["A1"].Value;
 ```
 Besides writing to a `System.IO.Stream`, you can also get the workbook as an array of bytes.
 
