@@ -45,42 +45,64 @@ Set this variable to either NonCommercial or Commercial. The variable should be 
 ## Start writing code
 ### The ExcelPackage class
 The first thing you do is to create an instance to the `ExcelPackage` class. 
-To do that you first need to add a using directive to `OfficeOpenXml` namespace in the top of your file. This is the top namespace in EPPlus;
+To do that you first need to add a `using` directive to `OfficeOpenXml` namespace in the top of your file. This is the top namespace in EPPlus;
 
 ```C#
 using OfficeOpenXml;
 ```
 
-You can now reference the `ExcelPackage` class directly for your class.
-The `ExcelPackage` class has few different constructors depending on what you want to do...
+You can now reference the `ExcelPackage` class directly for your class. Remember that the `ExcelPackage` class implements the `System.IDisposable` interface, so you should add a `using`-statement when declaring instances of it (alternatively make sure to call its `Dispose()` method when you are done with it). Below are some simple examples of common tasks.
+
+#### Working with files
 ```C#
-        //Creates a blank workbook. Use the using statment, so the package is disposed when we are done.
-	using (var p = new ExcelPackage())
-        {
-           //A workbook must have at least one worksheet, so lets add one... 
-           var ws=p.Workbook.Worksheets.Add("MySheet");
-           //To set values in the spreadsheet use the Cells indexer.
-           ws.Cells["A1"].Value = "This is cell A1";
-           //Save the new workbook. We haven't specified the filename so use the Save as method.
-           p.SaveAs(new FileInfo(@"c:\workbooks\myworkbook.xlsx"));
-        }
+//Creates a blank workbook. Use the using statment, so the package is disposed when we are done.
+using (var p = new ExcelPackage())
+{
+   // A workbook must have at least one worksheet, so lets add one... 
+   var ws=p.Workbook.Worksheets.Add("MySheet");
+   // To set values in the spreadsheet use the Cells indexer.
+   ws.Cells["A1"].Value = "This is cell A1";
+   // Save the new workbook. We haven't specified the filename in the constructor,
+   // so use the SaveAs method.
+   p.SaveAs(@"c:\workbooks\myworkbook.xlsx");
+}
 ```
-You can also specify a workbook directly in the constructor.
+You can also specify a the path of a workbook directly in the constructor.
 ```C#
-        //Open the workbook (or create it if it doesn't exist)
-	using (var p = new ExcelPackage(@"c:\workbooks\myworkbook.xlsx"))
-        {
-           //Get the Worksheet created in the previous codesample. 
-           var ws=p.Workbook.Worksheets["MySheet"];
-           //Set the cell value using row and column.
-           ws.Cells[2, 1].Value = "This is cell A2. Its font style is now set to bold";
-           //The style object is used to access most cells formatting and styles.
-           ws.Cells[2, 1].Style.Font.Bold=true;
-           //Save and close the package.
-           p.Save();
-        }
+// Open the workbook (or create it if it doesn't exist)
+using (var p = new ExcelPackage(@"c:\workbooks\myworkbook.xlsx"))
+{
+   // Get the Worksheet created in the previous codesample. 
+   var ws=p.Workbook.Worksheets["MySheet"];
+   // Set the cell value using row and column.
+   ws.Cells[2, 1].Value = "This is cell A2. Its font style is now set to bold";
+   // The style object is used to access most cells formatting and styles.
+   ws.Cells[2, 1].Style.Font.Bold=true;
+   // Save and close the package.
+   p.Save();
+}
 ```
-EPPlus can also work with workbooks as streams. This can be useful when reading files from a web server or you want to pass workbooks without having a physical file. You can also pass a password to the constructor, if the workbook is encrypted.
+#### Working with streams
+EPPlus can also work with workbooks as streams. This can be useful when reading files from a web server or you want to pass workbooks without having a physical file. 
+
+```csharp
+using var ms = new MemoryStream();
+using var p = new ExcelPackage(ms);
+var sheet = p.Workbook.Worksheets.Add("Sheet1");
+sheet.Cells["A1"].Value = "Hello world!";
+// write the workbook bytes to the stream
+p.Save();
+```
+Besides writing to a `System.IO.Stream`, you can also get the workbook as an array of bytes.
+
+```csharp
+using var p = new ExcelPackage(ms);
+var sheet = p.Workbook.Worksheets.Add("Sheet1");
+sheet.Cells["A1"].Value = "Hello world!";
+var bytes = p.GetAsByteArray();
+```
+#### Password protection/encryption
+You can also [pass a password to the constructor](Encrypt-and-Protect-your-workbook), if the workbook is encrypted.
 
 ### Good to know
 In most cases you probably have some data that you want to move to an Excel spreadsheet, do some styling, maybe add a formula or a chart.
