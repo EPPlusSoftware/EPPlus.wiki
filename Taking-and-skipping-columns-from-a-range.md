@@ -61,4 +61,4 @@ tableRange
     .Style.Numberformat.Format = "yyyy-MM-dd";
 ```
 ## See also
-[Sample 5.3 for Linecharts (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/05-Drawings%20charts%20and%20themes/03-Charts%20and%20themes/LineChartsSample.cs) or [Sample 5.3 for Linecharts (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/05-Drawings%20charts%20and%20themes/03-Charts%20and%20themes/LineChartsSample.vb)
+- [Sample 5.3 for Linecharts (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/05-Drawings%20charts%20and%20themes/03-Charts%20and%20themes/LineChartsSample.cs) or [Sample 5.3 for Linecharts (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/05-Drawings%20charts%20and%20themes/03-Charts%20and%20themes/LineChartsSample.vb)
