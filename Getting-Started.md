@@ -108,7 +108,7 @@ sheet.Cells["A1"].Value = "Hello world!";
 var bytes = p.GetAsByteArray();
 ```
 #### Password protection/encryption
-You can also [pass a password to the constructor](Encrypt-and-Protect-your-workbook), if the workbook is encrypted.
+You can also [pass a password to the constructor](Encrypt-and-Protect-your-workbook#encryption), if the workbook is encrypted.
 
 ### Good to know
 In most cases you probably have some data that you want to move to an Excel spreadsheet, do some styling, maybe add a formula or a chart.
