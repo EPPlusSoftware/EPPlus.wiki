@@ -114,8 +114,8 @@ You can also [pass a password to the constructor](Encrypt-and-Protect-your-workb
 In most cases you probably have some data that you want to move to an Excel spreadsheet, do some styling, maybe add a formula or a chart.
 
 But before we get started, here are some things to keep in mind when you work with EPPlus:  
-- _**Cell addresses**_, _**number formats**_ and _**formulas**_ are culture-insensitive,  meaning things might look a little bit different when you write your code.
-This is the way OOXML is stored and is then translated to your culture when the workbook is opened in Excel.
+- _**Cell addresses**_, _**number formats**_ and _**formulas**_ are culture-insensitive,  meaning that these might look a little bit different when you write your code compared with how they appear in your spreadsheet application.
+This is the way OOXML is stored and is then translated to your culture when the workbook is opened in Excel (or whatever spreadsheet application you are using).
 
 - _**Addresses**_ are separated by a comma (,).  
 Example `worksheet.Cells["A1:C1,C3"].Style.Font.Bold = true`.
