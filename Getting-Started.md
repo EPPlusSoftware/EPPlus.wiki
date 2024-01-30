@@ -6,7 +6,7 @@ EPPlus is distributed via Microsofts package manager [Nuget](https://www.nuget.o
 For supported .NET frameworks, see [this link](https://www.nuget.org/packages/EPPlus/#supportedframeworks-body-tab).
 
 ### Set the LicenseContext
-Before you start to code against EPPlus you need to set the static `ExcelPackage.LicenseContext` property. This can have two different values: `NonCommercial` if you use EPPlus for noncommercial purposes (see the Polyform Noncommercial 1.0 license) or `Commercial` if you have a commercial license. If the `LicenseContext` is not set EPPlus will throw a `LicenseException`, this happens only when a debugger is attached.  
+Before you start to code against EPPlus you need to set the static `ExcelPackage.LicenseContext` property. This can have two different values: `NonCommercial` if you use EPPlus for noncommercial purposes (see the [Polyform Noncommercial 1.0 license](https://polyformproject.org/licenses/noncommercial/1.0.0/)) or `Commercial` if you have a commercial license. If the `LicenseContext` is not set EPPlus will throw a `LicenseException`, this happens only when a debugger is attached.  
 Commercial licenses can be purchased at our website: [https://epplussoftware.com](https://epplussoftware.com/).  
 For more details on how to configure EPPlus see our [Configuration](Configuration) wiki page.
 
@@ -128,4 +128,4 @@ Example `worksheet.Cells["B2:B3"].Style.NumberFormat.Format = "#,##0.00";`.
 
 
 ## What's next?
-This wiki contains many examples and introductions to EPPlus functionality. Another good way to learn more about the library is to clone one of our [sample projects](The-Sample-Project) and explore the code. You can also have a look at our [web sample project](https://samples.epplussoftware.com/) to learn more about how you can use EPPlus in webapps.
+This wiki contains many examples and introductions to EPPlus functionality. Another good way to learn more about the library is to clone one of our [sample projects](The-Sample-Project) and explore the code. You can also have a look at our [web sample project](https://samples.epplussoftware.com/) to learn more about how you can use EPPlus in web apps.
