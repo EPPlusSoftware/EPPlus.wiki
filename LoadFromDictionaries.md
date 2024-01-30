@@ -3,7 +3,7 @@
 **The LoadFromDictionaries method is available from version 5.2.1 and higher. You can see this method in action in our [Blazor sample](https://samples.epplussoftware.com/BlazorSamples/Sample1)**
 
 ### Basic usage
-The main purpose of this method is to support IEnumerables of ExpandoObjects, so that it what we will use in these examples. But you can also create your own dictionaries to load the data.
+The main purpose of this method is to support `IEnumerables<ExpandoObject>`, so that it what we will use in these examples. But you can also create your own dictionaries to load the data.
 
 First, let us create a list of `System.Dynamic.ExpandoObject`:
 
