@@ -28,18 +28,29 @@ sheet.Cells["B3,C7,C9,C11"].Style.Locked = false;  //Unlock these cells
 ## Encryption
 To encrypt a workbook simply save the workbook with your password using the `Save` or `SaveAs` methods:
 ```csharp
+// Using the SaveAs method
 using (ExcelPackage package = new ExcelPackage())
 {
-    var ws = package.Workbook.Worksheets.Add("MyWorksheet");
-    ws.Cells["A1"].Value = "Secret Value";
+   var ws = package.Workbook.Worksheets.Add("MyWorksheet");
+   ws.Cells["A1"].Value = "Secret Value";
 
-   package.SaveAs(new FileInfo("MyEncryptedFile.xlsx"), "MyP@ssw0rd!");
+   package.SaveAs(@"c:\MyEncryptedFile.xlsx", "MyP@ssw0rd!");
 }
 ```
 
-You can also read an encrypted package by suppling the password in the constructor:
 ```csharp
-using (ExcelPackage package = new ExcelPackage(new FileInfo("MyEncryptedFile.xlsx"), "MyP@ssw0rd!"))
+// Using the Save method
+using (ExcelPackage package = new ExcelPackage(@"c:\MyEncryptedFile.xlsx"))
+{
+   var ws = package.Workbook.Worksheets.Add("MyWorksheet");
+   ws.Cells["A1"].Value = "Secret Value";
+   package.Save("MyP@ssw0rd!");
+}
+```
+
+To read an encrypted package you should supply the password in the constructor:
+```csharp
+using (ExcelPackage package = new ExcelPackage(@"c:\MyEncryptedFile.xlsx", "MyP@ssw0rd!"))
 {
     Console.WriteLine(package.Workbook.Worksheets["MyWorksheet"].Cells["A1"]);
 }
