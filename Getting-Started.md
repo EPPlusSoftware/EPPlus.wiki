@@ -1,7 +1,9 @@
 ## So how do I start?
 
 ### Installation
-EPPlus is distributed via Microsofts package manager [Nuget](https://www.nuget.org/). We refer to [this page](https://docs.microsoft.com/en-us/nuget/) for detailed descriptions on how to get started/use Nuget. Here is a link to the [EPPlus Nuget package](https://www.nuget.org/packages/EPPlus/).
+EPPlus is distributed via Microsofts package manager [Nuget](https://www.nuget.org/). We refer to [Microsoft's official documentation](https://docs.microsoft.com/en-us/nuget/) for detailed descriptions on how to get started/use Nuget. Here is a link to the [EPPlus Nuget package](https://www.nuget.org/packages/EPPlus/).
+
+For supported .NET frameworks, see [this link](https://www.nuget.org/packages/EPPlus/#supportedframeworks-body-tab).
 
 ### Set the LicenseContext
 Before you start to code against EPPlus you need to set the static `ExcelPackage.LicenseContext` property. This can have two different values: `NonCommercial` if you use EPPlus for noncommercial purposes (see the Polyform Noncommercial 1.0 license) or `Commercial` if you have a commercial license. If the `LicenseContext` is not set EPPlus will throw a `LicenseException`, this happens only when a debugger is attached.  
