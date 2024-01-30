@@ -102,10 +102,10 @@ var helloWorld = p2.Workbook.Worksheets[0].Cells["A1"].Value;
 Besides writing to a `System.IO.Stream`, you can also get the workbook as an array of bytes.
 
 ```csharp
-using var p = new ExcelPackage(ms);
+using var p = new ExcelPackage();
 var sheet = p.Workbook.Worksheets.Add("Sheet1");
 sheet.Cells["A1"].Value = "Hello world!";
-var bytes = p.GetAsByteArray();
+byte[] workbookBytes = p.GetAsByteArray();
 ```
 #### Password protection/encryption
 You can also [pass a password to the constructor](Encrypt-and-Protect-your-workbook#encryption), if the workbook is encrypted.
