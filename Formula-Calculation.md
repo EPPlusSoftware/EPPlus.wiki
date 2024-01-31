@@ -1,6 +1,6 @@
 **EPPlus supports formula calculation. This means that you can let EPPlus calculate the results of the formulas in a workbook.**
 
-**This is done by calling the Calculate() method, which is available on Workbook, Worksheet and Range level. When Calculate() is called EPPlus will evaluate the result of the formula and store the result as the Value of the cell - just like Excel do.**
+**This is done by calling the `Calculate()` method, which is available on Workbook, Worksheet and Range level. When `Calculate()` is called EPPlus will evaluate the result of the formula and store the result as the Value of the cell - just like Excel do.**
 
 ### Example
 ```C#
@@ -15,12 +15,12 @@ using(var package = new ExcelPackage(@"c:\temp\MyWorkbook.xlsx"))
 }
 ```
 ### Some common mistakes
-- Don't use localized function names. Only english names (such as SUM, IF, VLOOKUP, etc) are supported. 
+- Don't use localized function names. Only english names (such as SUM, IF, VLOOKUP, etc) are supported. See our [full list of supported functions](Supported-Functions).
 - Don't use semicolon as a separator between function arguments. Only comma is supported. 
 - Don't add the leading = sign in your formula. "=SUM(A1:A2)" is wrong, "SUM(A1:A2)" is correct.
 - Table formulas - don't use the syntax used in the Excel user interface. See [this wiki page](Referencing-tables-in-formulas).
 ### Trouble shooting/Logging
-If the formula calculation fails the calculated cells might contain excel errors (#VALUE, #NAME, etc) instead of the expected results. You can attach a logger to the formula parser before you call the Calculate() method - the logfile might be helpful to analyze the error/errors.
+If the formula calculation fails the calculated cells might contain excel errors (#VALUE, #NAME, etc) instead of the expected results. You can attach a logger to the formula parser before you call the `Calculate()` method - the logfile might be helpful to analyze the error/errors.
 
 
 ```C#
