@@ -28,4 +28,4 @@ var relRange1 = worksheet.Cells["A3:B4"].Offset(1, 1); //Returns a relative rang
 var relRange2 = worksheet.Cells["C3:D4"].Offset(-1, -1); //Returns a relative range to the range with -1 row and -1 column, B2:C3;
 var relRange3 = worksheet.Cells["C3:D4"].Offset(1, 1, 1, 1); //Returns a relative range to the range with 1 row and 1 column, but only the first cell, D4;
 ```
-Also see [Taking and skipping columns from a range](/EPPlusSoftware/EPPlus/wiki/Taking-and-skipping-columns-from-a-range)
+Also see [Taking and skipping rows/columns from a range](/EPPlusSoftware/EPPlus/wiki/Taking-and-skipping-columns-from-a-range)
