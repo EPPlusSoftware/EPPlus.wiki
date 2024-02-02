@@ -5,7 +5,7 @@ You can read and write data from and to your spreadsheet in a few different ways
 **From the `Cells` property (ExcelRange) you can access these methods to load data from various sources:**
 * [`LoadFromText`](LoadFromText) and [`LoadFromTextAsync`](LoadFromTextAsync)- Read a text file (csv, tsv, etc) and load the data into a range on a worksheet.
 * [`LoadFromDataReader`](LoadFromDataReader) and [`LoadFromDataReaderAsync`](LoadFromDataReaderAsync) - Loads data into a range from an `IDataReader`
-* [`LoadFromDataTable`](LoadFromDataTable) - Loads data into a range from a `DataTable`. Can be used for importing data from a range of sources, like XML (example provided) and databases.
+* [`LoadFromDataTable`](LoadFromDataTable) - Loads data into a range from a `System.Data.DataTable`. Can be used for importing data from a range of sources, like XML (example provided) and databases.
 * [`LoadFromCollection`](LoadFromCollection) - Loads data into a range from an `IEnumerable<T>` using reflection.
 * [`LoadFromCollection using attributes`](LoadFromCollection-using-Attributes) - Loads data into a range/table from an `IEnumerable<T>` using reflection. Uses attributes that specifies styling, number formats, formulas, etc.
 * [`LoadFromDictionaries`](LoadFromDictionaries) - Loads data into a range from an `IEnumerable` of `ExpandoObject`/`dynamic` objects (via their `IDictionary<string, object>` interface. Useful for importing json data, example provided.
@@ -18,7 +18,7 @@ You can optionally specify a parameter to create an `ExcelTable` when you use th
 **From the `Cells` property (ExcelRange) you can access these methods to write:**
 * [`ToText`](ToText) and `ToTextAsync` - Writes a range to a csv string.
 * [`SaveToText`](SaveToText) and `SaveToTextAsync` - Writes a range to a csv file.
-* [`ToDataTable`](ToDataTable) - Exports data from a range to a System.Data.DataTable
+* [`ToDataTable`](ToDataTable) - Exports data from a range to a `System.Data.DataTable`
 * [`ToCollection`](ToCollection) - Exports data from a range to an `IEnumerable<T>` where T is a class.
 * [`ToJson`](JSON-Export) - Exports data from a range to Json.
 * [`CreateHtmlExporter`](HTML-Export) - Exports data from a range to html/css.
