@@ -6,6 +6,8 @@ Check out our Docker sample that includes the following images:
 * Debian - Bullseye Slim - amd64
 * Ubunto - Focal - amd64
 
+See also [EPPlus and Linux](EPPlus-and-Linux)
+
 ### Windows
 * Windows Nano Server - 20H2
 
