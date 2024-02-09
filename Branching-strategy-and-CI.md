@@ -26,3 +26,4 @@ The develop branches are automatically built with Appveyor for every new commit.
 
 ## See also
 - [Using our development nuget feed](Using-our-develop-Nuget-feed)
+- [Releases/versioning](Releases-versioning)
