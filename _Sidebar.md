@@ -7,6 +7,7 @@
 * [EPPlus and Linux](EPPlus-and-Linux)
 * [Security](https://github.com/EPPlusSoftware/EPPlus/blob/develop/SECURITY.md)
 * [Configuration](https://github.com/EPPlusSoftware/EPPlus/wiki/Configuration)
+* [Releases/versioning](Releases-versioning)
 ### Versions
 * [What is new in EPPlus 5+](Whats-New)
 * [Breaking Changes in EPPlus 5](Breaking-Changes-in-EPPlus-5)
