@@ -16,3 +16,4 @@ For each release - major, minor or patch - we create a release on github. Here i
 
 ### See also
 - [Branching strategy and CI](https://github.com/EPPlusSoftware/EPPlus/wiki/Branching-strategy-and-CI)
+- [EPPlus version history](https://epplussoftware.com/en/Developers/MinorFeaturesAndIssues)
