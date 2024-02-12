@@ -1,6 +1,6 @@
 ## Sparklines
-Sparklines are small in-cell charts rendered in the fill area of a cell.  
-Sparklines are added in groups via the `ExcelWorksheet.SparklineGroups` collection.  
+**Sparklines are small in-cell charts rendered in the fill area of a cell and are added in groups via the `ExcelWorksheet.SparklineGroups` collection.**
+ 
 EPPlus supports sparklines of the following types:
 - Line
 - Column
@@ -39,4 +39,4 @@ sparklineStacked.ColorNegative.SetColor(Color.Blue);
 ![Sparklines](Images/Sparklines/Sparklines.PNG)
 
 ## See also
-[Sample 5.4 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings%20charts%20and%20themes/04-Sparklines) or [Sample 5.4 (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/05-Drawings%20charts%20and%20themes/04-Sparklines)
+- [Sample 5.4 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings%20charts%20and%20themes/04-Sparklines) or [Sample 5.4 (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/05-Drawings%20charts%20and%20themes/04-Sparklines)
