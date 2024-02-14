@@ -14,7 +14,7 @@ A **patch** - the most frequent release - contains various fixes and no breaking
 ### Releases
 For each release - major, minor or patch - we create a [release](https://github.com/EPPlusSoftware/EPPlus/releases) on github. Here is a link to our [release atom feed](https://github.com/EPPlusSoftware/Epplus/releases.atom).
 
-### Pre-releases
+#### Pre-releases
 Before releasing a new major version we normally release pre-release versions so the new functionality can be tested and users can provide feedback.
 
 Pre-release versions are using the following format:
