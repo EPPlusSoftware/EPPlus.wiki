@@ -12,7 +12,7 @@
 * Improve test coverage
 * Improve documentation & samples
 * Performance improvements and new features.
-
+Also See the [EPPlus 7.1 Project](https://github.com/orgs/EPPlusSoftware/projects/1)
 ## History
 ### Version 7.0
 * Improvements of the formula calculation engine.
