@@ -1,18 +1,11 @@
 ## Future roadmap
 ### Short / mid term
-#### Version 7.0 and higher
-_Note that **not** all of the below will be introduced in the first version of EPPlus 7._
-* Improvements of the formula calculation engine.
-    * Optimized tokenizer
-    * Improved handling/performance of shared formulas.
-    * Support for array formulas and dynamic array formulas.
-    * Support for more functions.
-* Conditional formatting
-    * Improved performance.
-    * Support for newer formats such as databars with gradient fill.
+#### Version 7.1 and higher
+* Support for Conditional Formatting in the HTML Export.
+* ExcelRange.LoadFromCollection improvments.
 * Pivot table enhancements.
     * Refresh pivot caches.
-    * Support for the `GetPivotData` function.
+    * Support for the `GetPivotData` function. EPPlus 7.2
     * Support for newer pivot table properties stored in the extLst element.
 ### Long term
 * Redesign of the library into a modular architecture
@@ -21,6 +14,15 @@ _Note that **not** all of the below will be introduced in the first version of E
 * Performance improvements and new features.
 
 ## History
+### Version 7.0
+* Improvements of the formula calculation engine.
+    * Optimized tokenizer
+    * Improved handling/performance of shared formulas.
+    * Support for array formulas and dynamic array formulas.
+    * Support for more functions.
+* Conditional formatting
+    * Improved performance.
+    * Support for newer formats such as databars with gradient fill.
 ### Version 6.2
 * New implementation of data validations.
   * Data validations will now be kept in-memory until the workbook is saved (Worksheet xml will not be updated in runtime).
