@@ -32,11 +32,12 @@ sheet.Cells["C1"].LoadFromText(file, format);
 You can override how EPPlus converts the data by specifying what data types should be used for each item in a row.
 ```csharp
 var format = new ExcelTextFormat();
-// specify the data type for each corresponding position in a row
+// specify the data type for each corresponding column position in a row
 // with the configuration below all three items will be written into the worksheet as strings.
 format.DataTypes = new eDataTypes[] { eDataTypes.String, eDataTypes.String, eDataTypes.String};
 sheet.Cells["C1"].LoadFromText(file, format);
 ```
+NOTE: Date's and number's data types will be parsed according to the culture set in the `ExcelTextFormat.CultureInfo` property. If no culture is specified, `CultureInfo.InvariantCulture` is used.
 ### TextQualifier
 The `TextQualifier` is a character used for defining a string/block of text in a row. The default value is null which means that you must specify this if you need it.
 
