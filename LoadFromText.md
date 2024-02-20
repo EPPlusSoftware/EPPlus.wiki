@@ -37,7 +37,8 @@ var format = new ExcelTextFormat();
 format.DataTypes = new eDataTypes[] { eDataTypes.String, eDataTypes.String, eDataTypes.String};
 sheet.Cells["C1"].LoadFromText(file, format);
 ```
-NOTE: Date's and number's data types will be parsed according to the culture set in the `ExcelTextFormat.CultureInfo` property. If no culture is specified, `CultureInfo.InvariantCulture` is used.
+NOTE: Date's and number's data types will be parsed according to the culture set in the `ExcelTextFormat.CultureInfo` property.  
+If no culture is specified, `CultureInfo.InvariantCulture` will be used.
 ### TextQualifier
 The `TextQualifier` is a character used for defining a string/block of text in a row. The default value is null which means that you must specify this if you need it.
 
