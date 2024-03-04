@@ -15,7 +15,7 @@
 * [Breaking Changes in EPPlus 7](Breaking-Changes-in-EPPlus-7)
 ### Worksheet & Ranges
 * [Addressing a worksheet](Addressing-a-worksheet)
-* [Dimension/Used range](Dimension-Used-range)
+* [Dimension/Used range](Dimension-(used-range))
 * [Copying ranges/sheets](Copy-Ranges-or-Entire-Worksheets)
 * [Insert/Delete](Insert-and-delete-rows,-columns-and-ranges)
 * [Filling ranges](Fill-ranges)
