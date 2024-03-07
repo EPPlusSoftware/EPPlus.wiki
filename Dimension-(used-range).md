@@ -1,4 +1,4 @@
-The `ExcelWorksheet.Dimension` property exposes an address that indicates the area of the worksheet that contains cell values. See example below:
+The `ExcelWorksheet.Dimension` property exposes an address that indicates the area of the worksheet that contains cell values, formulas or styling. See example below:
 
 ```csharp
 using var package = new ExcelPackage();
