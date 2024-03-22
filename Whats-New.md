@@ -25,7 +25,7 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 ## Extended support for Pivot tables
 * Filters
 * Calculated columns 
-* support for shared caches
+* Support for shared caches
 * [Pivot table slicers](Pivot-Table-filters-and-slicers)
 * Create and modify custom pivot table styles
 * [Style pivot tables using pivot areas](Pivot-table-styling-via-Pivot-Areas)
@@ -85,6 +85,9 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 * See [this wiki page](Threaded-Comments)
 ## External links
 * See [this wiki page](External-links)
+# Slicers
+* Table Slicers, see [Table filters and slicers](Table-filters-and-slicers)
+* Pivot Table Slicers, see [Filters and slicers](Pivot-Table-filters-and-slicers)
 ## Formula calculation
 * [Dynamic array formulas](Dynamic-arrayformulas)
 * [Legacy array formulas](Legacy-arrayformulas)
