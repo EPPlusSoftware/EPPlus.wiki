@@ -1,7 +1,7 @@
 
 ### Versioning
 
-The versioning of EPPlus is based on [Semantic versioning](https://semver.org/) standard and uses the following format for versions:
+The versioning of EPPlus is based on the [Semantic versioning](https://semver.org/) standard and uses the following format for versions:
 
 `[Major].[Minor].[Patch]`
 
