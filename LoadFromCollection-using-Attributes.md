@@ -1,6 +1,11 @@
 **From EPPlus 5.5 you can decorate your classes with a new set of attributes from the namespace `OfficeOpenXml.Attributes` instead of using function parameters. These attributes provides a richer functionality than the previous versions of the functions - you can for example access more of the tables properties, control in which order the columns are mapped to the properties of the class and add calculated columns.**
 ## Important
 This attributes are only used by the method signature `LoadFromCollection(items)`, i.e. with no other argument than the collection itself. The reason for this is that all the subsequent parameters (like `PrintHeaders`, `TableStyle`, etc) can be set via the attributes instead (see below).
+
+## On this page
+- [Usage](#Usage)
+- [Attributes](#Attributes)
+- [Set number formats on columns](#set-number-format-on-columns)
 ## Usage
 Here is an example that shows most of the functionality:
 
@@ -120,6 +125,53 @@ complexTypePropertySheet.Cells["A1"].LoadFromCollection(complexTypeActors);
 Result:
 
 [[Images/ImportExport/LoadFromColl5.png]]
+
+## Set number format on columns
+This functionality was introduced in EPPlus 7.1 and gives you the possibility to set number formats on columns in runtime. This can be usable for example if you want to use different number formats depending on language settings, etc. There is a new public interface in EPPlus: `IExcelNumberFormatProvider` This interface has just one method: `GetFormat(int numberFormatId)` which returns a `string` (the number format).
+Logic for providing different formats depending on custom logic in runtime can be implemented via this interface, see example below.
+
+If the new property `NumberFormatId` is set on the `EPPlusTableColumnProperty` EPPlus will call the NumberFormatProvider and set the format it returns as number format of the entire column in the range.
+
+```csharp
+public class MyNumberFormatProvider : IExcelNumberFormatProvider
+{
+    public const int CurrencyFormat = 1;
+
+    string IExcelNumberFormatProvider.GetFormat(int numberFormatId)
+    {
+        switch(numberFormatId)
+        {
+            case CurrencyFormat:
+                return "#,##0.00\\ \"kr\"";
+            default:
+                return string.Empty;
+        } 
+    }
+}
+```
+As long as the implementing class has an empty constructor, formats can be set like this in `LoadFromCollection`:
+
+```csharp
+[EpplusTable(NumberFormatProviderType = typeof(MyNumberFormatProvider))]
+public class NumberFormatWithTableAttribute
+{
+    [EpplusTableColumn(Header = "First name")]
+    public string Name { get; set; }
+
+    [EpplusTableColumn(Header = "Salary", NumberFormatId = MyNumberFormatProvider.CurrencyFormat)]
+    public decimal Salary { get; set; }
+}
+```
+
+If the implementing class needs constructor arguments it can be used like this:
+
+```csharp
+_sheet.Cells["A1"].LoadFromCollection(items, o =>
+{
+    o.PrintHeaders = true;
+    o.SetNumberFormatProvider(new MyNumberFormatProviderWithConstructorArgs(arg1, arg2));
+});
+```
 ## Inheritance
 If you don't want to decorate your classes with all these attributes you can create a subclass and use that as a model for the table:
 ```csharp
