@@ -13,7 +13,7 @@
 * Redesign of the library into a modular architecture
 * Improve test coverage
 * Improve documentation & samples
-* Performance improvements and new features.
+* Performance improvements and new features.  
 Also See the [EPPlus 7.2 Project](https://github.com/orgs/EPPlusSoftware/projects/3) & [EPPlus Epics](https://github.com/orgs/EPPlusSoftware/projects/2)
 ## History
 ### Version 7.1
