@@ -15,5 +15,6 @@ See also [EPPlus and Linux](EPPlus-and-Linux)
 The sample project requires that you have Visual Studio with container support and Docker installed.  
 You can find our docker sample project [here](https://github.com/EPPlusSoftware/EPPlus.DockerSample)
 
-### EPPlus 5 Docker files
-EPPlus 5 needs libgdiplus to work correctly in non-GDI environments. See [this page](EPPlus-5-and-Docker) for more details
+### EPPlus 6 & 7 Docker files
+EPPlus version 6 and higher no longer require System.Drawing.Common as it has a builtin Image and Text handler that is used as default under Non-GDI operating systems See [EPPlus and Linux](EPPlus-and-Linux).
+EPPlus 5 needs System.Drawing.Common & libgdiplus to work correctly in non-GDI environments. See [this page](EPPlus-5-and-Docker) for more details
