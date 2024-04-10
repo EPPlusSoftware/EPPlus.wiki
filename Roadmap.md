@@ -1,19 +1,24 @@
 ## Future roadmap
 ### Short / mid term
-#### Version 7.1 and higher
-* Support for Conditional Formatting in the HTML Export.
-* ExcelRange.LoadFromCollection improvments.
+#### Version 7.2 and higher
 * Pivot table enhancements.
     * Refresh pivot caches.
+    * Calculate Pivot Tables.
     * Support for the `GetPivotData` function. EPPlus 7.2
     * Support for newer pivot table properties stored in the extLst element.
+* Support for Conditional Formatting - Data bars and Icon Sets - in the HTML Export.
+* Load and Save fixed-width text files.
+* Transpose functionality in Load-, Save- and Copy functions
 ### Long term
 * Redesign of the library into a modular architecture
 * Improve test coverage
 * Improve documentation & samples
 * Performance improvements and new features.
-Also See the [EPPlus 7.1 Project](https://github.com/orgs/EPPlusSoftware/projects/1)
+Also See the [EPPlus 7.2 Project](https://github.com/orgs/EPPlusSoftware/projects/3) & [EPPlus Epics](https://github.com/orgs/EPPlusSoftware/projects/2)
 ## History
+### Version 7.1
+* ExcelRange.LoadFromCollection improvments.
+* Support for Conditional Formatting in the HTML Export (except Data bars and Icon Sets).
 ### Version 7.0
 * Improvements of the formula calculation engine.
     * Optimized tokenizer
