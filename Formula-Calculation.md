@@ -16,9 +16,10 @@ using(var package = new ExcelPackage(@"c:\temp\MyWorkbook.xlsx"))
 ```
 ### Some common mistakes
 - Don't use localized function names. Only english names (such as SUM, IF, VLOOKUP, etc) are supported. See our [full list of supported functions](Supported-Functions).
-- Don't use semicolon as a separator between function arguments. Only comma is supported. 
+- Don't use localized parameter separators (like for example semicolon) between function arguments. Only comma is supported. 
+- Don't use localized array separators (like for example semicolon or backslash) between array items. Only comma and semi-colon is supported. 
 - Don't add the leading = sign in your formula. "=SUM(A1:A2)" is wrong, "SUM(A1:A2)" is correct.
-- Table formulas - don't use the syntax used in the Excel user interface. See [this wiki page](Referencing-tables-in-formulas).
+- Table formulas - EPPlus use the OOXML syntax, not the syntax used in the Excel user interface. See [this wiki page](Referencing-tables-in-formulas).
 ### Trouble shooting/Logging
 If the formula calculation fails the calculated cells might contain excel errors (#VALUE, #NAME, etc) instead of the expected results. You can attach a logger to the formula parser before you call the `Calculate()` method - the logfile might be helpful to analyze the error/errors.
 
