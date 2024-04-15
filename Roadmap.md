@@ -9,12 +9,15 @@
 * Support for Conditional Formatting - Data bars and Icon Sets - in the HTML Export.
 * Load and Save fixed-width text files.
 * Transpose functionality in Load-, Save- and Copy functions
+
+See the [EPPlus 7.2 Project](https://github.com/orgs/EPPlusSoftware/projects/3)
 ### Long term
 * Redesign of the library into a modular architecture
 * Improve test coverage
 * Improve documentation & samples
 * Performance improvements and new features.  
-Also See the [EPPlus 7.2 Project](https://github.com/orgs/EPPlusSoftware/projects/3) & [EPPlus Epics](https://github.com/orgs/EPPlusSoftware/projects/2)
+
+See the [EPPlus Epics](https://github.com/orgs/EPPlusSoftware/projects/2) project.
 ## History
 ### Version 7.1
 * ExcelRange.LoadFromCollection improvments.
