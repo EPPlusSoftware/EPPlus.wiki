@@ -1,13 +1,59 @@
 ## Pivot Data Calculation
 EPPlus from version 7.2 can calculate pivot tables to extract data from it and also to use the `GetPivotData` function.
+The calculation can use the stored pivot cache records or create the cache from source data within the workbook where the pivot table is created.
+To calculate and fetch data from a pivot table, EPPlus provides the following methods and propeties:
 ### Functions & properties
 | Method/Property | Description |
 | -------- | ------- |
-| ExcelPivotTable.Calculate(refresh) |  Calculates the pivot table.<br/>Parameter 0 - if true the cache will be refreshed before calculating. <br/>If false the existing cache will be used. If no cache exists the cache will be created. |
-| ExcelPivotTable.GetPivotData(criteriaList, dataField) | Gets data from the pivot table for a data field. <br/>Parameter 0 is a list criterias for the row/column fields.  <br/>Parameter 1 is the data field. |
+| ExcelPivotTable.Calculate(refresh) |  Calculates the pivot table.<br/>Parameter 0 - if true the cache will be refreshed before calculating. <br/>If false the existing cache will be used. If no cache exists the cache will be created from the source range. |
+| ExcelPivotTable.GetPivotData(criteriaList, dataField) | Gets data from the pivot table for a data field. <br/>Parameter 0 is the name of the data field.  <br/>Parameter 1 is a list if criterias for the row/column fields. |
 | ExcelPivotTable.IsCalculated | Boolean flag indicating if the pivot table is calculated.    |
+### Using the ExcelPivotTable.GetPivotData method
+```c#
+     var dataWorksheet = package.Workbook.Worksheets["Data"];
+     // Add a pivot table starting from cell A1. Data is located in the existing Data worksheet
+     var pt = ws.PivotTables.Add(ws.Cells["A1"], dataWorksheet.Cells["A1:D17"], "PivotTable1");
+     // Add one column field and one row field.
+     var columnField = pt.ColumnFields.Add(pt.Fields["Continent"]);
+     var rowField = pt.RowFields.Add(pt.Fields["Country"]);
+     // Add a data field on "Sales"
+     pt.DataFields.Add(pt.Fields["Sales"]);
 
+     // Calculate the pivot table. 
+     // The pivot table will be calculated when calculating the worksheet, if no previous calculation has been made (If the IsCalculated flag is false). 
+     // The 'true' in the first parameter causes the pivot cache to be refreshed before calculating.
+     // If the source data used by the pivot table contains formulas, those formulas must be calculated before calculating the pivot table. 
+     pt.Calculate(true); //Only neccesary if you have changed the source data.
+     
+     //Now get the Sales for the cell North America/USA
+      var usaSales = pt.GetPivotData(
+         "Sales", //The data field we want to fetch
+         new List<PivotDataCriteria> 
+         { 
+            new PivotDataCriteria(columnField, "North America"), 
+            new PivotDataCriteria(rowField, "USA") 
+         });
+    
+     //Now get the subtotal for Sales for North America. 
+      var northAmericaSales = pt.GetPivotData(
+         "Sales", //The data field we want to fetch
+         new List<PivotDataCriteria> 
+         { 
+            new PivotDataCriteria(columnField, "North America")) 
+         });
+
+     //Now get the grand total for Sales for North America. 
+      var northAmericaSales = pt.GetPivotData(
+         "Sales", //The data field we want to fetch
+         new List<PivotDataCriteria> 
+         { 
+         });
+
+     ws.Calculate();
+```
 ### Using the GetPivotData function
+The `GetPivotData` function fetches data from a pivot table, by specifying the data field and the row and/or column values. 
+If you modify the source data of the pivot table you must refresh and calculate the pivot table before calling calculate any cell referencing `GetPivotData` function.
 ```c#
      var dataWorksheet = package.Workbook.Worksheets["Data"];
      // Add a pivot table starting from cell A1. Data is located in the existing Data worksheet
@@ -22,12 +68,11 @@ EPPlus from version 7.2 can calculate pivot tables to extract data from it and a
      // The pivot table will be calculated when calculating the worksheet, if no previous calculation has been made (If the IsCalculated flag is false). 
      // The 'true' in the first parameter causes the pivot cache to be refreshed before calculating.
      // If the source data used by the pivot table contains formulas, those formulas must be calculated before calculating the pivot table. 
-     pt.Calculate(true);
+     pt.Calculate(true); //Only neccesary if you have changed the source data.
      ws.Cells["G5"].Formula = "GETPIVOTDATA(\"Sales\",$A$1,\"Continent\",\"North America\",\"Country\",\"USA\")";    
      ws.Cells["G6"].Formula = "GETPIVOTDATA(\"Sales\",$A$1,\"Continent\",\"Europe\")";
      ws.Cells["G7"].Formula = "GETPIVOTDATA(\"Sales\",$A$1)";
      ws.Cells["G8"].Formula = "GETPIVOTDATA(\"Sales\",$A$1,\"Continent\",\"North America\",\"Country\",\"Sweden\")";
-     ws.Cells["G9"].Formula = "GETPIVOTDATA(\"Sales\",$A$1,\"Invalid Field\",\"North America\")";
      
      ws.Calculate();
 ```
