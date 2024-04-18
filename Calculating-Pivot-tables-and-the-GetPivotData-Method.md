@@ -68,12 +68,15 @@ If you modify the source data of the pivot table you must refresh and calculate 
      // The pivot table will be calculated when calculating the worksheet, if no previous calculation has been made (If the IsCalculated flag is false). 
      // The 'true' in the first parameter causes the pivot cache to be refreshed before calculating.
      // If the source data used by the pivot table contains formulas, those formulas must be calculated before calculating the pivot table. 
-     pt.Calculate(true); //Only neccesary if you have changed the source data.
+     pt.Calculate(true); //Only necessary if you have changed the source data.
+
+     //Add some formulas that fetch data from the pivot table.
      ws.Cells["G5"].Formula = "GETPIVOTDATA(\"Sales\",$A$1,\"Continent\",\"North America\",\"Country\",\"USA\")";    
      ws.Cells["G6"].Formula = "GETPIVOTDATA(\"Sales\",$A$1,\"Continent\",\"Europe\")";
      ws.Cells["G7"].Formula = "GETPIVOTDATA(\"Sales\",$A$1)";
      ws.Cells["G8"].Formula = "GETPIVOTDATA(\"Sales\",$A$1,\"Continent\",\"North America\",\"Country\",\"Sweden\")";
      
+     //Now calculate the worksheet will get the values from the pivot table into cells G5:G8
      ws.Calculate();
 ```
 ## Supported functionality
