@@ -23,7 +23,7 @@ var hellenKuhlman2017Q3Tax = pt.CalculatedData.
 
 ### Using the `ExcelPivotTable.GetPivotData` method
 The `GetPivotData` is another option to get data from the pivot table.  
-It works very similar to the GetPivotData worksheet function.
+It works very similar to the GETPIVOTDATA worksheet function.
 ```c#
      var dataWorksheet = package.Workbook.Worksheets["Data"];
      // Add a pivot table starting from cell A1. Data is located in the existing Data worksheet
@@ -66,8 +66,8 @@ It works very similar to the GetPivotData worksheet function.
 
      ws.Calculate();
 ```
-### Using the GetPivotData function
-The `GetPivotData` function fetches data from a pivot table, by specifying the data field and the row and/or column values. 
+### Using the GETPIVOTDATA function
+The GETPIVOTDATA worksheet function fetches data from a pivot table, by specifying the data field and the row and/or column values. 
 If you modify the source data of the pivot table you must refresh and calculate the pivot table before calling calculate any cell referencing `GetPivotData` function.
 ```c#
      var dataWorksheet = package.Workbook.Worksheets["Data"];
