@@ -142,5 +142,4 @@ Show Value As:
 ### Calculated Fields
 * Calculated formulas using formulas supported in EPPlus and valid in a pivot table formula field.
 ### Current limitations:
-* EPPlus will not handle external data sources or OLAP data sources.
-* EPPlus will not handle single or multiple subtotals functions set for a row/column field, only Default or None. The data field function is currently used as for the subtotals. 
+* EPPlus will not handle external or OLAP data sources.
