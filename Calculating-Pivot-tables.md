@@ -10,7 +10,8 @@ To calculate and fetch data from a pivot table, EPPlus provides the following me
 | ExcelPivotTable.GetPivotData(criteriaList, dataField) | Gets data from the pivot table for a data field. <br/>Parameter 0 is the name of the data field.  <br/>Parameter 1 is a list if criterias for the row/column fields. |
 | ExcelPivotTable.IsCalculated | Boolean flag indicating if the pivot table is calculated.  |
 ### Using the `ExcelPivotTable.CalculatedData` property
-The `CalculatedData` property can be used to get the calculated data from a pivot table in a fluent way:
+The `CalculatedData` property can be used to get the calculated data from a pivot table in a fluent way. 
+The calculated data will call the ExcelPivotTable.Calculate method if the pivot table has not been calculated before. If you have updated the source data of the pivot table always refresh the pivot table cache and call the Calculate method before fetching any calculated data.
 ```c#
 var grandTotal = pivotTable.CalculatedData.GetValue(); //Gets the grant total from the pivot table for the first data field.
 var capVerde = pt.CalculatedData.SelectField("Country", "Cape verde").GetValue(); //Gets the value for  row/column field "Country" for the first data field.
@@ -24,6 +25,7 @@ var hellenKuhlman2017Q3Tax = pt.CalculatedData.
 ### Using the `ExcelPivotTable.GetPivotData` method
 The `GetPivotData` is another option to get data from the pivot table.  
 It works very similar to the GETPIVOTDATA worksheet function.
+The `GetPivotData` method will call the ExcelPivotTable.Calculate method if the pivot table has not been calculated before. If you have updated the source data of the pivot table always refresh the pivot table cache and call the Calculate method before fetching any calculated data.
 ```c#
      var dataWorksheet = package.Workbook.Worksheets["Data"];
      // Add a pivot table starting from cell A1. Data is located in the existing Data worksheet
