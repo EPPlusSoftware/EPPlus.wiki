@@ -6,9 +6,24 @@ To calculate and fetch data from a pivot table, EPPlus provides the following me
 | Method/Property | Description |
 | -------- | ------- |
 | ExcelPivotTable.Calculate(refresh) |  Calculates the pivot table.<br/>Parameter 0 - if true the cache will be refreshed before calculating. <br/>If false the existing cache will be used. If no cache exists the cache will be created from the source range. |
+| ExcelPivotTable.CalculatedData | Gets data from the pivot table for a data field. <br/> Use the SelectField and GetValue methods to get the desired calculated values in a fluent way.
 | ExcelPivotTable.GetPivotData(criteriaList, dataField) | Gets data from the pivot table for a data field. <br/>Parameter 0 is the name of the data field.  <br/>Parameter 1 is a list if criterias for the row/column fields. |
-| ExcelPivotTable.IsCalculated | Boolean flag indicating if the pivot table is calculated.    |
-### Using the ExcelPivotTable.GetPivotData method
+| ExcelPivotTable.IsCalculated | Boolean flag indicating if the pivot table is calculated.  |
+### Using the `ExcelPivotTable.CalculatedData` property
+The `CalculatedData` property can be used to get the calculated data from a pivot table in a fluent way:
+```c#
+var grandTotal = pivotTable.CalculatedData.GetValue(); //Gets the grant total from the pivot table for the first data field.
+var capVerde = pt.CalculatedData.SelectField("Country", "Cape verde").GetValue(); //Gets the value for  row/column field "Country" for the first data field.
+var hellenKuhlman2017Q3Tax = pt.CalculatedData.
+        SelectField("Name", "Hellen Kuhlman").
+        SelectField("Years", "2017").
+        SelectField("Quarters", "Q3").
+        GetValue("Tax");                        //Get the value for data field "Tax", for several row/column fields.
+```
+
+### Using the `ExcelPivotTable.GetPivotData` method
+The `GetPivotData` is another option to get data from the pivot table.  
+It works very similar to the GetPivotData worksheet function.
 ```c#
      var dataWorksheet = package.Workbook.Worksheets["Data"];
      // Add a pivot table starting from cell A1. Data is located in the existing Data worksheet
