@@ -200,7 +200,7 @@
 |**DROP**|Excludes a specified number of rows or columns from the start or end of an array|7|_xlfn.
 |**EXPAND**|Returns the array in a single column.|7|_xlfn.
 |**FILTER**|Allows filtering of a range or array data based on criteria.|7|_xlfn._xlws.
-|**GETPIVOTDATA**|Returns the value of a pivot table data field.|7|
+|**GETPIVOTDATA**|Returns the value of a pivot table data field.|7.2|
 |**HLOOKUP**|Looks up a supplied value in the first row of a table, and returns the corresponding value from another row|4|
 |**HSTACK**|Combines arrays horizontally into a single array.|7|_xlfn.
 |**INDEX**|Returns a reference to a cell (or range of cells) for requested rows and columns within a supplied range|4|
