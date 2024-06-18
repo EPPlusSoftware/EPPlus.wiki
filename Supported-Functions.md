@@ -1,4 +1,4 @@
-### The following 429 functions are supported by EPPlus 7.0 when evaluating formulas:
+### The following 438 functions are supported by EPPlus 7.0 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|Prefix
 |:-----|:------------|------|-----:|
@@ -179,6 +179,7 @@
 |**IFERROR**|Tests if an initial supplied value (or expression) returns an error, and if so, returns a supplied value; Otherwise the function returns the initial value.|4|
 |**IFNA**|Tests if an expression returns the #N/A error and if so, returns an alternative specified value; Otherwise the function returns the value of the supplied expression. |4|_xlfn.
 |**IFS**|Returns the largest numeric value that meets one or more criteria in a range of values|5.0|_xlfn.
+|**LET**|Assigns names to calculation results, allowing storing intermediate calculations, values, or defining names inside a formula|7.2|_xlfn.
 |**MAXIFS**|Returns the largest numeric value that meets one or more criteria in a range of values.|5.3|_xlfn.
 |**MINIFS**|Returns the smallest numeric value that meets one or more criteria in a range of values.|5.3|_xlfn.
 |**NOT**|Returns a logical value that is the opposite of a user supplied logical value or expression (i.e.returns FALSE is the supplied argument is TRUE and returns TRUE if the supplied argument is FALSE)|4|
@@ -199,6 +200,7 @@
 |**DROP**|Excludes a specified number of rows or columns from the start or end of an array|7|_xlfn.
 |**EXPAND**|Returns the array in a single column.|7|_xlfn.
 |**FILTER**|Allows filtering of a range or array data based on criteria.|7|_xlfn._xlws.
+|**GETPIVOTDATA**|Returns the value of a pivot table data field.|7|
 |**HLOOKUP**|Looks up a supplied value in the first row of a table, and returns the corresponding value from another row|4|
 |**HSTACK**|Combines arrays horizontally into a single array.|7|_xlfn.
 |**INDEX**|Returns a reference to a cell (or range of cells) for requested rows and columns within a supplied range|4|
@@ -259,9 +261,13 @@
 |**LN**|Returns the natural logarithm of a given number|4|
 |**LOG**|Returns the logarithm of a given number, to a specified base|4|
 |**LOG10**|Returns the base 10 logarithm of a given number|4|
+|**MDETERM**|Get the determinant of Matrix|7.2|
+|**MINVERSE**|Get the inverse of Matrix|7.2|
+|**MMULT**|Multiply to matrixes|7.2|
 |**MOD**|Returns the remainder from a division between two supplied numbers|4|
 |**MROUND**|Rounds a number up or down, to the nearest multiple of significance|5.1|
 |**MULTINOMIAL**|Returns the ratio of the factorial of a sum of values to the product of factorials.|5.5|
+|**MUNIT**|Get the inverse of Matrix|7.2|_xlfn.
 |**ODD**|Rounds a number away from zero (i.e. rounds a positive number up and a negative number down), to the next odd number|5.0|
 |**PI**|Returns the constant value of pi|4|
 |**POWER**|Returns the result of a given number raised to a supplied power|4|
@@ -452,12 +458,12 @@
 |**SUBSTITUTE**|Substitutes all occurrences of a search text string, within an original text string, with the supplied replacement text|4|
 |**T**|Tests whether a supplied value is text and if so, returns the supplied text; If not, returns an empty text string.|4|
 |**TEXT**|Converts a supplied value into text, using a user-specified format|4|
+|**TEXTAFTER**|Get the text After delimiter|7.2|_xlfn.
+|**TEXTBEFORE**|Get the text before delimiter|7.2|_xlfn.
 |**TEXTJOIN**|Joins together two or more text strings, separated by a delimiter|5.2|_xlfn.
+|**TEXTSPLIT**|Splits a string into substrings|7.2|_xlfn.
 |**TRIM**|Removes duplicate spaces, and spaces at the start and end of a text string|4|
 |**UNICHAR**|Returns the Unicode character that is referenced by the given numeric value|5.0|_xlfn.
 |**UNICODE**|Returns the number (code point) corresponding to the first character of a supplied text string|5.0|_xlfn.
 |**UPPER**|Converts all characters in a supplied text string to upper case|4|
 |**VALUE**|Converts a text string into a numeric value|4|
-
-### See also
-[Formula calculation](Formula-Calculation)
