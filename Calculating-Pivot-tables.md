@@ -107,7 +107,7 @@ Functions:
 * Product
 * Count Numbers
 * StdDev
-* StdDevP- 
+* StdDevP
 * Var
 * VarP
 
@@ -129,7 +129,7 @@ Show Value As:
 * Index
 
 ### Sorting
-* Sorting Ascenting or Descending per field.
+* Sorting Ascending or Descending per field.
 ### Page fields
  * Filter on a single or multiple items.
 ### Filters
@@ -142,4 +142,5 @@ Show Value As:
 ### Calculated Fields
 * Calculated formulas using formulas supported in EPPlus and valid in a pivot table formula field.
 ### Current limitations:
+* EPPlus will not filter on Timeline filters.
 * EPPlus will not handle external or OLAP data sources.
