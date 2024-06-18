@@ -144,3 +144,4 @@ Show Value As:
 ### Current limitations:
 * EPPlus will not filter on Timeline filters.
 * EPPlus will not handle external or OLAP data sources.
+* EPPlus will not handle data model data sources.
