@@ -57,6 +57,7 @@
    * [LoadFromArrays](LoadFromArrays)
 * [Export](Export-data)
    * [ToText](ToText)
+   * [ToText-(Fixed-width-text-files)](ToText-(Fixed-width-text-files))
    * [SaveToText](SaveToText)
    * [ToDataTable](ToDataTable)
    * [ToCollection](ToCollection)
