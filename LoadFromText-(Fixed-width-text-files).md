@@ -1,4 +1,4 @@
-As of EPPlus 7.2 it can read and write fixed width text files. It supports two ways of doing ut using either start positions of columns or the length of each column.
+As of EPPlus 7.2 it can read and write fixed width text files. EPPlus supports two ways of doing it using either start positions of columns or the length of each column.
 
 ## Basic Usage
 
@@ -14,7 +14,7 @@ Naomi           2015/09/03       245000,99   100% C
 
 ### Reading Width of columns
 
-Now let's create a workbook with a worksheet and add this data into it using the LoadFromText method. We will use the length of each column in this example.
+Now let's create a workbook with a worksheet and add this data into it using the `LoadFromText` method. We will use the length of each column in this example.
 
 ```cs
 using (var p = new ExcelPackage())
@@ -31,7 +31,7 @@ using (var p = new ExcelPackage())
 
 ### Reading Positions of columns
 
-Now we will create a workbook with a workshees and add data into it using LoadFromText method, but this time we will use positions.
+Now we will create a workbook with a workshees and add data into it using `LoadFromText` method, but this time we will use positions.
 
 ```cs
 using (var p = new ExcelPackage())
@@ -49,22 +49,22 @@ Just as before we will have the same contents of each cell as the previous examp
 
 ## ExcelTextFormatFixedWidth
 
-You can configure more behaviours by overriding the properties in the ExcelTextFormatFixedWidth class.
+You can configure more behaviours by overriding the properties in the `ExcelTextFormatFixedWidth` class.
 
 ### Columns
 A list containing each column. You can use this to access parameters for each column.
 
 ### FormatErrorStrategy
-There are two ways to handle errors when reading and writing fixed width text files, ThrowError or Truncate. ThrowError will throw an error if data read has a length greater than the length specified for example. Truncate will ignore errors and write data anyway. This can however lead to loss of some data.
+There are two ways to handle errors when reading and writing fixed width text files, `ThrowError` or `Truncate`. ThrowError will throw an error if data read has a length greater than the length specified for example. Truncate will ignore errors and write data anyway. This can however lead to loss of some data.
 
 ### PaddingCharacter
 The character which is used for padding the column when saving, or the character to trim when loading. Deafult is a space character.
 
 ### PaddingCharacterNumeric
-The character which is used for padding numberd in the column when saving, or the character to trim when loading a number. Deafult is null and numerics will use PaddingCharacter instead.
+The character which is used for padding numberd in the column when saving, or the character to trim when loading a number. Default is null and numerics will use `PaddingCharacter` instead.
 
 ### Name
-You can supply a name for the column when loading a text. You can use SetColumnsNames provding names for each column to set them or you can use the ColumnFormats list and set them individually.
+You can supply a name for the column when loading a text. You can use `SetColumnsNames` provding names for each column to set them or you can use the `ColumnFormats` list and set them individually.
 ```cs
 format.SetColumnNames("Name", "Date", "Ammount", "Percent", "Category");
 ```
