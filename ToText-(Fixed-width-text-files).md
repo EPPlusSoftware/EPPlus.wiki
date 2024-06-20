@@ -44,3 +44,6 @@ using (var p = new ExcelPackage())
 
 ### UseTrailingMinus
 You can write fixed width file with trailing minus sign for numerics by setting the property. This will put the minus sign after the number in the column.
+
+## See Also
+- [Sample 2.3.2-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/02-Import%20and%20export/03-Import%20export%20text%20files/Sample_2_3_2_ImportAndExportFixedWidthFiles.cs)
