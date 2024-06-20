@@ -1,11 +1,11 @@
-As of EPPlus 7.2 it can read and write fixed width text files. It supports two ways of doing ut using either start positions of columns or the length of each column.
+As of EPPlus 7.2 it can read and write fixed width text files. It supports two ways of doing it using either start positions of columns or the length of each column.
 
 ## Basic Usage
 
 ### Saving Width of columns
 
-Now let's create a workbook with a worksheet and add this data into it using the ToText method. 
-In this case ToText will need an ExcelOutputTextFormatFixedWidth where we enter the lengths of each column. This is the default behaviour.
+Now let's create a workbook with a worksheet and add this data into it using the `ToText` method. 
+In this case `ToText` will need an `ExcelOutputTextFormatFixedWidth` where we enter the lengths of each column. This is the default behavior.
 
 ```cs
 using (var p = new ExcelPackage())
@@ -17,12 +17,12 @@ using (var p = new ExcelPackage())
 }
 ```
 * This will write the contents from cell A1 to E6
-* Numbers will be right aligned. Text will be left algined
+* Numbers will be right aligned. Text will be left aligned
 * By default the space character will be the padding character.
 
 ### Saving Positions of columns
 
-Now we will create a workbook with a workshees and add data into it using ToText method, but this time we will use positions.
+Now we will create a workbook with a worksheet and add data into it using `ToText` method, but this time we will use positions.
 
 ```cs
 using (var p = new ExcelPackage())
@@ -35,7 +35,7 @@ using (var p = new ExcelPackage())
 }
 ```
 * This will write the contents from cell A1 to E6
-* Numbers will be right aligned. Text will be left algined
+* Numbers will be right aligned. Text will be left aligned
 * By default the space character will be the padding character.
 
 
