@@ -7,7 +7,7 @@ As of EPPlus 7.2 it can read and write fixed width text files. It supports two w
 Now let's create a workbook with a worksheet and add this data into it using the ToText method. 
 In this case ToText will need an ExcelOutputTextFormatFixedWidth where we enter the lengths of each column. This is the default behaviour.
 
-```
+```cs
 using (var p = new ExcelPackage())
 {
     var ws = p.Workbook.Worksheets.Add("Sheet1");
@@ -24,7 +24,7 @@ using (var p = new ExcelPackage())
 
 Now we will create a workbook with a workshees and add data into it using ToText method, but this time we will use positions.
 
-```
+```cs
 using (var p = new ExcelPackage())
 {
     var ws = p.Workbook.Worksheets.Add("Sheet1");
