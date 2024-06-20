@@ -84,7 +84,7 @@ This class represents one row in the exported range - see the lambda parameter `
 |`GetText(int)`|`string`|Returns formatted value of the cell at the column index within the row of the range.|
 |`GetText(string)`|`string`|Returns formatted value of the cell at the column index within the row of the range. _Note that headers must be specified with `options.HeaderRow` or [options.SetCustomHeaders](#custom-headers), if not an `ArgumentException` wiill be thrown._|
 |`Automap<T>(T item)`|`void`|Maps all properties on the instance of T to values matching the column header with the property name or attibutes without white spaces.|
-|`Transpose`|`bool`|`false`|Transpose data on export|
+|`DataIsTransposed`|`bool`|`false`|Transpose data on export|
 
 ### Custom headers
 Via the options `SetCustomHeaders` function you can create an alias for each column that you can use when getting the cell values from the row. The list of custom headers (see example below) must be specified in column order.
