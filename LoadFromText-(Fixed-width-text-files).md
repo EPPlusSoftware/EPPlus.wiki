@@ -4,7 +4,7 @@ As of EPPlus 7.2 it can read and write fixed width text files. EPPlus supports t
 
 In these examples we will specify input data like below. Data can be a string or content of a text file.
 ```
-Name            Date      Ammount         Percent Category
+Name            Date      Amount          Percent Category
 David           2024/03/02          130000     2% A
 Meryl           2024/02/15             999    10% B
 Hal             2005/11/24               0     0% A
@@ -31,42 +31,42 @@ using (var p = new ExcelPackage())
 
 ### Reading Positions of columns
 
-Now we will create a workbook with a workshees and add data into it using `LoadFromText` method, but this time we will use positions.
+Now we will create a workbook with a worksheet and add data into it using `LoadFromText` method, but this time we will use positions.
 
 ```cs
 using (var p = new ExcelPackage())
 {
     var ws = p.Workbook.Worksheets.Add("Sheet1");
     ExcelTextFormatFixedWidth format = new ExcelTextFormatFixedWidth();
-    format.SetColumnPositions((51, 0, 16, 26, 42, 50);
+    format.SetColumnPositions(51, 0, 16, 26, 42, 50);
     format.ReadType = FixedWidthReadType.Positions;
     ws.Cells["A1"].LoadFromText(myFile, format);
 }
 ```
 Just as before we will have the same contents of each cell as the previous example. Somethings to note:
 * We need to provide the length of a line in the fixed width file.
-* If setting the lineLength to 0 or a negative number we will read until the end of the line (Which in this case would write Category in full instead of just the first letter in the column header). 
+* If setting the `lineLength` (first parameter for the `SetColumnPositions` method) to 0 or a negative number we will read until the end of the line (Which in this case would write Category in full instead of just the first letter in the column header). 
 
 ## ExcelTextFormatFixedWidth
 
-You can configure more behaviours by overriding the properties in the `ExcelTextFormatFixedWidth` class.
+You can configure more behaviors by overriding the properties in the `ExcelTextFormatFixedWidth` class.
 
 ### Columns
 A list containing each column. You can use this to access parameters for each column.
 
 ### FormatErrorStrategy
-There are two ways to handle errors when reading and writing fixed width text files, `ThrowError` or `Truncate`. ThrowError will throw an error if data read has a length greater than the length specified for example. Truncate will ignore errors and write data anyway. This can however lead to loss of some data.
+There are two ways to handle errors when reading and writing fixed width text files, `ThrowError` or `Truncate`. `ThrowError` will throw an error if data read has a length greater than the length specified for example. `Truncate` will ignore errors and write data anyway. This can however lead to loss of some data.
 
 ### PaddingCharacter
-The character which is used for padding the column when saving, or the character to trim when loading. Deafult is a space character.
+The character which is used for padding the column when saving, or the character to trim when loading. Default is a space character.
 
 ### PaddingCharacterNumeric
-The character which is used for padding numberd in the column when saving, or the character to trim when loading a number. Default is null and numerics will use `PaddingCharacter` instead.
+The character which is used for padding numbered in the column when saving, or the character to trim when loading a number. Default is `null` and numerics will use `PaddingCharacter` instead.
 
 ### Name
-You can supply a name for the column when loading a text. You can use `SetColumnsNames` provding names for each column to set them or you can use the `ColumnFormats` list and set them individually.
+You can supply a name for the column when loading a text. You can use `SetColumnsNames` providing names for each column to set them or you can use the `ColumnFormats` list and set them individually.
 ```cs
-format.SetColumnNames("Name", "Date", "Ammount", "Percent", "Category");
+format.SetColumnNames("Name", "Date", "Amount", "Percent", "Category");
 ```
 
 ### DataType
@@ -76,7 +76,7 @@ format.SetColumnDataTypes(eDataTypes.String, eDataTypes.DateTime, eDataTypes.Num
 ```
 
 ### PaddingType
-You can override how EPPlus aligns numbers and text by specifing a padding type. when writing a fixed width text file. By default it is set to auto and strings will be
+You can override how EPPlus aligns numbers and text by specifying a padding type. when writing a fixed width text file. By default it is set to auto and strings will be
 aligned to the left, and numbers to the right.
 ```cs
 format.SetColumnPaddingAlignmentType(PaddingAlignmentType.Left, PaddingAlignmentType.Auto, PaddingAlignmentType.Right, PaddingAlignmentType.Right, PaddingAlignmentType.Auto);
