@@ -116,3 +116,6 @@ The third argument - TableStyle - gives you the possibility to style the range a
 ```cs
 sheet.Cells["C1"].LoadFromText(file, format, TableStyles.Dark1);
 ```
+
+## See Also
+- [Sample 2.3.2-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/02-Import%20and%20export/03-Import%20export%20text%20files/Sample_2_3_2_ImportAndExportFixedWidthFiles.cs)
