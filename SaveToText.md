@@ -47,6 +47,7 @@ The `ExcelOutputTextFormat` class has the following properties:
 |`DecimalSeparator`|`string`|`null`|Decimal separator, if other than the used culture.|
 |`ThousandsSeparator`|`string`|`null`|Thousands separator, if other than the used culture|
 |`EncodedTextQualifier`|`string`|`null`|What to replace the `TextQualifier` with inside a text when `TextQualifier` is set. Default is two TextQualifier characters, for example " is replaced with ""|
+|`Transpose`|`bool`|`false`|Transpose data on export|
 
 ## See also
 - [Sample 2.3 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import%20and%20export/03-Import%20export%20csv%20files) or
