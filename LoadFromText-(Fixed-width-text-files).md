@@ -33,7 +33,7 @@ using (var p = new ExcelPackage())
 
 Now we will create a workbook with a workshees and add data into it using LoadFromText method, but this time we will use positions.
 
-```
+```cs
 using (var p = new ExcelPackage())
 {
     var ws = p.Workbook.Worksheets.Add("Sheet1");
@@ -65,32 +65,32 @@ The character which is used for padding numberd in the column when saving, or th
 
 ### Name
 You can supply a name for the column when loading a text. You can use SetColumnsNames provding names for each column to set them or you can use the ColumnFormats list and set them individually.
-```
+```cs
 format.SetColumnNames("Name", "Date", "Ammount", "Percent", "Category");
 ```
 
 ### DataType
 You can override how EPPlus converts data by specifying what data types should be used for each item in a row
-```
+```cs
 format.SetColumnDataTypes(eDataTypes.String, eDataTypes.DateTime, eDataTypes.Number, eDataTypes.Percent, eDataTypes.String);
 ```
 
 ### PaddingType
 You can override how EPPlus aligns numbers and text by specifing a padding type. when writing a fixed width text file. By default it is set to auto and strings will be
 aligned to the left, and numbers to the right.
-```
+```cs
 format.SetColumnPaddingAlignmentType(PaddingAlignmentType.Left, PaddingAlignmentType.Auto, PaddingAlignmentType.Right, PaddingAlignmentType.Right, PaddingAlignmentType.Auto);
 ```
 
 ### UseColumn
 You can specify to exclude certain columns when reading or writing a fixed width text.
-```
+```cs
 format.SetUseColumns(true, false, true, false, false);
 ```
 
 ### ShouldUseRow
 Check if row should be included based on user provided functionality. This check is done on the whole row.
-```
+```cs
 format.ShouldUseRow = row =>
 {
     if (row.Contains("Hal") || string.IsNullOrEmpty(row))
@@ -104,7 +104,7 @@ This will result in that all rows containing the word Hal will be skipped when r
 
 ### Skipping lines
 You can make `LoadFromText` skip a number of lines in the beginning and/or in the end:
-```
+```cs
 // will ignore the first line
 format.SkipLinesBeginning = 1;
 // will ignore the last two lines
@@ -113,6 +113,6 @@ format.SkipLinesEnd = 2;
 
 ## Table style
 The third argument - TableStyle - gives you the possibility to style the range as a table.
-```
+```cs
 sheet.Cells["C1"].LoadFromText(file, format, TableStyles.Dark1);
 ```
