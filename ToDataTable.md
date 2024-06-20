@@ -41,6 +41,7 @@ Here are the properties you can set on the `ToDataTableOptions` class:
 | `ColumnNamePrefix`  | `string`| "column"  | If column names are not read from the first row, column names will be generated using this prefix followed by a number (1..n) |
 | `DataTableName`  | `string`  | "dataTable1"  | Name of the `DataTable` |
 | `DataTableNamespace`  | `string`  |   | Namespace of the `DataTable` |
+|`Transpose`|`bool`|`false`|Transpose data on export|
 
 ### Methods
 
