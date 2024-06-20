@@ -49,6 +49,7 @@
 * [Overview](Reading-and-Writing-Data)
 * [Import](Import)
    * [LoadFromText](LoadFromText)
+   * [LoadFromText-(Fixed-width-text-files)](LoadFromText-(Fixed-width-text-files))
    * [LoadFromDataReader](LoadFromDataReader)
    * [LoadFromDataTable](LoadFromDataTable)
    * [LoadFromCollection](LoadFromCollection)
