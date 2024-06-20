@@ -16,7 +16,7 @@ Naomi           2015/09/03       245000,99   100% C
 
 Now let's create a workbook with a worksheet and add this data into it using the LoadFromText method. We will use the length of each column in this example.
 
-```
+```cs
 using (var p = new ExcelPackage())
 {
     var ws = p.Workbook.Worksheets.Add("Sheet1");
