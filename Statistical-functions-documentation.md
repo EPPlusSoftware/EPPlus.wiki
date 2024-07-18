@@ -1,4 +1,4 @@
-On this page we have documented some of the more complex statistical functions. Note that the below functions in some edge cases might return different results depending on which spreadsheet application you are using.
+**On this page we have documented the EPPlus implementations some of the more complex statistical functions. Note that the below functions in some edge cases might return different results depending on which spreadsheet application (Microsoft Excel, LibreOffice, etc) you are using.**
 
 ### TREND
 
