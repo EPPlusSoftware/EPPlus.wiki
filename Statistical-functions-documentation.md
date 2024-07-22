@@ -25,6 +25,13 @@ The statistics calculated with LINEST are the following:
 
 In some cases, an independent variable can be fully explained by another independent variable. This is called collinearity and poses an issue since the parameter estimation can have infinitely many solutions and the moment matrix X'X can not be inverted due to it being singular. In this situation, LINEST removes collinear columns by transforming the moment matrix to echelon format with complete pivoting. The process of removing collinear columns affects the degrees of freedom of the regression model and some of the statistics.
 
+#### Multicollinearity
+Multicollinearity occurs when two or more independent variables are highly correlated. For a case with two collinear variables, this implies that one column can be expressed as a function of the other, making one of the columns redundant. LINEST removes redundant variables from the regression model to handle multicollinearity.
+
+EPPLUS uses a gaussian elimination process to identify collinear columns and which ones to remove. The idea is to reduce the matrix (X^T * X) to echelon format, which is done with complete pivoting. After the row and column swaps, if a value in the diagonal contains zero (EPPLUS LINEST version uses a threshold of 2e-13), that corresponding column is deemed redundant. In some rare cases the result might differ from the LINEST implementation in Microsoft Excel.
+
+High multicollinearity between variables is fairly uncommon, and there is no standard practice for removing collinear variables. When pivoting equal columns, EPPLUS always chooses the second column.
+
 ### LOGEST
 
 LOGEST is based on the same calculations as LINEST, including how it handles collinearity for multiple regression analysis. However, the function returns statistics to a curve that best fits the data, rather than a line. The calculations for the LOGEST coefficients are calculated as EXP(LINEST(LN(knownYs), knownXs)). It contains the same argument and outputs as LINEST.
