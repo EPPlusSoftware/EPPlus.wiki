@@ -34,4 +34,4 @@ High multicollinearity between variables is fairly uncommon, and there is no sta
 
 ### LOGEST
 
-LOGEST is based on the same calculations as [LINEST](#linest), including how it handles collinearity for multiple regression analysis. However, the function returns statistics to a curve that best fits the data, rather than a line. The calculations for the LOGEST coefficients are calculated as EXP(LINEST(LN(knownYs), knownXs)). It contains the same argument and outputs as LINEST.
+LOGEST is based on the same calculations as [LINEST](#linest), including how it handles collinearity for multiple regression analysis. However, the function returns statistics to a curve that best fits the data, rather than a line. The calculations for the LOGEST coefficients are calculated as `EXP(LINEST(LN(knownYs), knownXs))`. It contains the same argument and outputs as [LINEST](#linest).
