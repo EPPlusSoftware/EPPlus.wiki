@@ -2,7 +2,7 @@
 
 ### TREND
 
-This function takes four arguments, **knownYs**, **knownXs**, **newXs** and **const**. TREND calculates the y-values on the regression line that is fitted to **knownYs** and **knownXs**. If **newXs** is given, TREND returns the y-values corresponding to those x-values. TREND uses LINEST in order to construct the regression line and find all necessary coefficients. 
+This function takes four arguments, **knownYs**, **knownXs**, **newXs** and **const**. TREND calculates the y-values on the regression line that is fitted to **knownYs** and **knownXs**. If **newXs** is given, TREND returns the y-values corresponding to those x-values. TREND uses [LINEST](#linest) in order to construct the regression line and find all necessary coefficients. 
 
 The dimensions of **newXs** have to correspond to **knownXs** in terms of variables, but can be shorter in terms of amount of observations. For example, if **knownXs** is 4 columns wide and 20 rows long, **newXs** must be 4 columns wide and between 1 - 20 rows long.
 
@@ -34,4 +34,4 @@ High multicollinearity between variables is fairly uncommon, and there is no sta
 
 ### LOGEST
 
-LOGEST is based on the same calculations as LINEST, including how it handles collinearity for multiple regression analysis. However, the function returns statistics to a curve that best fits the data, rather than a line. The calculations for the LOGEST coefficients are calculated as EXP(LINEST(LN(knownYs), knownXs)). It contains the same argument and outputs as LINEST.
+LOGEST is based on the same calculations as [LINEST](#linest), including how it handles collinearity for multiple regression analysis. However, the function returns statistics to a curve that best fits the data, rather than a line. The calculations for the LOGEST coefficients are calculated as EXP(LINEST(LN(knownYs), knownXs)). It contains the same argument and outputs as LINEST.
