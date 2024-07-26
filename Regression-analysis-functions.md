@@ -1,6 +1,7 @@
 **On this page we have documented the EPPlus implementations some of the more complex statistical functions. Note that the below functions in some edge cases might return different results depending on which spreadsheet application (Microsoft Excel, LibreOffice, etc) you are using.**
 
 ### LINEST
+_Added in version 7.2.2_
 
 Returns statistics for a straight line that best fits the inputted data. The function can also calculate the statistics for multiple linear regression when there are several independent variables in the input data (more than one column/row in **knownXs**). The inputs for LINEST are **knownYs** (required), **knownXs** (optional), **const** (optional) and **stats** (optional). **knownYs** is the y-coordinates and **knownXs** is the x-coordinates. If **knownXs** is omitted it is assumed to be 1, 2, ..., {length of **knownYs**}. **Const** is a boolean flag, and if false forces the intercept to go through origo. **Stats** determines if descriptive statistics is included (if stats = true).
 
@@ -25,13 +26,18 @@ EPPLUS uses a gaussian elimination process to identify collinear columns and whi
 High multicollinearity between variables is fairly uncommon, and there is no standard practice for removing collinear variables. When pivoting equal columns, EPPLUS always chooses the second column.
 
 ### LOGEST
+_Added in version 7.2.2_
 
 LOGEST is based on the same calculations as [LINEST](#linest), including how it handles collinearity for multiple regression analysis. However, the function returns statistics to a curve that best fits the data, rather than a line. The calculations for the LOGEST coefficients are calculated as `EXP(LINEST(LN(knownYs), knownXs))`. It contains the same argument and outputs as [LINEST](#linest).
 
 ### TREND
+_Added in version 7.2.2_
 
 This function takes four arguments, **knownYs**, **knownXs**, **newXs** and **const**. TREND calculates the y-values on the regression line that is fitted to **knownYs** and **knownXs**. If **newXs** is given, TREND returns the y-values corresponding to those x-values. TREND uses [LINEST](#linest) in order to construct the regression line and find all necessary coefficients. 
 
 The dimensions of **newXs** have to correspond to **knownXs** in terms of variables, but can be shorter in terms of amount of observations. For example, if **knownXs** is 4 columns wide and 20 rows long, **newXs** must be 4 columns wide and between 1 - 20 rows long.
 
 If **const** is set to _FALSE_, the regression line is forced to origo. If **knownXs** or **newXs** is omitted, they are assumed to be an array 1, 2, ..., {length of **knownYs**}. For more information on how the regression model works, see below.
+
+### See also
+- [Formula calculation](Formula-calculation)
