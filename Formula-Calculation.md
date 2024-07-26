@@ -106,6 +106,7 @@ Here is a [good article](https://learn.microsoft.com/en-us/office/troubleshoot/e
 - [Dynamic array formulas](Dynamic-arrayformulas)
 - [Legacy array formulas](Legacy-arrayformulas)
 - [Supported functions](Supported-Functions)
+- [Regression analysis functions](Regression-analysis-functions)
 - [Custom functions for calculations](Custom-Functions-For-Calculations)
 - [Function prefixes](Function-prefixes)
 
