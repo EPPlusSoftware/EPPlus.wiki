@@ -34,7 +34,7 @@ This function takes four arguments, **knownYs**, **knownXs**, **newXs** and **co
 
 The dimensions of **newXs** have to correspond to **knownXs** in terms of variables, but can be shorter in terms of amount of observations. For example, if **knownXs** is 4 columns wide and 20 rows long, **newXs** must be 4 columns wide and have any number of rows.
 
-If **const** is set to _FALSE_, the regression line is forced to the origin. If **knownXs** or **newXs** is omitted, they are assumed to be an array 1, 2, ..., {length of **knownYs**}. For more information on how the regression model works, see below.
+If **const** is set to _FALSE_, the regression line is forced to the origin. If **knownXs** or **newXs** is omitted, they are assumed to be an array 1, 2, ..., {length of **knownYs**}. 
 
 ### See also
 - [Formula calculation](Formula-calculation)
