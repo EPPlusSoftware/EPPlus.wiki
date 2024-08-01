@@ -20,28 +20,28 @@ ExcelPackageSettings.CultureSpecificBuildInNumberFormats.Add("de-DE",
     {47, "mm:ss,f"}
    });
 ```
-To override EPPlus behaviour for other text formats you can also use the `ExcelWorkbook.NumberFormatToTextHandler`.  
+To override EPPlus behaviour for other number formats you can also use the `ExcelWorkbook.NumberFormatToTextHandler` callback function.
 #### ExcelWorkbook.NumberFormatToTextHandler
-Using the `ExcelWorkbook.NumberFormatToTextHandler` property you can add a callback function used to format the text yourself.
+Using the `ExcelWorkbook.NumberFormatToTextHandler` property you can add a callback function used to format the `Text` property yourself.
 ```C#
-package.Workbook.NumberFormatToTextHandler = TextHandler;
+package.Workbook.NumberFormatToTextHandler = TextHandler; //Set the new call back function to our own TextHandler.
 ```
 The signature for this method looks like this: `string TextHandler(NumberFormatToTextArgs options)`.
 Here is a simple example:
 ```C#
-        public string TextHandler(NumberFormatToTextArgs options)
-        {
-            switch(options.NumberFormat.NumFmtId)
+public string TextHandler(NumberFormatToTextArgs options)
+{
+    switch (options.NumberFormat.NumFmtId)
+    {
+        case 15:
+            if (options.Value is DateTime dt)
             {
-                case 15:
-                    if (options.Value is DateTime dt)
-                    {
-                        return dt.ToString("dd. mmm yy"); //Return your own formatted text.
-                    }
-                    break;
+                return dt.ToString("dd. mmm yy"); //Return your own formatted text.
             }
-            return options.Text;
-        }
+            break;
+    }
+    return options.Text;
+}
 ```
 #### The NumberFormatToTextArgs class
 This class returns information about the cell to be formatted.
