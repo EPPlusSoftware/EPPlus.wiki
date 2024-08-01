@@ -2,7 +2,7 @@ The `ExcelRange.Text` method returns the cells formatted value as a string.
 In most cases EPPlus converts the `Value` property to the same Text value as your spreadsheet application, but some number formats are converted to a localized format that differs between .NET and the spread sheet application.
 To get the correct format in all cases you can add your own handling for this.
 
-### Using the `ExcelPackageSettings.CultureSpecificBuildInNumberFormats` 
+#### Using the ExcelPackageSettings.CultureSpecificBuildInNumberFormats
 Some of the build in number formats are formatted differently depending on the regional setting.
 By default EPPlus uses the standard OOXML number formats as specified in ECMA-376, section 18.8.30.
 To support regional formats you can add your own formats like this:
@@ -21,7 +21,7 @@ ExcelPackageSettings.CultureSpecificBuildInNumberFormats.Add("de-DE",
    });
 ```
 To override EPPlus behaviour for other text formats you can also use the `ExcelWorkbook.NumberFormatToTextHandler`.  
-### ExcelWorkbook.NumberFormatToTextHandler
+#### ExcelWorkbook.NumberFormatToTextHandler
 Using the `ExcelWorkbook.NumberFormatToTextHandler` property you can add a callback function used to format the text yourself.
 ```C#
 package.Workbook.NumberFormatToTextHandler = TextHandler;
@@ -43,7 +43,7 @@ Here is a simple example:
             return options.Text;
         }
 ```
-### The `NumberFormatToTextArgs` class
+#### The NumberFormatToTextArgs class
 This class returns information about the cell to be formatted.
 |Property|Data type|Description|
 |:---|:---|:---|
