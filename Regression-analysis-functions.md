@@ -37,5 +37,15 @@ The dimensions of `newXs` have to correspond to `knownXs` in terms of variables,
 
 If `const` is set to `false`, the regression line is forced to the origin. If `knownXs` or `newXs` is omitted, they are assumed to be an array 1, 2, ..., {length of `knownYs`}. 
 
+### GROWTH
+
+_Added in version 7.2.3_
+
+This function takes four arguments, `knownYs`, `knownXs`, `newXs` and `const`. GROWTH calculates the exponential growth based on the curve that is fitted to knownYs and knownXs. If `newXs` is given, GROWTH returns the y-values corresponding to those x-values. GROWTH uses [LOGEST](https://github.com/EPPlusSoftware/EPPlus/wiki/Regression-analysis-functions#logest) in order to construct the regression curve and find all necessary coefficients.
+
+The dimensions of `newXs` have to correspond to `knownXs` in terms of variables, but can be shorter in terms of amount of observations. For example, if `knownXs` is 4 columns wide and 20 rows long, `newXs` must be 4 columns wide and have any number of rows.
+
+If `const` is set to false, the regression line is forced to the origin. If `knownXs` or `newXs` is omitted, they are assumed to be an array 1, 2, ..., {length of `knownYs`}.
+
 ### See also
 - [Formula calculation](Formula-calculation)
