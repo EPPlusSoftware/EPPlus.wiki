@@ -32,3 +32,4 @@ Here are some of the pre-release types we have used in order from the earliest r
 ### See also
 - [Branching strategy and CI](https://github.com/EPPlusSoftware/EPPlus/wiki/Branching-strategy-and-CI)
 - [EPPlus version history](https://epplussoftware.com/en/Developers/MinorFeaturesAndIssues)
+- [Security policy](https://github.com/EPPlusSoftware/EPPlus/blob/develop6/SECURITY.md)
