@@ -100,6 +100,7 @@
    * [Sorting](Pivot-table-sorting)
    * [Expanding and collapsing Pivot Table items](Expanding-and-collapsing-Pivot-Table-items)
    * [Using the Data-field - ShowDataAs property](Data-field-ShowDataAs)
+   * [Calculating Pivot tables](Calculating-Pivot-tables)
 ### VBA & Protection
 * [Encrypt and Protect your workbook](Encrypt-and-Protect-your-workbook)
 * [VBA](VBA)
