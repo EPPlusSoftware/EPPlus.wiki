@@ -25,3 +25,6 @@ Dimension to row: 3
 Dimension from column: 1
 Dimension to column: 2
 ```
+
+**Getting the worksheet dimensions for values only**  
+If you want to know the first, last of the dimension for cells having values your can use the properties `FirstValueCell`, `LastValueCell` and `DimensionByValue` exposed by `ExcelWorksheet`.
