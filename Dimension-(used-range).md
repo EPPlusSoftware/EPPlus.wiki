@@ -27,4 +27,4 @@ Dimension to column: 2
 ```
 
 **Getting the worksheet dimensions for values only**  
-If you want to know the first, last of the dimension for cells having values your can use the properties `FirstValueCell`, `LastValueCell` and `DimensionByValue` exposed by `ExcelWorksheet`.
+If you want to know the first or last value or the dimension for the worksheets cells having values, your can use the properties `FirstValueCell`, `LastValueCell` and `DimensionByValue` exposed by the `ExcelWorksheet` class.
