@@ -21,3 +21,5 @@ using (var p = new ExcelPackage())
 }
 ```
 Using _Precision as Displayed_ will obviously lower the precision, but can be helpful if you want to mimic the results shown in the spreadsheet application or to reduce floating point issues.
+## See also 
+- [Floating point precision in calculations](Formula-Calculation#floating-point-precision)
