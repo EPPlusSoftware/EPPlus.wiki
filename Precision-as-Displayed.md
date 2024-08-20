@@ -1,6 +1,6 @@
-From EPPlus version 7.3, Precision as Displayed is supported by setting the property `ExcelWorkbook.FullPrecision` to `false`.  
-When using Precision as displayed, EPPlus rounds all numeric cell values according to the number format.  
-This affects both cell values and formula results. 
+From EPPlus version 7.3, _Precision as Displayed_ is supported by setting the property `ExcelWorkbook.FullPrecision` to `false`.  
+When using _Precision as Displayed_, EPPlus rounds all numeric values according to the number format of the cell.  
+This affects both cell values and formula calculation results. 
 ```C#
 using (var p = new ExcelPackage())
 {
@@ -20,3 +20,4 @@ using (var p = new ExcelPackage())
     Assert.AreEqual(1111.11D, ws.Cells["A3"].Value);
 }
 ```
+Using _Precision as Displayed_ will obviously lower the precision, but can be helpful if you want to mimic the results shown in the spreadsheet application or to reduce floating point issues.
