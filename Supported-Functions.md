@@ -1,4 +1,4 @@
-### The following 438 functions are supported by EPPlus 7.0 when evaluating formulas:
+### The following 452 functions are supported by EPPlus 7.3 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|Prefix
 |:-----|:------------|------|-----:|
@@ -8,6 +8,9 @@
 |**DGET**|Returns a single value from a field of a list or database, that satisfy specified conditions|4|
 |**DMAX**|Returns the maximum value from a field of a list or database, that satisfy specified conditions|4|
 |**DMIN**|Returns the minimum value from a field of a list or database, that satisfy specified conditions|4|
+|**DPRODUCT**|Multiplies the values in a field of a list or database, that satisfy specified conditions|7.3|
+|**DSTDEV**|Calculates the standard deviation values in a field of a list or database, that satisfy specified conditions|7.3|
+|**DSTDEVP**|Calculates the standard deviation of values in a field of a list or database, that satisfy specified conditions (for the whole population)|7.3|
 |**DSUM**|Calculates the sum of values in a field of a list or database, that satisfy specified conditions|4|
 |**DVAR**|Calculates the variance (based on a sample of a population) of values in a field of a list or database, that satisfy specified conditions|4|
 |**DVARP**|Calculates the variance (based on an entire population) of values in a field of a list or database, that satisfy specified conditions|4|
@@ -96,6 +99,7 @@
 |**OCT2BIN**|Converts octal number to binary|5.1|
 |**OCT2DEC**|Converts octal number to a decimal|5.1|
 |**OCT2HEX**|Converts octal number to hexadecimal|5.1|
+|**YIELDDISC**|Returns the annual yield for a discounted security.|7.2.1|_xlfn.
 ## Financial
 |Function|Description|From EPPlus version|Prefix
 |:-----|:------------|------|-----:|
@@ -326,6 +330,7 @@
 |**CHISQ.INV**|Calculates the inverse of the left-tailed probability of the Chi-Square Distribution.|6.0|_xlfn.
 |**CHISQ.INV.RT**|Calculates the inverse of the right-tailed probability of the Chi-Square Distribution.|6.0|_xlfn.
 |**CHISQ.TEST**|Returns test for independence with help of chi-square statistic and appropriate degrees of freedom.|7.0|_xlfn.
+|**CHITEST**|Returns test for independence with help of chi-square statistic and appropriate degrees of freedom.|7.2.1|_xlfn.
 |**CONFIDENCE**|Returns the confidence interval for a population mean, using a normal distribution|5.5|_xlfn.
 |**CONFIDENCE.NORM**|Returns the confidence interval for a population mean, using a normal distribution|5.5|_xlfn.
 |**CONFIDENCE.T**|Returns the confidence interval for a population mean, using a Student's t distribution|5.5|_xlfn.
@@ -354,16 +359,24 @@
 |**FTEST**|Calculates the result of the F-test|7.0|
 |**GAMMA**|Return the gamma function value for a supplied number|5.5|_xlfn.
 |**GAMMA.DIST**|Returns the gamma distribution.|7.0|_xlfn.
+|**GAMMA.INV**|Returns the individual term binomial distribution probability.|7.2.1|_xlfn.
 |**GAMMADIST**|Returns the gamma distribution.|7.0|
+|**GAMMAINV**|Returns the individual term binomial distribution probability.|7.2.1|
 |**GAMMALN**|Calculates the natural logarithm of the gamma function for a supplied value|5.5|_xlfn.
 |**GAMMALN.PRECISE**|Calculates the natural logarithm of the gamma function for a supplied value|5.5|_xlfn.
 |**GAUSS**|Calculates the probability that a member of a standard normal population will fall between the mean and z standard deviations from the mean.|6.0|_xlfn.
 |**GEOMEAN**|Returns the geometric mean of an array or range of positive data.|6.0|
+|**GROWTH**|Returns the y-values along an exponential curve that best fits the inputted data. If new_x's is given, it returns the y-valuesalong those x-values. Growth can also find best fitting curve for a model with multiple predictor variables.|7.3|
 |**HARMEAN**|Returns the harmonic mean of a data set.|6.0|
 |**INTERCEPT**|Calculates the point at which a line will intersect the y-axis by using existing x-values and y-values.|6.0|
 |**KURT**|Calculates the kurtosis of a data set|6.0|
 |**LARGE**|Returns the Kth LARGEST value from a list of supplied numbers, for a given value K|4|
 |**LCM**|Returns the Least Common Multiple of two or more supplied numbers|5.1|
+|**LINEST**|The LINEST function calculates a regressional line that fits your data. It also calculates additional statistics.It can handle several x-variables and perform multiple regression analysis.|7.2|
+|**LOGEST**|The LOGEST function calculates an exponential curve that best fits the input data. It can also provide multiple curves if there are multiple x-variables.|7.2|
+|**LOGINV**|Returns the inverse of the lognormal cumulative distribution function of x, where ln(x) is normally distributed with parameters mean and standard_dev. If p = LOGNORMDIST(x,...) then LOGINV(p,...) = x.
+
+Use the lognormal distribution to analyze logarithmically transformed data.|7.2.1|_xlfn.
 |**LOGNORM.DIST**|Returns the lognormal distribution of x|7.0|_xlfn.
 |**LOGNORM.INV**|Returns the inverse of the lognormal cumulative distribution function|7.0|_xlfn.
 |**MAX**|Returns the largest value from a list of supplied numbers|4|
@@ -422,7 +435,10 @@
 |**T.INV**|Returns left tailed inverse of Students T-distribution|7.0|_xlfn.
 |**T.INV.2T**|Returns two tailed inverse of Students T-distribution|7.0|_xlfn.
 |**T.TEST**|Returns the probability for the Student's t-test. Can handle three types of t-tests: Paired, homoscedastic and heteroscedastic.|7.0|_xlfn.
+|**TDIST**|Returns the left-tailed Students t-distribution. The Students t-distribution is used for hypothesis testing with small samples.|7.2.1|_xlfn.
+|**TREND**|Returns the y-values along a linear trend that fits the inputted data. If new_x's is given, it returns the y-valuesalong those x-values. Trend can also find the trend values for a model with multiple predictor variables.|7.2|
 |**TRIMMEAN**|Returns the mean of the interior of a data set. TRIMMEAN calculates the mean taken by excluding a percentage of data points from the top and bottom tails of a data set. You can use this function when you wish to exclude outlying data from your analysis.|7.0|
+|**TTEST**|Returns the probability for the Student's t-test. Can handle three types of t-tests: Paired, homoscedastic and heteroscedastic.|7.0|_xlfn.
 |**VAR**|Returns the variance of a supplied set of values (which represent a sample of a population) |4|
 |**VAR.P**|Returns the variance of a supplied set of values (which represent an entire population) |5.2|_xlfn.
 |**VAR.S**|Returns the variance of a supplied set of values (which represent a sample of a population) |5.2|_xlfn.
