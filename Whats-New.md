@@ -31,6 +31,7 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 * [Style pivot tables using pivot areas](Pivot-table-styling-via-Pivot-Areas)
 * [Sorting](Pivot-table-sorting)
 * [Show Value As for data fields](Data-field-ShowDataAs)
+* [Pivot table calculation](Calculating-Pivot-tables)
 ## Tables
 * [Filters and slicers](Table-filters-and-slicers)
 * [Sorting](Sorting-Tables)
