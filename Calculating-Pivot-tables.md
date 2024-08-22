@@ -140,7 +140,7 @@ Show Value As:
 * Top/bottom filters
 * Slicers
 ### Calculated Fields
-* Calculated formulas using formulas supported in EPPlus and valid in a pivot table formula field.
+* Calculated fields using formulas supported in EPPlus and valid in a pivot table formula field.
 ### Current limitations:
 * EPPlus will not filter on Timeline filters.
 * EPPlus will not handle external or OLAP data sources.
