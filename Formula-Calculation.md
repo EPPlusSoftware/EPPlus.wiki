@@ -6,7 +6,7 @@
 ```C#
 using(var package = new ExcelPackage(@"c:\temp\MyWorkbook.xlsx"))
 {
-   // calculate all formulas in the workb+ook
+   // calculate all formulas in the workbook
    package.Workbook.Calculate();
    // calculate one worksheet
    package.Workbook.Worksheets["my sheet"].Calculate();
