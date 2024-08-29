@@ -41,7 +41,7 @@ _Example_: in Excel the formula of cell B1 is set to **SUM(@A1:A5)**
 
 With EPPlus 7 and up
 ```csharp
-sheet.Cells["B1"].Formula = SUM(SINGLE(A1:A5));
+sheet.Cells["B1"].Formula = "SUM(SINGLE(A1:A5))";
 sheet.Calculate();
 ```
 ### Output from cells
