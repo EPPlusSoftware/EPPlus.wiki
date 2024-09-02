@@ -110,6 +110,11 @@ format.SkipLinesBeginning = 1;
 // will ignore the last two lines
 format.SkipLinesEnd = 2;
 ```
+### Transpose
+You can transpose the data when loading by setting the Transpose property
+```cs
+format.Transpose = true;
+```
 
 ## Table style
 The third argument - TableStyle - gives you the possibility to style the range as a table.
