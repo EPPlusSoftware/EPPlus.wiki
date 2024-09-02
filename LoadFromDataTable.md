@@ -46,12 +46,21 @@ If you supply the parameter TableStyle EPPlus will create a table for the data i
 var filledRange = sheet.Cells["A1"].LoadFromDataTable(table, true, TableStyles.Dark1);
 // if you want access to the created table in the sheet
 var excelTable = sheet.Tables.GetFromRange(filledRange);
-
 // alternatively from version 5.2.1 or higher
 sheet.Cells["A1"].LoadFromDataTable(table, c =>
             {
                 c.PrintHeaders = true;
                 c.TableStyle = TableStyles.Dark1;
+            });
+```
+### Transpose
+If you supply the parameter Transpose EPPlus will transpose the data in the worksheet.
+```csharp
+var transposed = sheet.Cells["A1"].LoadFromDataTable(table, false , TableStyles.None, true);
+//Alternatively
+sheet.Cells["A1"].LoadFromDataTable(table, c =>
+            {
+                c.Transpose = true
             });
 ```
 ### Import XML with System.Data.DataSet
