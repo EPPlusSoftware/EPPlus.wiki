@@ -13,5 +13,12 @@ var importedRange = sheet.Cells["A1"].LoadFromArrays(list);
 ```
 ![InsertCols1](Images/ImportExport/LoadFromArrays1.png)
 
+## Transpose
+You can also load the data transposed from an array by using the `LoadFromArraysTransposed` method.
+```csharp
+sheet.Cells["A1"].LoadFromArraysTransposed(list);
+```
+
+
 ### See also
 - [Import data](Import)
