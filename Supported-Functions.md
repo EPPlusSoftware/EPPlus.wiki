@@ -366,7 +366,7 @@
 |**GAMMALN.PRECISE**|Calculates the natural logarithm of the gamma function for a supplied value|5.5|_xlfn.
 |**GAUSS**|Calculates the probability that a member of a standard normal population will fall between the mean and z standard deviations from the mean.|6.0|_xlfn.
 |**GEOMEAN**|Returns the geometric mean of an array or range of positive data.|6.0|
-|**GROWTH**|Returns the y-values along an exponential curve that best fits the inputted data. If new_x's is given, it returns the y-valuesalong those x-values. Growth can also find best fitting curve for a model with multiple predictor variables.|7.3|
+|**GROWTH**|Returns the y-values along an exponential curve that best fits the inputted data. If new_x's is given, it returns the y-valuesalong those x-values. Growth can also find best fitting curve for a model with multiple predictor variables. For more details, see [this article](https://github.com/EPPlusSoftware/EPPlus/wiki/Regression-analysis-functions#growth).|7.3|
 |**HARMEAN**|Returns the harmonic mean of a data set.|6.0|
 |**INTERCEPT**|Calculates the point at which a line will intersect the y-axis by using existing x-values and y-values.|6.0|
 |**KURT**|Calculates the kurtosis of a data set|6.0|
@@ -434,7 +434,7 @@
 |**T.INV.2T**|Returns two tailed inverse of Students T-distribution|7.0|_xlfn.
 |**T.TEST**|Returns the probability for the Student's t-test. Can handle three types of t-tests: Paired, homoscedastic and heteroscedastic.|7.0|_xlfn.
 |**TDIST**|Returns the left-tailed Students t-distribution. The Students t-distribution is used for hypothesis testing with small samples.|7.2.1|_xlfn.
-|**TREND**|Returns the y-values along a linear trend that fits the inputted data. If new_x's is given, it returns the y-valuesalong those x-values. Trend can also find the trend values for a model with multiple predictor variables.|7.2|
+|**TREND**|Returns the y-values along a linear trend that fits the inputted data. If new_x's is given, it returns the y-valuesalong those x-values. Trend can also find the trend values for a model with multiple predictor variables. For more details, see [this article](https://github.com/EPPlusSoftware/EPPlus/wiki/Regression-analysis-functions#trend).|7.2|
 |**TRIMMEAN**|Returns the mean of the interior of a data set. TRIMMEAN calculates the mean taken by excluding a percentage of data points from the top and bottom tails of a data set. You can use this function when you wish to exclude outlying data from your analysis.|7.0|
 |**TTEST**|Returns the probability for the Student's t-test. Can handle three types of t-tests: Paired, homoscedastic and heteroscedastic.|7.0|_xlfn.
 |**VAR**|Returns the variance of a supplied set of values (which represent a sample of a population) |4|
