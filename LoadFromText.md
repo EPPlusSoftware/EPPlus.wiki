@@ -65,6 +65,14 @@ format.SkipLinesBeginning = 1;
 format.SkipLinesEnd = 2;
 sheet.Cells["C1"].LoadFromText(file, format);
 ```
+### Transpose
+You can load the data in a transposed format by setting the Transpose property:
+```csharp
+var format = new ExcelTextFormat();
+format.Transpose = true;
+sheet.Cells["C1"].LoadFromText(file, format);
+```
+
 ## Table style
 The third argument - TableStyle - gives you the possibility to style the range as a table.
 
