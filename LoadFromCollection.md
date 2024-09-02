@@ -97,6 +97,18 @@ sheet.Cells["C1"].LoadFromCollection(items, c => {
 });
 ```
 If you set `HeaderParsingType` to `HeaderParsingTypes.Preserve` the header will be exactly like the member name. If you set it to `HeaderParsingTypes.CamelCaseToSpace` it will put a space before each capital letter in the property name ("MyProperty" to "My Property").
+## Transpose ##
+You can transpose the data from you load from any collection by passing true as the Transpose parameter.
+```csharp
+sheet.Cells["C1"].LoadFromCollection(items, true, TableStyles.Dark1, true);
+```
+Alternatively
+```csharp
+sheet.Cells["C1"].LoadFromCollection(items, c =>
+    {
+        c.Transpose = true;
+    });
+```
 
 ## Filtering members ##
 The default behaviour is to import all members of a class, but you can specify which members to import with the `Members` argument. See the following example:
