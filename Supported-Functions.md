@@ -372,8 +372,8 @@
 |**KURT**|Calculates the kurtosis of a data set|6.0|
 |**LARGE**|Returns the Kth LARGEST value from a list of supplied numbers, for a given value K|4|
 |**LCM**|Returns the Least Common Multiple of two or more supplied numbers|5.1|
-|**LINEST**|The LINEST function calculates a regressional line that fits your data. It also calculates additional statistics.It can handle several x-variables and perform multiple regression analysis.|7.2|
-|**LOGEST**|The LOGEST function calculates an exponential curve that best fits the input data. It can also provide multiple curves if there are multiple x-variables.|7.2|
+|**LINEST**|The LINEST function calculates a regressional line that fits your data. It also calculates additional statistics.It can handle several x-variables and perform multiple regression analysis. For more details, see [this article](https://github.com/EPPlusSoftware/EPPlus/wiki/Regression-analysis-functions#linest).|7.2|
+|**LOGEST**|The LOGEST function calculates an exponential curve that best fits the input data. It can also provide multiple curves if there are multiple x-variables.For more details, see [this article](https://github.com/EPPlusSoftware/EPPlus/wiki/Regression-analysis-functions#logest).|7.2|
 |**LOGINV**|Returns the inverse of the lognormal cumulative distribution function of x, where ln(x) is normally distributed with parameters mean and standard_dev. If p = LOGNORMDIST(x,...) then LOGINV(p,...) = x. Use the lognormal distribution to analyze logarithmically transformed data.|7.2.1|_xlfn.
 |**LOGNORM.DIST**|Returns the lognormal distribution of x|7.0|_xlfn.
 |**LOGNORM.INV**|Returns the inverse of the lognormal cumulative distribution function|7.0|_xlfn.
