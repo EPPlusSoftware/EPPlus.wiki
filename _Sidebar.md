@@ -88,6 +88,7 @@
    * [Chart samples](Chart-samples)
 * [Form Controls](Form-Controls)
 * [Sparklines](Sparklines)
+* [Copy Drawings](Copy-Drawings)
 ### Tables & Pivot Tables
 * [Tables](Tables)
    * [Table filters and slicers](Table-filters-and-slicers)
