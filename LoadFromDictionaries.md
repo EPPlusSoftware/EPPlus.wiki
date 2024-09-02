@@ -57,6 +57,14 @@ sheet.Cells["A1"].LoadFromDictionaries(items, c =>
                 c.TableStyle = TableStyles.Dark1;
             });
 ```
+### Transpose
+You can transpose the data from a dictionary by setting the Transpose property in LoadFromDictionariesParams.
+```csharp
+var r = sheet.Cells["A1"].LoadFromDictionaries(_items, c =>
+    {
+        c.Transpose = true;
+    });
+```
 ### Filtering keys
 If you supply the Keys argument only properties/values matching those keys will be included.
 ```csharp
