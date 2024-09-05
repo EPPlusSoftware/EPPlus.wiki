@@ -129,3 +129,12 @@ Example `worksheet.Cells["B2:B3"].Style.NumberFormat.Format = "#,##0.00";`.
 
 ## What's next?
 This wiki contains many examples and introductions to EPPlus functionality. Another good way to learn more about the library is to clone one of our [sample projects](The-Sample-Project) and explore the code. You can also have a look at our [web sample project](https://samples.epplussoftware.com/) to learn more about how you can use EPPlus in web apps.
+
+## See also
+* [The Sample Project](The-Sample-Project)
+* [EPPlus and Docker](EPPlus-and-Docker)
+* [EPPlus and Blazor](EPPlus-and-Blazor)
+* [EPPlus and Linux](EPPlus-and-Linux)
+* [Security](https://github.com/EPPlusSoftware/EPPlus/blob/develop/SECURITY.md)
+* [Configuration](https://github.com/EPPlusSoftware/EPPlus/wiki/Configuration)
+* [Releases/versioning](Releases-versioning)
