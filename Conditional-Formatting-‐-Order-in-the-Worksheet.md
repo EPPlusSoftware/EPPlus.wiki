@@ -1,4 +1,4 @@
-$$\color{#D29922}\textsf{\Large\&#x26A0;\kern{0.2cm}\normalsize Below only applicable from Epplus 7.0 onwards}$$
+$$\color{#D29922}\textsf{\Large\&#9888;#x26A0;\kern{0.2cm}\normalsize Below only applicable from Epplus 7.0 onwards}$$
 |-----------------------------------------|
 
 **Occasionally when a worksheet is loaded the order in `ExcelWorksheet.ConditionalFormatting` may be different from the order they were saved in. This is because of how Excel saves the xml and how EPPlus reads it.**
