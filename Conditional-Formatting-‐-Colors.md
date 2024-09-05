@@ -14,7 +14,7 @@ using (var pck = new ExcelPackage())
 ```
 The same logic applies to most other conditional formattings. With the exception of Databars and Colorscales.
 
-$$\color{#ff4545}\textsf{\Large\&#9432;\kern{0.2cm}\normalsize Below only available from Epplus 7.0 onwards}$$
+$$\color{#ff4545}\textsf{&#9432;\kern{0.2cm}{\Large Below only available from Epplus 7.0 onwards}}$$
 |-----------------------------------------|
 
 As of Epplus 7.0 databars and color scales have built in support for theme, index or auto color options.
