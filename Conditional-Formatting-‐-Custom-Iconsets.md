@@ -1,4 +1,4 @@
-$$\color{#ff4545}\textsf{\Large\&#9432;\kern{0.2cm}\normalsize Below only available from Epplus 7.0 onwards}$$
+$$\color{#ff4545}\textsf{\Large\{&#9432;}\kern{0.2cm}\normalsize Below only available from Epplus 7.0 onwards}$$
 |-----------------------------------------|
 
 As of Epplus 7.0 you can create CustomIconSets with EPPlus
