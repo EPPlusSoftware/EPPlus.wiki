@@ -1,6 +1,6 @@
 As part of Office 365 you can apply sensibility labels to you documents. A sensibility label is a meta data tag that can be set on document. These tags can also enforce the documents to be encrypted and also apply watermarks and texts in the headers and footers. To apply sensitivity labels you use the [Microsoft Information Protection SDK](https://learn.microsoft.com/en-us/information-protection/develop/). 
 
-# Our sample project EPPlus.Samples.SensibilityLabels
+# Our sample project EPPlus.Samples.SensibilityLabels (Not yet published).
 A sample project how you use EPPlus with the Microsoft Information Protection SDK to handle sensibility labels on your Excel files.
 
 ## Getting started
