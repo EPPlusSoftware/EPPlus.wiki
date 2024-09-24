@@ -1,4 +1,4 @@
-**The calculation engine in EPPlus supports over 400 functions. For various reasons you might want to add your own custom functions - for example, you could implement functions that corresponds to VBA functions in a workbook. From version 7 that introduces support for dynamic arrayformulas, the interface for creating custom function has changed significantly.**
+**The calculation engine in EPPlus supports over 450 functions. For various reasons you might want to add your own custom functions - for example, you could implement functions that corresponds to VBA functions in a workbook. From version 7 that introduces support for dynamic arrayformulas, the interface for creating custom function has changed significantly.**
 
 See [this wiki page](Implementing-missing-or-new-Excel-functions) for how to add custom functions in version 6 and below.
 
