@@ -13,7 +13,7 @@ EPPlus separates styling from html and creates a separate stylesheet (css) for t
 Images in the cells will be included by default as base64 encoded strings in the stylesheet. Images are per default not included in the export, for more details see [this chapter](#exportersettingspictures).
 
 ### Limitations
-We will add new features to this export over time, but please note that some Excel features such as charts, shapes, pivot tables, sparklines and threaded comments are included in the export. Full support for conditional formatting was added in version 7.2.
+We will add new features to this export over time, but please note that some Excel features such as charts, shapes, pivot tables, sparklines and threaded comments are not included in the export. Full support for conditional formatting was added in version 7.2.
 
 ## Basic usage
 ### Create Html exporter
