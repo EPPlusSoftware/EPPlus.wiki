@@ -44,7 +44,7 @@ The **#NAME** will occur if your formula contains an [unsupported function](Supp
 ### Excel compatibility
 The Formula calculation capabilities of EPPlus is a subset of Excel's - here are some examples that are currently not supported yet by EPPlus: 
 - Iterative calculation
-- Calculate pivottables
+- Calculate pivot tables is partly supported, see our wiki page on [calculating pivot tables](Calculating-Pivot-tables)
 
 See this page for a list of supported functions in calculations - [[Supported functions]]. You can also [[add your own implementation|Custom-Functions-For-Calculations]] of functions in runtime, see the Samples project (available in a separate repository).
 
