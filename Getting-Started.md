@@ -135,6 +135,6 @@ This wiki contains many examples and introductions to EPPlus functionality. Anot
 * [EPPlus and Docker](EPPlus-and-Docker)
 * [EPPlus and Blazor](EPPlus-and-Blazor)
 * [EPPlus and Linux](EPPlus-and-Linux)
-* [Security](https://github.com/EPPlusSoftware/EPPlus/blob/develop/SECURITY.md)
+* [Security](https://github.com/EPPlusSoftware/EPPlus/blob/develop7/SECURITY.md)
 * [Configuration](https://github.com/EPPlusSoftware/EPPlus/wiki/Configuration)
 * [Releases/versioning](Releases-versioning)
