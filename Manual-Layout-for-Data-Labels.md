@@ -67,15 +67,18 @@ And `s2.Datalabel.Datalabels` an array of the orange ones. In essence:
 //I want the data label in the first cluster on the first column:
 var firstClusterFirstColum = sChart.Series[0].DataLabel.DataLabels[0];
 
-firstClusterFirstColum.Fill.Color = Color.AliceBlue;
+firstClusterFirstColum.Fill.Color = Color.LightBlue;
 
 //I want the data label in the second cluster on the second column
 var secondClusterSecondColumn = sChart.Series[1].DataLabel.DataLabels.Add(1);
 
-secondClusterSecondColumn.Layout.ManualLayout.Left = 20;
+secondClusterSecondColumn.Layout.ManualLayout.Left = 10;
 
 secondClusterSecondColumn.Fill.Color = Color.DarkOrange;
 ```
+
+![image](https://github.com/user-attachments/assets/7ccbbb14-33c2-41fa-b552-93d88bf07bd1)
+
 
 ## Properties
 
