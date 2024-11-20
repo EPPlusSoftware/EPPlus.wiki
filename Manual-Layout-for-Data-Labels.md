@@ -3,9 +3,12 @@
 Occasionally you may wish to manually position a data label within a chart.
 
 To do so in e.g. a Column chart you may use the ManualLayout property.
-Take for example:
+In order to generate this chart:
 
-```
+![image](https://github.com/user-attachments/assets/843b3d64-ddc4-4ec2-bd53-f4dac6d5011e)
+
+We can do so with the following Epplus code:
+```c#
 using (var package = new ExcelPackage("manualLayoutChart.xlsx"))
 {
     var ws = package.Workbook.Worksheets.Add("ManualLayout");
@@ -41,19 +44,38 @@ using (var package = new ExcelPackage("manualLayoutChart.xlsx"))
 }
 ```
 
-Which Results in this chart:
-
-![image](https://github.com/user-attachments/assets/843b3d64-ddc4-4ec2-bd53-f4dac6d5011e)
-
 Keep in mind that the properties in `s1.DataLabel.Datalabels[0]` now mostly decide that labels behaviour.
-It will not change if e.g. `label.ShowCategory= true;` is set. It will however change for all other datalabels in the series that have not been added to `DataLabel.Datalabels`. In this case the data label on the blue column to the right would still be affected.
+It will not change if e.g. `label.ShowCategory = true;` is set. It will however change for all other datalabels in the series that have not been added to `DataLabel.Datalabels`. In this case the data label on the blue column to the right would still be affected.
 
 *ORIGIN:*
 Note that the origin point of the data label can be set via the s1.DataLabel.Datalabels[0].Position enum.
 Only a limited number of options are currently available for Manual Layout.
 
 *Multiple Labels*
-To access the second blue column
+Building off of our example above to access the second blue column we can write:
+
+`var dl2 = label.DataLabels.Add(1);`
+
+Simply put you can consider `s1.Datalabel.Datalabels` an array of the data labels for the blue columns in this chart.
+And `s2.Datalabel.Datalabels` an array of the orange ones. In essence:
+
+```c#
+
+//You can think of Series[x] where X defines the 'color' or position within each cluster
+//And .DataLabel.DataLabels[y] as the cluster number
+
+//I want the data label in the first cluster on the first column:
+var firstClusterFirstColum = sChart.Series[0].DataLabel.DataLabels[0];
+
+firstClusterFirstColum.Fill.Color = Color.AliceBlue;
+
+//I want the data label in the second cluster on the second column
+var secondClusterSecondColumn = sChart.Series[1].DataLabel.DataLabels.Add(1);
+
+secondClusterSecondColumn.Layout.ManualLayout.Left = 20;
+
+secondClusterSecondColumn.Fill.Color = Color.DarkOrange;
+```
 
 ## Properties
 
