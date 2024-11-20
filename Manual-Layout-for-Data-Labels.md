@@ -77,6 +77,8 @@ secondClusterSecondColumn.Layout.ManualLayout.Left = 10;
 secondClusterSecondColumn.Fill.Color = Color.DarkOrange;
 ```
 
+Result:
+
 ![image](https://github.com/user-attachments/assets/7ccbbb14-33c2-41fa-b552-93d88bf07bd1)
 
 
