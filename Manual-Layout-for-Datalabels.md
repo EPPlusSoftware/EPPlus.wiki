@@ -121,9 +121,6 @@ void CustomAdjustDataLabel(ref ExcelChartDataLabelItem label)
     label.ShowLegendKey = false;
     label.ShowLeaderLines = true;
     label.ShowValue = true;
-
-    //For additional clarity we can fill the background of our datalabel:
-    label.Fill.Color = Color.AliceBlue;
 }
 ```
 
