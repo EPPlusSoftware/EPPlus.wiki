@@ -98,7 +98,7 @@ Width and Height define the size of the label itself or rather it's 'Bounding Bo
 
 ### Advanced properties
 
-Each of Left, Top, Width and Height properties also have a eLayoutMode property. LeftMode, TopMode, etc.
+Each of Left, Top, Width and Height properties also have an eLayoutMode property. LeftMode, TopMode, etc.
 
 By default these are set to `eLayoutMode.Factor`. Which defines the relevant property as an offset from the label default position.
 It is not recommended but it can also be set to `eLayoutMode.Edge` this defines the property as an offset from the relevant chart edge.
