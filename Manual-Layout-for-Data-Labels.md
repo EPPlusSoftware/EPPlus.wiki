@@ -7,7 +7,7 @@ In order to generate this chart:
 
 ![image](https://github.com/user-attachments/assets/843b3d64-ddc4-4ec2-bd53-f4dac6d5011e)
 
-We can do so with the following Epplus code:
+We write the following Epplus code:
 ```c#
 using (var package = new ExcelPackage("manualLayoutChart.xlsx"))
 {
