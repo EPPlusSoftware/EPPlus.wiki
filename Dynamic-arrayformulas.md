@@ -44,7 +44,7 @@ With EPPlus 7 and up
 sheet.Cells["B1"].Formula = "SUM(SINGLE(A1:A5))";
 sheet.Calculate();
 ```
-### Output from cells
+#### Output from cells
 Apply implicit intersection on the output from a single cell.
 
 _Example_: In Excel the formulas of cells B1 and B2 are both set to **@A1:A5**
