@@ -1,7 +1,7 @@
 ## Pivot Data Calculation
 EPPlus from version 7.2 can calculate pivot tables to extract data from it and also to use the `GetPivotData` function.
 The calculation can use the stored pivot cache records or create the cache from source data within the workbook where the pivot table is created.
-To calculate and fetch data from a pivot table, EPPlus provides the following methods and propeties:
+To calculate and fetch data from a pivot table, EPPlus provides the following methods and properties:
 ### Functions & properties
 | Method/Property | Description |
 | -------- | ------- |
