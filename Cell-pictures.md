@@ -12,8 +12,8 @@ The following image types are supported by EPPlus:
 - webp 
 - ico
 
-### Add a local picture
-Note that the `Set` method only adds the image to one cell at the time. If you use it on a multi cell range the image will be added to the top-left cell.
+### Add or replace a local picture
+Note that the `Set` method only adds/replaces the image to one cell at the time. If you use it on a multi cell range the image will be set on the top-left cell.
 ```csharp
 // imageBytes is a byte array representing the image.
 worksheet.Cells["A1"].Picture.Set(imageBytes);
@@ -79,5 +79,6 @@ The `OfficeOpenXml.Interfaces.Net.IHttpService` is a new interface that is avail
 
 ```csharp
 using var package = new ExcelPackage();
-package.Settings.ImageFunctionService = new MyOwnHttpsService();
+IHttpService myHttpsService = new MyOwnHttpsService();
+package.Settings.ImageFunctionService = myHttpsService;
 ```
