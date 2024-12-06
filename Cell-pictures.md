@@ -71,6 +71,8 @@ worksheet.Cells["B1"].Formula = "A1";
 worksheet.Cells["C1"].Formula = "IF(True(),A1,A2)";
 worksheet.Calculate();
 ```
+### Local image cell value
+If you access the `Value` property of a cell that contains a cell picture you will get an instance of the `ExcelCellPicture` class. This is the same class that is returned from the `Picture.Get()` method as described above.
 ## Web images
 Note that the IMAGE function is not supported on .NET 3.5.
 Web images can only be added by the IMAGE function, which is supported in the formula calculation from version 8.
