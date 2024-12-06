@@ -83,13 +83,13 @@ var pic = sheet.Cells["A1"].Picture.Get();
 // the picture can be read as the local image described above
 ```
 ### IHttpService
-The `OfficeOpenXml.Interfaces.Net.IHttpService` is a new interface that is available in the **EPPlus.Interfaces** Nuget package from version 8. It has only one method:
+The `OfficeOpenXml.Interfaces.Net.IHttpService` is a new interface available in the **EPPlus.Interfaces** NuGet package from version 8. It has only one method:
 
 ```csharp
 byte[] Download(string url);
 ```
 
-Per default the IMAGE function in EPPlus uses an implementation of this interface using a web request with no configuration to fetch the image via https. You can replace this with your own implementation that implements the `IHttpService` interface like this:
+By default, the IMAGE function in EPPlus uses an implementation of this interface to fetch images via HTTPS with no additional configuration. You can replace this with your own implementation of the `IHttpService` interface like this:
 
 ```csharp
 using var package = new ExcelPackage();
