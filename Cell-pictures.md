@@ -37,7 +37,7 @@ worksheet.Cells["A1"].Picture.Set(imageBytes, isDecorative: true);
 ### Read a local picture
 ```csharp
 var pic = sheet.Cells["A1"].Picture.Get();
-// get the file name
+// get the file name (the internal name used in the workbook, could be something like "image3.png")
 string fileName = pic.FileName;
 // get the image bytes
 byte[] imageBytes = pic.GetImageBytes();
