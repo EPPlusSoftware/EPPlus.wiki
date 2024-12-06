@@ -48,6 +48,13 @@ string altText = pic.AltText;
 // get the cell's address
 OfficeOpenXml.ExcelAddress address = pic.CellAddress;
 ```
+### Check if a local picture exists
+```csharp
+if(sheet.Cells["A1"].Picture.Exists)
+{
+   Console.WriteLine("There is a picture in A1!");
+}
+```
 
 ### Remove a local picture
 ```csharp
