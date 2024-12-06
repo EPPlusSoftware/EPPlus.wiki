@@ -15,7 +15,8 @@ The following image types are supported by EPPlus:
 ### Add or replace a local picture
 Note that the `Set` method only adds/replaces the image to one cell at the time. If you use it on a multi cell range the image will be set on the top-left cell.
 ```csharp
-// imageBytes is a byte array representing the image.
+// add via a byte array
+var imageBytes = File.ReadAllBytes(@"c:\Temp\myImage.png");
 worksheet.Cells["A1"].Picture.Set(imageBytes);
 // add via a stream
 var ms = new MemoryStream(imageBytes);
@@ -65,7 +66,7 @@ worksheet.Calculate();
 ```
 ## Web images
 Note that the IMAGE function is not supported on .NET 3.5.
-Web images are added by the IMAGE function, which is supported in the formula calculation.
+Web images can only be added by the IMAGE function, which is supported in the formula calculation from version 8.
 ```csharp
 // string url = "https://yoururl.com/yourimage.png"
 sheet.Cells["A1"].Formula = $"IMAGE(\"{url}\")";
@@ -75,7 +76,13 @@ var pic = sheet.Cells["A1"].Picture.Get();
 // the picture can be read as the local image described above
 ```
 ### IHttpService
-The `OfficeOpenXml.Interfaces.Net.IHttpService` is a new interface that is available in the **EPPlus.Interfaces** Nuget package from version 8. Per default the IMAGE function in EPPlus uses a web request with no configuration to fetch the image via https. You can replace this with your own implementation that implements this interface like this:
+The `OfficeOpenXml.Interfaces.Net.IHttpService` is a new interface that is available in the **EPPlus.Interfaces** Nuget package from version 8. It has only one method:
+
+```csharp
+byte[] Download(string url);
+```
+
+Per default the IMAGE function in EPPlus uses an implementation of this interface using a web request with no configuration to fetch the image via https. You can replace this with your own implementation that implements the `IHttpService` interface like this:
 
 ```csharp
 using var package = new ExcelPackage();
