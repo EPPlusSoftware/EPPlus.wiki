@@ -67,7 +67,7 @@ signatureLine.Sign(cert, "FirstName LastName");
 pck.Save();
 ```
 
-The sign method returns the digital signature used to sign the file after saving and has the same optional parameters as the `package.Workbook.DigitialSignatures.AddSignature()` method:
+The sign method returns the digital signature and has the same optional parameters as the `package.Workbook.DigitialSignatures.AddSignature()` method:
 
 ```c#
 var digitalSignature = signatureLine.Sign(cert, "FirstName LastName", CommitmentType.CreatedAndApproved, "To demonstrate");
