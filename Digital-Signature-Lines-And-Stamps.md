@@ -11,9 +11,9 @@ _Examples of signed digital signatures. The top two are digital signatures and t
 
 ## Creating a Digital Signature in Epplus
 
-To create the most simple version of a signature line in Epplus you can do something like this:
+To create the most simple version of a signature line one may write:
 ```c#
-using (var pck = new ExcelPackage(pck.SaveAs(@"C:\temp\DigitalSignatureLineSimple.xlsx")
+using (var pck = new ExcelPackage(@"C:\temp\DigitalSignatureLineSimple.xlsx"))
 {
     var wb = pck.Workbook;
     var ws = wb.Worksheets.Add("SignatureLinesEmpty");
@@ -29,3 +29,66 @@ using (var pck = new ExcelPackage(pck.SaveAs(@"C:\temp\DigitalSignatureLineSimpl
 Result:
 
 ![EmptySignatureLine](https://github.com/user-attachments/assets/ef3ae459-784e-49cc-a94b-6f4ce9ee4a3e)
+
+When inserting a signature line in Excel you first get prompted for Signature Setup. Where you can imply who is expected to sign the document and some other details:
+
+![image](https://github.com/user-attachments/assets/6f78d419-a713-419b-bb30-46b17cdb3c5d)
+
+In Epplus you can add these as with code via properties, like this:
+```c#
+var signatureLine = ws.AddSignatureLine();
+signatureLine.Signer = "FirstName LastName";
+signatureLine.Title = "Engineer";
+signatureLine.Email = "FirstName@epplussoftware.com";
+signatureLine.SigningInstructions = "Please mr.LastName check and approve this document.";
+signatureLine.AllowComments = true;
+signatureLine.ShowSignDate = true;
+```
+
+Epplus doesn't have a UI but you can still move and re-size the signature line via columns and rows (0-indexed):
+```
+signatureLine.From.Column = 5;
+signatureLine.To.Column = 9;
+signatureLine.From.Row = 0;
+signatureLine.To.Row = 6;
+```
+
+## Signing a digital signature
+
+Just like in [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) and [when signing VBA](https://github.com/EPPlusSoftware/EPPlus/wiki/VBA#sign-your-vba-code) To sign a signature line you will need to provide a valid `X509Certificate2`
+
+You can sign the signature line from the example above via the sign method:
+```c#
+//Store your certificate safely in a real production environment. This example uses an unsafe local .pfx file
+var cert new X509Certificate2(certFile.FullName, "")
+signatureLine.Sign(cert, "FirstName LastName");
+
+//Workbook is not truly signed until after save.
+pck.Save();
+```
+
+The sign method returns the digital signature used to sign the file after saving and has the same optional parameters as the `package.Workbook.DigitialSignatures.AddSignature()` method:
+
+```c#
+var digitalSignature = signatureLine.Sign(cert, "FirstName LastName", CommitmentType.CreatedAndApproved, "To demonstrate");
+digitalSignature.Details.Address1 = "ExampleStreet 2";
+```
+
+For more info on the ExcelDigitalSignature methods and properties see the [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) article.
+
+You can also sign with an already existing digital signature:
+```c#
+var previousDigitalSignature = wb.DigitalSignatures[0]
+signatureLine.SignWithExistingText(previousDigitalSignature , "FirstName LastName");
+```
+Keep in mind that a the signature line is stored within the digital signature if it is to be signed. An ExcelDigitalSignature object can only ever be connected to One signatureline at the time. You can however use the same certificate for multiple signatures.
+
+### Signing with an image
+
+A digital signature line doesn't have to be signed with text. It can also be signed with an image (It MUST be of .bmp file format)
+```c#
+string imagePath = "YourImagePath"
+//Your image MUST be of .bmp format (Excel internally converts any image to .bmp format)
+var signatureImage = new ExcelImage($"{imagePath}/signatureImage.bmp");
+var signatureLine.Sign(cert, signatureImage);
+```
