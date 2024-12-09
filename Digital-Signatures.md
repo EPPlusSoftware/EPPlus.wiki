@@ -58,8 +58,9 @@ Digital Signatures in Epplus has an IsValid property. It will only be valid afte
 By default Excel and thus also Epplus uses the SHA1 hashing method for digital signatures.
 This hashing method has been [considered unsafe for some time](https://security.googleblog.com/2015/12/an-update-on-sha-1-certificates-in.html)
 thus it is recommended to set a more secure hashing method using `SetDigestMethod()`
-```
+```c#
 var digitalSignature = wb.DigitialSignatures.AddSignature(cert);
+//Note: This sets the hashing method for all digital signatures in the package
 digitalSignature.SetDigestMethod(DigitalSignatureHashAlgorithm.SHA512);
 ```
 
