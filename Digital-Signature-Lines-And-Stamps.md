@@ -85,10 +85,53 @@ Keep in mind that a the signature line is stored within the digital signature if
 
 ### Signing with an image
 
-A digital signature line doesn't have to be signed with text. It can also be signed with an image (It MUST be of .bmp file format)
+A signature line doesn't have to be signed with text. It can also be signed with an image (It MUST be of .bmp file format)
 ```c#
-string imagePath = "YourImagePath"
-//Your image MUST be of .bmp format (Excel internally converts any image to .bmp format)
-var signatureImage = new ExcelImage($"{imagePath}/signatureImage.bmp");
-var signatureLine.Sign(cert, signatureImage);
+//Your image MUST be of .bmp file format
+//(Excel internally converts any format it is given image to .bmp format for digital signatures.)
+string imagePath = @"YourImagePath\file.bmp";
+
+var signatureImage = new ExcelImage(imagePath);
+signatureLine.Sign(cert, signatureImage);
+```
+
+Epplus also allows for reading and creating signature line stamps. These feature a slightly different look and can Only be signed with an image.
+```c#
+var stamp = ws.AddSignatureLineStamp();
+
+stamp.Signer = "FirstName LastName";
+stamp.Title = "Engineer";
+
+string imagePath = @"YourImagePath\file.bmp";
+var signatureImage = new ExcelImage(imagePath);
+stamp.Sign(cert, image);
+```
+
+## Reading a Signature Line
+
+When reading in a signature line from a file or from the worksheet collection keep in mind that it is a collection of the base class `ExcelSignatureLineStamp` which only allows for signing with images. To differentiate, all `ExcelSignatureLineStamp` objects have an `eSignatureLineType` property. 
+To cast to a ExcelSignatureLinewhich allows for signing with text easily you can do so via e.g.
+```c#
+//If you know a signature line stamp with index 0 is a signature line
+var signatureLineRead = ws.SignatureLines[0];
+//You can simply use the .AsSignatureLine property.
+signatureLineRead.AsSignatureLine.Sign(cert, "FirstName LastName");
+
+//Or to find out all signature lines type you may do something like this:
+var SignatureLines = ws.SignatureLines;
+for (int i = 0; i < SignatureLines.Count(); i++)
+{
+    if (SignatureLines[i].SignatureLineType == eSignatureLineType.SignatureLine)
+    {
+        SignatureLines[i].AsSignatureLine.Sign(cert, "FirstName LastName");
+    }
+}
+
+//Alternatively via a LINQ expression
+var signatureLines = ws.SignatureLines.Where
+    (x => x.SignatureLineType == eSignatureLineType.SignatureLine);
+foreach (var sLine in signatureLines)
+{
+    sLine.AsSignatureLine.Sign(cert, "FirstName LastName");
+}
 ```
