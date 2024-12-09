@@ -53,6 +53,18 @@ pck.SaveAs(@"C:\temp\DigitalSignatureSimple.xlsx");
 Keep in mind that the actual digital signature will be created when the workbook is saved, not before.
 Digital Signatures in Epplus has an IsValid property. It will only be valid after saving and when reading a signature.
 
+## Security concerning Hashing and DigestMethods
+
+By default Excel and thus also Epplus uses the SHA1 hashing method for digital signatures.
+This hashing method has been [considered unsafe for some time](https://security.googleblog.com/2015/12/an-update-on-sha-1-certificates-in.html)
+thus it is recommended to set a more secure hashing method using `SetDigestMethod()`
+```
+var digitalSignature = wb.DigitialSignatures.AddSignature(cert);
+digitalSignature.SetDigestMethod(DigitalSignatureHashAlgorithm.SHA512);
+```
+
 ## See also
+Epplus also supports [Digital Signature Lines](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signature-Lines-And-Stamps). Which visualizes a digital signature on a worksheet.
+
 We have made a samples that show multiple ways to create digital signatures in Epplus:
 See [Sample 8.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>) or [Sample 8.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>)
