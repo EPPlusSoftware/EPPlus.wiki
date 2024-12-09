@@ -96,6 +96,7 @@ string imagePath = @"YourImagePath\file.bmp";
 var signatureImage = new ExcelImage(imagePath);
 signatureLine.Sign(cert, signatureImage);
 ```
+### Signature Line Stamps
 
 Epplus also allows for reading and creating signature line stamps. These feature a slightly different look and can Only be signed with an image.
 ```c#
