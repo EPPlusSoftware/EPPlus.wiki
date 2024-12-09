@@ -1,4 +1,4 @@
-# Introduction 
+## Introduction 
 
 A digital signature is an authenticated and encrypted electronic stamp for digital information.
 It verifies that what has been signed originated from the signer and has not been changed.
@@ -7,7 +7,7 @@ In Excel you can add a digital signature in the following way:
 ![image](https://github.com/user-attachments/assets/5b2f2c38-94ce-4a68-b2d2-0313ad072295)
 ![InvisibleDigitalSignatureExcel](https://github.com/user-attachments/assets/92b80d10-49d5-479f-9d0a-6b6f59ee591b)
 
-# Epplus Example
+## Epplus Example
 
 As of Epplus 8.0 You can also add a Digital Signature in Epplus via the workbook. To add a minimal digital signature you, [much like when signing VBA](https://github.com/EPPlusSoftware/EPPlus/wiki/VBA#sign-your-vba-code) must supply a `X509Certificate2` to sign with.
 
@@ -53,3 +53,6 @@ pck.SaveAs(@"C:\temp\DigitalSignatureSimple.xlsx");
 Keep in mind that the actual digital signature will be created when the workbook is saved, not before.
 Digital Signatures in Epplus has an IsValid property. It will only be valid after saving and when reading a signature.
 
+## See also
+We have made a sample that shows multiple ways to create digital signatures in Epplus.
+See [Sample 8.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/08-Encryption protection and VBA/03-VBA>) or [Sample 8.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/08-Encryption protection and VBA/03-VBA>)
