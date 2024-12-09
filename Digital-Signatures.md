@@ -55,4 +55,4 @@ Digital Signatures in Epplus has an IsValid property. It will only be valid afte
 
 ## See also
 We have made a sample that shows multiple ways to create digital signatures in Epplus.
-See [Sample 8.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/08-Encryption protection and VBA/03-VBA>) or [Sample 8.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/08-Encryption protection and VBA/03-VBA>)
+See [Sample 8.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>) or [Sample 8.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>)
