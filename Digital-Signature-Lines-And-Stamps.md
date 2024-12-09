@@ -34,7 +34,7 @@ When inserting a signature line in Excel you first get prompted for Signature Se
 
 ![image](https://github.com/user-attachments/assets/6f78d419-a713-419b-bb30-46b17cdb3c5d)
 
-In Epplus you can add these as with code via properties, like this:
+In Epplus you can add these options via properties, like this:
 ```c#
 var signatureLine = ws.AddSignatureLine();
 signatureLine.Signer = "FirstName LastName";
