@@ -57,6 +57,7 @@ signatureLine.To.Row = 6;
 
 Just like in [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) and [when signing VBA](https://github.com/EPPlusSoftware/EPPlus/wiki/VBA#sign-your-vba-code) To sign a signature line you will need to provide a valid `X509Certificate2`
 
+### Signing with text
 You can sign the signature line from the example above via the sign method:
 ```c#
 //Store your certificate safely in a real production environment. This example uses an unsafe local .pfx file
@@ -76,6 +77,7 @@ digitalSignature.Details.Address1 = "ExampleStreet 2";
 
 For more info on the ExcelDigitalSignature methods and properties see the [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) article.
 
+### Signing with an existing signature
 You can also sign with an already existing digital signature:
 ```c#
 var previousDigitalSignature = wb.DigitalSignatures[0]
@@ -145,3 +147,9 @@ var digitalSignature = signatureLine.Sign(cert, "FirstName LastName", Commitment
 //Note: This sets the hashing method for all digital signatures in the package
 digitalSignature.SetDigestMethod(DigitalSignatureHashAlgorithm.SHA512);
 ```
+
+## See also
+See [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures). For basic information on how to sign your workbook.
+
+We have also made a samples that show multiple ways to create digital signatures in Epplus:
+See [Sample 8.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>) or [Sample 8.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>)
