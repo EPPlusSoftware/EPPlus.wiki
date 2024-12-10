@@ -9,7 +9,7 @@ In Excel you can add a digital signature in the following way:
 
 ## Epplus Example
 
-As of Epplus 8.0 You can also add a Digital Signature in Epplus via the workbook. To add a minimal digital signature you, [much like when signing VBA](https://github.com/EPPlusSoftware/EPPlus/wiki/VBA#sign-your-vba-code) must supply a `X509Certificate2` to sign with.
+As of Epplus 8.0 You can also add a Digital Signature in Epplus via the workbook. To add a minimal digital signature you, [much like when signing VBA](https://github.com/EPPlusSoftware/EPPlus/wiki/VBA#sign-your-vba-code) must supply a `X509Certificate2` with a private key to sign with.
 
 In code, if your current user has valid certificates it can be as simple as:
 ```c#
