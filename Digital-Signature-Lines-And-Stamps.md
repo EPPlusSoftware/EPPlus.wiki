@@ -55,7 +55,7 @@ signatureLine.To.Row = 6;
 
 ## Signing a digital signature
 
-Just like in [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) and [when signing VBA](https://github.com/EPPlusSoftware/EPPlus/wiki/VBA#sign-your-vba-code) To sign a signature line you will need to provide a valid `X509Certificate2`
+Just like in [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) and [when signing VBA](https://github.com/EPPlusSoftware/EPPlus/wiki/VBA#sign-your-vba-code) To sign a signature line you will need to provide a valid `X509Certificate2` containing a private key.
 
 ### Signing with text
 You can sign the signature line from the example above via the sign method:
