@@ -60,8 +60,10 @@ Just like in [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/
 ### Signing with text
 You can sign the signature line from the example above via the sign method:
 ```c#
-//Store your certificate safely in a real production environment. This example uses an unsafe local .pfx file
-var cert new X509Certificate2(certFile.FullName, "")
+// Store your certificate safely in a real production environment. 
+// This example uses an unsafe local .pfx file.
+
+cert = new X509Certificate2(FileUtil.GetRootDirectory() + "\\21-VBA\\SampleCertificate.pfx", "EPPlus");
 signatureLine.Sign(cert, "FirstName LastName");
 
 //Workbook is not truly signed until after save.
