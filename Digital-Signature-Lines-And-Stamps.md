@@ -26,6 +26,8 @@ using (var pck = new ExcelPackage(@"C:\temp\DigitalSignatureLineSimple.xlsx"))
     pck.Save();
 }
 ```
+This signature line can then [be signed](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signature-Lines-And-Stamps/#signing-a-digital-signature) via the `Sign()` method. Which returns the Digital Signature object from [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures)
+
 Result:
 
 ![EmptySignatureLine](https://github.com/user-attachments/assets/ef3ae459-784e-49cc-a94b-6f4ce9ee4a3e)
@@ -45,8 +47,9 @@ signatureLine.AllowComments = true;
 signatureLine.ShowSignDate = true;
 ```
 
-Epplus doesn't have a UI but you can still move and re-size the signature line via columns and rows (0-indexed):
+Epplus doesn't have a UI but you can still move and re-size the signature line via columns and rows (0-indexed).:
 ```
+// Keep in mind that both From and To properties must be set to size the object properly. (A signature line from column 4 to col 4 is not visible)
 signatureLine.From.Column = 5;
 signatureLine.To.Column = 9;
 signatureLine.From.Row = 0;
