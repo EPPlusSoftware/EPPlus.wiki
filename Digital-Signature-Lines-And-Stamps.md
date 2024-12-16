@@ -49,7 +49,8 @@ signatureLine.ShowSignDate = true;
 
 Epplus doesn't have a UI but you can still move and re-size the signature line via columns and rows (0-indexed).:
 ```
-// Keep in mind that both From and To properties must be set to size the object properly. (A signature line from column 4 to col 4 is not visible)
+// Keep in mind that both From and To properties must be set to size the object properly. 
+// (A signature line from column 4 to col 4 is not visible)
 signatureLine.From.Column = 5;
 signatureLine.To.Column = 9;
 signatureLine.From.Row = 0;
