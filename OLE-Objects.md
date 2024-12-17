@@ -59,6 +59,7 @@ worksheet.Drawings.Remove("MyTextFile");
 
 ### Notes
 - When opening a workbook with an OLE object added with EPPlus in Excel and the DisplayAsIcon property is set to false. The Ole Object will be displayed as an icon until you open the OLE object inside Excel. This is due to limitations in EPPlus how we create the image representing the OLE Object.
+- EPPlus has a max file size of 2GB for embedded OLE objects.
 
 ## See also
 Sample 5.6 (C#)
