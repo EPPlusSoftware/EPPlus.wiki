@@ -1,11 +1,22 @@
 **EPPlus supports adding OLE Objects by accessing Excelworksheet 's  Drawings property. You can add OLE Objects by supplying a file path.**
 
 ### Example 1 - Adding an Embedded OLE Object
-To add an embedded OLE object you use the `AddOleObject` method on the worksheets `Drawings` property. You need to supply a filepath as a string.
+To add an embedded OLE object you use the `AddOleObject` method on the worksheets `Drawings` property. You can use a file path as a `string`, a `FileInfo` object or a `Stream`. Using a `Stream` you will also need to supply a file name and an extension.
 ```C#
 using ExcelPackage package = new ExcelPackage();
 var worksheet = package.Workbook.Worksheets.Add("Sheet 1");
+//Using a string
 var oleObject = worksheet.Drawings.AddOleObject("MyOleObject", @"C:\MyFiles\MyPDF.pdf");
+
+//Using FileInfo
+FileInfo fileInfo = new FileInfo(@"C:\MyFiles\MyPDF.pdf");
+var oleObject = worksheet.Drawings.AddOleObject("MyOleObject", fileInfo);
+
+//Using a Stream
+using (FileStream fileStream = new FileStream(@"C:\MyFiles\MyPDF.pdf", FileMode.Open, FileAccess.Read))
+{
+    var oleObject = worksheet.Drawings.AddOleObject("MyPdf", fileStream, "MyPDF", ".pdf");
+}
 ```
 
 ### Example 2 - Add a Linked OLE Object
