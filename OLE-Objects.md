@@ -69,9 +69,7 @@ worksheet.Drawings.Remove("MyTextFile");
 ```
 
 ### Custom Icon
-You can use a custom icon for OLE Objects by passing an image to the `Add` method. You can use a `string`, `FileInfo` or `Stream`.
-Supported formats are .BMP and .EMF.
-Note that Microsoft Excel will override the icon. To stop this set the `displayAsIcon` property to true.
+You can use a custom icon for OLE Objects by passing an image to the `Add` method. You can use a `string`, `FileInfo` or `Stream`. Supported formats are .BMP and .EMF. Note that Microsoft Excel will override the icon. To stop this set the `displayAsIcon` property to true.
 
 ```C#
 using ExcelPackage package = new ExcelPackage();
