@@ -68,6 +68,32 @@ worksheet.Drawings.Remove(0);
 worksheet.Drawings.Remove("MyTextFile");
 ```
 
+### Custom Icon
+You can use a custom icon for OLE Objects by passing an image to the `Add` method. You can use a `string`, `FileInfo` or `Stream`.
+Supported formats are .BMP and .EMF.
+Note that Microsoft Excel will override the icon. To stop this set the `displayAsIcon` property to true.
+
+```C#
+using ExcelPackage package = new ExcelPackage();
+var worksheet = package.Workbook.Worksheets.Add("Sheet 1");
+//Using a string
+var oleObject = worksheet.Drawings.AddOleObject("MyOleObject", @"C:\MyFiles\MyPDF.pdf", false, true, @"C:\MyFiles\MyIcon.bmp");
+
+//Using FileInfo
+FileInfo fileInfo = new FileInfo(@"C:\MyFiles\MyPDF.pdf");
+FileInfo iconImage = new FileInfo(@"C:\MyFiles\MyIcon.bmp");
+var oleObject = worksheet.Drawings.AddOleObject("MyOleObject", fileInfo, false, true, iconImage);
+
+//Using a Stream
+using (FileStream fileStream = new FileStream(@"C:\MyFiles\MyPDF.pdf", FileMode.Open, FileAccess.Read))
+{
+    using (FileStream iconStream = new FileStream(@"C:\MyFiles\MyIcon.bmp", FileMode.Open, FileAccess.Read))
+    {
+        var oleObject = worksheet.Drawings.AddOleObject("MyPdf", fileStream, "MyPDF", ".pdf", true, iconStream);
+    }
+}
+```
+
 ### Notes
 - When opening a workbook with an OLE object added with EPPlus in Excel and the DisplayAsIcon property is set to false. The Ole Object will be displayed as an icon until you open the OLE object inside Excel. This is due to limitations in EPPlus how we create the image representing the OLE Object.
 - EPPlus has a max file size of 2GB for embedded OLE objects. Larger files will throw an exception.
