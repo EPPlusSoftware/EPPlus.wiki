@@ -11,7 +11,7 @@ git branch -u origin/develop6 develop6
 git remote set-head origin -a
 ```
 
-The active branch of our repository is always the develop branch for the latest major version.
+The active branch of our repository is always the develop branch for the latest stable major version.
 
 ### develop[major version]_[minor_version]
 When we are working on a new minor version we create a branch for it, example: for version 7.1 the name of the branch will be `develop7_1`. All our Pull Requests for the minor version will have this branch as the target. When we release the minor version the branch will be merged into the _develop[major version]_ branch and then deleted.
