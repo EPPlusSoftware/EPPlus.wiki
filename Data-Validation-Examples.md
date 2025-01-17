@@ -89,7 +89,8 @@ private static void AddListValidationFormula(ExcelPackage package)
     validation.ErrorStyle = ExcelDataValidationWarningStyle.warning;
     validation.ErrorTitle = "An invalid value was entered";
     validation.Error = "Select a value from the list";
-    validation.Formula.ExcelFormula = "B2:B4";
+    //Keep in mind that this is a formula and as such you usually want to use absolute values so it does not change the range
+    validation.Formula.ExcelFormula = "$B$2:$B$4";
             
 }
 ```
