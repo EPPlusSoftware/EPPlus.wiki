@@ -41,8 +41,8 @@ private static void AddListValidationFormula(ExcelPackage package)
     validation.ErrorStyle = ExcelDataValidationWarningStyle.warning;
     validation.ErrorTitle = "An invalid value was entered";
     validation.Error = "Select a value from the list";
-    validation.Formula.ExcelFormula = "B2:B4";
-            
+    //Keep in mind that this is a formula and as such you usually want to use absolute values so it does not change.
+    validation.Formula.ExcelFormula = "$B$2:$B$4";
 }
 ```
 The following code adds a dropdown list of valid options based on a set of values. Note that this option is only for a small amount of values, since Excel has a built in limitation on the length of the field containing the values. If you want to create a data validation with a larger number of options, reference a formula instead as demonstrated above.
