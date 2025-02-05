@@ -9,7 +9,7 @@ sheet.Cells["A1"].Value = "Col1";
 sheet.Cells["B1"].Value = "Col2";
 var tbl = sheet.Tables.Add(sheet.Cells["A1:B2"], "Table1");
 ```
-Excel tables are always created with column names and an empty row. Lets set values on the first row.
+Excel tables are always created with column names and an empty row. Let's set values on the first row.
 ```csharp
 // use column names...
 tbl.DataRows[0].SetValue("Col1", 1)
@@ -47,4 +47,10 @@ Insert new rows at a given position in the table
 var position = 2;
 var numberOfRowsToInsert = 2;
 IEnumerable<ExcelTableRow> insertedRows = tbl.DataRows.InsertNewRows(position , numberOfRowsToInsert);
+```
+Delete a number of rows at a given position
+```csharp
+var position = 2;
+var numberOfRowsToDelete = 2;
+tbl.DataRows.DeleteRows(position, numberOfRowsToDelete );
 ```
