@@ -20,6 +20,7 @@ This class represents a table row and contains methods and properties to modify 
 |`IsHidden`|`bool`|Indicates if the table row is hidden.|
 |`IsEmpty`|`bool`|Indicates if the table row is empty, i.e. has no values in its cells.|
 |`IsDeleted`|`bool`|Indicates if the table row has been deleted|
+|`RowRange`|`ExcelRangeBase`|The range of this table row, such as A8:F8|
 ### Methods
 |Method|Return type|Description|
 |:---|:---|:---|
@@ -27,6 +28,8 @@ This class represents a table row and contains methods and properties to modify 
 |`GetValue<T>(string columnName)`|`T`|Returns the cell value at the given column|
 |`GetValue(int offsetIndex)`|`System.object`|Returns the cell value at the given column|
 |`GetValue<T>(int offsetIndex)`|`T`|Returns the cell value at the given column|
+|`GetFormula(string columnName)`|`string`|Returns formula by column name.|
+|`GetFormula(int offsetIndex)`|`string`|Returns formula by 0-based column index|
 |`SetValue(string columnName, object value)`|`ExcelTableRow`|Sets the cell value at the given column|
 |`SetValue(int offsetIndex, object value)`|`ExcelTableRow`|Sets the cell value at the given column|
 |`SetValues(params object[] values)`|`void`|Set all the cell values of the table row by providing an array of objects|
