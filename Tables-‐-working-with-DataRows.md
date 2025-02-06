@@ -1,7 +1,25 @@
 **The `DataRows` property of the `ExcelTable` class was introduced in EPPlus 8. This property makes it easier to modify the content of an ExcelTable.**
 
-### The ExcelTableRow class
+## The ExcelTable.DataRows property
+This property is an `ExcelTableRowCollection` and represents all rows with data in the table.
+|Method|Return type|Description|
+|:---|:---|:---|
+|`AddNewRow(bool copyStyles = true)`|`ExcelTableRow`|Adds a new empty row at the bottom of the table|
+|`AddNewRows(int nRows, bool copyStyles = true)`|`IEnumerable<ExcelTableRow>`|Add a number of new empty rows at the bottom the table.|
+|`InsertNewRow(int position, bool copyStyles = true)`|`ExcelTableRow`|Inserts a new empty row at the specified position.|
+|`InsertNewRows(int position, int nRows = 1, bool copyStyles = true)`|`IEnumerable<ExcelTableRow>`|Inserts one or more new empty rows at the specified position.|
+|`DeleteRows(int position, int numberOfRows = 1)`|`void`|Deletes the specified number of rows at the given position in the table|
+|`Clear()`|`void`|Clears/deletes all rows from the table, leaving only one empty row under the column headers.|
+## The ExcelTableRow class
 This class represents a table row and contains methods and properties to modify the row.
+### Properties
+|Property|Property type|Description|
+|:---|:---|:---|
+|`ColumnCount`|`int`|Number of columns in the table|
+|`IsHidden`|`bool`|Indicates if the table row is hidden.|
+|`IsEmpty`|`bool`|Indicates if the table row is empty, i.e. has no values in its cells.|
+|`IsDeleted`|`bool`|Indicates if the table row has been deleted|
+### Methods
 |Method|Return type|Description|
 |:---|:---|:---|
 |`GetValue(string columnName)`|`System.object`|Returns the cell value at the given column|
@@ -12,7 +30,9 @@ This class represents a table row and contains methods and properties to modify 
 |`SetValue(int offsetIndex, object value)`|`ExcelTableRow`|Sets the cell value at the given column|
 |`SetValues(params object[] values)`|`void`|Set all the cell values of the table row by providing an array of objects|
 |`Delete()`|`void`|Deletes the row from the table|
-|`Clear()`|`void`|Clears/deletes all rows from the table, leaving only one empty row under the column headers.|
+|`Clear()`|`void`|Clear all cell values in the row's range.|
+
+## Examples
 ### Create table and set values
 Create an empty table with two columns ("Col1" and "Col2")
 ```csharp
