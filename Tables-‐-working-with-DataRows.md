@@ -5,7 +5,14 @@ This class represents a table row and contains methods and properties to modify 
 |Method|Return type|Description|
 |:---|:---|:---|
 |`GetValue(string columnName)`|`System.object`|Returns the cell value at the given column|
-| `GetValue<T>(string columnName)`|An instance of T|Returns the cell value at the given column|
+|`GetValue<T>(string columnName)`|`T`|Returns the cell value at the given column|
+|`GetValue(int offsetIndex)`|`System.object`|Returns the cell value at the given column|
+|`GetValue<T>(int offsetIndex)`|`T`|Returns the cell value at the given column|
+|`SetValue(string columnName, object value)`|`ExcelTableRow`|Sets the cell value at the given column|
+|`SetValue(int offsetIndex, object value)`|`ExcelTableRow`|Sets the cell value at the given column|
+|`SetValues(params object[] values)`|`void`|Set all the cell values of the table row by providing an array of objects|
+|`Delete()`|`void`|Deletes the row from the table|
+|`Clear()`|`void`|Clears/deletes all rows from the table, leaving only one empty row under the column headers.|
 ### Create table and set values
 Create an empty table with two columns ("Col1" and "Col2")
 ```csharp
