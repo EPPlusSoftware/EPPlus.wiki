@@ -10,6 +10,7 @@ This property is an `ExcelTableRowCollection` and represents all rows with data 
 |`InsertNewRows(int position, int nRows = 1, bool copyStyles = true)`|`IEnumerable<ExcelTableRow>`|Inserts one or more new empty rows at the specified position.|
 |`DeleteRows(int position, int numberOfRows = 1)`|`void`|Deletes the specified number of rows at the given position in the table|
 |`Clear()`|`void`|Clears/deletes all rows from the table, leaving only one empty row under the column headers.|
+|`this[int ix]`|`ExcelTableRow`|indexer, 0-based index|
 ## The ExcelTableRow class
 This class represents a table row and contains methods and properties to modify the row.
 ### Properties
@@ -87,3 +88,6 @@ var position = 2;
 var numberOfRowsToDelete = 2;
 tbl.DataRows.DeleteRows(position, numberOfRowsToDelete );
 ```
+
+## See also
+- [Tables](Tables)
