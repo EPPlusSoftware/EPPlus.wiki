@@ -1,5 +1,11 @@
 **The `DataRows` property of the `ExcelTable` class was introduced in EPPlus 8. This property makes it easier to modify the content of an ExcelTable.**
 
+### The ExcelTableRow class
+This class represents a table row and contains methods and properties to modify the row.
+|Method|Return type|Description|
+|:---|:---|:---|
+|`GetValue(string columnName)`|`System.object`|Returns the cell value at the given column|
+| `GetValue<T>(string columnName)`|An instance of T|Returns the cell value at the given column|
 ### Create table and set values
 Create an empty table with two columns ("Col1" and "Col2")
 ```csharp
