@@ -66,7 +66,7 @@ The `DataRows` property is an `IEnumerable<ExcelTableRow>` so it can easily be q
 ```csharp
 var matchingRows = tbl.DataRows.Where(r => r.GetValue<int>("Col1") == 1);
 // or use a 0-based column index
-matchingRows = tbl.DataRows.Where(r => r.GetValue<int>(1) == 1);
+matchingRows = tbl.DataRows.Where(r => r.GetValue<int>(0) == 1);
 ```
 ### Add, Insert and Delete rows
 Here is how to add new rows to a table.
