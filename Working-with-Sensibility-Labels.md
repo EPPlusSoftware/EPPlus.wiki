@@ -15,7 +15,7 @@ This tutorial will not cover the setup of your Microsoft Purview account, but yo
 Add at least one sensitivity label to use in the sample under *Information Protection* - *Sensibility labels* menu.
 
 ### Workstation setup & App registration
-To use the Microsoft Information Protection API, you need to register an application in the [Azure portal](https//:portal.azure.com) or the [Microsoft Entra admin center](https://entra.microsoft.com).  
+To use the Microsoft Information Protection API, you need to register an application ("App Registrations") in the [Azure portal](https//:portal.azure.com) or the [Microsoft Entra admin center](https://entra.microsoft.com).  
 To setup your application registration and your workstation, please see this guide [Microsoft Information Protection (MIP) SDK setup and configuration](https://learn.microsoft.com/en-us/information-protection/develop/setup-configure-mip).  
 When the setup is done, in the application registration, add a redirection Uri to: http://localhost, if you run the sample from Visual Studio.  
 
