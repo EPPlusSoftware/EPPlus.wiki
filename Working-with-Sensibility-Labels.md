@@ -32,9 +32,10 @@ Before you can run the sample you will need to specify a few parameters in the S
 ### Integrate the MIP SDK with EPPlus
 From EPPlus 8, you can add a sensibility label handler to EPPlus to more easily handle documents with Sensibility labels.   
 To do so EPPlus has the interface: `ISensitivityLabelHandler`  
-This method has the following methods:  
-`InitAsync`  - Called to initiate the handler. This method is called once when the handler is assigned to EPPlus.  
-`DecryptPackageAsync`- Called to decrypt a protected package. When EPPlus identifys a workbook to be encrypted with a sensibility label, the stream will be passed to this function for decryption.
-`ApplyLabelAndSavePackageAsync` - Called from EPPlus when the package has been saved and to apply the active label. EPPlus will supply the package stream for applying the sensibility label using the MIP SDK.  
-`UpdateLabelList`- Should update the supplied list of sensibility labels with name, description and other properties not present in the Sensibility Label XML document inside the package.  
-`GetLabels` - Get all labels from the MIPS api.  
+|Method|Description|
+|:-----|:------------|
+|`InitAsync`|Called to initiate the handler. This method is called once when the handler is assigned to EPPlus. Here you should initiate the MIP SDK and connect to the Microsoft Entra Application used to connect to you Microsoft Purview Account|
+|`DecryptPackageAsync`|Called to decrypt a protected package. When EPPlus identifies a workbook to be encrypted with a sensibility label, the stream will be passed to this function for decryption.|  
+|`ApplyLabelAndSavePackageAsync`|Called from EPPlus when the package has been saved and to apply the active label. EPPlus will supply the package stream and the sensibility label to be applied using the the MIP SDK. Returns a stream contaning the output from the MIPS SDK.|  
+|`UpdateLabelList`|Should update the supplied list of sensibility labels with name, description and other properties not present in the Sensibility Label XML document inside the package.|
+|`GetLabels`|Get all labels from the MIPS SDK|
