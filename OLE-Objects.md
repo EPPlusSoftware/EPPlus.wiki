@@ -1,4 +1,4 @@
-**EPPlus supports adding OLE Objects by accessing `ExcelWorksheet` 's  Drawings property. You can add OLE Objects by supplying a file path.**
+**EPPlus supports adding OLE Objects by accessing `ExcelWorksheet` 's  Drawings property. You can add OLE Objects by supplying a file path or a `Stream`.**
 
 ### Example 1 - Adding an Embedded OLE Object
 To add an embedded OLE object you use the `AddOleObject` method on the worksheets `Drawings` property. You can use a file path as a `string`, a `FileInfo` object or a `Stream`. Using a `Stream` you will also need to supply a file name and an extension.
