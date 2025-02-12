@@ -44,6 +44,12 @@ To do so EPPlus has the interface: `ISensitivityLabelHandler`
 This code below is provided as-is to illustrate an example.  
 You will have to adapt it to your setup with the appropriate accounts and permissions and the type of sensibility labels you have in your organization:
 ```C#
+using Microsoft.InformationProtection;
+using Microsoft.InformationProtection.File;
+using Microsoft.InformationProtection.Protection;
+using OfficeOpenXml.Interfaces.SensitivityLabels;
+using SensibilityLabelHandler;
+using System.Collections.ObjectModel;
     /// <summary>
     /// Example of a sensibility label handler 
     /// </summary>
