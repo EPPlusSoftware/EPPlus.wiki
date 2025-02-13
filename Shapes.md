@@ -75,5 +75,25 @@ worksheet.Drawings.Remove(0);
 worksheet.Drawings.Remove("myShape");
 ```
 
+### Manipulate Adjustment Points
+As of EPPlus 8, you can now manipulate adjustment points. Adjustment Points are the yellow dots as illustrated image below.
+ 
+![image](https://github.com/user-attachments/assets/9be162b9-680d-4668-a1ac-c9af70ce5f88)
+
+Different shapes have a different amount of adjustment points, names and values. Values usually vary between 0 and 100000.
+
+```C#
+var arrow = worksheet.Drawings.AddShape("Arrow1", eShapeStyle.UpArrow);
+//Get available adjustment points.
+var adjustmentPointsNames = arrow.GetAdjustmentPointsNames();
+//Set new adjustment point values.
+arrow.SetAdjustmentPoint(adjustmentPointsNames[0], 50000);
+arrow.SetAdjustmentPoint(adjustmentPointsNames[1], 32000);
+
+```
+
+![image](https://github.com/user-attachments/assets/f564fa5f-5ec9-4602-aae6-7d4e431de091)
+
+
 ## See also
 [Sample 5.1 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings%20charts%20and%20themes/01-Shapes%20and%20images) or [Sample 5.1 (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/05-Drawings%20charts%20and%20themes/01-Shapes%20and%20images)
