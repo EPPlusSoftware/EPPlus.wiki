@@ -52,6 +52,12 @@ You can also use the `CopyStyles` method to copy and fill styles to a destinatio
 //If the destination range is larger that the source range styles are filled down and right using the last column/row of the source range.
 sourceWs.Cells["A1:G5"].CopyStyles(ws.Cells["A1:G50"]);
 ```
+## Copy fill
+_This method is available from EPPlus 8.0._
+If the destination range is larger than the source range, and the number of cells in the destination range is evenly divisible by the number of cells in the source range, the values from the source range will be repeated in the destination range. For example, if the source range contains the values 1 and 2, and the destination range has 4 cells, it will be filled with 1, 2, 1, 2.
+```C#
+ws.Cells["A1:A2"].CopyFill(ws.Cells["B1:B4"]);
+```
 ## Copy an entire worksheet.
 Sometimes it's usefull to use an existing worksheet as a template when adding a new one. 
 This can easily be done by supplying the template worksheet when adding the new worksheet:
