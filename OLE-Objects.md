@@ -92,6 +92,18 @@ using (FileStream fileStream = new FileStream(@"C:\MyFiles\MyPDF.pdf", FileMode.
 }
 ```
 
+### Extract file from OLE Object.
+You can extract the contents of an OLE object using `oleObject.GetEmbeddedObjectBytes()` method. This method returns the embedded file as a byte array. This only works on embedded OLE objects and linked OLE objects will return null.
+
+```C#
+//Get the OLE Object
+var myOleObject = worksheet.Drawings["0"] as ExcelOleObject;
+//Get the byte array.
+var oleBytes = myOleObject.GetEmbeddedObjectBytes();
+//Save the byte array to a file.
+File.WriteAllBytes("myFile.pdf", oleBytes);
+```
+
 ### Notes
 - When opening a workbook with an OLE object added with EPPlus in Excel and the DisplayAsIcon property is set to false. The Ole Object will be displayed as an icon until you open the OLE object inside Excel. This is due to limitations in EPPlus how we create the image representing the OLE Object.
 - EPPlus has a max file size of 2GB for embedded OLE objects. Larger files will throw an exception.
