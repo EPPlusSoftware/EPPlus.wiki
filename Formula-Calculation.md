@@ -49,7 +49,7 @@ The Formula calculation capabilities of EPPlus is a subset of Excel's - here are
 See this page for a list of supported functions in calculations - [[Supported functions]]. You can also [[add your own implementation|Custom-Functions-For-Calculations]] of functions in runtime, see the Samples project (available in a separate repository).
 
 ### Floating point precision
-_From **EPPlus 7** we have improved the precision in sums, averages, etc in functions in order to minimize floating point errors on largers number series._
+_From **EPPlus 7** we have improved the precision in sums, averages, etc in functions in order to minimize floating point errors on largers number series. From **EPPlus 8** precision and Excel compatibility has improved further._
 
 Internally Excel stores numbers in the IEEE 754 binary 64-bit floating point format. In EPPlus we use the [.NET double](https://docs.microsoft.com/en-us/dotnet/api/system.double) struct, which is same size and conforms to the same standard. Since some decimal numbers can't be exactly represented with a float number, these might look like a small error when you see the result of a calculation.
 
