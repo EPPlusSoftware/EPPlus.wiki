@@ -48,7 +48,7 @@ Here is a list of the properties of `ExcelTextSettings`:
 |`PrimaryTextMeasurer`      |`ITextMeasurer`     |                        |The primary text measurer, i.e. the `ITextMeasurer` that EPPlus will use first. For windows platforms with support for GDI this is per default using `System.Drawing`. For other platforms (Linux, Blazor, Windows Nanoserver, etc) the `FallbackTextMeasure`r will be used.|
 |`FallbackTextMeasurer`      |`ITextMeasurer`     |                        |Will be used by EPPlus if the primary text measurer fails. This is per default EPPlus internal text measurer|
 |`DefaultTextMeasurer`      |`ITextMeasurer`     |                        |Will be used by EPPlus if both the `PrimaryTextMeasurer` and `FallbackTextMeasurer` fails. This is per default a text measurer that uses the new internal functionality in EPPlus 6 and Excels default font to measure the text.|
-|`AutoFitRows` | `int` | 5000 |Can be used to set the number of rows to measure. Set to 0 to check all rows. |
+|`AutoFitRows` | `int` | 5000 |Can be used to set the max number of rows to measure. Set to 0 to check all rows. _New from EPPlus 8.0_ |
 
 ### Use a custom ITextMeasurer
 In some cases it might be useful to create a custom text measurer for EPPlus. One scenario could be that you are on a non-GDI platform and have a set of fonts that EPPlus doesn't provide accurate measurements for with its internal measurer. Here is an example using the SkiaSharp library (just a sample, provided "as-is").
