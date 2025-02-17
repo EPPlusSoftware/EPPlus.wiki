@@ -8,5 +8,5 @@
   You can still use these handlers by referencing the EPPlus.System.Drawing handlers nuget package and use the `SystemDrawingTextMeasurer` or `SystemDrawingImageHandler` classes as primary handler.
   Also see https://github.com/EPPlusSoftware/EPPlus/wiki/Autofit-columns
 #### Removed Methods & Properties
-* Obsolete property ExcelVbaReferenceControl.LibIdExternal, please use LibIdExtended instead.
-* Obsolete property ExcelDataValidation.IsStale has been removed.
+* Obsolete property `ExcelVbaReferenceControl.LibIdExternal`, please use `LibIdExtended` instead.
+* Obsolete property `ExcelDataValidation.IsStale` has been removed.
