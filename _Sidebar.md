@@ -13,6 +13,7 @@
 * [Breaking Changes in EPPlus 5](Breaking-Changes-in-EPPlus-5)
 * [Breaking Changes in EPPlus 6](Breaking-Changes-in-EPPlus-6)
 * [Breaking Changes in EPPlus 7](Breaking-Changes-in-EPPlus-7)
+* [Breaking Changes in EPPlus 8 (beta)](Breaking-Changes-in-EPPlus-7)
 ### Worksheet & Ranges
 * [Addressing a worksheet](Addressing-a-worksheet)
 * [Dimension/Used range](Dimension-(used-range))
