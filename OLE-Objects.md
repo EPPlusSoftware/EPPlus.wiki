@@ -109,4 +109,5 @@ File.WriteAllBytes("myFile.pdf", oleBytes);
 - EPPlus has a max file size of 2GB for embedded OLE objects. Larger files will throw an exception.
 
 ## See also
+External Links
 Sample 5.6 (C#)
