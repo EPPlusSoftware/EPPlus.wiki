@@ -104,6 +104,22 @@ var oleBytes = myOleObject.GetEmbeddedObjectBytes();
 File.WriteAllBytes("myFile.pdf", oleBytes);
 ```
 
+### Link to cell inside an embedded xlsx Ole Object.
+
+While EPPlus won't use the formula for calculation, you can still add formulas that reference data inside an OLE Object. The object must be a valid .xlsx file else it might create a corrupt workbook.
+To add a formula that references a cell in the embedded xlsx file you must first prepare the file by adding a link to it. You can do it by calling `CreateLinkToEmbeddedObject()` method on the Ole Object. You can then add
+formulas using the following format: `[1]!'!Sheet1!Object 1!OleSheet!R7C1'`
+The [1]! is the index of the external link. `!Sheet1` is the name of the sheet in the current workbook. `!Object 1` is the name of the OLE Object. `!OleSheet` is the name of the worksheet inside `!Object 1`. `!R7C1` is referecing the 7th row in the 1st Column.
+
+```C#
+var oleObject = ws.Drawings[0] as ExcelOleObject;
+oleObject.CreateLinkToEmbeddedObject();
+ws.Cells["A5"].CreateArrayFormula("[1]!'!Sheet1!Object 1!OleSheet!R7C1'");
+```
+### Open an embedded xlsx document for editing.
+EPPlus supports opening and editing embedded workbooks. You can use the var embeddedPackage = GetEmbeddedPackage() to get the embedded excel package that you can manipulate like any other workbook in EPPlus.
+To save the changes use SetEmbeddedPackage(embeddedPackage) method.
+
 ### Notes
 - When opening a workbook with an OLE object added with EPPlus in Excel and the DisplayAsIcon property is set to false. The Ole Object will be displayed as an icon until you open the OLE object inside Excel. This is due to limitations in EPPlus how we create the image representing the OLE Object.
 - EPPlus has a max file size of 2GB for embedded OLE objects. Larger files will throw an exception.
