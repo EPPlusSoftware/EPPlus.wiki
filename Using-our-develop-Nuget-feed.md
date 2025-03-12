@@ -3,6 +3,7 @@ There is one nuget feed per active major version of EPPlus:
 
 |EPPlus version|Nuget feed url|
 |:---- |:---- |
+|EPPlus 8|https://ci.appveyor.com/nuget/epplus-l8yr108i38kk|
 |EPPlus 7|https://ci.appveyor.com/nuget/epplus-5bts77qk2spj|
 |EPPlus 6|https://ci.appveyor.com/nuget/epplus|
 
@@ -16,6 +17,7 @@ To add the feed to Visual Studio, follow these steps:
 
 The actual Nuget package can also be downloaded locally to setup a local feed using these URLs:
 
+- EPPlus 8: https://ci.appveyor.com/project/EPPlusSoftware/epplus8/build/artifacts
 - EPPlus 7: https://ci.appveyor.com/project/EPPlusSoftware/epplus7/build/artifacts
 - EPPlus 6: https://ci.appveyor.com/project/EPPlusSoftware/epplus6/build/artifacts  
 
