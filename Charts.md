@@ -64,6 +64,21 @@ foreach(var chart in charts)
 }
 ```
 
+### Shapes and pictures in charts.
+As of EPPlus 8.1 you can use the drawings property on the chart to add, manipulate and remove shapes and pictures from charts. Charts are limited to shapes
+and pictures. They can be manipulated and grouped like regular drawings.
+```C#
+//Get chart
+var chart = ws.Drawings[0] as ExcelChart;
+//Get shape inside chart and adjust size
+var shape = chart.Drawings[0]
+shape.SetSize(150);
+//Add a shape to chart
+var myShape = chart.Drawings.AddShape("MyShape", eShapeStyle.Diamond);
+//Add a picture
+var myPic = chart.Drawings.AddPicture("MyPic", "myPicture.jpg");
+```
+
 ## See also
 - [Styling charts](Styling-charts)
 - [Using chart templates](Using-chart-templates)
