@@ -23,7 +23,7 @@ Do NOT: Use Foreach.
 
 **In earlier versions:**
 
-It is recommended to use a For-Loop rather than a foreach and to iterate from the last item to the first whenever possible. To avoid the indicies getting mixed up as e.g. rows are moved up in the order when a row above them is deleted.
+It is recommended to use a For-Loop rather than a foreach and to go from the last item to the first whenever possible. To avoid the indicies getting mixed up as e.g. rows are moved up in the order when a row above them is deleted.
 
 Do:
 ```C#
