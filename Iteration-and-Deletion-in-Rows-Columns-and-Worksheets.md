@@ -62,9 +62,9 @@ The iteration ends.
 When trying to delete within e.g. classes like `List<T>` .NET throws an exception to not delete within the collection you are iterating through.
 Why doesn't Epplus do the same with rows and columns?
 
-In Epplus we have allowed it since when iterating through e.g. cells[A5:A8] it would be strange to not be allowed to manipulate cells["A2"]. A `List<T>` only has to respect the items within the list. Cells in Epplus and Excel are directly affected by other cells, worksheets and workbooks that are not within the current range.
+In Epplus we have allowed it since when iterating through e.g. `cells[A5:A8]` it would be strange to not be allowed to manipulate `cells["A2"]`. A `List<T>` only has to respect the items within the list. Cells in Epplus and Excel are directly affected by other cells, worksheets and workbooks that are not within the current range.
 
-Say for example if Row 2 is deleted when iterating cells[A5:A8] the entire range we are iterating through has been shifted upwards. The moment row 2 is deleted we are now iterating through cells[A4:A7]. 
+Say for example if Row 2 is deleted when iterating `cells[A5:A8]` the entire range we are iterating through has been shifted upwards. The moment row 2 is deleted we are now iterating through `cells[A4:A7]`. 
 
 Simply put, when dealing with ranges the situation is more complex. Therefore Epplus allows users the Freedom of deleting and inserting as they wish with the responsibility of keeping track over how this may affect their cells and collections.
 
