@@ -10,12 +10,13 @@ If you wish to e.g. delete every other row in a range.
 
 Do:
 ```c#
-    var ws = wb.Worksheets.Add("rowSheet");
-    var range = ws.Cells["A1:D10"];
+var ws = wb.Worksheets.Add("rowSheet");
+var range = ws.Cells["A1:D10"];
 
-    range.Value = "5";
+//Some value must be set for row to exist
+range.Value = "5";
 
-    ws.Rows.DeleteAll(row => row.Row % 2 > 0);
+ws.Rows.DeleteAll(row => row.Row % 2 > 0);
 ```
 
 Do NOT: Use Foreach.
@@ -26,16 +27,18 @@ It is recommended to use a For-Loop rather than a foreach and to iterate from th
 
 Do:
 ```C#
-    var ws = wb.Worksheets.Add("rowSheet");
-    var range = ws.Cells["A1:D10"];
+var ws = wb.Worksheets.Add("rowSheet");
+var range = ws.Cells["A1:D10"];
 
-    range.Value = "5";
-    var toBeDeleted = ws.Rows.Where(row => row.StartRow % 2 > 0).ToList();
+//Some value must be set for row to exist
+range.Value = "5";
 
-    for (int i = 0; i < toBeDeleted.Count(); i++)
-    {
-       ws.DeleteRow(toBeDeleted[i].StartRow);
-    }
+var toBeDeleted = ws.Rows.Where(row => row.StartRow % 2 > 0).ToList();
+
+for (int i = toBeDeleted.Count() -1; i >= 0; i--)
+{
+    ws.DeleteRow(toBeDeleted[i].StartRow);
+}
 ```
 
 Do NOT: Use Foreach.
