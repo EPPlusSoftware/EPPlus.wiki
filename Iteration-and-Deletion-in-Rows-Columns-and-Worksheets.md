@@ -14,6 +14,31 @@ range.Value = "5";
 ws.Rows.DeleteAll(row => row.Row % 2 > 0);
 ```
 
+This can also be done with columns and worksheets. 
+
+For example you can delete a selection of worksheets based on what's in their names:
+```c#
+//Following example is from a simple console application
+using (var p = new ExcelPackage())
+{
+    var wb = p.Workbook;
+    p.Workbook.Worksheets.Add("Sheet1");
+    p.Workbook.Worksheets.Add("Sheet2");
+    p.Workbook.Worksheets.Add("SomeOtherws");
+    p.Workbook.Worksheets.Add("Sheet3");
+    p.Workbook.Worksheets.Add("YetAnother");
+
+    Console.WriteLine("Worksheets Expected Before: 5");
+    Console.WriteLine($"Actual: {p.Workbook.Worksheets.Count}");
+
+    p.Workbook.Worksheets.DeleteAll(ws => ws.Name.Contains("Sheet"));
+
+    Console.WriteLine("Worksheets Expected After: 2");
+    Console.WriteLine($"Actual: {p.Workbook.Worksheets.Count}");
+}
+```
+
+
 **In earlier versions:**
 
 It is recommended to use a For-Loop and to go from the last item to the first whenever possible. To avoid the indicies getting mixed up as e.g. rows are moved up in the order when a row above them is deleted.
