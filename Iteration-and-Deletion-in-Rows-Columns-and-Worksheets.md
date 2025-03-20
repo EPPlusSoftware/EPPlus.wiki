@@ -1,5 +1,5 @@
 # Recommendation
-It is not recommended to alter a collection via deletion or insertion when iterating through it in Epplus as this may lead to unexpected behaviour.
+It is not recommended to alter a collection via deletion or insertion when iterating through it in Epplus as this may lead to unexpected behaviour. Nor to delete or insert in cells around the iterated range in a way that would affect the iterated cells.
 
 From Epplus 8.0:
 
