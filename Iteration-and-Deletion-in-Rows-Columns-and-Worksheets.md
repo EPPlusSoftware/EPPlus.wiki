@@ -16,7 +16,7 @@ ws.Rows.DeleteAll(row => row.Row % 2 > 0);
 
 This can also be done with columns and worksheets. 
 
-For example you can delete a selection of worksheets based on what's in their names:
+For example you can now easily delete a selection of worksheets based on what's in their names:
 ```c#
 //Following example is from a simple console application
 using (var p = new ExcelPackage())
