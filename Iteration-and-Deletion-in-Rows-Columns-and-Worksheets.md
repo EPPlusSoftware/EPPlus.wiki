@@ -3,13 +3,43 @@ It is not recommended to alter a collection via deletion or insertion when itera
 
 Nor to delete or insert in cells around the iterated range in a way that would affect the iterated cells.
 
-From Epplus 8.0:
+**From Epplus 8.0:**
 
 It is recommended to use the `DeleteAll<Predicate>` method available on Rows, Columns and Worksheets.
+If you wish to e.g. delete every other row in a range. 
 
-In earlier versions:
+Do:
+```c#
+    var ws = wb.Worksheets.Add("rowSheet");
+    var range = ws.Cells["A1:D10"];
+
+    range.Value = "5";
+
+    ws.Rows.DeleteAll(row => row.Row % 2 > 0);
+```
+
+Do NOT: Use Foreach.
+
+**In earlier versions:**
 
 It is recommended to use a For-Loop rather than a foreach and to iterate from the last item to the first whenever possible. To avoid the indicies getting mixed up as e.g. rows are moved up in the order when a row above them is deleted.
+
+Do:
+```C#
+    var ws = wb.Worksheets.Add("rowSheet");
+    var range = ws.Cells["A1:D10"];
+
+    range.Value = "5";
+    var toBeDeleted = ws.Rows.Where(row => row.StartRow % 2 > 0).ToList();
+
+    for (int i = 0; i < toBeDeleted.Count(); i++)
+    {
+       ws.DeleteRow(toBeDeleted[i].StartRow);
+    }
+```
+
+Do NOT: Use Foreach.
+
 
 # Problem Example
 ## Example
