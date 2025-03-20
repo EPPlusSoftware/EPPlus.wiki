@@ -5,7 +5,7 @@ Nor to delete or insert in cells around the iterated range in a way that would a
 
 From Epplus 8.0:
 
-It is recommended to use the DeleteAll<Predicate> function available on Rows, Columns and Worksheets.
+It is recommended to use the `DeleteAll<Predicate>` method available on Rows, Columns and Worksheets.
 
 In earlier versions:
 
