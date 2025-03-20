@@ -1,0 +1,63 @@
+# Recommendation
+It is not recommended to alter a collection via deletion or insertion when iterating through it in Epplus as this may lead to unexpected behaviour.
+
+From Epplus 8.0:
+
+It is recommended to either use the DeleteAll<Predicate> function available on Rows, Columns and Worksheets.
+
+In earlier versions:
+
+It is recommended to use a For-Loop rather than a foreach and to iterate from the last item to the first whenever possible. To avoid the indicies getting mixed up as e.g. rows are moved up in the order when a row above them is deleted.
+
+## Example
+As an example, here is a simple (faulty) foreach-loop intended to delete every other row:
+```C#
+using (var p = new ExcelPackage())
+{
+    var wb = p.Workbook;
+    var ws = wb.Worksheets.Add("rowSheet");
+    var range = ws.Cells["A1:D10"];
+
+    range.Value = "5";
+    int iteratedRows = 0;
+
+    var rows = ws.Rows;
+    foreach (var row in rows)
+    {
+        if (row.StartRow % 2 > 0)
+        {
+            ws.DeleteRow(row.StartRow);
+        }
+        iteratedRows++;
+    }
+
+    var finalRows = iteratedRows;
+}
+```
+
+One would expect that finalRows is 10. 
+
+However because we delete in the list of rows while we are within it. 
+It is actually 7 (somewhat inexplicably).
+This is because the row is deleted from the 'rows' variable while iterating through it.
+
+This is confusing and somewhat unexpected behaviour and also partially why .NET classes like `List<T>` does not allow to change the collection while iterating through it. 
+
+In Epplus we have allowed it since when iterating through e.g. cells[A5:A8] it would be strange to not be allowed to manipulate cells["A2"].
+
+Yet if say Row 2 is deleted when iterating cells[A5:A8] the entire range we are iterating through has been shifted upwards. When dealing with ranges the situation is more complex. 
+
+Epplus has choosen to let the user have a fuller freedom with inserts and deletes along with the responsibility of keeping track of the effects those actions do.
+
+### Detailed description of example:
+In essence: rows 1, 3, 5 and 7 are to be deleted. 
+
+Starting with row 1 being deleted. This means rows 2-10 move up one row becoming row 1-9. 
+
+We now go to delete row 3 (originally row 4). rows 4-9 now become rows 3-8.
+
+row 5 deleted, rows 6-8 become rows 5-7 
+
+Row 7 is deleted. We stop iterating as rows 8-10 no longer exist. Having been moved up each previous deletion.
+
+The iteration ends.
