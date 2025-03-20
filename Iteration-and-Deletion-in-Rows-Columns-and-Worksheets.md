@@ -1,6 +1,7 @@
 # Recommendation
 
 The recommended way to delete rows and columns in different versions:
+
 **From Epplus 8.0:**
 
 It is recommended to use the `DeleteAll<Predicate>` method available on Rows, Columns and Worksheets.
