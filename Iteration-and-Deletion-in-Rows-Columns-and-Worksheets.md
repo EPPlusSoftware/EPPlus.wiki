@@ -3,7 +3,7 @@ It is not recommended to alter a collection via deletion or insertion when itera
 
 From Epplus 8.0:
 
-It is recommended to either use the DeleteAll<Predicate> function available on Rows, Columns and Worksheets.
+It is recommended to use the DeleteAll<Predicate> function available on Rows, Columns and Worksheets.
 
 In earlier versions:
 
