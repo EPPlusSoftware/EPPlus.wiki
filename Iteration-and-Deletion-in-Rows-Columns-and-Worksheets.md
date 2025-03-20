@@ -1,8 +1,6 @@
 # Recommendation
-It is not recommended to alter a collection via deletion or insertion when iterating through it in Epplus as this may lead to unexpected behaviour. 
 
-Nor to delete or insert in cells around the iterated range in a way that would affect the iterated cells.
-
+The recommended way to delete rows and columns in different versions:
 **From Epplus 8.0:**
 
 It is recommended to use the `DeleteAll<Predicate>` method available on Rows, Columns and Worksheets.
@@ -43,6 +41,8 @@ for (int i = toBeDeleted.Count() -1; i >= 0; i--)
 
 Do NOT: Use Foreach.
 
+It is not recommended to alter a collection via deletion or insertion when iterating through it in Epplus as this may lead to unexpected behaviour. 
+Nor to delete or insert in cells around the iterated range in a way that would affect the iterated cells.
 
 # Problem Example
 ## Example
