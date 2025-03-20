@@ -9,6 +9,7 @@ In earlier versions:
 
 It is recommended to use a For-Loop rather than a foreach and to iterate from the last item to the first whenever possible. To avoid the indicies getting mixed up as e.g. rows are moved up in the order when a row above them is deleted.
 
+# Problem Example
 ## Example
 As an example, here is a simple (faulty) foreach-loop intended to delete every other row:
 ```C#
@@ -43,12 +44,6 @@ This is because the row is deleted from the 'rows' variable while iterating thro
 
 This is confusing and somewhat unexpected behaviour and also partially why .NET classes like `List<T>` does not allow to change the collection while iterating through it. 
 
-In Epplus we have allowed it since when iterating through e.g. cells[A5:A8] it would be strange to not be allowed to manipulate cells["A2"].
-
-Yet if say Row 2 is deleted when iterating cells[A5:A8] the entire range we are iterating through has been shifted upwards. When dealing with ranges the situation is more complex. 
-
-Epplus has choosen to let the user have a fuller freedom with inserts and deletes along with the responsibility of keeping track of the effects those actions do.
-
 ### Detailed description of example:
 In essence: rows 1, 3, 5 and 7 are to be deleted. 
 
@@ -61,3 +56,18 @@ row 5 deleted, rows 6-8 become rows 5-7
 Row 7 is deleted. We stop iterating as rows 8-10 no longer exist. Having been moved up each previous deletion.
 
 The iteration ends.
+
+# Why does Epplus not throw an Exception?
+
+When trying to delete within e.g. classes like `List<T>` .NET throws an exception to not delete within the collection you are iterating through.
+Why doesn't Epplus do the same with rows and columns?
+
+In Epplus we have allowed it since when iterating through e.g. cells[A5:A8] it would be strange to not be allowed to manipulate cells["A2"]. A `List<T>` only has to respect the items within the list. Cells in Epplus and Excel are directly affected by other cells, worksheets and workbooks that are not within the current range.
+
+Say for example if Row 2 is deleted when iterating cells[A5:A8] the entire range we are iterating through has been shifted upwards. The moment row 2 is deleted we are now iterating through cells[A4:A7]. 
+
+Simply put, when dealing with ranges the situation is more complex. Therefore Epplus allows users the Freedom of deleting and inserting as they wish with the responsibility of keeping track over how this may affect their cells and collections.
+
+Epplus has choosen to let the user have a fuller freedom with inserts and deletes along with the responsibility of keeping track of the effects those actions do.
+
+However we also see the need for clearer and simpler ways of handling of these situations in the future. And have as such started to add recommended methods like the DeleteAll method.
