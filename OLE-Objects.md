@@ -1,7 +1,7 @@
 **EPPlus supports adding OLE Objects by accessing `ExcelWorksheet` 's  Drawings property. You can add OLE Objects by supplying a file path or a `Stream`.**
 
 ### Example 1 - Adding an Embedded OLE Object
-To add an embedded OLE object you use the `AddOleObject` method on the worksheets `Drawings` property. You can use a file path as a `string`, a `FileInfo` object or a `Stream`. Using a `Stream` you will also need to supply a file name and an extension.
+To add an embedded OLE object you use the `AddOleObject` method on the worksheets `Drawings` property. You can use a file path as a `string`, a `FileInfo` object or a `Stream`. Using a `Stream` you will also need to supply a filename.
 ```C#
 using ExcelPackage package = new ExcelPackage();
 var worksheet = package.Workbook.Worksheets.Add("Sheet 1");
@@ -15,7 +15,7 @@ var oleObject = worksheet.Drawings.AddOleObject("MyOleObject", fileInfo);
 //Using a Stream
 using (FileStream fileStream = new FileStream(@"C:\MyFiles\MyPDF.pdf", FileMode.Open, FileAccess.Read))
 {
-    var oleObject = worksheet.Drawings.AddOleObject("MyPdf", fileStream, "MyPDF", ".pdf");
+    var oleObject = worksheet.Drawings.AddOleObject("MyPdf", fileStream, "MyPDF.pdf");
 }
 ```
 
@@ -30,7 +30,6 @@ var oleObject = worksheet.Drawings.AddOleObject("MyLinkedObject", @"C:\MyFiles\M
 - `bool LinkToFile` - **Optional:** If true the file will be linked.
 - `bool DisplayAsIcon` - **Optional:** If true the drawings will be displayed as an icon.
 - `string ProgId` - Set custom ProgId for the OLE Object
-- `string Extension` - The file extension.
 
 ### Read existing OLE Objects
 You can access exsisting OLE Objects by using the `Drawings` property on the worksheet. You can use the name or the index to get the `ExcelOleObject`.
@@ -87,7 +86,7 @@ using (FileStream fileStream = new FileStream(@"C:\MyFiles\MyPDF.pdf", FileMode.
 {
     using (FileStream iconStream = new FileStream(@"C:\MyFiles\MyIcon.bmp", FileMode.Open, FileAccess.Read))
     {
-        var oleObject = worksheet.Drawings.AddOleObject("MyPdf", fileStream, "MyPDF", ".pdf", true, iconStream);
+        var oleObject = worksheet.Drawings.AddOleObject("MyPdf", fileStream, "MyPDF.pdf", true, iconStream);
     }
 }
 ```
