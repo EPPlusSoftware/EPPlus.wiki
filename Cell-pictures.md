@@ -84,6 +84,15 @@ sheet.Calculate();
 var pic = sheet.Cells["A1"].Picture.Get();
 // the picture can be read as the local image described above
 ```
+### Downloading images
+Note that per default EPPlus will only download images that does not exist in the workbook. Also images will only be done once per url.
+
+You can configure EPPlus to always refresh images the first time a unique url occurs:
+
+```csharp
+ws.Calculate(x => x.AlwaysRefreshImageFunction = true);
+```
+
 ### IHttpService
 The `OfficeOpenXml.Interfaces.Net.IHttpService` is a new interface available in the **EPPlus.Interfaces** NuGet package from version 8. It has only one method:
 
