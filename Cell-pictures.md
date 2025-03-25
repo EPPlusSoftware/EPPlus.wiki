@@ -13,7 +13,7 @@ The following image types are supported by EPPlus:
 - ico
 
 ### Add or replace a local picture
-Note that the `Set` method only adds/replaces the image to one cell at the time. If you use it on a multi cell range the image will be set on the top-left cell.
+Note that you also can use the `Set` method on multi-cell ranges. In that case the pictures will be added to all cells in the range.
 ```csharp
 // add via a byte array
 var imageBytes = File.ReadAllBytes(@"c:\Temp\myImage.png");
