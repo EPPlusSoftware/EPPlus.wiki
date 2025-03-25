@@ -20,7 +20,7 @@ using (var pck = new ExcelPackage(@"C:\temp\DigitalSignatureLineSimple.xlsx"))
 
     //From a worksheet you can create a signatureline
     //A visual representation via a vmldrawing object for signing.
-    var signatureLine = ws.AddSignatureLine();
+    var signatureLine = ws.Signatures.Add();
 
     //If opened in Excel someone can now double-click and sign this signatureline.
     pck.Save();
@@ -38,7 +38,7 @@ When inserting a signature line in Excel you first get prompted for Signature Se
 
 In Epplus you can add these options via properties, like this:
 ```c#
-var signatureLine = ws.AddSignatureLine();
+var signatureLine = ws.Signatures.Add();
 signatureLine.Signer = "FirstName LastName";
 signatureLine.Title = "Engineer";
 signatureLine.Email = "FirstName@epplussoftware.com";
@@ -59,7 +59,7 @@ signatureLine.To.Row = 6;
 
 ## Signing a digital signature
 
-Just like in [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) and [when signing VBA](https://github.com/EPPlusSoftware/EPPlus/wiki/VBA#sign-your-vba-code) To sign a signature line you will need to provide a valid `X509Certificate2` containing a private key.
+Just like in [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) and [when signing VBA](https://github.com/EPPlusSoftware/EPPlus/wiki/VBA#sign-your-vba-code) To sign a signature line you will need to provide a valid `X509Certificate2`.
 
 ### Signing with text
 You can sign the signature line from the example above via the sign method:
@@ -106,7 +106,7 @@ signatureLine.Sign(cert, signatureImage);
 
 Epplus also allows for reading and creating signature line stamps. These feature a slightly different look and can Only be signed with an image.
 ```c#
-var stamp = ws.AddSignatureLineStamp();
+var stamp = ws.Signatures.AddStamp();
 
 stamp.Signer = "FirstName LastName";
 stamp.Title = "Engineer";
