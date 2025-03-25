@@ -85,7 +85,7 @@ var pic = sheet.Cells["A1"].Picture.Get();
 // the picture can be read as the local image described above
 ```
 ### Downloading images
-Note that per default EPPlus will only download images that does not exist in the workbook. Also images will only be done once per url.
+Note that per default EPPlus will only download images that does not exist in the workbook. Also images will only be downloaded once per url.
 
 You can configure EPPlus to always refresh images the first time a unique url occurs:
 
