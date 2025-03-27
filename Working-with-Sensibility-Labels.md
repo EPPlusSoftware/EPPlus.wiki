@@ -1,7 +1,12 @@
 As part of Office 365 you can apply sensibility labels to you documents. A sensibility label is a meta data tag that can be set on a document. These tags can also enforce the documents to be encrypted and also apply watermarks and texts in the headers and footers. To apply sensitivity labels you use the [Microsoft Information Protection SDK](https://learn.microsoft.com/en-us/information-protection/develop/). 
 
 ## Our sample project (Not yet published).
-Our sample project, EPPlus.Samples.SensibilityLabels, shows how you use EPPlus with the Microsoft Information Protection SDK to handle sensibility labels on your Excel files.
+Our sample project, EPPlus.Samples.SensibilityLabels, shows how you use EPPlus with the Microsoft Information Protection SDK to handle sensibility labels on your Excel files.  
+This solution contains two projects:
+|Method|Description|
+|:-----|:------------|
+|EPPlus.Samples.SensibilityLabels.Integrated|This project integrates with EPPlus using the `ISensitivityLabelHandler` interface and the MIP SDK.|
+|EPPlus.Samples.SensibilityLabels.External|This project uses the MIPS SDK with EPPlus without using an `ISensitivityLabelHandler`|
 
 ### Getting started
 To use this sample, you will need to the following:
@@ -30,7 +35,8 @@ Before you can run the sample you will need to specify a few parameters in the S
 * _protectedSampleFile - The path to a protected excel file that will be read and updated by EPPlus in sample 2, to demonstrate how to work with files protected by sensibility labels.
 
 ### Integrate the MIP SDK with EPPlus
-From EPPlus 8, you can add a sensibility label handler to EPPlus to more easily handle documents with Sensibility labels.   
+From EPPlus 8, you can add a sensibility label handler to EPPlus to more easily handle documents with Sensibility labels. 
+EPPlus will identify packages protected by sensibility labels and call the Sensitivity Label Handler to decrypt and encrypt these workbooks.
 To do so EPPlus has the interface: `ISensitivityLabelHandler`  
 |Method|Description|
 |:-----|:------------|
