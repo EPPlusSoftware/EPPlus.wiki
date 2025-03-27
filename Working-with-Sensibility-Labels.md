@@ -46,6 +46,8 @@ To do so EPPlus has the interface: `ISensitivityLabelHandler`
 |`UpdateLabelList`|Should update the supplied list of sensibility labels with name, description and other properties not present in the Sensibility Label XML document inside the package.|
 |`GetLabels`|Get all labels from the MIPS SDK|
 
+The `DecryptPackageAsync`,`ApplyLabelAndSavePackageAsync`, `UpdateLabelList` and the `GetLabels`  takes an `id` property, that is a unique identifier supplied by EPPlus to identify packages between the calls.
+
 ### Sample of an implementation:
 This code below is provided as-is to illustrate an example.  
 You will have to adapt it to your setup with the appropriate accounts and permissions and the type of sensibility labels you have in your organization:
