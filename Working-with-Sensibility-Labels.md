@@ -1,7 +1,7 @@
-As part of Office 365 you can apply sensibility labels to you documents. A sensibility label is a meta data tag that can be set on a document. These tags can also enforce the documents to be encrypted and also apply watermarks and texts in the headers and footers. To apply sensitivity labels you use the [Microsoft Information Protection SDK](https://learn.microsoft.com/en-us/information-protection/develop/). 
+As part of Office 365 you can apply sensibility labels to your documents. A sensibility label is a meta data tag that can be set on a document. These tags can also enforce the documents to be encrypted, apply watermarks and texts in the headers and footers. To apply sensitivity labels you use the [Microsoft Information Protection SDK](https://learn.microsoft.com/en-us/information-protection/develop/). 
 
 ## Our sample project (Not yet published).
-Our sample project, EPPlus.Samples.SensibilityLabels, shows how you use EPPlus with the Microsoft Information Protection SDK to handle sensibility labels on your Excel files.  
+Our sample project, [EPPlus.Samples.SensibilityLabels](/EPPlusSoftware/EPPlus.Samples.SensibilityLabels), shows how you use EPPlus with the Microsoft Information Protection SDK to handle sensibility labels on your Excel files.  
 This solution contains two projects:
 |Method|Description|
 |:-----|:------------|
@@ -12,7 +12,7 @@ This solution contains two projects:
 To use this sample, you will need to the following:
 * A Microsoft Purview account
 * A Microsoft 365 Business Premium subscription or similar supporting sensibility labels.
-* An application registration in Azure to get access your sensitivity labelling data.
+* An application registration in Azure to get access to your sensitivity labelling data.
 
 ### Microsoft Purview settings
 If you don't have a Microsoft Purview account, you can create one at https://purview.microsoft.com/ using your Azure account.  
