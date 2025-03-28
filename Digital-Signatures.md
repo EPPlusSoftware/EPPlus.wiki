@@ -23,7 +23,7 @@ using(var pck = new ExcelPackage())
     var cert = store.Certificates[0];    
 
     //Add a digital signature and sign it with the certificate
-    var digitalSignature = wb.DigitialSignatures.Add(cert);
+    var digitalSignature = wb.DigitalSignatures.Add(cert);
 
     pck.SaveAs(@"C:\temp\DigitalSignatureSimple.xlsx");
 }
@@ -33,7 +33,7 @@ In order to create the digital signature in the images above we can create it li
 ```c#
 //The method to add a signature also includes optional parameters for the comments commitment type and reason for signing
 //That represent the 'commitment type' and 'purpose for signing this document' fields from Excel.
-var digitalSignature = wb.DigitialSignatures.AddSignature(cert, CommitmentType.CreatedAndApproved, "To demonstrate");
+var digitalSignature = wb.DigitalSignatures.AddSignature(cert, CommitmentType.CreatedAndApproved, "To demonstrate");
 
 //You can also add signer details via the Details property.
 //This represents the 'details' button in excel:
@@ -59,13 +59,13 @@ By default Excel and thus also EPPlus uses the SHA1 hashing method for digital s
 This hashing method has been [considered unsafe for some time](https://security.googleblog.com/2015/12/an-update-on-sha-1-certificates-in.html)
 thus it is recommended to set a more secure hashing method using `SetDigestMethod()`
 ```c#
-var digitalSignature = wb.DigitialSignatures.Add(cert);
+var digitalSignature = wb.DigitalSignatures.Add(cert);
 //Note: This sets the hashing method for all digital signatures in the package
 digitalSignature.SetDigestMethod(DigitalSignatureHashAlgorithm.SHA512);
 ```
 
 ## See also
-EPPlus also supports [Digital Signature Lines](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signature-Lines-And-Stamps), which visualizes a digital signature on a worksheet.
+- EPPlus also supports [Digital Signature Lines](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signature-Lines-And-Stamps), which visualizes a digital signature on a worksheet.
 
-We have made samples that show multiple ways to create digital signatures in EPPlus:
+- We have made samples that show multiple ways to create digital signatures in EPPlus:
 See [Sample 8.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>) or [Sample 8.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>)
