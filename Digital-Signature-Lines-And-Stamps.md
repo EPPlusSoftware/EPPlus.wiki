@@ -147,8 +147,7 @@ foreach (var sLine in signatureLines)
 
 ## Security concerning Hashing and DigestMethods
 
-Keep in mind that SHA-1 is the default signing method. For safety reasons it is recommended to switch to a safer digest algorithm.
-You can do so by e.g.
+Keep in mind that SHA-1 is the default signing method. For safety reasons it is recommended to switch to a safer digest algorithm, see below:
 ```c#
 var digitalSignature = signatureLine.Sign(cert, "FirstName LastName", CommitmentType.CreatedAndApproved, "To demonstrate");
 //Note: This sets the hashing method for all digital signatures in the package
