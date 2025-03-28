@@ -124,5 +124,4 @@ To save the changes use SetEmbeddedPackage(embeddedPackage) method.
 - EPPlus has a max file size of 2GB for embedded OLE objects. Larger files will throw an exception.
 
 ## See also
-External Links
-Sample 5.6 (C#)
+- [Sample 5.6 - OLE Objects (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings%20charts%20and%20themes/06-OLE%20Objects)
