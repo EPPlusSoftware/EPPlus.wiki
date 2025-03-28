@@ -42,25 +42,25 @@
 * Obsolete property `ExcelPivotTable.TableStyle` has been removed. Use property `PivotTableStyle ` instead.
 
 #### Changed data type
-`ExcelChartTrendline.Order` from `decimal` to `double`.
-`ExcelChartTrendline.Period` from `decimal` to `double`.
-`ExcelChartTrendline.Forward` from `decimal` to `double`.
-`ExcelChartTrendline.Backward` from `decimal` to `double`.
-`ExcelChartTrendline.Intercept` from `decimal` to `double`.
-`ExcelDoughnutChart.FirstSliceAngle` from `decimal` to `double`.
-`ExcelDoughnutChart.HoleSize from` `decimal` to `double`.
-`ExcelTime` constructor now takes `double` as parameter instead of `decimal`.
-`ExcelTime.ToExcelTime()` returns a `double` instead of `decimal`.
-`ExcelWorkbook.MaxFontWidth` from `decimal` to `double`.
-`ExcelView3D.Perspective` from `decimal` to `double`.
-`ExcelView3D.RotX` from `decimal` to `double`.
-`ExcelView3D.RotY` from `decimal` to `double`.
-`ExcelPrinterSettings.LeftMargin` from `decimal` to `double`.
-`ExcelPrinterSettings.RightMargin` from `decimal` to `double`.
-`ExcelPrinterSettings.TopMargin` from `decimal` to `double`.
-`ExcelPrinterSettings.BottomMargin` from `decimal` to `double`.
-`ExcelPrinterSettings.HeaderMargin` from `decimal` to `double`.
-`ExcelPrinterSettings.FooterMargin` from `decimal` to `double`.
-`ExcelSparklineColor.Tint` from `decimal` to `double`.
-`ExcelColorXml.Tint` from `decimal` to `double`.
-`ExcelColor.Tint` from `decimal` to `double`.
+- `ExcelChartTrendline.Order` from `decimal` to `double`.
+- `ExcelChartTrendline.Period` from `decimal` to `double`.
+- `ExcelChartTrendline.Forward` from `decimal` to `double`.
+- `ExcelChartTrendline.Backward` from `decimal` to `double`.
+- `ExcelChartTrendline.Intercept` from `decimal` to `double`.
+- `ExcelDoughnutChart.FirstSliceAngle` from `decimal` to `double`.
+- `ExcelDoughnutChart.HoleSize from` `decimal` to `double`.
+- `ExcelTime` constructor now takes `double` as parameter instead of `decimal`.
+- `ExcelTime.ToExcelTime()` returns a `double` instead of `decimal`.
+- `ExcelWorkbook.MaxFontWidth` from `decimal` to `double`.
+- `ExcelView3D.Perspective` from `decimal` to `double`.
+- `ExcelView3D.RotX` from `decimal` to `double`.
+- `ExcelView3D.RotY` from `decimal` to `double`.
+- `ExcelPrinterSettings.LeftMargin` from `decimal` to `double`.
+- `ExcelPrinterSettings.RightMargin` from `decimal` to `double`.
+- `ExcelPrinterSettings.TopMargin` from `decimal` to `double`.
+- `ExcelPrinterSettings.BottomMargin` from `decimal` to `double`.
+- `ExcelPrinterSettings.HeaderMargin` from `decimal` to `double`.
+- `ExcelPrinterSettings.FooterMargin` from `decimal` to `double`.
+- `ExcelSparklineColor.Tint` from `decimal` to `double`.
+- `ExcelColorXml.Tint` from `decimal` to `double`.
+- `ExcelColor.Tint` from `decimal` to `double`.
