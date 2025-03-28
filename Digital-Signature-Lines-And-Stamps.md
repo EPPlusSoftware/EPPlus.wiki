@@ -156,7 +156,7 @@ digitalSignature.SetDigestMethod(DigitalSignatureHashAlgorithm.SHA512);
 ```
 
 ## See also
-See [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures). For basic information on how to sign your workbook.
+- See [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures). For basic information on how to sign your workbook.
 
-We have also made a samples that show multiple ways to create digital signatures in Epplus:
+- We have also made a samples that show multiple ways to create digital signatures in Epplus:
 See [Sample 8.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>) or [Sample 8.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>)
