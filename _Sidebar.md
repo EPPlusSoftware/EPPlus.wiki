@@ -82,6 +82,7 @@
 ### Charts & Drawing objects
 * [Shapes](Shapes)
 * [Pictures](Pictures)
+* [In-cell pictures](Cell-pictures)
 * [Charts](Charts)
    * [Styling Charts](Styling-Charts)
    * [Using chart templates](Using-chart-templates)
