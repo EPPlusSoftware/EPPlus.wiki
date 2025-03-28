@@ -89,6 +89,8 @@
    * [Supported Charts](Supported-Charts)
    * [Chart samples](Chart-samples)
 * [Form Controls](Form-Controls)
+
+* [OLE Objects](OLE-Objects)
 * [Sparklines](Sparklines)
 * [Copy Drawings](Copy-Drawings)
 ### Tables & Pivot Tables
