@@ -1,6 +1,6 @@
 ## Introduction
 
-In addition to [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) Epplus also supports all types of digital signature lines that Excel supports. Including 'Signature Line Stamps'.
+In addition to [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) EPPlus also supports all types of digital signature lines that Excel supports. Including 'Signature Line Stamps'.
 
 A digital signature line is a visual representation (in this case vml drawing) within a worksheet of a digital signature. These need not be signed immediately but can be signed by someone opening the file and double-clicking it.
 Once signed they may look like this for example:
@@ -9,7 +9,7 @@ Once signed they may look like this for example:
 
 _Examples of signed digital signatures. The top two are digital signatures and the bottom drawing is a signature line stamp_
 
-## Creating a Digital Signature in Epplus
+## Creating a Digital Signature in EPPlus
 
 To create the most simple version of a signature line one may write:
 ```c#
@@ -36,7 +36,7 @@ When inserting a signature line in Excel you first get prompted for Signature Se
 
 ![image](https://github.com/user-attachments/assets/6f78d419-a713-419b-bb30-46b17cdb3c5d)
 
-In Epplus you can add these options via properties, like this:
+In EPPlusyou can add these options via properties, like this:
 ```c#
 var signatureLine = ws.Signatures.Add();
 signatureLine.Signer = "FirstName LastName";
@@ -47,7 +47,7 @@ signatureLine.AllowComments = true;
 signatureLine.ShowSignDate = true;
 ```
 
-Epplus doesn't have a UI but you can still move and re-size the signature line via columns and rows (0-indexed).:
+EPPlus doesn't have a UI but you can still move and re-size the signature line via columns and rows (0-indexed).:
 ```c#
 // Keep in mind that both From and To properties must be set to size the object properly. 
 // (A signature line from column 4 to column 4 is not visible)
@@ -104,7 +104,7 @@ signatureLine.Sign(cert, signatureImage);
 ```
 ### Signature Line Stamps
 
-Epplus also allows for reading and creating signature line stamps. These feature a slightly different look and can Only be signed with an image.
+EPPlus also allows for reading and creating signature line stamps. These feature a slightly different look and can Only be signed with an image.
 ```c#
 var stamp = ws.Signatures.AddStamp();
 
@@ -158,5 +158,5 @@ digitalSignature.SetDigestMethod(DigitalSignatureHashAlgorithm.SHA512);
 ## See also
 - See [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures). For basic information on how to sign your workbook.
 
-- We have also made a samples that show multiple ways to create digital signatures in Epplus:
+- We have also made a samples that show multiple ways to create digital signatures in EPPlus:
 See [Sample 8.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>) or [Sample 8.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>)
