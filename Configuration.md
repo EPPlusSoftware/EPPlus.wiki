@@ -42,18 +42,68 @@ using(var package = new ExcelPackage())
 }
 ```
 ### License
+Use this property for licensing configuration from version 8 and up.
+
 This property must be set before the `ExcelPackage` class is instantiated, if not a `LicenseNotSetException` will be thrown when a debugger is attached.
+
+Note that the string `<Your license key>` in the examples below should be replaced by your license key.
 #### 1. Via code
 ```C#
 using OfficeOpenXml;
 // If you have purchased an EPPlus license for commerical use
 ExcelPackage.License.SetCommercial("<Your license key>");  //Sets your license key in code.
 // If you are a Noncommercial organization.
-ExcelPackage.License.SetNonCommercialOrganization("My Noncommercial organization"); //This will also set the Company property to the organization name provided in the argument.
+ExcelPackage.License.SetNonCommercialOrganization("<My Noncommercial organization>"); //This will also set the Company property to the organization name provided in the argument.
 // If you use EPPlus for Noncommercial personal use.
-ExcelPackage.License.SetNonCommercialPersonal("My Name"); //This will also set the Author property to the name provided in the argument.
+ExcelPackage.License.SetNonCommercialPersonal("<My Name>"); //This will also set the Author property to the name provided in the argument.
 ```
-
+#### 2. Via appSettings.json
+```jsonc
+// Commercial use
+{
+    "EPPlus": {
+        "ExcelPackage": {
+            "License": "Commercial:<Your license key>"
+        }
+    }
+}
+// Noncommercial use
+{
+    "EPPlus": {
+        "ExcelPackage": {
+            "LicenseContext": "NonCommercialOrganization:<The noncommercial organization>" //Please provide the name of the noncommercial organization you represent.
+        }
+    }
+}
+// Personal/noncommercial use
+{
+    "EPPlus": {
+        "ExcelPackage": {
+            "LicenseContext": "NonCommercialPersonal:<Your Name>"     //Please provide your name.
+        }
+    }
+}
+```
+#### 3. Via app.config
+```xml
+<appSettings>
+    <!--The license context used-->
+    <add key="EPPlus:ExcelPackage:License" value="Commercial,<Your license key>" />
+</appSettings>
+```
+#### 4. Set the Environment variable 'EPPlusLicense'
+Commerical use:
+```console
+> SETX EPPlusLicense "Commercial:<Your license key>"
+```
+Noncommercial organization:
+```console
+> SETX EPPlusLicense "NonCommercialOrganization:<The Noncommercial organization>"
+```
+Personal/noncommercial use:
+```console
+> SETX EPPlusLicense "NonCommercialPersonal:<Your Name>"
+```
 ### LicenseContext
 This property must be set before the `ExcelPackage` class is instantiated, if not a `LicenseException` will be thrown when a debugger is attached.
 #### 1. Via code
