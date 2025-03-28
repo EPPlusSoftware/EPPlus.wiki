@@ -119,7 +119,7 @@ stamp.Sign(cert, image);
 ## Reading a Signature Line
 
 When reading in a signature line from a file or from the worksheet collection keep in mind that it is a collection of the base class `ExcelSignatureLineStamp` which only allows for signing with images. To differentiate, all `ExcelSignatureLineStamp` objects have an `eSignatureLineType` property. 
-To cast to a `ExcelSignatureLine` which allows for signing with text easily you can do so via e.g.
+To cast to a `ExcelSignatureLine` which allows for signing with text easily you can do so as described below:
 ```c#
 //If you know a signature line stamp with index 0 is a signature line
 var signatureLineRead = ws.SignatureLines[0];
