@@ -8,7 +8,7 @@ For supported .NET frameworks, see [this link](https://www.nuget.org/packages/EP
 ### Configure licensing information
 Note that this is done differently depending on which major version of EPPlus you are using.
 - [EPPlus 8 and above](https://github.com/EPPlusSoftware/EPPlus/wiki/Getting-Started#epplus-8-and-above---set-the-excelpackagelicense-property)
-- [EPPlus 7 and below]()
+- [EPPlus 7 and below](https://github.com/EPPlusSoftware/EPPlus/wiki/Getting-Started#epplus-7-and-below---set-the-licensecontext)
 
 ### EPPlus 8 and above - Set the `ExcelPackage.License` property
 Use this property for licensing configuration from version 8 and up.
