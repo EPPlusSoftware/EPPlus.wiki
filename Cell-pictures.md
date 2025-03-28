@@ -107,3 +107,6 @@ using var package = new ExcelPackage();
 IHttpService myHttpsService = new MyOwnHttpsService();
 package.Settings.ImageFunctionService = myHttpsService;
 ```
+
+## See also
+- [Sample 5.7 - In-cell pictures (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings%20charts%20and%20themes/07-In-cell%20pictures)
