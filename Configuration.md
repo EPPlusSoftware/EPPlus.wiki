@@ -5,7 +5,7 @@ This can be done via configuration files, environment variables or via code.**
 
 |Name | Default value|Description |Via config file| Via environment variable| Via code|
 |--- |---  |---|--- |---  |---|
-|[`License`](#license) |No default value, must be set.| **_N.B. This property must be used from version 8 and above._**  License configuration. Specifies if EPPlus is used in a commercial, noncommercial per personal/noncommercial context. Value must either be `Commercial` or `NonCommercial`|x|x|x|
+|[`License`](#license) |No default value, must be set.| **_N.B. This property must be used from version 8 and above._**  License configuration. Specifies if EPPlus is used in a commercial, noncommercial or personal/noncommercial context.|x|x|x|
 |[`LicenseContext`](#licensecontext) |No default value, must be set.| **_N.B. This property is obsolete from version 8 and above._**  Indicates if EPPlus is used in a commercial or noncommercial context. Value must either be `Commercial` or `NonCommercial`|x|x|x|
 |`JsonConfigBasePath`|Current directory of the hosting app|Path to the folder where the json config file is located.|||x|
 |`JsonConfigFileName`|appsettings.json|File name of the json config file.|||x|
@@ -87,7 +87,7 @@ ExcelPackage.License.SetNonCommercialPersonal("<My Name>"); //This will also set
 #### 3. Via app.config
 ```xml
 <appSettings>
-    <!--The license context used-->
+    <!--For noncommerical and personal use, replace the value with the corresponding values from the example above -->
     <add key="EPPlus:ExcelPackage:License" value="Commercial,<Your license key>" />
 </appSettings>
 ```
