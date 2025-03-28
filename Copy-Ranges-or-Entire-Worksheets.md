@@ -59,7 +59,7 @@ If the destination range is larger than the source range, and the number of cell
 ws.Cells["A1:A2"].CopyFill(ws.Cells["B1:B4"]);
 ```
 ## Copy an entire worksheet.
-Sometimes it's usefull to use an existing worksheet as a template when adding a new one. 
+Sometimes it's useful to use an existing worksheet as a template when adding a new one. 
 This can easily be done by supplying the template worksheet when adding the new worksheet:
 ```C#
 //To copy the entire worksheet just add the source worksheet as parameter 2 when adding the new worksheet.
