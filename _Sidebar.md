@@ -109,6 +109,7 @@
 ### VBA & Protection
 * [Encrypt and Protect your workbook](Encrypt-and-Protect-your-workbook)
 * [VBA](VBA)
+* [Digital Signatures(Digital-Signatures)
 ### [Branching strategy and CI](Branching-strategy-and-CI)
 ### [Roadmap](Roadmap)
 ### [License FAQ](https://epplussoftware.com/LicenseOverview/LicenseFAQ)
