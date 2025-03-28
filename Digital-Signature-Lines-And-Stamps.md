@@ -1,6 +1,6 @@
 ## Introduction
 
-In addition to [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) EPPlus also supports all types of digital signature lines that Excel supports. Including 'Signature Line Stamps'.
+In addition to [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) EPPlus, from version 8 and up, also supports all types of digital signature lines that Excel supports. Including 'Signature Line Stamps'.
 
 A digital signature line is a visual representation (in this case vml drawing) within a worksheet of a digital signature. These need not be signed immediately but can be signed by someone opening the file and double-clicking it.
 Once signed they may look like this for example:
