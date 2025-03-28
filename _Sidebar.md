@@ -98,6 +98,7 @@
    * [Built in Table styles](Built-in-Table-styles)
    * [Custom Table Styles](Custom-Table-Styles)
    * [Sorting tables](Sorting-Tables)
+   * [Working with DataRows](Tables-‐-working-with-DataRows)
 * [Pivot tables and pivot charts](Pivot-Tables)
    * [Filters and slicers](Pivot-Table-filters-and-slicers)
    * [Styling via pivot areas](Pivot-table-styling-via-Pivot-Areas)
