@@ -1,4 +1,4 @@
-### The following 455 functions are supported by EPPlus 7.3 when evaluating formulas:
+### The following 455 functions are supported by EPPlus 8.0 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|Prefix
 |:-----|:------------|------|-----:|
