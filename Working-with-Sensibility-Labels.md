@@ -294,3 +294,6 @@ using System.Collections.ObjectModel;
     }
 ```
 
+## See also
+- See our [sample project](https://github.com/EPPlusSoftware/EPPlus.Samples.SensibilityLabels).
+
