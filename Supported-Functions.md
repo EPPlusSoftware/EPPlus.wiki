@@ -1,4 +1,4 @@
-### The following 452 functions are supported by EPPlus 7.3 when evaluating formulas:
+### The following 455 functions are supported by EPPlus 7.3 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|Prefix
 |:-----|:------------|------|-----:|
@@ -207,6 +207,7 @@
 |**GETPIVOTDATA**|Returns the value of a pivot table data field.|7.2|
 |**HLOOKUP**|Looks up a supplied value in the first row of a table, and returns the corresponding value from another row|4|
 |**HSTACK**|Combines arrays horizontally into a single array.|7|_xlfn.
+|**IMAGE**|Inserts an image into cell via a https call|8|_xlfn.
 |**INDEX**|Returns a reference to a cell (or range of cells) for requested rows and columns within a supplied range|4|
 |**INDIRECT**|Returns a cell or range reference that is represented by a supplied text string|4|
 |**LOOKUP**|Searches for a specific value in one data vector, and returns a value from the corresponding position of a second data vector|4|
@@ -310,6 +311,7 @@
 |Function|Description|From EPPlus version|Prefix
 |:-----|:------------|------|-----:|
 |**AGGREGATE**|Performs a specified calculation (e.g. the sum, product, average, etc.) for a list or database, with the option to ignore hidden rows and error values|5.5|_xlfn.
+|**AREAS**|Returns the number of areas in a reference. An area is a range of contiguous cells or a single cell.|7.2.1|_xlfn.
 |**AVEDEV**|Returns the average of the absolute deviations of data points from their mean|5.5|
 |**AVERAGE**|Returns the Average of a list of supplied numbers|4|
 |**AVERAGEA**|Returns the Average of a list of supplied numbers, counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|4|
@@ -373,7 +375,7 @@
 |**LARGE**|Returns the Kth LARGEST value from a list of supplied numbers, for a given value K|4|
 |**LCM**|Returns the Least Common Multiple of two or more supplied numbers|5.1|
 |**LINEST**|The LINEST function calculates a regressional line that fits your data. It also calculates additional statistics.It can handle several x-variables and perform multiple regression analysis. For more details, see [this article](https://github.com/EPPlusSoftware/EPPlus/wiki/Regression-analysis-functions#linest).|7.2|
-|**LOGEST**|The LOGEST function calculates an exponential curve that best fits the input data. It can also provide multiple curves if there are multiple x-variables.For more details, see [this article](https://github.com/EPPlusSoftware/EPPlus/wiki/Regression-analysis-functions#logest).|7.2|
+|**LOGEST**|The LOGEST function calculates an exponential curve that best fits the input data. It can also provide multiple curves if there are multiple x-variables. For more details, see [this article](https://github.com/EPPlusSoftware/EPPlus/wiki/Regression-analysis-functions#logest).|7.2|
 |**LOGINV**|Returns the inverse of the lognormal cumulative distribution function of x, where ln(x) is normally distributed with parameters mean and standard_dev. If p = LOGNORMDIST(x,...) then LOGINV(p,...) = x. Use the lognormal distribution to analyze logarithmically transformed data.|7.2.1|_xlfn.
 |**LOGNORM.DIST**|Returns the lognormal distribution of x|7.0|_xlfn.
 |**LOGNORM.INV**|Returns the inverse of the lognormal cumulative distribution function|7.0|_xlfn.
@@ -427,13 +429,13 @@
 |**STDEVP**|Returns the standard deviation of a supplied set of values (which represent an entire population)|4|_xlfn.
 |**STDEVPA**|Returns the standard deviation of a supplied set of values (which represent an entire population), counting text and the logical value FALSE as the value 0 and counting the logical value TRUE as the value 1|5.5|
 |**STEYX**|Returns the standard error for each predicted y-value for each x-value in the regression.|7.0|
-|**T.DIST**|Returns the left-tailed Students t-distribution. The Students t-distribution is used for hypothesis testing with small samples.|7.0|_xlfn.
+|**T.DIST**|Returns the left-tailed Students t-distribution. The Students t-distribution is used for hypothesis testing with small samples.|7.2.1|_xlfn.
 |**T.DIST.2T**|Returns the two-tailed Students t-distribution. The Students t-distribution is used for hypothesis testing with small samples.|7.0|_xlfn.
 |**T.DIST.RT**|Returns the right-tailed Students t-distribution. The Students t-distribution is used for hypothesis testing with small samples.|7.0|_xlfn.
 |**T.INV**|Returns left tailed inverse of Students T-distribution|7.0|_xlfn.
 |**T.INV.2T**|Returns two tailed inverse of Students T-distribution|7.0|_xlfn.
 |**T.TEST**|Returns the probability for the Student's t-test. Can handle three types of t-tests: Paired, homoscedastic and heteroscedastic.|7.0|_xlfn.
-|**TDIST**|Returns the left-tailed Students t-distribution. The Students t-distribution is used for hypothesis testing with small samples.|7.2.1|_xlfn.
+|**TDIST**|Returns the left-tailed Students t-distribution. The Students t-distribution is used for hypothesis testing with small samples.|7.0|_xlfn.
 |**TREND**|Returns the y-values along a linear trend that fits the inputted data. If new_x's is given, it returns the y-valuesalong those x-values. Trend can also find the trend values for a model with multiple predictor variables. For more details, see [this article](https://github.com/EPPlusSoftware/EPPlus/wiki/Regression-analysis-functions#trend).|7.2|
 |**TRIMMEAN**|Returns the mean of the interior of a data set. TRIMMEAN calculates the mean taken by excluding a percentage of data points from the top and bottom tails of a data set. You can use this function when you wish to exclude outlying data from your analysis.|7.0|
 |**TTEST**|Returns the probability for the Student's t-test. Can handle three types of t-tests: Paired, homoscedastic and heteroscedastic.|7.0|_xlfn.
@@ -450,6 +452,7 @@
 ## Text
 |Function|Description|From EPPlus version|Prefix
 |:-----|:------------|------|-----:|
+|**ARRAYTOTEXT**|Returns an array of text values from any specified range. It passes text values unchanged, and converts non-text values to text|8|
 |**CHAR**|Returns the character that corresponds to a supplied numeric value|4|
 |**CLEAN**|Removes all non-printable characters from a supplied text string|5.0|
 |**CONCAT**|Joins together two or more text strings|5.0|_xlfn.
@@ -472,7 +475,7 @@
 |**SUBSTITUTE**|Substitutes all occurrences of a search text string, within an original text string, with the supplied replacement text|4|
 |**T**|Tests whether a supplied value is text and if so, returns the supplied text; If not, returns an empty text string.|4|
 |**TEXT**|Converts a supplied value into text, using a user-specified format|4|
-|**TEXTAFTER**|Get the text After delimiter|7.2|_xlfn.
+|**TEXTAFTER**|Get the text after delimiter|7.2|_xlfn.
 |**TEXTBEFORE**|Get the text before delimiter|7.2|_xlfn.
 |**TEXTJOIN**|Joins together two or more text strings, separated by a delimiter|5.2|_xlfn.
 |**TEXTSPLIT**|Splits a string into substrings|7.2|_xlfn.
