@@ -136,3 +136,26 @@ using (var package = new ExcelPackage())
     Console.WriteLine($"Width column 2 (SkiaSharpTextMeasurer): {width2}");
 }
 ```
+### Changing the Default Text Measurer
+For EPPlus 7, the text measurer varies depending on the runtime environment. The default text measurer for Windows is the `SystemDrawingTextMeasurer` class, while for Linux-based operating systems, it is the `GenericFontMetricsTextMeasurer `class.
+
+From EPPlus 8 onward, the `GenericFontMetricsTextMeasurer` is used across all environments. However, you can use the `SystemDrawingTextMeasurer` by referencing the EPPlus.System.Drawing NuGet package and setting the `PrimaryTextMeasurer` to an instance of this class.
+
+Example
+To change the text measurer, use the following approach:
+
+Use the `GenericFontMetricsTextMeasurer`
+```C#
+using(var p=new ExcelPackage())
+{
+    p.Settings.TextSettings.PrimaryTextMeasurer = p.Settings.TextSettings.GenericTextMeasurer;
+}
+```
+Use the `SystemDrawingTextMeasurer`  
+_(Requires adding a reference to the EPPlus.System.Drawing NuGet package from EPPlus 8 and later versions.)_
+```C#
+using(var p=new ExcelPackage())
+{
+   p.Settings.TextSettings.PrimaryTextMeasurer = new OfficeOpenXml.SystemDrawing.Text.SystemDrawingTextMeasurer();
+}
+```
