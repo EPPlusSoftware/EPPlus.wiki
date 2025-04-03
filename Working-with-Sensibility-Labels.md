@@ -6,7 +6,7 @@ This solution contains two projects:
 |Method|Description|
 |:-----|:------------|
 |EPPlus.Samples.SensibilityLabels.Integrated|This project integrates with EPPlus using the `ISensitivityLabelHandler` interface and the MIP SDK.  Requires EPPlus 8 or later.|
-|EPPlus.Samples.SensibilityLabels.External|This project uses the MIPS SDK with EPPlus without using an `ISensitivityLabelHandler`.  This sample can be used with versions prior to EPPlus 8.|
+|EPPlus.Samples.SensibilityLabels.External|This project uses the MIP SDK with EPPlus without using an `ISensitivityLabelHandler`.  This sample can be used with versions prior to EPPlus 8.|
 
 ### Getting started
 To use this sample, you will need to the following:
