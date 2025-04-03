@@ -112,6 +112,7 @@
 * [VBA](VBA)
 * [Digital Signatures](Digital-Signatures)
     * [Signature lines and stamps](Digital-Signature-Lines-And-Stamps)
+* [Working with Sensibility Labels](Working-with-Sensibility-Labels)
 ### [Branching strategy and CI](Branching-strategy-and-CI)
 ### [Roadmap](Roadmap)
 ### [License FAQ](https://epplussoftware.com/LicenseOverview/LicenseFAQ)
