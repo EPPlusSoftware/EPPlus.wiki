@@ -55,5 +55,33 @@ As demonstrated in the examples above you can insert various values by using sta
 ### Footers
 Works as headers (see above), but use `ExcelWorksheet.HeaderFooter.OddFooter` and `ExcelWorksheet.HeaderFooter.EvenFooter` instead.
 
+
+### Using the `ExcelHeaderFooterTextCollection`
+As of EPPlus 8.1 you can now handle HeaderFooter text as a list of objects with properties just like Rich text. This is an addition to the current system
+and is compatible with the current way you work with Headers and Footers in EPPlus.
+
+The HeaderFooter object in the worksheet now has 3 new properties, `LeftAligned`, `Centered` and `RightAligned`. Each contains a collection of `ExcelHeaderFooterTextItems` that contains the text and it's properties. You can also add or insert pictures, page numbers, dates and so on using the
+collection. 
+
+Example how to add a footer with text and page number:
+```C#
+worksheet.HeaderFooter.OddFooter.LeftAligned.AddText("Page: ");
+worksheet.HeaderFooter.OddFooter.LeftAligned.AddPageNumber();
+```
+
+Example how to change font and size:
+```C#
+var text = worksheet.HeaderFooter.OddHeader.RightAligned.AddText("My Document");
+text.FontSize = 24;
+text.FontName = "Arial";
+```
+
+Example how to insert a picture using a FileInfo:
+```C#
+FileInfo myPicture = new FileInfo("myPicture.png");
+var text = worksheet.HeaderFooter.OddHeader.RightAligned.AddPicture(myPicture);
+```
+
+
 ### See also
 - [Sample 1.1-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.cs>) and [sample 1.1-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/01-Workbook worksheet and ranges/01-Create a simple workbook/GettingStartedSample.vb>) has more examples on how to add headers/footers.
