@@ -32,6 +32,7 @@
    * [Threaded Comments](Threaded-Comments)
 * [Freeze and Split Panes](Freeze-and-Split-Panes)
 * [Header and Footer](Header-and-Footer)
+* [Hyperlinks](Hyperlinks)
 * [Autofit columns](Autofit-columns)
 * [Grouping and Ungrouping Rows and Columns](Grouping-and-Ungrouping-Rows-and-Columns)
 ### Styling
