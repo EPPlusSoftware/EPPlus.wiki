@@ -50,5 +50,5 @@ hyperLink.Font.Fill.Color = Color.Blue;
 
 ## See also
 More extensive examples are available in our sample projects:  
-[Sample 1.6](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/06-SalesReport with hyperlinks>) and [Sample 3.4](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/03-Styling/04-Create%20a%20file%20system%20report>) for **C#**  
+[Sample 1.6](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/06-Sales%20report%20with%20hyperlinks>) and [Sample 3.4](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/03-Styling/04-Create%20a%20file%20system%20report>) for **C#**  
 [Sample 1.6](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/06-SalesReport with hyperlinks>) and [Sample 3.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/03-Styling/04-Create file system report>) for **Visual Basic**
