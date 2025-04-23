@@ -17,11 +17,6 @@ To style the hyperlinks you can create the named style for the Hyperlinks.
 var namedStyle = package.Workbook.Styles.CreateNamedStyle("HyperLink");
 namedStyle.BuildInId = 8; //This is the id for the build in hyper link style.
 ```
-You can also add a style for followed hyperlinks:
-```C#
-var namedStyle = package.Workbook.Styles.CreateNamedStyle("Followed HyperLink");
-namedStyle.BuildInId 
-You can also add a style for followed hyperlinks:
 ```C#
 var namedStyle = package.Workbook.Styles.CreateNamedStyle("Followed HyperLink");
 namedStyle.BuildInId = 9; //This is the id for the build in followed hyper link style.
