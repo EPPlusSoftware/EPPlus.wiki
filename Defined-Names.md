@@ -1,4 +1,3 @@
-# Defined Names
 In EPPlus you can add defined names to workbooks and worksheets that contain a range, formula or a value. You can then use the name as a reference for that range, formula or value.
 In EPPlus 8.1 some new functions to make working with names more clearer was introduced.
 
