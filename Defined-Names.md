@@ -23,7 +23,7 @@ New overloads for Add.
 
 A new static property: `ExcelNamedRange.ValidateCellAddressInFormulas`.
 
-It's for validating formulas that contain references to cells. If a cell reference does not contain a worksheet, setting this to true will validate the and then change the cell so it reference the worksheet. Example `SUM(C2)` will be converted into `SUM('Sheet 1'!$C)`.
+It's for validating formulas that contain references to cells. If a cell reference does not contain a worksheet, setting this to true will validate the and then change the cell so it reference the worksheet. Example `SUM(C2)` will be converted into `SUM('Sheet 1'!$C$2)`.
 
 EPPlus 8.1 introduced some new methods for copying, moving and setting the value of a defined name.
 Using `SetValue(object value)`, `SetFormula(string formula)` or `SetRange(ExcelRangeBase range)` methods will clear the previous value that was contained. For example, if you have a formula stored in your name and change it to range, the formula will be deleted.
