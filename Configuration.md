@@ -104,6 +104,7 @@ Personal/noncommercial use:
 ```console
 > SETX EPPlusLicense "NonCommercialPersonal:<Your Name>"
 ```
+**Please note that the environment variable might be case-sensitive depending on your environment.**
 ### LicenseContext
 This property must be set before the `ExcelPackage` class is instantiated, if not a `LicenseException` will be thrown when a debugger is attached.
 #### 1. Via code
