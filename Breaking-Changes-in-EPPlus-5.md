@@ -32,7 +32,8 @@ Misspelled method `AddFormla` has been removed. Use `AddFormula`
 The `Theme` property on `ExcelColor` (used on cell styles) has changed datatype from string to the enum `eThemeSchemeColor`
 
 ### Drawing
-ExcelDrawings UriDrawing from public to internal
+ExcelDrawings UriDrawing from public to internal.  
+`ExcelShape.LineEnds` property has been replaced with `ExcelShape.HeadEnd` and `ExcelShape.TailEnd` properties
 
 ### Picture
 Pictures have changed the behavior as the oneCellAnchor tag is used instead of the twoCellAnchor tag with the editAs="oneCell".
