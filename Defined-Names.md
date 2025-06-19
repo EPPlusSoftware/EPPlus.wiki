@@ -31,7 +31,7 @@ Using `SetValue(object value)`, `SetFormula(string formula)` or `SetRange(ExcelR
 To get values from a name there are several ways depending on what is stored in the defined name.
 If the defined name is a range you can treat the defined name object as a range and use the same methods to get data as you would any other range.
 If the defined name contains a formula you can use the `GetFormula()` method, `Formula` propery.
-If the define name contains anything that is not a formula or a range you can use `GetValue()` method, `Value` property or `Text` property.
+If the define name contains anything that is not a formula or a range you can use `GetValue()` method, `Value` property or `Text` property. Using the wrong Get method or property may result in null value getting returned.
 
 Copy will copy the defined name to the specified workbook or worksheet.
 
