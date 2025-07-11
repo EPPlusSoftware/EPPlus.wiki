@@ -13,7 +13,7 @@ Note that this is done differently depending on which major version of EPPlus yo
 ### EPPlus 8 and above - Set the `ExcelPackage.License` property
 Use this property for licensing configuration from version 8 and up.
 
-This property must be set before the `ExcelPackage` class is instantiated, if not a `LicenseNotSetException` will be thrown when a debugger is attached.
+This property must be set before the `ExcelPackage` class is instantiated, if not a `LicenseNotSetException` will be thrown. Note that EPPlus only validates if the license is expired when a debugger is attached.
 
 Note that the string `<Your license key>` in the examples below should be replaced by your license key.
 #### 1. Via code
