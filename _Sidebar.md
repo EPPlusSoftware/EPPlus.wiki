@@ -37,6 +37,7 @@
 * [Grouping and Ungrouping Rows and Columns](Grouping-and-Ungrouping-Rows-and-Columns)
 ### Styling
 * [Formatting and styling](Formatting-and-styling)
+* [The ExcelRange.Text property](https://github.com/EPPlusSoftware/EPPlus/wiki/The-ExcelRange.Text-property)
 * [Conditional formatting](Conditional-formatting)
    * [Color Scale example](Three-color-scale-example)
    * [Icon Set example](Three-Icon-Set-example)
