@@ -29,7 +29,7 @@ This differs from in Excel where freezing the top-left visible cell creates pane
 
 _Result of freezing A1 in Excel with a small window size causing 10x10 visible cells_
 
-_Please note that freeze panes with F6 selected would achieve the same result_
+_Please note that freeze panes with F6 selected would in this case achieve the same result_
 
 As Epplus has no UI we cannot implement it to do the same as there is no UI window, we have no window-size to refer to.
 Epplus can however achieve the same result as in the above image by
