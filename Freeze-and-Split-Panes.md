@@ -16,6 +16,24 @@ ws.View.FreezePanes(2, 1);
 This example will freeze the panes above and to the left of cell A2 in the worksheet, in this case freezing row one.
 
 ![FreezePanes](Images/FreezePanes.PNG)
+
+#### About FreezePanes(1,1)
+
+In Epplus setting the top-left cell, e.g. via
+`ws.View.FreezePanes(1,1)`
+Clears the freeze panes from the sheet.
+
+This differs from in Excel where freezing the top-left visible cell creates panes dividing the Excel program window into 4 equal panes.
+<img width="689" height="493" alt="image" src="https://github.com/user-attachments/assets/4b1065ac-3294-4ee5-9b8e-d1adc733cb85" />
+
+_Result of freezing A1 in Excel with a small window size causing 10x10 visible cells_
+
+_Please note that freeze panes with F6 selected would achieve the same result_
+
+As Epplus has no UI we cannot implement it to do the same as there is no UI window, we have no window-size to refer to.
+Epplus can however achieve the same result as in the above image by
+`ws.View.FreezePanes(6,6)`
+
 ## Split panes
 You can also split the spreadsheet window in two or four panes that are scrollable and resizable. 
 EPPlus can to this by using the `worksheet.View.SplitPanes` or `worksheet.View.SplitPanesPixel` methods.
