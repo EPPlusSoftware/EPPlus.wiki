@@ -24,6 +24,7 @@ In Epplus setting the top-left cell, e.g. via
 Clears the freeze panes from the sheet.
 
 This differs from in Excel where freezing the top-left visible cell creates panes dividing the Excel program window into 4 equal panes.
+
 <img width="689" height="493" alt="image" src="https://github.com/user-attachments/assets/4b1065ac-3294-4ee5-9b8e-d1adc733cb85" />
 
 _Result of freezing A1 in Excel with a small window size causing 10x10 visible cells_
