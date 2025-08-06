@@ -33,7 +33,8 @@ _Please note that freeze panes with F6 selected would in this case achieve the s
 
 As Epplus has no UI window, we have no window-size or visible cells to refer to. Therefore Epplus instead calls 
 `ws.View.UnfreezePanes()`
-Epplus can however achieve the same result as in the above image by
+
+Epplus can however achieve the same result as in the above image in this case by
 `ws.View.FreezePanes(6,6)`
 
 ## Split panes
