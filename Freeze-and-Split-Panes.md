@@ -32,7 +32,7 @@ _Result of freezing A1 in Excel with a small window size causing 10x10 visible c
 _Please note that freeze panes with F6 selected would in this case achieve the same result_
 
 As Epplus has no UI window, we have no window-size or visible cells to refer to. Therefore Epplus instead calls 
-`ws.View.UnfreezePanes()`
+`ws.View.UnfreezePanes()` instead.
 
 Epplus can however achieve the same result as in the above image in this case by
 `ws.View.FreezePanes(6,6)`
