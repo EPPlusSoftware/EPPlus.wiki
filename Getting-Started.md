@@ -55,10 +55,12 @@ ExcelPackage.License.SetNonCommercialPersonal("<My Name>"); //This will also set
 ```
 #### 3. Via app.config
 ```xml
-<appSettings>
-    <!-- For noncommerical and personal use, replace the value with the corresponding values from the example above -->
-    <add key="EPPlus:ExcelPackage:License" value="Commercial,<Your license key>" />
-</appSettings>
+<configuration>
+    <appSettings>
+        <!-- For noncommerical and personal use, replace the value with the corresponding values from the example above -->
+        <add key="EPPlus:ExcelPackage:License" value="Commercial,<Your license key>" />
+    </appSettings>
+</configuration>
 ```
 #### 4. Set the Environment variable 'EPPlusLicense'
 Commerical use:
