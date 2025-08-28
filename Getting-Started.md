@@ -109,9 +109,11 @@ ExcelPackage.LicenseContext = LicenseContext.NonCommercial;
 #### 3. Via app/web.config
 For environments where `System.Configuration.ConfigurationManager.Appsettings` is supported.
 ```xml
-<appSettings>
-    <add key="EPPlus:ExcelPackage.LicenseContext" value="NonCommercial" />
-</appSettings>
+<configuration>
+    <appSettings>
+        <add key="EPPlus:ExcelPackage.LicenseContext" value="NonCommercial" />
+    </appSettings>
+</configuration>
 ```
 #### 4. Via environment variable EPPlusLicenseContext
 Set this variable to either NonCommercial or Commercial. The variable should be set on user- or process-level.
