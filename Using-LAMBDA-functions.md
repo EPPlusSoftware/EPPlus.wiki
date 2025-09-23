@@ -29,10 +29,10 @@ EPPlus’ calculation engine supports advanced scenarios with LAMBDA, enabling y
 **Recursion** – a LAMBDA can call itself, allowing you to implement classic algorithms directly in Excel.
 ```csharp
 // Recursive factorial using LET + LAMBDA
-ws.Names.AddFormula("Factorial2",
-    "LAMBDA(input, LET(n, input, IF(n = 0, 1, n * Sheet1!Factorial2(n - 1))))");
+ws.Names.AddFormula("Factorial",
+    "LAMBDA(input, LET(n, input, IF(n = 0, 1, n * Sheet1!Factorial(n - 1))))");
 
-ws.Cells["A1"].Formula = "Factorial2(4)";
+ws.Cells["A1"].Formula = "Factorial(4)";
 ws.Calculate();
 // Result: 24
 ```
