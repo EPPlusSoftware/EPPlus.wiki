@@ -13,7 +13,7 @@ var v = sheet.Cells["A1"].Value; // v is 4
 ```
 
 ### Eta Reduced Lambda
-From version 8.2, EPPlus supports Eta Reduced Lambda expressions. In Excel formula notation, this means you can pass a function directly as an argument to higher‑order functions like MAP, REDUCE, or SCAN, instead of wrapping it in a full LAMBDA. To make this work in EPPlus, you must prefix the function with the special _xleta attribute. This tells the calculation engine that the function is being used as a lambda reference rather than a direct call.
+From version 8.2, EPPlus supports Eta Reduced Lambda expressions. In Excel formula notation, this means you can pass a function directly as an argument to higher‑order functions like MAP, REDUCE, or SCAN, instead of wrapping it in a full LAMBDA. To make this work in EPPlus, you must prefix the function with the special `_xleta` attribute. This tells the calculation engine that the function is being used as a lambda reference rather than a direct call.
 
 ```csharp
 // Using full LAMBDA
