@@ -74,6 +74,7 @@
    * [Supported Functions](Supported-Functions)
    * [Dynamic array formulas](Dynamic-arrayformulas)
    * [Legacy array formulas](Legacy-arrayformulas)
+   * [Lambda functions](Using-LAMBDA-functions)
    * [Regression analysis functions](Regression-analysis-functions)
    * [Custom functions for calculations](Custom-Functions-For-Calculations)
    * [Function prefixes](Function-prefixes)
