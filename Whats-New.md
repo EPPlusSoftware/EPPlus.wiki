@@ -1,12 +1,13 @@
 # What is new in EPPlus version 5+
 For more details see our feature page at our web site, https://www.epplussoftware.com/en/Developers/Features
 ## Formula calculation supporting array formulas
+* [Support for 8 LAMBDA style functions](https://github.com/EPPlusSoftware/EPPlus/wiki/Using-LAMBDA-functions)
 * [Dynamic array formulas](Dynamic-arrayformulas)
 * [Legacy array formulas](Legacy-arrayformulas)
 * Implicit intersection
 * Intersect operator.
 * Better support for colon operator with functions.
-* 272 new [functions](Supported-Functions) since EPPlus 4.
+* 307 new [functions](Supported-Functions) since EPPlus 4.
 ## VBA Signatures
 * [Newer VBA signatures](VBA#sign-your-vba-code), EPPlus now supports the Legacy, Agile and V3 signatures.
 * Possibility to set the Hash Algorithm - MD5, SHA1, SHA256, SHA384 or SHA512.
@@ -80,6 +81,7 @@ For more details see our feature page at our web site, https://www.epplussoftwar
   * New typed `Series` collection to more easily access chart specific typed series.
   * Errorbars, High-Low lines, Drop lines and Up/Down bars
   * New `As` property to the Drawing, ConditionalFormatting and Datavalidation objects for easier type cast. For example `var sunburstChart = worksheet.Drawings[0].As.Chart.SunburstChart;` or `var listDv = sheet.DataValidations.First().As.ListValidation;`
+  *Support for adding Shapes and Pictures inside the chart.
 ## Ignore Errors
 * Support for ignoring errors on cell ranges
 ## Threaded Comments
@@ -94,7 +96,7 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 * [Legacy array formulas](Legacy-arrayformulas)
 * Improved functionality for [circular references](Circular-references)
 * More Excel compatible handling of floatnumbers/rounding, see [this wiki page](Formula-Calculation#floating-point-precision)
-* 272 new functions: See full list [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Supported-Functions)
+* 307 new functions: See full list [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Supported-Functions)
 ## Form controls
 * See [this wiki page](Form-Controls)
 ## Creating custom named table styles
