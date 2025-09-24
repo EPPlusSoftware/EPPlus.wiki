@@ -1,4 +1,4 @@
-### The following 455 functions are supported by EPPlus 8.0 when evaluating formulas:
+### The following 463 functions are supported by EPPlus 8.2 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|Prefix
 |:-----|:------------|------|-----:|
@@ -178,16 +178,24 @@
 |Function|Description|From EPPlus version|Prefix
 |:-----|:------------|------|-----:|
 |**AND**|Tests a number of user-defined conditions and returns TRUE if ALL of the conditions evaluate to TRUE, or FALSE otherwise|4|
+|**BYCOL**|Applies a LAMBDA to each column and returns an array of the results. For example, if the original array is 3 columns by 2 rows, the returned array is 3 columns by 1 row.|8.2|_xlfn.
+|**BYROW**|Applies a LAMBDA to each row and returns an array of the results. For example, if the original array is 3 columns by 2 rows, the returned array is 1 column by 2 rows.|8.2|_xlfn.
 |**FALSE**|Returns the logical value FALSE|4|
 |**IF**|Tests a user-defined condition and returns one result if the condition is TRUE, and another result if the condition is FALSE|4|
 |**IFERROR**|Tests if an initial supplied value (or expression) returns an error, and if so, returns a supplied value; Otherwise the function returns the initial value.|4|
 |**IFNA**|Tests if an expression returns the #N/A error and if so, returns an alternative specified value; Otherwise the function returns the value of the supplied expression. |4|_xlfn.
 |**IFS**|Returns the largest numeric value that meets one or more criteria in a range of values|5.0|_xlfn.
+|**ISOMITTED**|Applies a LAMBDA to each column and returns an array of the results. For example, if the original array is 3 columns by 2 rows, the returned array is 3 columns by 1 row.|8.2|_xlfn.
+|**LAMBDA**|Create custom, reusable functions and call them by a friendly name|8.2|_xlfn.
 |**LET**|Assigns names to calculation results, allowing storing intermediate calculations, values, or defining names inside a formula|7.2|_xlfn.
+|**MAKEARRAY**|Returns a calculated array of a specified row and column size, by applying a LAMBDA|8.2|_xlfn.
+|**MAP**|Returns an array formed by mapping each value in the array(s) to a new value by applying a LAMBDA to create a new value.|8.1|_xlfn.
 |**MAXIFS**|Returns the largest numeric value that meets one or more criteria in a range of values.|5.3|_xlfn.
 |**MINIFS**|Returns the smallest numeric value that meets one or more criteria in a range of values.|5.3|_xlfn.
 |**NOT**|Returns a logical value that is the opposite of a user supplied logical value or expression (i.e.returns FALSE is the supplied argument is TRUE and returns TRUE if the supplied argument is FALSE)|4|
 |**OR**|Returns the logical value FALSE|4|
+|**REDUCE**|Reduces an array to an accumulated value by applying a LAMBDA to each value and returning the total value in the accumulator. |8.2|_xlfn.
+|**SCAN**|Scans an array by applying a LAMBDA to each value and returns an array that has each intermediate value.|8.2|_xlfn.
 |**SWITCH**|Compares a number of supplied values to a supplied test expression and returns a result corresponding to the first value that matches the test expression. |5.0|_xlfn.
 |**TRUE**|Returns the logical value TRUE|4|
 |**XOR**|Returns a logical Exclusive Or of all arguments|5.5|_xlfn.
