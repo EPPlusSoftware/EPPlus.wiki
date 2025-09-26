@@ -40,7 +40,7 @@ ExcelPackage.License.SetNonCommercialPersonal("<My Name>"); //This will also set
 {
     "EPPlus": {
         "ExcelPackage": {
-            "LicenseContext": "NonCommercialOrganization:<The noncommercial organization>" //Please provide the name of the noncommercial organization you represent.
+            "License": "NonCommercialOrganization:<The noncommercial organization>" //Please provide the name of the noncommercial organization you represent.
         }
     }
 }
@@ -48,7 +48,7 @@ ExcelPackage.License.SetNonCommercialPersonal("<My Name>"); //This will also set
 {
     "EPPlus": {
         "ExcelPackage": {
-            "LicenseContext": "NonCommercialPersonal:<Your Name>"     //Please provide your name.
+            "License": "NonCommercialPersonal:<Your Name>"     //Please provide your name.
         }
     }
 }
