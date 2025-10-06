@@ -105,6 +105,7 @@ Here is a [good article](https://learn.microsoft.com/en-us/office/troubleshoot/e
 - [Referencing tables in formulas](Referencing-tables-in-formulas)
 - [Dynamic array formulas](Dynamic-arrayformulas)
 - [Legacy array formulas](Legacy-arrayformulas)
+- [Using LAMBDA functions](Using-LAMBDA-functions)
 - [Supported functions](Supported-Functions)
 - [Regression analysis functions](Regression-analysis-functions)
 - [Custom functions for calculations](Custom-Functions-For-Calculations)
