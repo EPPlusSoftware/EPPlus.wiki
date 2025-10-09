@@ -77,6 +77,9 @@ chart.SetSize(800, 600);
 //Add one serie. 
 var serie = chart.Series.Add(Worksheet.Cells["A1:A4"],Worksheet.Cells["B1:B4"]);
 ```
+
+For more details on charts, see our [Charts wiki page](Charts).
+
 ## How can I add a series with a different chart type to my chart?
 Here's how you do...
 ```C#
@@ -86,6 +89,7 @@ var serie1= chart.Series.Add(Worksheet.Cells["B1:B4"],Worksheet.Cells["A1:A4"]);
 var chartType2 = chart.PlotArea.ChartTypes.AddBarChart(eBarChartType.ColumnClustered);
 var serie2 = chartType2.Series.Add(Worksheet.Cells["C1:C4"],Worksheet.Cells["A1:A4"]);
 ```
+
 ## How do I add a secondary axis to my chart?
 If you want to have a secondary axis on your chart you have to add a new charttype to the chart. 
 Something like this...
