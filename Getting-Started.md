@@ -42,6 +42,9 @@ IConfiguration config = builder.Build();
 
 // EPPlus will now try to read the license information via the supplied IConfiguration.
 var package = new ExcelPackage(config);
+// or...
+ExcelPackage.Configure(x => x.Configuration = config);
+var package = new ExcelPackage();
 ```
 #### Appsettings examples
 ```jsonc
