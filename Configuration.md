@@ -9,6 +9,7 @@ This can be done via configuration files, environment variables or via code.**
 |[`LicenseContext`](#licensecontext) |No default value, must be set.| **_N.B. This property is obsolete from version 8 and above._**  Indicates if EPPlus is used in a commercial or noncommercial context. Value must either be `Commercial` or `NonCommercial`|x|x|x|
 |`JsonConfigBasePath`|Current directory of the hosting app|Path to the folder where the json config file is located.|||x|
 |`JsonConfigFileName`|appsettings.json|File name of the json config file.|||x|
+|`Configuration`|null|A `Microsoft.Extensions.Configuration.IConfiguration` instance that will be used by EPPlus to read license information||||
 |`SuppressInitializationExceptions`|false|The default behaviour of EPPlus is that Exceptions occurring during intialization (in the `ExcelPackage` constructor) are not caught by EPPlus. If this variable is set to true, these Exceptions will be caught and logged (unless they are catastrophic). If this value is true logged errors will be available in the `ExcelPackage.InitializationErrors` property.|||x|
 |[`IsWorksheets1Based`](#isworksheets1based)|false|Controls whether the worksheets collection of the `ExcelWorkbook` class is 1 based or not. Use for backward compatibility reasons only!|x||x|
 |`PrecisionAndRoundingStrategy`|`Excel` (v7 and up) `DotNet` (v6 and below)|Used in calculation, see [this wiki page](https://github.com/EPPlusSoftware/EPPlus/wiki/Formula-Calculation#floating-point-precision) for more details|x||x|
