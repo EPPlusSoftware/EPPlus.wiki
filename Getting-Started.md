@@ -28,7 +28,7 @@ ExcelPackage.License.SetNonCommercialPersonal("<My Name>"); //This will also set
 ```
 #### 2. Via appSettings.json
 ##### Config file
-Up until version 8.2.0 EPPlus assumes that the name of the config file is `appSettings.json` and that the file is located in the current folder of the application. You can change the name of the config file via the [`ExcelPackage.Configure`](Configuration) method.
+Up until version 8.2.0 EPPlus assumes that the name of the config file is `appSettings.json` and that the file is located in the current folder of the application. You can change the name and location of the config file via the [`ExcelPackage.Configure`](Configuration) method.
 
 From version 8.2.1 you can provide an `IConfiguration` instance from the hosting application, either via many of the constructors or via the [`ExcelPackage.Configure`](Configuration).
 
