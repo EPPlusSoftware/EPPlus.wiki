@@ -27,6 +27,8 @@ ExcelPackage.License.SetNonCommercialOrganization("<My Noncommercial organizatio
 ExcelPackage.License.SetNonCommercialPersonal("<My Name>"); //This will also set the Author property to the name provided in the argument.
 ```
 #### 2. Via appSettings.json
+### Config file
+Up until version 8.2.0 EPPlus assumes that the name of the config file is `appSettings.json` and that the file is located in the current folder of the application. You can change the name of the config file via the `ExcelPackage.Configure` method.
 ```jsonc
 // Commercial use
 {
