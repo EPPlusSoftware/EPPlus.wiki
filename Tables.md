@@ -82,6 +82,7 @@ sheet.Cells[newRowIx, 3].Formula = $"B{newRowIx} * 0.25";
 sheet.Cells[newRowIx, 4].Formula = $"B{newRowIx} + C{newRowIx}";
 rowRange.Style.Numberformat.Format = "€#,##0.00";
 ```
+From version 8 you can use [DataRows](Tables-‐-working-with-DataRows) property to modify the rows of a table.
 ## Export the table data to a DataTable
 You can export the data in the table range to a `System.Data.DataTable`. See the [ToDataTable](ToDataTable) method to explore the possibilities. 
 
@@ -108,5 +109,7 @@ See [this wiki page](Referencing-tables-in-formulas).
 
 ## See also
 See [Table-filters-and-slicers](Table-filters-and-slicers) for more advanced usage and [Built in Table styles](Built-in-Table-styles)/[custom table styles](Custom-Table-Styles) to explore the table styles.
+
+See [Working with DataRows](Tables-‐-working-with-DataRows) (introduced in EPPlus 8) for an easier way of modifying the rows of a table.
 
 See sample 4.1, 7.1 and 7.3 in the sample project [Sample-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp) or [Sample-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB).
