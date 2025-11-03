@@ -92,5 +92,32 @@ The following functions exposed as members of the `worksheet.DataValidations` pr
 ### Performance
 Due to how Data validations are implemented in Excel/Office Open Xml it is always better to use a shared range rather than adding the validations on each row. For example: if you have 50 000 cells and wants to add a data validation on each one of them try - if feasible - to define a common validation for the cells (i.e. Worksheet.AddListValidation("C1:C50000")) rather than setting them per row.
 
+### The Validate() Method
+The design-intent of the .Validate() method is not to Enforce the rule but rather to ensure that the Configuration or "State" of the Validation is correct and to avoid corrupt workbooks,
+
+I.e. A Decimal Validation with the operator "Between" has a value in Formula1 but not in Formula2
+Image
+
+<img width="387" height="319" alt="Image" src="https://github.com/user-attachments/assets/0b7e7ee0-6d33-44d1-83b9-929dafbfb1b0" />
+
+This is an Invalid configuration for the dataValidation. There is no way to enforce this rule for a spreadsheet application like Excel because it's not possible to have a value between 1 and "blank". Excel therefore does not allow the data validation to be created.
+
+Validate() is meant to catch these kinds of impossible statements as it could lead to corrupt workbooks.
+
+### Why Do We Not Support Enforcing
+"Enforcing" AKA "Throwing an exception if a user of the API tries to set a value that break a data validation" is not Supported.
+Currently Epplus does not Enforce data validation rules. There's two main reasons:
+1. Data Validation in Excel is a UI operation. As an API we do not have a UI. and as such can Configure the xml the UI uses but we do not directly implement UI logic.
+
+2. Performance. To check all Data Validations and Enforce their rules each time a value is set within their range becomes a huge performance drain. Furthermore if the value was set before the datavalidation was applied it is allowed to exist in excel. Which would require the API to track dirty and clean cells. This in worst-case might double the performance cost.
+
+The idea is that Data Validation is a UI-tool to stop an End-User from applying certain values in certain cases.
+A developer configures the UI-tool(data-validation) using the library. The end-application, reading the xml-file then has the responsibility of Enforcing the configured rule.
+
+It is likely easier to set some kind of restriction in your own application Before you set a value. 
+
+While not recommended,
+Should you wish to implement your own enforcing rules you may have use of the [Workbook.FormulaParserManager](https://github.com/EPPlusSoftware/EPPlus/wiki/Formula-Calculation#trouble-shootinglogging). Since a Data Validation CAN contain some extremely advanced Excel formulas (though they are often simple addresses) that way you can Calculate() the formulas on the data validations.
+
 ### See also
 - [Sample 4.1-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/04-Filters and validations/01-Data validation>) or [sample 4.1-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/04-Filters and validations/01-Data validation>)
