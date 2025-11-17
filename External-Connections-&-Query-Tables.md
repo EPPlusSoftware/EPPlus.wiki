@@ -55,7 +55,7 @@ For legacy types of connection the query table must be added directly to a works
 var qt = ws.QueryTables.Add(ws.Cells["A1:G5"], "MyQuertyTable", c);
 ```
 ### Using a connection as source for a pivot table.
-You can also use a connection as source for a pivot table. Please not the using connection as source for a pivot table depends on Excel to execute the source. EPPlus will not calculate pivot tables connected to an external source.
+You can also use a connection as source for a pivot table. Please note that using a connection as source for a pivot table depends on Excel to execute the source. EPPlus will not calculate pivot tables connected to an external source.
 To add a pivot table using a connection as source:
 ```C#
 var ws = package.Workbook.Worksheets.Add("PivotTableWithConnection");
