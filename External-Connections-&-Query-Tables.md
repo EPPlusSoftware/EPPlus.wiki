@@ -1,4 +1,4 @@
-EPPlus from version 8.3 supports adding, modifying and removing external connections. EPPlus supports adding most types of connections including Text, Database, OLAP, Web and Power Query connections. Connections can be connected to Query Tables or as Pivot Table Sources. Please note that EPPlus do not execute the queries and depends on the Spreadsheet program to do so.
+**EPPlus from version 8.3 supports adding, modifying and removing external connections. EPPlus supports adding most types of connections including Text, Database, OLAP, Web and Power Query connections. Connections can be connected to Query Tables or as Pivot Table Sources. Please note that EPPlus do not execute the queries and depends on the Spreadsheet program to do so.**
 
 ### Adding a connection.
 To add a connection to a workbook you use the `Connections.Add` method.  
@@ -31,4 +31,26 @@ var dbConn = p.Workbook.Connections.AddPowerQuery("PowerQueryTextConnection", co
 //The table in the Select command should be the power query object.
 dbConn.DatabaseProperties.Command = "SELECT * FROM [Table 2]";
 ```
-Power query formulas are stored separately in the `PowerQuerySettings.Formulas` property of the Workbook object. These setting contain additional settings for the powershell connection like permissions and meta data. Power Query settings are stored in the CustomXml under the DataMashup namespace as a base 64 encoded string inside the package.
+Power query formulas are stored separately in the `PowerQuerySettings.Formulas` property of the Workbook object. These setting contain additional settings for the power query connection like permissions and meta data. Power Query settings are stored separately in the CustomXml under the "DataMashup" namespace as a base 64 encoded string inside the package.
+
+### Adding a query table
+A query table is a range or a table connected to a connection. Modern connections like Power query and database connections uses a table object as output for the data. Older types of connections, like legacy Text and Web connection uses a query table connected to a worksheet range. 
+To add a query table connected to a Table object using the power query connection created above:
+```C#
+ var ws = p.Workbook.Worksheets.Add("PowerQueryText");
+ //Add a query table with seven columns. As EPPlus does not execute connections/queries, the columns must be specified in the last string array parameter and must match the query output.
+ var tbl = ws.Tables.AddQueryTable(ws.Cells["A1:G2"], "Table_2", dbConn, ["Period", "Europe", "Africa", "Asia", "North America", "South America", "Austraila"]);
+ tbl.TableStyle = OfficeOpenXml.Table.TableStyles.Dark3;
+
+//EPPlus do not execute connection querys, so we refresh the query when the workbook is loaded.
+tbl.QueryTable.RefreshOnLoad = true;
+
+//Styling for a table column can be set via the DataStyle property like this:
+tbl.Columns[0].DataStyle.NumberFormat.Format = "yyyy-MM";
+
+```
+For legacy types of connection the query table must be added directly to a worksheet range.
+```C#
+//Legacy text connections must be add directly to the worksheet, as it is not supported using tables.
+var qt = ws.QueryTables.Add(ws.Cells["A1:G5"], "MyQuertyTable", c);
+```
