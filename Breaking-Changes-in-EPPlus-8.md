@@ -64,3 +64,7 @@
 - `ExcelSparklineColor.Tint` from `decimal` to `double`.
 - `ExcelColorXml.Tint` from `decimal` to `double`.
 - `ExcelColor.Tint` from `decimal` to `double`.
+### 8.0.2
+* Removed base class from ExcelVmlDrawingPosition and with that the Load, UpdateXml methods and the RowOff and ColOff properties as they were duplicates.
+### 8.3.0
+* EPPlus will now throw a `ObjectDisposedException` when a rich text object has been disposed.
