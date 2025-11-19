@@ -1,22 +1,31 @@
 **EPPlus from version 8.3 supports adding, modifying and removing external connections. EPPlus supports adding most types of connections including Text, Database, OLAP, Web and Power Query connections. Connections can be connected to Query Tables or as Pivot Table Sources. Please note that EPPlus do not execute the queries and depends on the Spreadsheet program to do so.**
 
+
 ### Adding a connection.
+The connections object has five functions to add different connections.
+|Function|Description|
+|:-----|:------------|
+|**AddPowerQuery**|Adds a connection using power query. This requires a connection string using the Microsoft.Mashup.OleDb.1 provider and a M-Formula to describe the data source.|
+|**AddDatabase**|Adds a connection using a connection string. For example an OLEDB or ODBC connection.|
+|**AddOlap**|Adds a connection to an OLAP data source.|
+|**AddWeb**|Adds a web query connection. This type of connection is considered legacy in Excel.|
+|**AddText**|Adds a connection to a text file. This type of connection is considered legacy in Excel.|
+### Adding a database conection.
 To add a connection to a workbook you use one of the Add prefixed methods. 
-Below we add an OLEDB connection, using the AddDatabase method. Use this method to add OleDB or ODBC connection and other database releated connections. 
+Below we add an OLEDB connection, using the `AddDatabase` method. Use this method to add OLEDB or ODBC connection and other database related connections. 
 ```C#
 var connectionString = $"provider=Microsoft.ACE.OLEDB.12.0;data source=C:\\MyCsvFolder\\;extended properties=\"text;HDR=Yes;FMT=Delimited\"";
 var c = p.Workbook.Connections.AddDatabase("OleDbConnection1", connectionString);
 c.DatabaseProperties.CommandType = eCommandType.SqlStatement;
-c.DatabaseProperties.Command = "select * from [Sample9-1.txt]";
+c.DatabaseProperties.Command = "select * from [Sample9-1.txt]";  //Use the file name as the table.
 ```
-
 ### Adding a Power Query connection.
 EPPlus 8.3 also supports adding power query connections.  
-A power query connection is an OLEDB connection that decribes the query using a M formula.
+A power query connection is an OLEDB connection that describes the query using a M-formula.
 Excel uses power query for most of its query created in the data wizards.  
 
 ```C#
-// Setup the connectionstring for power query. It uses the Microsoft.Mashup.OleDb.1 provider.  
+// Setup the connection string for power query. It uses the Microsoft.Mashup.OleDb.1 provider.  
 // The Location property should contain the object in the M-formula.  
 var connectionString = "Provider=Microsoft.Mashup.OleDb.1;Data Source=$Workbook$;Location=\"Table 2\";Extended Properties=\"\"";
 
