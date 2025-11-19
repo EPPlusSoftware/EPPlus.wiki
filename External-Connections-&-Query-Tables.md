@@ -1,4 +1,4 @@
-**EPPlus from version 8.3 supports adding, modifying and removing external connections. EPPlus supports adding most types of connections including Text, Database, OLAP, Web and Power Query connections. Connections can be connected to Query Tables or as Pivot Table Sources. Please note that EPPlus do not execute the queries and depends on the Spreadsheet program to do so.**
+**EPPlus from version 8.3 supports adding, modifying and removing external connections. EPPlus supports adding most types of connections including Text, Database, OLAP, Web and Power Query connections. Connections can be used by Query Tables or as sources for Pivot Tables. Please note that EPPlus does not execute the queries; it relies on the spreadsheet application (e.g., Excel) to do so.**
 
 
 ### Adding a connection.
@@ -10,7 +10,7 @@ The connections object has five functions to add different connections.
 |**AddOlap**|Adds a connection to an OLAP data source.|
 |**AddWeb**|Adds a web query connection. This type of connection is considered legacy in Excel.|
 |**AddText**|Adds a connection to a text file. This type of connection is considered legacy in Excel.|
-### Adding a database conection.
+### Adding a database connection.
 To add a connection to a workbook you use one of the Add prefixed methods. 
 Below we add an OLEDB connection, using the `AddDatabase` method. Use this method to add OLEDB or ODBC connection and other database related connections. 
 ```C#
@@ -33,8 +33,8 @@ var csvFile = FileUtil.GetFileInfo("09-Connections and QueryTables", "Sample9-1.
 //The M formula. EPPlus do not validate this formula, so make sure you set it up correctly.  
 //A good way of getting your formulas is to create the query in Excel and then open the file with EPPlus 
 //to extract the formula from the Workbook.PowerQuerySettings.Formulas property or getting it from the advanced Power Query editor in Excel. Using the power query advanced editor will require you to add the declaration ( shared #\"yourTableName\" = ...).
-//Please note that the M-Formulas supplied to The AddPowerQuery method should not contain the Section1 declaration.
-var mFormula = "shared #\"Table 2\" = let\r\n    Source = Csv.Document(File.Contents(\"" + csvFile + "\"),[Delimiter=\",\", Columns=7, QuoteStyle=QuoteStyle.None]),\r\n    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),\r\n    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"Period\", type date}, {\"Europe\", type number}, {\"Africa\", type number}, {\"Asia\", type number}, {\"North America\", type number}, {\"South America\", type number}, {\"Austraila\", type number}}, \"en-US\")\r\nin\r\n    #\"Changed Type\";";
+//Please note that the M-Formula supplied to the AddPowerQuery method should not contain the Section1 declaration.
+var mFormula = "shared #\"Table 2\" = let\r\n    Source = Csv.Document(File.Contents(\"" + csvFile + "\"),[Delimiter=\",\", Columns=7, QuoteStyle=QuoteStyle.None]),\r\n    #\"Promoted Headers\" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),\r\n    #\"Changed Type\" = Table.TransformColumnTypes(#\"Promoted Headers\",{{\"Period\", type date}, {\"Europe\", type number}, {\"Africa\", type number}, {\"Asia\", type number}, {\"North America\", type number}, {\"South America\", type number}, {\"Australia\", type number}}, \"en-US\")\r\nin\r\n    #\"Changed Type\";";
 
 var dbConn = p.Workbook.Connections.AddPowerQuery("PowerQueryTextConnection", connectionString, mFormula);
 //The table in the Select command should be the power query object.
@@ -51,7 +51,7 @@ To add a query table connected to a Table object using the power query connectio
  var tbl = ws.Tables.AddQueryTable(ws.Cells["A1:G2"], "Table_2", dbConn, ["Period", "Europe", "Africa", "Asia", "North America", "South America", "Austraila"]);
  tbl.TableStyle = OfficeOpenXml.Table.TableStyles.Dark3;
 
-//EPPlus do not execute connection querys, so we refresh the query when the workbook is loaded.
+//EPPlus does not execute connection queries, so we refresh the query when the workbook is loaded.
 tbl.QueryTable.RefreshOnLoad = true;
 
 //Styling for a table column can be set via the DataStyle property like this:
