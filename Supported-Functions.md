@@ -1,4 +1,4 @@
-### The following 463 functions are supported by EPPlus 8.2 when evaluating formulas:
+### The following 466 functions are supported by EPPlus 8.3 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|Prefix
 |:-----|:------------|------|-----:|
@@ -158,6 +158,7 @@
 ## Information
 |Function|Description|From EPPlus version|Prefix
 |:-----|:------------|------|-----:|
+|**BASE**|Converts a number into a text representation with the given base.|8.3|
 |**ERROR.TYPE**|Tests a supplied value and returns an integer relating to the supplied value's error type|4|
 |**ISBLANK**|Tests if a supplied cell is blank (empty), and if so, returns TRUE; Otherwise, returns FALSE|4|
 |**ISERR**|Tests if an initial supplied value (or expression) returns an error (EXCEPT for the #N/A error) and if so, returns TRUE; Otherwise returns FALSE|4|
@@ -282,6 +283,7 @@
 |**MULTINOMIAL**|Returns the ratio of the factorial of a sum of values to the product of factorials.|5.5|
 |**MUNIT**|Get the inverse of Matrix|7.2|_xlfn.
 |**ODD**|Rounds a number away from zero (i.e. rounds a positive number up and a negative number down), to the next odd number|5.0|
+|**PERCENTOF**|The PERCENTOF function sums the values in the subset and divides it by all the values.|8.3|_xlfn.
 |**PI**|Returns the constant value of pi|4|
 |**POWER**|Returns the result of a given number raised to a supplied power|4|
 |**PRODUCT**|Returns the product of a supplied list of numbers|4|
@@ -492,3 +494,4 @@
 |**UNICODE**|Returns the number (code point) corresponding to the first character of a supplied text string|5.0|_xlfn.
 |**UPPER**|Converts all characters in a supplied text string to upper case|4|
 |**VALUE**|Converts a text string into a numeric value|4|
+|**VALUETOTEXT**|Returns text from any specified value. It passes text values unchanged, and converts non-text values to text.|8.3|
