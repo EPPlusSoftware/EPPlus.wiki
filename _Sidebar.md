@@ -67,7 +67,7 @@
    * [ToCollection](ToCollection)
    * [ToJson](JSON-Export)
    * [Html/Css export](HTML-Export)
-* [External connections & query tables](External-Connections-&-Query-Tables)
+* [External connections & query tables](External-Connections-and-Query-Tables)
 ### Formulas and filters
 * [Formula Calculation](Formula-Calculation)
    * [Circular references](Circular-references)
