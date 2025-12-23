@@ -53,7 +53,7 @@ var package = new ExcelPackage();
 {
     "EPPlus": {
         "ExcelPackage": {
-            "License": "Commercial:<Your license key>"
+            "License": "Commercial: Replace this with your license key"
         }
     }
 }
@@ -61,7 +61,7 @@ var package = new ExcelPackage();
 {
     "EPPlus": {
         "ExcelPackage": {
-            "License": "NonCommercialOrganization:<The noncommercial organization>" //Please provide the name of the noncommercial organization you represent.
+            "License": "NonCommercialOrganization: Replace this with the name of your noncommercial organization" //Please provide the name of the noncommercial organization you represent.
         }
     }
 }
@@ -69,7 +69,7 @@ var package = new ExcelPackage();
 {
     "EPPlus": {
         "ExcelPackage": {
-            "License": "NonCommercialPersonal:<Your Name>"     //Please provide your name.
+            "License": "NonCommercialPersonal:Replace this with your name"     //Please provide your name.
         }
     }
 }
@@ -79,22 +79,22 @@ var package = new ExcelPackage();
 <configuration>
     <appSettings>
         <!-- For noncommerical and personal use, replace the value with the corresponding values from the example above -->
-        <add key="EPPlus:ExcelPackage:License" value="Commercial,<Your license key>" />
+        <add key="EPPlus:ExcelPackage:License" value="Commercial, Replace this with your license key" />
     </appSettings>
 </configuration>
 ```
 #### 4. Set the Environment variable 'EPPlusLicense'
 Commerical use:
 ```console
-> SETX EPPlusLicense "Commercial:<Your license key>"
+> SETX EPPlusLicense "Commercial: Replace this with your license key"
 ```
 Noncommercial organization:
 ```console
-> SETX EPPlusLicense "NonCommercialOrganization:<The Noncommercial organization>"
+> SETX EPPlusLicense "NonCommercialOrganization:Replace this with the name of your Noncommercial organization"
 ```
 Personal/noncommercial use:
 ```console
-> SETX EPPlusLicense "NonCommercialPersonal:<Your Name>"
+> SETX EPPlusLicense "NonCommercialPersonal:Replace this with your Name"
 ```
 
 ### EPPlus 7 and below - Set the LicenseContext
