@@ -20,11 +20,12 @@ Note that the string `<Your license key>` in the examples below should be replac
 ```C#
 using OfficeOpenXml;
 // If you have purchased an EPPlus license for commerical use
-ExcelPackage.License.SetCommercial("<Your license key>");  //Sets your license key in code.
+var yourLicenseKey = "Replace this with your license key";
+ExcelPackage.License.SetCommercial(yourLicenseKey);  //Sets your license key in code.
 // If you are a Noncommercial organization.
-ExcelPackage.License.SetNonCommercialOrganization("<My Noncommercial organization>"); //This will also set the Company property to the organization name provided in the argument.
+ExcelPackage.License.SetNonCommercialOrganization("My Noncommercial organization"); //This will also set the Company property to the organization name provided in the argument.
 // If you use EPPlus for Noncommercial personal use.
-ExcelPackage.License.SetNonCommercialPersonal("<My Name>"); //This will also set the Author property to the name provided in the argument.
+ExcelPackage.License.SetNonCommercialPersonal("My Name"); //This will also set the Author property to the name provided in the argument.
 ```
 #### 2. Via appSettings.json
 ##### Config file
