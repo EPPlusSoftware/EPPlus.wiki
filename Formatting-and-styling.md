@@ -27,7 +27,7 @@ ws.Cells["K13"].StyleName = "HyperLink";
 
 ## Number formats
 
-$$\color{#DAA520}\textsf{\Large\{&#9432;}\kern{0.2cm}\normalsize Looking for Regional Numberformats?}$$ [Look here!](https://github.com/EPPlusSoftware/EPPlus/wiki/The-ExcelRange.Text-property)
+$$\color{#DAA520}\textsf{\Large\{&#9432;}\kern{0.2cm}\normalsize Looking for Regional/Culture-Specific Numberformats?}$$ [Look here!](https://github.com/EPPlusSoftware/EPPlus/wiki/The-ExcelRange.Text-property)
 |-----------------------------------------|
 
 Number formats in EPPlus use the ooxml number format style. 
