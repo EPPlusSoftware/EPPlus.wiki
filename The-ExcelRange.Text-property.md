@@ -54,3 +54,5 @@ This class returns information about the cell to be formatted.
 |Value|object|The value to be formatted|
 |Text|string|The text string formatted by EPPlus|
 
+## See Also
+[Formatting and Styling](https://github.com/EPPlusSoftware/EPPlus/wiki/Formatting-and-styling) (Contains Number Format syntax)
