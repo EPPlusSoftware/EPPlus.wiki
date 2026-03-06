@@ -1,4 +1,4 @@
-**From version 8.4.3 EPPlus supports cancelling a running formula calculation via the standard .NET `CancellationToken` mechanism. This is useful when processing untrusted or complex workbooks where calculation time is unbounded, for example in server-side scenarios where a timeout or resource limit needs to be enforced.**
+**From version 8.5.0 EPPlus supports cancelling a running formula calculation via the standard .NET `CancellationToken` mechanism. This is useful when processing untrusted or complex workbooks where calculation time is unbounded, for example in server-side scenarios where a timeout or resource limit needs to be enforced.**
 
 > **Note:** `CancellationToken` support is available for .NET 4.0 and later. It is not available when targeting .NET 3.5.
 
