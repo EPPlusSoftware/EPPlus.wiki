@@ -80,6 +80,7 @@
    * [Custom functions for calculations](Custom-Functions-For-Calculations)
    * [Function prefixes](Function-prefixes)
    * [Precision as Displayed](Precision-as-Displayed)
+   * [Cancelling a calculation](Cancelling-a-calculation)
 * [Working with filters](Working-with-filters)
 * [Working with slicers](working-with-slicers)
 * [Working with External Workbooks](External-links)
