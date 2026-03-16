@@ -5,15 +5,15 @@
 The connections object has five functions to add different connections.
 |Function|Description|
 |:-----|:------------|
-|**AddPowerQuery**|Adds a connection using power query. This requires a connection string using the Microsoft.Mashup.OleDb.1 provider and a M-Formula to describe the data source.|
-|**AddDatabase**|Adds a connection using a connection string. For example an OLEDB or ODBC connection.|
-|**AddOlap**|Adds a connection to an OLAP data source.|
-|**AddWeb**|Adds a web query connection. This type of connection is considered legacy in Excel.|
-|**AddText**|Adds a connection to a text file. This type of connection is considered legacy in Excel.|
+|**`AddPowerQuery`**|Adds a connection using power query. This requires a connection string using the Microsoft.Mashup.OleDb.1 provider and a M-Formula to describe the data source.|
+|**`AddDatabase`**|Adds a connection using a connection string. For example an OLEDB or ODBC connection.|
+|**`AddOlap`**|Adds a connection to an OLAP data source.|
+|**`AddWeb`**|Adds a web query connection. This type of connection is considered legacy in Excel.|
+|**`AddText`**|Adds a connection to a text file. This type of connection is considered legacy in Excel.|
 ### Adding a database connection.
 To add a connection to a workbook you use one of the Add prefixed methods. 
 Below we add an OLEDB connection, using the `AddDatabase` method. Use this method to add OLEDB or ODBC connection and other database related connections. 
-```C#
+```csharp
 var connectionString = $"provider=Microsoft.ACE.OLEDB.12.0;data source=C:\\MyCsvFolder\\;extended properties=\"text;HDR=Yes;FMT=Delimited\"";
 var c = p.Workbook.Connections.AddDatabase("OleDbConnection1", connectionString);
 c.DatabaseProperties.CommandType = eCommandType.SqlStatement;
@@ -24,7 +24,7 @@ EPPlus 8.3 also supports adding power query connections.
 A power query connection is an OLEDB connection that describes the query using a M-formula.
 Excel uses power query for most of its query created in the data wizards.  
 
-```C#
+```csharp
 // Setup the connection string for power query. It uses the Microsoft.Mashup.OleDb.1 provider.  
 // The Location property should contain the object in the M-formula.  
 var connectionString = "Provider=Microsoft.Mashup.OleDb.1;Data Source=$Workbook$;Location=\"Table 2\";Extended Properties=\"\"";
