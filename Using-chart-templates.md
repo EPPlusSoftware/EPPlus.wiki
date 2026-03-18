@@ -1,3 +1,4 @@
+
 ### Creating a Chart Template
 See [microsofts offical documentation](https://support.microsoft.com/en-us/office/save-a-custom-chart-as-a-template-259a5f9d-a9ec-4b3f-94b6-9f5e55187f2a) for how to save a custom chart as a chart template
 
