@@ -1,5 +1,8 @@
+###Creating a Chart Template
+See [microsofts offical documentation](https://support.microsoft.com/en-us/office/save-a-custom-chart-as-a-template-259a5f9d-a9ec-4b3f-94b6-9f5e55187f2a) for how to save a custom chart as a chart template
 
-EPPlus 5 also support chart templates (with the crtx extension) via the `AddChartFromTemplate` method. 
+### Loading A Chart Template in Epplus 
+Starting from Epplus 5 we support Chart Templates (with the crtx extension) via the `AddChartFromTemplate` method. 
 Crtx files can be exported from Excel from any chart. Chart templates will work for chart types implemented in EPPlus.
 ```CSharp
 //Add an Area chart from a template file.
