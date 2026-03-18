@@ -1,3 +1,4 @@
+c#
 EPPlus 5 also support chart templates (with the crtx extension) via the `AddChartFromTemplate` method. 
 Crtx files can be exported from Excel from any chart. Chart templates will work for chart types implemented in EPPlus.
 ```CSharp
