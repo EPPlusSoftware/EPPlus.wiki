@@ -81,6 +81,7 @@
    * [Function prefixes](Function-prefixes)
    * [Precision as Displayed](Precision-as-Displayed)
    * [Cancelling a calculation](Cancelling-a-calculation)
+   * [Trim reference operator](Trim-reference-operator)
 * [Working with filters](Working-with-filters)
 * [Working with slicers](working-with-slicers)
 * [Working with External Workbooks](External-links)
