@@ -1,6 +1,9 @@
 # Trim reference operator in EPPlus
 
-The trim ref operator can be used in Excel to trim empty rows and columns in a given range. In the Excel UI, the  trim ref operator is used directly in the formula, but when inspecting the XML, these operators actually reference functions. There are three ways to use the operator in Excel.
+The trim ref operator can be used in Excel to trim empty rows and columns in a given range.  
+In the Excel UI, the  trim ref operator is used directly in the formula, but when inspecting the XML, these operators actually reference functions. Behind the scenes, Excel serializes them in OOXML as internal functions prefixed with `_xlfn._TRO_`. 
+
+There are three ways to use the operator in Excel. 
 
 ## Trim trailing rows and columns 
 In excel, the operator can be used like this to trim the trailing cells in a range reference:
