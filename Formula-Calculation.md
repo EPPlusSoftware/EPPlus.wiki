@@ -14,6 +14,8 @@
 
 Call `Calculate()` on the workbook, worksheet or range level. EPPlus will evaluate each formula and store the result as the cell value — just as Excel does.
 
+EPPlus automatically resolves dependencies between cells before calculating. It builds a dependency chain across all formulas and evaluates them in the correct order, regardless of how they are arranged in the workbook. This is handled entirely by the engine — there is nothing you need to configure or consider.
+
 ```csharp
 using (var package = new ExcelPackage(@"c:\temp\MyWorkbook.xlsx"))
 {
