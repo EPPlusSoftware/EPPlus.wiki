@@ -1,34 +1,30 @@
-**EPPlus supports Lambda functions from version 8.2. With Lambda functions you can define custom reusable formulas directly in the workbook, without needing VBA or external code.**
+# LAMBDA Functions
+
+EPPlus supports LAMBDA functions from version 8.2. LAMBDA lets you define custom, reusable formulas directly in the workbook — without needing VBA or external code. The EPPlus calculation engine supports the full range of LAMBDA capabilities, including defined names, recursion, currying and eta reduction.
 
 ### Lambda in defined names
-With EPPlus you can use Lambda functions with defined names, see the following example:
+
+A LAMBDA function can be stored as a defined name, making it reusable across the entire workbook just like a built-in function.
 
 ```csharp
 using var package = new ExcelPackage();
 var sheet = package.Workbook.Worksheets.Add("Sheet1");
-package.Workbook.Names.AddFormula("TestFunc", "LAMBDA(x,y, x/y)");
-sheet.Cells["A1"].Formula = "TestFunc(12,3)";
+
+// Define a reusable division function
+package.Workbook.Names.AddFormula("Divide", "LAMBDA(x, y, x/y)");
+
+sheet.Cells["A1"].Formula = "Divide(12, 3)";
 sheet.Calculate();
-var v = sheet.Cells["A1"].Value; // v is 4
+var result = sheet.Cells["A1"].Value; // result is 4
 ```
 
-### Eta Reduced Lambda
-From version 8.2, EPPlus supports Eta Reduced Lambda expressions. In Excel formula notation, this means you can pass a function directly as an argument to higher‑order functions like MAP, REDUCE, or SCAN, instead of wrapping it in a full LAMBDA. To make this work in EPPlus, you must prefix the function with the special `_xleta` attribute. This tells the calculation engine (and Excel) that the function is being used as a lambda reference rather than a direct call.
+### Recursion
+
+A LAMBDA can call itself, which allows you to implement iterative algorithms directly in a formula. The example below defines a recursive factorial function as a defined name.
 
 ```csharp
-// Using full LAMBDA
-sheet.Cells["B1"].Formula = "MAP(A1:A3, LAMBDA(x, UPPER(x)))";
-
-// Using Eta Reduced Lambda
-sheet.Cells["B2"].Formula = "MAP(A1:A3, _xleta.UPPER)";
-```
-
-### Advanced Lambda usage in EPPlus
-EPPlus’ calculation engine supports advanced scenarios with LAMBDA, enabling you to express logic that goes far beyond simple formulas. Two particularly powerful techniques are recursion and currying.
-
-**Recursion** – a LAMBDA can call itself, allowing you to implement classic algorithms directly in Excel.
-```csharp
-// Recursive factorial using LET + LAMBDA
+// Factorial(n) = n * Factorial(n-1), base case at n = 0
+// Note: the sheet name prefix is required when a defined name calls itself recursively
 ws.Names.AddFormula("Factorial",
     "LAMBDA(input, LET(n, input, IF(n = 0, 1, n * Sheet1!Factorial(n - 1))))");
 
@@ -36,9 +32,31 @@ ws.Cells["A1"].Formula = "Factorial(4)";
 ws.Calculate();
 // Result: 24
 ```
-**Currying** – you can create functions that return other functions, building calculations step by step.
+
+### Currying
+
+A LAMBDA can return another LAMBDA, allowing you to build up a calculation by supplying one argument at a time. This technique is known as currying.
+
 ```csharp
+// Each call supplies one argument and returns a new function
+// until all three arguments are provided
 sheet.Cells["A1"].Formula = "LAMBDA(a, LAMBDA(b, LAMBDA(c, a + b + c)))(1)(2)(3)";
 sheet.Calculate();
-//Result: 6
+// Result: 6
 ```
+
+### Eta Reduced Lambda
+
+In higher-order functions like `MAP`, `REDUCE` or `SCAN`, you normally wrap a function in a full LAMBDA to pass it as an argument. Eta reduction is a shorthand from lambda calculus that lets you pass the function directly instead, omitting the wrapper entirely.
+
+Excel represents this using the `_xleta` prefix — this is part of the OOXML specification, not an EPPlus-specific construct. EPPlus supports this syntax from version 8.2.
+
+```csharp
+// Standard approach — wrap UPPER in a full LAMBDA
+sheet.Cells["B1"].Formula = "MAP(A1:A3, LAMBDA(x, UPPER(x)))";
+
+// Eta reduced — pass UPPER directly using the _xleta prefix
+sheet.Cells["B2"].Formula = "MAP(A1:A3, _xleta.UPPER)";
+```
+
+Both formulas produce the same result. The eta reduced form is more concise and is the notation Excel itself uses internally when saving certain formulas to the file format.
