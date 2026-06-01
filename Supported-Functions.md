@@ -187,7 +187,7 @@
 |**IFERROR**|Tests if an initial supplied value (or expression) returns an error, and if so, returns a supplied value; Otherwise the function returns the initial value.|4
 |**IFNA**|Tests if an expression returns the #N/A error and if so, returns an alternative specified value; Otherwise the function returns the value of the supplied expression. |4
 |**IFS**|Returns the largest numeric value that meets one or more criteria in a range of values|5.0
-|**ISOMITTED**|Applies a LAMBDA to each column and returns an array of the results. For example, if the original array is 3 columns by 2 rows, the returned array is 3 columns by 1 row.|8.2
+|**ISOMITTED**|Checks whether the value in a LAMBDA is missing and returns TRUE or FALSE.|8.2
 |**LAMBDA**|Create custom, reusable functions and call them by a friendly name|8.2
 |**LET**|Assigns names to calculation results, allowing storing intermediate calculations, values, or defining names inside a formula|7.2
 |**MAKEARRAY**|Returns a calculated array of a specified row and column size, by applying a LAMBDA|8.2
