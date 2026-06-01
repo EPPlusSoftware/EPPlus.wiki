@@ -1,121 +1,134 @@
-**EPPlus has support for dynamic arrayformulas/spillover and support for several new functions that depends on this functionality from version 7 and up. We have also improved the support for handling of complex addresses and usage of operators with ranges/addresses.**
+EPPlus supports dynamic array formulas and spill ranges from version 7. A dynamic array formula is a formula that returns multiple values — the results automatically spill into adjacent cells, just as they do in modern Excel.
 
-**Note that dynamic arrayformulas always must be calculated with EPPlus to appear correctly when opened in spreadsheet applications like Excel.**
+> **Note:** Dynamic array formulas must be calculated by EPPlus to appear correctly when the file is opened in Excel or other spreadsheet applications.
 
-### Example 1
+### Basic example
+
+A formula that returns an array of values will automatically spill its results into the cells below or to the right of the formula cell.
+
 ```csharp
 sheet.Cells["A1"].Value = 1;
 sheet.Cells["A2"].Value = 2;
 sheet.Cells["A3"].Value = 3;
+
+// This formula returns an array of boolean values — {FALSE, TRUE, TRUE}
+// The results spill into A5:A7
 sheet.Cells["A5"].Formula = "A1:A3 > 1";
 sheet.Calculate();
-// A5:A6 will now contain 2 and 3
 ```
-### Example 2
+
+Functions that return arrays work the same way. The example below uses `SORTBY` to sort a range by a separate column and spill the sorted result starting at A4.
+
 ```csharp
-sheet.Cells["A1"].Value = "Bob";
-sheet.Cells["B1"].Value = "Street 1";
-sheet.Cells["A2"].Value = "Steve";
-sheet.Cells["B2"].Value = "Street 2";
-sheet.Cells["A3"].Value = "Phil";
-sheet.Cells["B3"].Value = "Street 3";
-sheet.Cells["C1"].Value = 25;
-sheet.Cells["C2"].Value = 23;
-sheet.Cells["C3"].Value = 21;
-sheet.Cells["A4"].Formula = "SORTBY(A1:B3,C1:C3,1)";
+sheet.Cells["A1"].Value = "Bob";   sheet.Cells["B1"].Value = "Street 1"; sheet.Cells["C1"].Value = 25;
+sheet.Cells["A2"].Value = "Steve"; sheet.Cells["B2"].Value = "Street 2"; sheet.Cells["C2"].Value = 23;
+sheet.Cells["A3"].Value = "Phil";  sheet.Cells["B3"].Value = "Street 3"; sheet.Cells["C3"].Value = 21;
+
+// Sort A1:B3 by the values in C1:C3 ascending
+sheet.Cells["A4"].Formula = "SORTBY(A1:B3, C1:C3, 1)";
 sheet.Calculate();
-Assert.AreEqual("Phil", sheet.Cells["A4"].Value);
-Assert.AreEqual("Steve", sheet.Cells["A5"].Value);
-Assert.AreEqual("Bob", sheet.Cells["A6"].Value);
+
+Assert.AreEqual("Phil",  sheet.Cells["A4"].Value); // age 21
+Assert.AreEqual("Steve", sheet.Cells["A5"].Value); // age 23
+Assert.AreEqual("Bob",   sheet.Cells["A6"].Value); // age 25
 ```
+
+### Referencing the output of a dynamic array formula
+
+In the Excel UI you can use the `#` operator to reference the full spill range of a dynamic array formula — for example `SUM(B3#)`. This operator is not part of the OOXML standard. In EPPlus you use the `ANCHORARRAY` function instead:
+
+```csharp
+// Excel UI:  SUM(B3#)
+// EPPlus:    SUM(ANCHORARRAY(B3))
+sheet.Cells["B3"].Formula = "UNIQUE(A1:A10)";
+sheet.Cells["D1"].Formula = "SUM(ANCHORARRAY(B3))";
+sheet.Calculate();
+```
+
+Note that `ANCHORARRAY` is not an EPPlus-specific function — it is the function Excel itself uses internally when saving `#` references to the file format.
+
+### Using a dynamic array as the source for a chart
+
+From EPPlus 7, you can use `ExcelRangeBase.FormulaRange` to get the spill range of a calculated dynamic array formula and use it as a chart data source.
+
+```csharp
+sheet.Cells[2, 2].Formula = "RANDARRAY(5,5)";
+sheet.Calculate(); // Must be calculated first to determine the spill range
+
+var chart = sheet.Drawings.AddBarChart("Dynamic Chart", eBarChartType.ColumnClustered);
+var range = sheet.Cells[2, 2].FormulaRange;
+
+for (var c = range.Start.Column; c <= range.End.Column; c++)
+{
+    chart.Series.Add(range.TakeSingleColumn(c));
+}
+
+chart.StyleManager.SetChartStyle(ePresetChartStyle.ColumnChartStyle9);
+chart.SetPosition(1, 0, 10, 0);
+```
+
+You can also use `ExcelWorksheet.GetFormulaRange(int row, int col)` as an alternative. The [Take and Skip functions](Taking-and-skipping-columns-from-a-range) are useful when building chart series from spill ranges.
 
 ### Implicit intersection
-In the Excel user interface you can use the @-operator to specify that implicit intersection should be applied to a range/address/function. This operator is not a part of the OOXML-standard. This section describes how to use implicit intersection with EPPlus.
 
-Read more about implicit intersection [here](https://support.microsoft.com/en-us/office/implicit-intersection-operator-ce3be07b-0101-4450-a24e-c1c999be2b34) (at Microsoft, external link).
+Implicit intersection means that when a formula expects a single value but receives a range, it picks the value in the same row or column as the formula cell. In the Excel UI this is expressed with the `@` operator. Since `@` is not part of the OOXML standard, EPPlus uses different approaches depending on the context.
+
+Read more about implicit intersection [here](https://support.microsoft.com/en-us/office/implicit-intersection-operator-ce3be07b-0101-4450-a24e-c1c999be2b34) (Microsoft, external link).
 
 #### Inside functions
-Inside functions (see example below) you use the SINGLE function to enforce implicit intersection.
 
-_Example_: in Excel the formula of cell B1 is set to **SUM(@A1:A5)**
+Use the `SINGLE` function to apply implicit intersection to a range argument inside a function.
 
-With EPPlus 7 and up
 ```csharp
+// Excel UI:  SUM(@A1:A5)
+// EPPlus:    SUM(SINGLE(A1:A5))
 sheet.Cells["B1"].Formula = "SUM(SINGLE(A1:A5))";
 sheet.Calculate();
 ```
-#### Output from cells
-Apply implicit intersection on the output from a single cell.
 
-_Example_: In Excel the formulas of cells B1 and B2 are both set to **@A1:A5**
+#### Single cell output
 
-With EPPlus 7 and up
+To apply implicit intersection to the output of a formula in a single cell, set `UseImplicitIntersection = true` on the cell after assigning the formula.
+
 ```csharp
+// Excel UI:  @A1:A5  (in both B1 and B2)
 sheet.Cells["B1"].Formula = "A1:A5";
 sheet.Cells["B2"].Formula = "A1:A5";
-// NB! This property must be set AFTER the formula/formulas has been set.
+
+// Must be set AFTER the formula has been assigned
 sheet.Cells["B1:B2"].UseImplicitIntersection = true;
 sheet.Calculate();
 
-// Note that the default behaviour of EPPlus is that the UseImplicitIntersection property is false which means 
-// that the formula will be calculated as a dynamic array formula.
+// Without UseImplicitIntersection, EPPlus treats the formula
+// as a dynamic array formula and spills the results instead.
 ```
+
 #### Shared formulas
-For shared formulas - a formula that references multiple cells - implicit intersection will always be applied. See example below:
+
+When a formula is assigned to a multi-cell range (a shared formula), implicit intersection is always applied automatically — each cell in the range picks the value from its own row or column.
 
 ```csharp
+// Each cell in B1:B5 resolves to the value in the corresponding row of A1:A5
 sheet.Cells["B1:B5"].Formula = "A1:A5";
 sheet.Calculate();
 ```
 
-### Referencing the output of a dynamic array formula
-In the Excel user interface you can use the #-operator to reference the output range of a dynamic array formula. This operator is not a part of the OOXML-standard. When adding formulas via EPPlus you use the ANCHORARRAY function for this purpose. So if you see this in Excel
+### Functions that accept arrays
 
-SUM(B3#)
-
-and want to achieve the same result with EPPlus you add this to your formula: 
-
-SUM(ANCHORARRAY(B3))
-
-Note that the ANCHORARRAY function is an Excel function that is used "behind the scenes" in Excel and not an EPPlus-specific function.
-
-#### Using a dynamic array as source for a chart
-From EPPlus 7, if you want use the output of a dynamic array formula as source for a chart you can use the `ExcelRangeBase.FormulaRange` on the cell containing the formula:
-```csharp
-sheet.Cells[2, 2].Formula = "RANDARRAY(5,5)";
-sheet.Calculate(); //To get the size of the formula you must calculate it.
-// Alternatively, to calculate this cell only:
-//sheet.Cells[2, 2].Calculate()";
-
-var chart = sheet.Drawings.AddBarChart("Dynamic Chart", eBarChartType.ColumnClustered);
-
-var range = sheet.Cells[2, 2].FormulaRange;
-for (var c = range.Start.Column; c <= range.End.Column; c++)
-{
-   chart.Series.Add(range.TakeSingleColumn(c));
-}
-chart.StyleManager.SetChartStyle(ePresetChartStyle.ColumnChartStyle9);
-
-chart.SetPosition(1, 0, 10, 0);
-```
-Optionally you can use the `ExcelWorksheet.GetFormulaRange(int, int)` function
-
-The new [Take- and Skip functions](Taking-and-skipping-columns-from-a-range) are useful when adding a chart to the output of a dynamic array formula.
-
-## Functions handling arrays
-Many functions in EPPlus 7 and up that in previous versions only supported single arguments and returned a single value can now take an array as input and will then return an array that can be used in legacy or dynamic array formulas. Here is an example:
+Many functions that previously only accepted single values can from EPPlus 7 take an array as input and return an array as output. This works both with legacy array formulas and dynamic array formulas.
 
 ```csharp
-// legacy array formula
+// Legacy array formula — result is written to B1:B3
 sheet.Cells["B1:B3"].CreateArrayFormula("YEAR(A1:A3)");
-// dynamic array formula
+
+// Dynamic array formula — result spills from D1 downward
 sheet.Cells["D1"].Formula = "YEAR(A1:A3)";
 sheet.Calculate();
 ```
 
 ## See also
 
-- [Sample 6.2-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/06-Formula%20calculation/02-Array%20formulas) or 
-[Sample 6.2-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/06-Formula%20calculation/02-Array%20formulas)
+- [Sample 6.2 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/06-Formula%20calculation/02-Array%20formulas)
+- [Sample 6.2 (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/06-Formula%20calculation/02-Array%20formulas)
 - [Formula calculation](Formula-Calculation)
 - [Legacy array formulas](Legacy-arrayformulas)
