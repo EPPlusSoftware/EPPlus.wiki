@@ -1,5 +1,3 @@
-# LAMBDA Functions
-
 EPPlus supports LAMBDA functions from version 8.2. LAMBDA lets you define custom, reusable formulas directly in the workbook — without needing VBA or external code. The EPPlus calculation engine supports the full range of LAMBDA capabilities, including defined names, recursion, currying and eta reduction.
 
 ### Lambda in defined names
@@ -60,3 +58,6 @@ sheet.Cells["B2"].Formula = "MAP(A1:A3, _xleta.UPPER)";
 ```
 
 Both formulas produce the same result. The eta reduced form is more concise and is the notation Excel itself uses internally when saving certain formulas to the file format.
+
+### See also
+[Formula calculation](Formula-Calculation)
