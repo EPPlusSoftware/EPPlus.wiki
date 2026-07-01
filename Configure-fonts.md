@@ -7,11 +7,10 @@ Font configuration is applied **per workbook** and must be set **before** you ex
 If you never call `ConfigureFonts`, EPPlus resolves fonts like this:
 
 * The operating system's standard font directories are searched.
-* If a requested font can't be found, EPPlus walks its built-in fallback chains and, as a last resort, uses the embedded **Archivo Narrow** font. Rendering never fails just because a font is missing.
+* If a requested font can't be found, EPPlus walks its built-in fallback chains and, as a last resort, uses the embedded **Archivo Narrow** font, so rendering never fails just because a font is missing.
 * Emoji and mathematical symbols are always served by the bundled **Noto Emoji** and **Noto Math** fonts.
 
-This means a workbook will always render, even on a server with no fonts installed.
-
+Because of this, a workbook containing Latin text will always render, even on a server with no fonts installed. Note, however, that EPPlus does not bundle fonts for every writing system — large scripts such as CJK (Chinese, Japanese, Korean) are not included. To render text in those scripts you need an appropriate font available, either installed on the machine or supplied through `FontDirectories` and, where needed, a [per-script fallback](#per-script-fallback). If no suitable font is available, the characters will render as missing-glyph boxes rather than readable text.
 ### Configuring fonts
 
 Call `ConfigureFonts` on the workbook and mutate the configuration inside the callback. The example below adds a custom font directory and turns off the system font search, so that only your directory is used:
