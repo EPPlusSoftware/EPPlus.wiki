@@ -87,7 +87,7 @@ When EPPlus needs a font for a piece of text, it resolves it in this order:
 4. For individual characters the resolved font can't cover, the **per-script glyph fallback** for that character's script.
 5. As a final guarantee, the embedded **Archivo Narrow** font.
 
-Because step 5 always succeeds, rendering never throws simply because a font or glyph is missing.
+Because there is always a font to fall back on, rendering never fails because a font is missing. If no available font — including the fallbacks above — contains a glyph for a particular character, that character is rendered using the font's missing-glyph symbol (.notdef) rather than causing an error.
 
 ### Advanced: custom font resolution
 
