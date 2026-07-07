@@ -70,6 +70,7 @@
 * [External connections & query tables](External-Connections-and-Query-Tables)
 ### Formulas and filters
 * [Formula Calculation](Formula-Calculation)
+   * [Security considerations](Security-considerations-when-calculating-formulas)
    * [Circular references](Circular-references)
    * [Referencing tables in formulas](Referencing-tables-in-formulas)
    * [Supported Functions](Supported-Functions)
