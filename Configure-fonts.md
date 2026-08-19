@@ -77,6 +77,42 @@ A few things to keep in mind:
 
 The `UnicodeScript` enum covers the scripts that are realistic in Office documents, including `Latin`, `Cyrillic`, `Greek`, `Arabic`, `Hebrew`, `Thai`, `Devanagari`, `Han`, `Hiragana`, `Katakana` and `Hangul`.
 
+### Embedding restrictions
+
+When EPPlus embeds a font in a PDF it subsets the font by default — only the glyphs actually used are included, which keeps the file small. Fonts declare, through their OS/2 `fsType` field, whether and how they may be embedded. EPPlus honours those declarations:
+
+* **Installable, Preview & Print, or Editable** embedding — the font is subsetted and embedded normally.
+* **No subsetting** — the font may be embedded, but not as a subset. EPPlus embeds the complete, unmodified font instead. This produces a larger PDF but respects the font's terms.
+* **Restricted License** — the font declares that it must not be embedded at all. By default EPPlus throws an exception rather than silently embedding a font you may not have the right to embed.
+
+The `fsType` field is the font vendor's *declaration*; it is not a technical lock. If you hold a licence from the font's owner that permits embedding — regardless of what `fsType` says — you can override EPPlus's default handling with `OnFontEmbedding`:
+
+```csharp
+package.Workbook.ConfigureFonts(cfg =>
+{
+    cfg.OnFontEmbedding(info =>
+    {
+        // You have licensed "Acme Display" for embedding.
+        if (info.FontName == "Acme Display")
+            return FontEmbeddingDecision.Subset;
+
+        // Everything else follows EPPlus's default handling.
+        return FontEmbeddingDecision.Default;
+    });
+});
+```
+
+The callback is invoked for each font about to be embedded and receives a `FontEmbeddingInfo` describing the font (its `FontName` and the `Restriction` it declares). Return one of:
+
+| Decision | Effect |
+| -------- | ------ |
+| `Default` | Follow EPPlus's standard handling for the font's declared restriction (throw for Restricted License, embed whole for no-subsetting, subset otherwise). |
+| `Subset` | Subset and embed the font, regardless of `fsType`. |
+| `EmbedWhole` | Embed the complete font without subsetting. |
+| `Skip` | Do not embed the font. *(Not yet supported by the PDF exporter, which has no font-substitution path; selecting it currently raises an error.)* |
+
+> **You are responsible for compliance.** Returning `Subset` or `EmbedWhole` for a font that restricts embedding asserts that you hold the necessary rights. EPPlus cannot verify any licence you may have obtained and does not check on your behalf.
+
 ### How fonts are resolved
 
 When EPPlus needs a font for a piece of text, it resolves it in this order:
