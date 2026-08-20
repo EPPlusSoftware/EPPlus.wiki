@@ -58,6 +58,37 @@ If the destination range is larger than the source range, and the number of cell
 ```C#
 ws.Cells["A1:A2"].CopyFill(ws.Cells["B1:B4"]);
 ```
+## Naming tables and pivot tables when copying a worksheet
+
+_This feature is available from EPPlus 8.7._
+
+When you copy a worksheet within the same workbook, its tables and pivot tables are given generated names on the copy (`Table1`, `PivotTable1`, and so on), which are awkward to match back to the originals afterwards.
+
+By passing an `ExcelWorksheetCopyOptions` object to `Worksheets.Add`, you can supply a handler that is invoked once for each copied table and pivot table, letting you assign a meaningful name at copy time. The rename is routed through the normal `ExcelTable.Name` / `ExcelPivotTable.Name` setter, so formula references are updated and name uniqueness is validated.
+
+The example below stamps out one sheet per market from a template, giving each copied table a market-specific name:
+
+```C#
+var template = p.Workbook.Worksheets["SalesTemplate"];
+
+foreach (var market in new[] { "US", "UK", "SE" })
+{
+    var options = new ExcelWorksheetCopyOptions
+    {
+        //Invoked for each copied table. args.SourceTableName is the name on the
+        //template; args.DefaultName is the generated name (Table1, Table2, ...).
+        //Set NewName to rename the copy.
+        TableCopyHandler = args => args.NewName = $"{args.SourceTableName}_{market}",
+        //Invoked for each copied pivot table.
+        PivotTableCopyHandler = args => args.NewName = $"{args.SourceTableName}_{market}"
+    };
+
+    p.Workbook.Worksheets.Add($"Sales_{market}", template, options);
+}
+```
+
+`NewName` must be unique within the workbook; assigning an existing name throws the same validation exception as a normal rename. Leave `NewName` as `null` to keep the default generated name. Note that `GETPIVOTDATA` references are address based, so renaming a copied pivot table requires no formula adjustment.
+
 ## Copy an entire worksheet.
 Sometimes it's useful to use an existing worksheet as a template when adding a new one. 
 This can easily be done by supplying the template worksheet when adding the new worksheet:
