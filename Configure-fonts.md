@@ -95,24 +95,39 @@ package.Workbook.ConfigureFonts(cfg =>
         // You have licensed "Acme Display" for embedding.
         if (info.FontName == "Acme Display")
             return FontEmbeddingDecision.Subset;
-
         // Everything else follows EPPlus's default handling.
         return FontEmbeddingDecision.Default;
     });
 });
 ```
 
-The callback is invoked for each font about to be embedded and receives a `FontEmbeddingInfo` describing the font (its `FontName` and the `Restriction` it declares). Return one of:
+The callback is invoked once per font about to be embedded and receives a `FontEmbeddingInfo` describing the font: its `FontName` and the `Restriction` it declares (a `FontEmbeddingRestriction` of `None`, `NoSubsetting`, or `NoEmbedding`). You can inspect the declared restriction and decide accordingly — for example, keeping restricted fonts out of the PDF entirely rather than failing the export:
+
+```csharp
+package.Workbook.ConfigureFonts(cfg =>
+{
+    cfg.OnFontEmbedding(info =>
+    {
+        // We hold no licence for restricted fonts, so keep them out of the PDF
+        // and let the fallback chain render their text instead.
+        if (info.Restriction == FontEmbeddingRestriction.NoEmbedding)
+            return FontEmbeddingDecision.Skip;
+        // Everything else follows EPPlus's default handling.
+        return FontEmbeddingDecision.Default;
+    });
+});
+```
+
+Return one of:
 
 | Decision | Effect |
 | -------- | ------ |
 | `Default` | Follow EPPlus's standard handling for the font's declared restriction (throw for Restricted License, embed whole for no-subsetting, subset otherwise). |
 | `Subset` | Subset and embed the font, regardless of `fsType`. |
 | `EmbedWhole` | Embed the complete font without subsetting. |
-| `Skip` | Do not embed the font. *(Not yet supported by the PDF exporter, which has no font-substitution path; selecting it currently raises an error.)* |
+| `Skip` | Do not embed the font; its text is rendered with the fallback chain instead (ultimately the last-resort font, Archivo Narrow). Lets you keep a font out of the PDF without failing the export. |
 
 > **You are responsible for compliance.** Returning `Subset` or `EmbedWhole` for a font that restricts embedding asserts that you hold the necessary rights. EPPlus cannot verify any licence you may have obtained and does not check on your behalf.
-
 ### How fonts are resolved
 
 When EPPlus needs a font for a piece of text, it resolves it in this order:
