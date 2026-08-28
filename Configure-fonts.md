@@ -7,10 +7,15 @@ Font configuration is applied **per workbook** and must be set **before** you ex
 If you never call `ConfigureFonts`, EPPlus resolves fonts like this:
 
 * The operating system's standard font directories are searched.
-* If a requested font can't be found, EPPlus walks its built-in fallback chains and, as a last resort, uses the embedded **Archivo Narrow** font, so rendering never fails just because a font is missing.
+* If a requested font can't be found, EPPlus walks its built-in fallback chains, and, as a last resort, falls back to the embedded **Archivo Narrow** font.
 * Emoji and mathematical symbols are always served by the bundled **Noto Emoji** and **Noto Math** fonts.
 
-Because of this, a workbook containing Latin text will always render, even on a server with no fonts installed. Note, however, that EPPlus does not bundle fonts for every writing system — large scripts such as CJK (Chinese, Japanese, Korean) are not included. To render text in those scripts you need an appropriate font available, either installed on the machine or supplied through `FontDirectories` and, where needed, a [per-script fallback](#per-script-fallback). If no suitable font is available, the characters will render as missing-glyph boxes rather than readable text.
+This guarantees that a missing font never causes the **export itself** to fail — there's always some font for EPPlus to fall back on. It does **not**, however, guarantee that the resulting text is legible.
+
+Archivo Narrow, EPPlus's ultimate fallback, only covers Latin-style scripts. EPPlus also does not bundle fonts for every writing system — large scripts such as CJK (Chinese, Japanese, Korean) are not included out of the box. So while a workbook containing Latin text will always render correctly, even on a server with no fonts installed, text in scripts none of the fallback fonts support will render with missing-glyph boxes (.notdef) instead of the intended characters — the export still succeeds, but the output isn't readable.
+
+To render text in scripts like CJK, make sure an appropriate font is available — either installed on the machine or supplied through `FontDirectories` — and configure a [per-script fallback](#per-script-fallback) if needed.
+
 ### Configuring fonts
 
 Call `ConfigureFonts` on the workbook and mutate the configuration inside the callback. The example below adds a custom font directory and turns off the system font search, so that only your directory is used:
