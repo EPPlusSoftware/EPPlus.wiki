@@ -147,16 +147,17 @@ Because there is always a font to fall back on, rendering never fails because a 
 
 ### Advanced: custom font resolution
 
-The font pipeline is built around interfaces, so its parts can be replaced when the built-in behaviour isn't enough. Most notably, you can supply your own `FontResolver` to take full responsibility for producing font data — for example to load fonts from a database or an embedded resource instead of the file system.
+The font pipeline is built around interfaces, so its parts can be replaced when the built-in behaviour isn't enough. Most notably, you can supply your own font resolver — implement `IFontResolver` (`OfficeOpenXml.Interfaces.Fonts`) and assign it to `FontResolver` — to take full responsibility for producing font data, for example to load fonts from a database or an embedded resource instead of the file system.
 
 ```csharp
+using OfficeOpenXml.Interfaces.Fonts;
+
 package.Workbook.ConfigureFonts(cfg =>
 {
+    // MyCustomFontResolver implements IFontResolver
     cfg.FontResolver = new MyCustomFontResolver();
 });
 ```
-
-Note that when you set a custom resolver, EPPlus's built-in fallback chains and the Archivo Narrow ultimate fallback are bypassed — your resolver becomes fully responsible for handling missing fonts.
 
 ### Which exports use the font pipeline
 
