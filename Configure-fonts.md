@@ -12,7 +12,7 @@ If you never call `ConfigureFonts`, EPPlus resolves fonts like this:
 
 This guarantees that a missing font never causes the **export itself** to fail — there's always some font for EPPlus to fall back on. It does **not**, however, guarantee that the resulting text is legible.
 
-Archivo Narrow, EPPlus's ultimate fallback, only covers Latin-style scripts. EPPlus also does not bundle fonts for every writing system — large scripts such as CJK (Chinese, Japanese, Korean) are not included out of the box. So while a workbook containing Latin text will always render correctly, even on a server with no fonts installed, text in scripts none of the fallback fonts support will render with missing-glyph boxes (.notdef) instead of the intended characters — the export still succeeds, but the output isn't readable.
+Archivo Narrow, EPPlus's ultimate fallback, only covers Latin-style scripts, and EPPlus doesn't bundle fonts for every writing system — large scripts like CJK (Chinese, Japanese, Korean) aren't included out of the box. So Latin text always renders as legible text, though possibly not in the originally requested font, while text in unsupported scripts renders with missing-glyph boxes (.notdef) instead. The export itself still succeeds either way — it's the visual fidelity that varies.
 
 To render text in scripts like CJK, make sure an appropriate font is available — either installed on the machine or supplied through `FontDirectories` — and configure a [per-script fallback](#per-script-fallback) if needed.
 
