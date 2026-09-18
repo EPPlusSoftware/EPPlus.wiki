@@ -4,11 +4,11 @@ This feature allows EPPlus to save a workbook, worksheets and ranges to PDF.
 ### Limitations
 There are some limitations as to what can be saved to a PDF. Missing features may be added in future versions.
 Here are some missing features:
-* When saving a workbook, only the first worksheets printer setting is used for the whole document.
-* When saving multiple worksheets, only the first passed worksheets printer settings is used for the document.
-* Drawings - This includes all types of pictures, shapes, charts and so on.
+* Charts
+* Shapes
+* Controllers
 * Pivot tables
-* Vertical text
+* Any other feature missing in EPPlus.
 
 See our issue tracker for a complete list: https://github.com/EPPlusSoftware/EPPlus/issues?q=is%3Aissue%20state%3Aopen%20type%3AFeature%20pdf
 
