@@ -25,7 +25,7 @@ Here are some of the pre-release types we have used in order from the earliest r
 
 |Prerelease type|Description|
 |:---|:---|
-|preview[n]|**Preview**, might be several preview versions including a number - for example `Preview1`. Development is still ongoing and the interfaces might change in the future stable version.|
+|preview[n]|**Preview**, might be several preview versions including a number - for example `Preview1` (no number - i.e. `Preview` means `Preview1`). Development is still ongoing and the interfaces might change in the future stable version.|
 |beta[n]|**Beta** - example Beta1, Beta2, etc. Less breaking changes are expected, but testing and minor development is still ongoing. Interfaces might still change if needed|
 |Rc[n]|**Release candidate** - example Rc1, Rc2. There will be no breaking changes unless they are needed to fix bugs.|
 
