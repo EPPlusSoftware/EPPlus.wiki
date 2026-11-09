@@ -1,21 +1,23 @@
+> **This page is no longer maintained.** For the current list of EPPlus features, see **[https://epplussoftware.com/en/Developers/Features](https://epplussoftware.com/en/Developers/Features)**. The EPPlus documentation has moved to **[https://epplussoftware.com/docs/](https://epplussoftware.com/docs/)**; please update your bookmarks.
+
 # What is new in EPPlus version 5+
-For more details see our feature page at our web site, https://www.epplussoftware.com/en/Developers/Features
+For more details see our feature page at our web site, [https://www.epplussoftware.com/en/Developers/Features](https://www.epplussoftware.com/en/Developers/Features)
 ## Formula calculation supporting array formulas
-* [Support for 8 LAMBDA style functions](https://github.com/EPPlusSoftware/EPPlus/wiki/Using-LAMBDA-functions)
-* [Dynamic array formulas](Dynamic-arrayformulas)
-* [Legacy array formulas](Legacy-arrayformulas)
+* [[Support for 8 LAMBDA style functions](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/using-lambda-functions/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/using-lambda-functions/)
+* [[Dynamic array formulas](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/dynamic-arrayformulas/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/dynamic-arrayformulas/)
+* [[Legacy array formulas](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/legacy-arrayformulas/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/legacy-arrayformulas/)
 * Implicit intersection
 * Intersect operator.
-* Better support for colon operator with functions.
-* 307 new [functions](Supported-Functions) since EPPlus 4.
+* Better support for colon operator with [functions](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/supported-functions/).
+* 307 new [functions](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/supported-functions/) since EPPlus 4.
 ## VBA Signatures
-* [Newer VBA signatures](VBA#sign-your-vba-code), EPPlus now supports the Legacy, Agile and V3 signatures.
+* [[Newer VBA signatures](https://epplussoftware.com/docs/vba-and-protection/vba/#sign-your-vba-code)](https://epplussoftware.com/docs/vba-and-protection/vba/#sign-your-vba-code), EPPlus now supports the Legacy, Agile and V3 signatures.
 * Possibility to set the Hash Algorithm - MD5, SHA1, SHA256, SHA384 or SHA512.
 ## System.Drawing.Common dependency removed (non-Windows)
 * From EPPlus 6 EPPlus will use internal functionality that replaces `System.Drawing.Common/libgdiplus` on non windows platforms.
-## [HTML/Css export](HTML-Export)
+## [[HTML/Css export](https://epplussoftware.com/docs/output-formats/html/)](https://epplussoftware.com/docs/output-formats/html/)
   * Export html/css from worksheet ranges and tables
-## [JSON export](JSON-Export)
+## [[JSON export](https://epplussoftware.com/docs/import-export-data/export/json-export/)](https://epplussoftware.com/docs/import-export-data/export/json-export/)
   * Export json data from worksheet ranges and tables 
 ##  Filter support
   * Value filters
@@ -27,25 +29,25 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 * Filters
 * Calculated columns 
 * Support for shared caches
-* [Pivot table slicers](Pivot-Table-filters-and-slicers)
+* [[Pivot table slicers](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/pivot-table-filters-and-slicers/)](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/pivot-table-filters-and-slicers/)
 * Create and modify custom pivot table styles
-* [Style pivot tables using pivot areas](Pivot-table-styling-via-Pivot-Areas)
-* [Sorting](Pivot-table-sorting)
-* [Show Value As for data fields](Data-field-ShowDataAs)
-* [Pivot table calculation](Calculating-Pivot-tables)
+* [[Style pivot tables using pivot areas](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/pivot-table-styling-via-pivot-areas/)](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/pivot-table-styling-via-pivot-areas/)
+* [[Sorting](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/pivot-table-sorting/)](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/pivot-table-sorting/)
+* [[Show Value As for data fields](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/data-field-showdataas/)](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/data-field-showdataas/)
+* [[Pivot table calculation](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/calculating-pivot-tables/)](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/calculating-pivot-tables/)
 ## Tables
-* [Filters and slicers](Table-filters-and-slicers)
-* [Sorting](Sorting-Tables)
+* [[Filters and slicers](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/table-filters-and-slicers/)](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/table-filters-and-slicers/)
+* [[Sorting](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/sorting-tables/)](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/sorting-tables/)
 ## Ranges
-* [Sorting enhancments](Sorting-ranges)
+* [[Sorting enhancments](https://epplussoftware.com/docs/worksheet-and-ranges/range-operations/sorting-ranges/)](https://epplussoftware.com/docs/worksheet-and-ranges/range-operations/sorting-ranges/)
 * Saving Range To Csv or a Data Table or map to a collection of T
-  * [`ExcelRange.ToText`](ToText)
-  * [`ExcelRange.ToTextAsync`](ToText)
-  * [`ExcelRange.SaveToText`](SaveToText)
-  * [`ExcelRange.SaveToTextAsync`](SaveToText)
-  * [`ExcelRange.ToDataTable`](ToDataTable)
-  * [`ExcelRange.ToCollection<T>`](ToCollection)
-* [Take and Skip column/rows from a range](Taking-and-skipping-columns-from-a-range)
+  * [`[ExcelRange.ToText](https://epplussoftware.com/docs/import-export-data/export/totext/)`](https://epplussoftware.com/docs/import-export-data/export/totext/)
+  * [`[ExcelRange.ToTextAsync](https://epplussoftware.com/docs/import-export-data/export/totext/)`](https://epplussoftware.com/docs/import-export-data/export/totext/)
+  * [`[ExcelRange.SaveToText](https://epplussoftware.com/docs/import-export-data/export/savetotext/)`](https://epplussoftware.com/docs/import-export-data/export/savetotext/)
+  * [`[ExcelRange.SaveToTextAsync](https://epplussoftware.com/docs/import-export-data/export/savetotext/)`](https://epplussoftware.com/docs/import-export-data/export/savetotext/)
+  * [`[ExcelRange.ToDataTable](https://epplussoftware.com/docs/import-export-data/export/todatatable/)`](https://epplussoftware.com/docs/import-export-data/export/todatatable/)
+  * [`[ExcelRange.ToCollection<T>](https://epplussoftware.com/docs/import-export-data/export/tocollection/)`](https://epplussoftware.com/docs/import-export-data/export/tocollection/)
+* [[Take and Skip column/rows from a range](https://epplussoftware.com/docs/worksheet-and-ranges/addressing/taking-and-skipping-columns-from-a-range/)](https://epplussoftware.com/docs/worksheet-and-ranges/addressing/taking-and-skipping-columns-from-a-range/)
 ##  Async support
   * Several new async functions
      * `ExcelPackage.SaveAsync`
@@ -85,21 +87,21 @@ For more details see our feature page at our web site, https://www.epplussoftwar
 ## Ignore Errors
 * Support for ignoring errors on cell ranges
 ## Threaded Comments
-* See [this wiki page](Threaded-Comments)
+* See [[this page](https://epplussoftware.com/docs/worksheet-and-ranges/cell-content/comments/threaded-comments/)](https://epplussoftware.com/docs/worksheet-and-ranges/cell-content/comments/threaded-comments/)
 ## External links
-* See [this wiki page](External-links)
+* See [[this page](https://epplussoftware.com/docs/formulas-and-filters/external-links/)](https://epplussoftware.com/docs/formulas-and-filters/external-links/)
 # Slicers
-* Table Slicers, see [Table filters and slicers](Table-filters-and-slicers)
-* Pivot Table Slicers, see [Filters and slicers](Pivot-Table-filters-and-slicers)
+* Table Slicers, see [[Table filters and slicers](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/table-filters-and-slicers/)](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/table-filters-and-slicers/)
+* Pivot Table Slicers, see [[Filters and slicers](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/pivot-table-filters-and-slicers/)](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/pivot-table-filters-and-slicers/)
 ## Formula calculation
-* [Dynamic array formulas](Dynamic-arrayformulas)
-* [Legacy array formulas](Legacy-arrayformulas)
-* Improved functionality for [circular references](Circular-references)
-* More Excel compatible handling of floatnumbers/rounding, see [this wiki page](Formula-Calculation#floating-point-precision)
-* 307 new functions: See full list [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Supported-Functions)
+* [[Dynamic array formulas](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/dynamic-arrayformulas/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/dynamic-arrayformulas/)
+* [[Legacy array formulas](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/legacy-arrayformulas/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/legacy-arrayformulas/)
+* Improved functionality for [[circular references](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/circular-references/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/circular-references/)
+* More Excel compatible handling of floatnumbers/rounding, see [[this page](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/#floating-point-precision)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/#floating-point-precision)
+* 307 new functions: See full list [[here](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/supported-functions/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/supported-functions/)
 ## Form controls
-* See [this wiki page](Form-Controls)
+* See [[this page](https://epplussoftware.com/docs/charts-and-drawing-objects/form-controls/)](https://epplussoftware.com/docs/charts-and-drawing-objects/form-controls/)
 ## Creating custom named table styles
 * Create custom styles that can be applied to tables, pivot table or both from scratch or use a build in style as template.
 * Create custom styles for slicers from scratch or use a build in style as template.
-* See [this wiki page](Working-with-custom-named-table--or-slicer--styles)
+* See [[this page](https://epplussoftware.com/docs/styling/working-with-custom-named-table-or-slicer-styles/)](https://epplussoftware.com/docs/styling/working-with-custom-named-table-or-slicer-styles/)
