@@ -1,3 +1,4 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/versions/releases-versioning/](https://epplussoftware.com/docs/versions/releases-versioning/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
 
 ### Versioning
 
@@ -30,6 +31,6 @@ Here are some of the pre-release types we have used in order from the earliest r
 |Rc[n]|**Release candidate** - example Rc1, Rc2. There will be no breaking changes unless they are needed to fix bugs.|
 
 ### See also
-- [Branching strategy and CI](https://github.com/EPPlusSoftware/EPPlus/wiki/Branching-strategy-and-CI)
+- [Branching strategy and CI](https://epplussoftware.com/docs/about-epplus/branching-strategy-and-ci/)
 - [EPPlus version history](https://epplussoftware.com/en/Developers/MinorFeaturesAndIssues)
-- [Security policy](https://github.com/EPPlusSoftware/EPPlus/blob/develop6/SECURITY.md)
+- [Security policy](https://epplussoftware.com/docs/about-epplus/security/)
