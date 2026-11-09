@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/versions/breaking-changes-in-epplus-8/](https://epplussoftware.com/docs/versions/breaking-changes-in-epplus-8/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 ### Breaking changes from EPPlus 8.0
 * Set `ExcelPackageSettings.ApplyFiltersOnSave` default value to false.
 * RichText now returns font name, size and font family from cell style if not set.
@@ -6,7 +8,7 @@
   The 'SystemDrawingTextMeasurer. can still be used referencing the EPPlus.System.Drawing Nuget package and set the 'PrimaryTextMeasurer' or the 'PrimaryImageHandler'.
 * Switched default theme to the newest Excel theme (202300)
   You can still use these handlers by referencing the EPPlus.System.Drawing handlers Nuget package and use the `SystemDrawingTextMeasurer` or `SystemDrawingImageHandler` classes as primary handler.
-  Also see https://github.com/EPPlusSoftware/EPPlus/wiki/Autofit-columns.
+  Also see [Autofit columns](https://epplussoftware.com/docs/worksheet-and-ranges/rows-and-columns/autofit-columns/).
 * Adding Threaded Comments now throws an exception if the 'personId' does not exist in the `ThreadedCommentPersons` Collection.
 * Worksheet.Dimension now returns the address including rows and columns data.
 
