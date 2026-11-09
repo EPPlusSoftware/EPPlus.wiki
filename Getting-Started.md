@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/getting-started/](https://epplussoftware.com/docs/getting-started/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 ## So how do I start?
 
 ### Installation
@@ -7,8 +9,8 @@ For supported .NET frameworks, see [this link](https://www.nuget.org/packages/EP
 
 ### Configure licensing information
 Note that this is done differently depending on which major version of EPPlus you are using.
-- [EPPlus 8 and above](https://github.com/EPPlusSoftware/EPPlus/wiki/Getting-Started#epplus-8-and-above---set-the-excelpackagelicense-property)
-- [EPPlus 7 and below](https://github.com/EPPlusSoftware/EPPlus/wiki/Getting-Started#epplus-7-and-below---set-the-licensecontext)
+- [EPPlus 8 and above](https://epplussoftware.com/docs/getting-started/#epplus-8-and-above-set-the-excelpackagelicense-property)
+- [EPPlus 7 and below](https://epplussoftware.com/docs/getting-started/#epplus-7-and-below-set-the-licensecontext)
 
 ### EPPlus 8 and above - Set the `ExcelPackage.License` property
 Use this property for licensing configuration from version 8 and up.
@@ -29,9 +31,9 @@ ExcelPackage.License.SetNonCommercialPersonal("My Name"); //This will also set t
 ```
 #### 2. Via appSettings.json
 ##### Config file
-Up until version 8.2.0 EPPlus assumes that the name of the config file is `appSettings.json` and that the file is located in the current folder of the application. You can change the name and location of the config file via the [`ExcelPackage.Configure`](Configuration) method.
+Up until version 8.2.0 EPPlus assumes that the name of the config file is `appSettings.json` and that the file is located in the current folder of the application. You can change the name and location of the config file via the [`ExcelPackage.Configure`](https://epplussoftware.com/docs/getting-started/configuration/) method.
 
-From version 8.2.1 you can provide an `IConfiguration` instance from the hosting application, either via many of the constructors or via the [`ExcelPackage.Configure`](Configuration).
+From version 8.2.1 you can provide an `IConfiguration` instance from the hosting application, either via many of the constructors or via the [`ExcelPackage.Configure`](https://epplussoftware.com/docs/getting-started/configuration/).
 
 Example:
 ```csharp
@@ -103,7 +105,7 @@ _N.B. Note that the `LicenseContext` property is obsolete from version 8 and up.
 
 Before you start to code against EPPlus you need to set the static `ExcelPackage.LicenseContext` property. This can have two different values: `NonCommercial` if you use EPPlus for noncommercial purposes (see the [Polyform Noncommercial 1.0 license](https://polyformproject.org/licenses/noncommercial/1.0.0/)) or `Commercial` if you have a commercial license. If the `LicenseContext` is not set EPPlus will throw a `LicenseException`, this happens only when a debugger is attached.  
 Commercial licenses can be purchased at our website: [https://epplussoftware.com](https://epplussoftware.com/).  
-For more details on how to configure EPPlus see our [Configuration](Configuration) wiki page.
+For more details on how to configure EPPlus see our [Configuration](https://epplussoftware.com/docs/getting-started/configuration/) page.
 
 Here are the options for how you can set the license context.
 
@@ -205,7 +207,7 @@ sheet.Cells["A1"].Value = "Hello world!";
 byte[] workbookBytes = p.GetAsByteArray();
 ```
 #### Password protection/encryption
-You can also [pass a password to the constructor](Encrypt-and-Protect-your-workbook#encryption), if the workbook is encrypted.
+You can also [pass a password to the constructor](https://epplussoftware.com/docs/vba-and-protection/encrypt-and-protect-your-workbook/#encryption), if the workbook is encrypted.
 
 ### Good to know
 In most cases you probably have some data that you want to move to an Excel spreadsheet, do some styling, maybe add a formula or a chart.
@@ -225,13 +227,13 @@ Example `worksheet.Cells["B2:B3"].Style.NumberFormat.Format = "#,##0.00";`.
 
 
 ## What's next?
-This wiki contains many examples and introductions to EPPlus functionality. Another good way to learn more about the library is to clone one of our [sample projects](The-Sample-Project) and explore the code. You can also have a look at our [web sample project](https://samples.epplussoftware.com/) to learn more about how you can use EPPlus in web apps.
+[The EPPlus guides](https://epplussoftware.com/docs/) contain many examples and introductions to EPPlus functionality. Another good way to learn more about the library is to clone one of our [sample projects](https://epplussoftware.com/docs/getting-started/the-sample-project/) and explore the code. You can also have a look at our [web sample project](https://samples.epplussoftware.com/) to learn more about how you can use EPPlus in web apps.
 
 ## See also
-* [The Sample Project](The-Sample-Project)
-* [EPPlus and Docker](EPPlus-and-Docker)
-* [EPPlus and Blazor](EPPlus-and-Blazor)
-* [EPPlus and Linux](EPPlus-and-Linux)
-* [Security](https://github.com/EPPlusSoftware/EPPlus/blob/develop7/SECURITY.md)
-* [Configuration](https://github.com/EPPlusSoftware/EPPlus/wiki/Configuration)
-* [Releases/versioning](Releases-versioning)
+* [The Sample Project](https://epplussoftware.com/docs/getting-started/the-sample-project/)
+* [EPPlus and Docker](https://epplussoftware.com/docs/getting-started/epplus-and-docker/)
+* [EPPlus and Blazor](https://epplussoftware.com/docs/getting-started/epplus-and-blazor/)
+* [EPPlus and Linux](https://epplussoftware.com/docs/getting-started/epplus-and-linux/)
+* [Security](https://epplussoftware.com/docs/about-epplus/security/)
+* [Configuration](https://epplussoftware.com/docs/getting-started/configuration/)
+* [Releases/versioning](https://epplussoftware.com/docs/versions/releases-versioning/)
