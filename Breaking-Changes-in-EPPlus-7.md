@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/versions/breaking-changes-in-epplus-7/](https://epplussoftware.com/docs/versions/breaking-changes-in-epplus-7/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 ## Breaking Change From EPPlus 7.0
 ### ExcelFunction class
 The formula parser has changed significantly in EPPlus 7, requiring all custom functions that are inherited from the `ExcelFunction` class to be reviewed. 
@@ -49,4 +51,4 @@ Misspelled property `ExcelIgnoreError.CalculatedColumm` has been renamed `Calcul
 * Removed unused interface IParsingLifetimeEventHandler and implemetation.
 * Removed implementation of IParsingLifetimeEventHandler.ParsingCompleted in the ParsingContext class.
 
-Also see [Breaking Changes in EPPlus 6](Breaking-Changes-in-EPPlus-6) and [Breaking Changes in EPPlus 5](Breaking-Changes-in-EPPlus-5)
+Also see [Breaking Changes in EPPlus 6](https://epplussoftware.com/docs/versions/breaking-changes-in-epplus-6/) and [Breaking Changes in EPPlus 5](https://epplussoftware.com/docs/versions/breaking-changes-in-epplus-5/)
