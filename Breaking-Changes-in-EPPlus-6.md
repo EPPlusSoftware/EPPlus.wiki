@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/versions/breaking-changes-in-epplus-6/](https://epplussoftware.com/docs/versions/breaking-changes-in-epplus-6/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 ## Targeting frameworks
 The EPPlus 6 Nuget package will no longer target .NET 4.0 and 4.5, as these versions are no longer supported.  
 EPPlus 6 will instead target .NET 4.5.2. A target for .NET 6 has also been added. 
@@ -222,4 +224,4 @@ Static class 'FontSize' has splitted width and heights into two dictionaries. Fo
 - Method `OfficeOpenXml.FormulaParsing.FormulaParser.Configure()` removed/made internal.
 - Method `OfficeOpenXml.FormulaParsing.ParsingConfiguration.SetGraphBuilder()` removed/made internal.
 
-Also see [Breaking Changes in EPPlus 5](Breaking-Changes-in-EPPlus-5)
+Also see [Breaking Changes in EPPlus 5](https://epplussoftware.com/docs/versions/breaking-changes-in-epplus-5/)
