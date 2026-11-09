@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/versions/breaking-changes-in-epplus-5/](https://epplussoftware.com/docs/versions/breaking-changes-in-epplus-5/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 ## Worksheets collection behavior in .NET Framework
 The default behavior for the Worksheet collection base in .NET Framework has changed from 1 to 0. 
 This is the same behavior as in .NET Core.  
