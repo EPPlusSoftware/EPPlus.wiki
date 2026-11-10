@@ -1,6 +1,8 @@
-**The calculation engine in EPPlus [supports over 470 functions](Supported-Functions). For various reasons you might want to add your own custom functions - for example, you could implement functions that corresponds to VBA functions in a workbook. From version 7 that introduces support for dynamic arrayformulas, the interface for creating custom function has changed significantly.**
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/custom-functions-for-calculations/](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/custom-functions-for-calculations/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
 
-See [this wiki page](Implementing-missing-or-new-Excel-functions) for how to add custom functions in version 6 and below.
+**The calculation engine in EPPlus [supports over 470 functions](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/supported-functions/). For various reasons you might want to add your own custom functions - for example, you could implement functions that corresponds to VBA functions in a workbook. From version 7 that introduces support for dynamic arrayformulas, the interface for creating custom function has changed significantly.**
+
+See [this wiki page](https://github.com/EPPlusSoftware/EPPlus/wiki/Implementing-missing-or-new-Excel-functions) for how to add custom functions in version 6 and below.
 
 ## The ExcelFunction class
 Every function in Epplus must inherit the abstract `OfficeOpenXml.FormulaParsing.Excel.Functions.ExcelFunction`. Here is an example of how to implement a function, using the existing Cos function in EPPlus:
@@ -76,7 +78,7 @@ public override ExcelFunctionParametersInfo ParametersInfo => new ExcelFunctionP
 }));
 ```
 ### NamespacePrefix
-Should only be used if Excel (or whatever spreadsheet application you are using) requires a [namespace prefix](Function-prefixes).
+Should only be used if Excel (or whatever spreadsheet application you are using) requires a [namespace prefix](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/function-prefixes/).
 ```C#
 public override string NamespacePrefix => "_xlfn.";
 ```
@@ -189,4 +191,4 @@ package.Workbook.FormulaParserManager.LoadFunctionModule(new MyFunctionModule())
 ```
 
 ### See also
-[Formula calculation](Formula-Calculation)
+[Formula calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)
