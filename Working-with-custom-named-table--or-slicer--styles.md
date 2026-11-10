@@ -127,5 +127,5 @@ customSlicerStyle.SelectedItemWithData.Style.Border.BorderAround(ExcelBorderStyl
 ### See also
 
 - [Sample 7.4-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables%20pivot%20tables%20and%20slicers/04-Custom%20named%20styles) or [Sample 7.4-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/07-Tables%20pivot%20tables%20and%20slicers/04-Custom%20named%20styles)
-- [Tables](https://epplussoftware.com/docs/tables/)
-- [Pivot tables](https://epplussoftware.com/docs/pivot-tables/)
+- [Tables](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/)
+- [Pivot tables](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/)
