@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/import-export-data/export/todatatable/](https://epplussoftware.com/docs/import-export-data/export/todatatable/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **This method lets you export data from a range or a table into a `System.Data.DataTable`. It can be used to move data from a spreadsheet into a database, but also for export to other formats supported by the .NET `DataSet`/`DataTable` classes. This functionality is available from version 5.4.1**
 
 ## Default behaviour
@@ -103,8 +105,8 @@ sheet.Cells["A1:F11"].ToDataTable(o =>
 , dataTable3);
 ```
 
-You can also use this method on an [Excel Table](Tables#export-the-table-data-to-a-systemdatadatatable).
+You can also use this method on an [Excel Table](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/#export-the-table-data-to-a-systemdatadatatable).
 
 ## See also
 - [Sample 2.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import and export/04-Import export DataTable>) and [Sample 2.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master02-Import and export/04-Import export DataTable>)
-- [Export data](Export-data)
+- [Export data](https://epplussoftware.com/docs/import-export-data/export/)
