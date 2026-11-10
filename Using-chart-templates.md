@@ -1,3 +1,4 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/charts-and-drawing-objects/charts/using-chart-templates/](https://epplussoftware.com/docs/charts-and-drawing-objects/charts/using-chart-templates/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
 
 ### Creating a Chart Template
 See [microsofts offical documentation](https://support.microsoft.com/en-us/office/save-a-custom-chart-as-a-template-259a5f9d-a9ec-4b3f-94b6-9f5e55187f2a) for how to save a custom chart as a template
@@ -17,4 +18,4 @@ areaChart.Title.Text = "Area Chart";
 ```
 ### See also
 - [Sample 5.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings charts and themes/03-Charts and themes>) or [Sample 5.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/05-Drawings charts and themes/03-Charts and themes>)
-- [Charts start page](Charts)
+- [Charts start page](https://epplussoftware.com/docs/charts-and-drawing-objects/charts/)
