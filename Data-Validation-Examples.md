@@ -1,17 +1,20 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/worksheet-and-ranges/data-validation/examples/](https://epplussoftware.com/docs/worksheet-and-ranges/data-validation/examples/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 # Data Validation Types
-There are 8 types of data validation
-1. [Any](#Any-Validation)
-2. [Whole](#Whole-Validation)
-3. [Decimal](#Decimal-Validation)
-4. [List](#List-Validation)
-5. [Date](#Date-Validation)
-6. [Time](#Time-Validation)
-7. [TextLength](#Text-Length-Validation)
-8. [Custom](#Custom-Validation)
+
+There are 8 types of data validation:
+1. [Any](#any-validation)
+2. [Whole](#whole-validation)
+3. [Decimal](#decimal-validation)
+4. [List](#list-validation)
+5. [Date](#date-validation)
+6. [Time](#time-validation)
+7. [TextLength](#text-length-validation)
+8. [Custom](#custom-validation)
 
 ## Any Validation
-Lacks any type of formula but allows for adding tooltips to cells (As do all other . Can be used like this for example:
-```C#
+Lacks any type of formula but allows for adding tooltips to cells (as do all other types). Can be used like this for example:
+```csharp
 using (ExcelPackage package = new ExcelPackage())
 {
    var ws = package.Workbook.Worksheets.Add("test");
@@ -26,8 +29,8 @@ using (ExcelPackage package = new ExcelPackage())
 ```
 
 ## Whole Validation
-Validation of whole(int) values as defined by Operator and Formula and in some cases Formula2
-```C#
+Validation of whole (int) values as defined by Operator and Formula, and in some cases Formula2.
+```csharp
 using (ExcelPackage package = new ExcelPackage())
 {
    var ws = package.Workbook.Worksheets.Add("test");
@@ -43,14 +46,15 @@ using (ExcelPackage package = new ExcelPackage())
    package.SaveAs("C:/temp/WholeExampleSingle.xlsx");
 }
 ```
-With Operators Between or NotBetween you have to specify a second value via formula2
-```C#
+
+With Operators Between or NotBetween you have to specify a second value via Formula2:
+```csharp
 using (ExcelPackage package = new ExcelPackage())
 {
    var ws = package.Workbook.Worksheets.Add("test");
 
    var intValidation = ws.DataValidations.AddIntegerValidation("A1");
-   intValidation.Operator = ExcelDataValidationOperator.ExcelDataValidationOperator.between;
+   intValidation.Operator = ExcelDataValidationOperator.between;
    intValidation.Formula.Value = 5;
    intValidation.Formula2.Value = 10;
 
@@ -63,15 +67,15 @@ using (ExcelPackage package = new ExcelPackage())
 ```
 
 ## Decimal Validation
-Same as Whole but with decimal values e.g "1.5" note that data type is double. To add one same as above except:
+Same as Whole but with decimal values e.g. "1.5". Note that the data type is double. To add one, same as above except:
 
 `ws.DataValidations.AddDecimalValidation("A1")`
 
-##  List Validation
-Defines a list of values with optional dropdown.
+## List Validation
+Defines a list of values with an optional dropdown.
 
-The following code adds a dropdown list of valid options based on an Excel range.
-```c#
+The following code adds a dropdown list of valid options based on an Excel range:
+```csharp
 private static void AddListValidationFormula(ExcelPackage package)
 {
     var sheet = package.Workbook.Worksheets.Add("list formula");
@@ -89,15 +93,14 @@ private static void AddListValidationFormula(ExcelPackage package)
     validation.ErrorStyle = ExcelDataValidationWarningStyle.warning;
     validation.ErrorTitle = "An invalid value was entered";
     validation.Error = "Select a value from the list";
-    //Keep in mind that this is a formula and as such you usually want to use absolute values so it does not change the range
+    // Keep in mind that this is a formula and as such you usually want to use absolute values so it does not change the range
     validation.Formula.ExcelFormula = "$B$2:$B$4";
-            
 }
 ```
 
-The following code adds a dropdown list of valid options based on a set of values. Note that this option is only for a small amount of values, since Excel has a built in limitation on the length of the field containing the values. If you want to create a data validation with a larger number of options, reference a formula instead as demonstrated above.
+The following code adds a dropdown list of valid options based on a set of values. Note that this option is only for a small amount of values, since Excel has a built-in limitation on the length of the field containing the values. If you want to create a data validation with a larger number of options, reference a formula instead as demonstrated above:
 
-```c#
+```csharp
 private static void AddListValidationValues(ExcelPackage package)
 {
     var sheet = package.Workbook.Worksheets.Add("list values");
@@ -113,16 +116,15 @@ private static void AddListValidationValues(ExcelPackage package)
         validation.Formula.Values.Add(i.ToString());
     }
     Console.WriteLine("Added sheet for list validation with values");
-
 }
 ```
 
 ## Date Validation
-Used to limit dates. Datatype is DateTime.
+Used to limit dates. Datatype is `DateTime`.
 
-Following example shows how to add a dateTime with greaterThan operator. DateTime like other validations can also have Between and NotBetween operators which requires two values.
+The following example shows how to add a `DateTime` validation with the `greaterThan` operator. `DateTime` like other validations can also have `Between` and `NotBetween` operators which require two values:
 
-```c#
+```csharp
 using (ExcelPackage package = new ExcelPackage())
 {
    var ws = package.Workbook.Worksheets.Add("test");
@@ -141,11 +143,10 @@ using (ExcelPackage package = new ExcelPackage())
 ```
 
 ## Time Validation
-
 Used to add time restrictions. The example below shows how to add a validation that ensures entered time must be later than 14:15.
-Note that the value of Formula can have properties changed directly here unlike most other validations.
+Note that the value of Formula can have properties changed directly here unlike most other validations:
 
-```c#
+```csharp
 using (ExcelPackage package = new ExcelPackage())
 {
   var ws = package.Workbook.Worksheets.Add("test");
@@ -164,15 +165,15 @@ using (ExcelPackage package = new ExcelPackage())
 ```
 
 ## Text Length Validation
-Same as [Whole Validation](#whole-validation) but excel will count characters of the text instead with the provided values.
+Same as [Whole Validation](#whole-validation) but Excel will count characters of the text instead with the provided values.
 
-Created with `ws.DataValidations.AddTextLengthValidation("A1)`
+Created with `ws.DataValidations.AddTextLengthValidation("A1")`
 
 ## Custom Validation
 Allows for custom defined formulas for data validation. 
 
-The following example shows an example of adding a custom validation to cells A1 to A5 that only accepts numbers
-```c#
+The following example shows an example of adding a custom validation to cells A1 to A5 that only accepts numbers:
+```csharp
 using (ExcelPackage package = new ExcelPackage())
 {
    var ws = package.Workbook.Worksheets.Add("test");
@@ -189,4 +190,4 @@ using (ExcelPackage package = new ExcelPackage())
 ```
 
 ### See also
-- [Data validations](Data-validation)
+- [Data validations](https://epplussoftware.com/docs/worksheet-and-ranges/data-validation/)
