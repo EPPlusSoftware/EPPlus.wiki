@@ -20,7 +20,7 @@ The controls described here are independent and can be combined. Which ones you 
 
 Formula calculation time is not inherently bounded. A workbook can contain formulas — for example, large or deeply chained array formulas — whose evaluation is expensive by design, and in a server-side context that can amount to a resource-exhaustion (denial-of-service) risk if the input is not trusted.
 
-From version 8.5.0, EPPlus lets you cancel a running calculation through the standard .NET `CancellationToken` mechanism, so you can enforce a timeout or an external cancellation signal. This is the primary control for the resource-consumption dimension of calculating untrusted or complex workbooks. See [[Cancelling a calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/) for usage, threading patterns, and the state rules for a cancelled workbook.
+From version 8.5.0, EPPlus lets you cancel a running calculation through the standard .NET `CancellationToken` mechanism, so you can enforce a timeout or an external cancellation signal. This is the primary control for the resource-consumption dimension of calculating untrusted or complex workbooks. See [Cancelling a calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/) for usage, threading patterns, and the state rules for a cancelled workbook.
 
 ## Network access from the IMAGE function
 
