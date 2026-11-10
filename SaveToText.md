@@ -1,4 +1,6 @@
-**This method exports a range in a worksheet to a text file (\*.csv, \*.tsv, \*.txt, etc). You can configure the format of the file content by using the ExcelOutputTextFormat class as input parameter. This method generates the same output as the [[ToText]] method, but sends the output to a file instead of a string. You can also let the method send its output to any Stream of your choice.**
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/import-export-data/export/savetotext/](https://epplussoftware.com/docs/import-export-data/export/savetotext/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
+**This method exports a range in a worksheet to a text file (\*.csv, \*.tsv, \*.txt, etc). You can configure the format of the file content by using the ExcelOutputTextFormat class as input parameter. This method generates the same output as the [ToText](https://epplussoftware.com/docs/import-export-data/export/totext/) method, but sends the output to a file instead of a string. You can also let the method send its output to any Stream of your choice.**
 
 ### Basic usage
 Lets create a worksheet and add some values to the cells:
@@ -52,4 +54,4 @@ The `ExcelOutputTextFormat` class has the following properties:
 ## See also
 - [Sample 2.3 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import%20and%20export/03-Import%20export%20csv%20files) or
 [Sample 2.3 (VB.NET)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import%20and%20export/03-Import%20export%20csv%20files)
-- [Export data](Export-data)
+- [Export data](https://epplussoftware.com/docs/import-export-data/export/)
