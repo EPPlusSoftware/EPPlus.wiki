@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/circular-references/](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/circular-references/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 ### Behaviour
 **By default EPPlus will throw an exception when it detects a circular reference. This feature can be disabled by supplying an instance of `ExcelCalculationOption` to the `Calculate` method. If you set the property `AllowCircularReferences` to true, the formula engine will instead treat cells with circular references as empty values.**
 
@@ -30,4 +32,4 @@ __.NET Framework__ (app.config/web.config, not supported in .NET Core, 6, 7)
 ```
 
 ### See also
-[Formula calculation](Formula-Calculation)
+[Formula calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)
