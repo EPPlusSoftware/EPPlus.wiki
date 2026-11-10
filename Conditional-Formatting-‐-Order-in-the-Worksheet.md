@@ -1,5 +1,4 @@
-$$\color{#D29922}\textsf{\Large\{&#9888;}\kern{0.2cm}\normalsize Below only applicable from Epplus 7.0 onwards}$$
-|-----------------------------------|
+> **This page has moved.** The current version of this page is at [**https://epplussoftware.com/docs/styling/conditional-formatting/order-in-the-worksheet/**](https://epplussoftware.com/docs/styling/conditional-formatting/order-in-the-worksheet/). The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
 
 **Occasionally when a worksheet is loaded the order in `ExcelWorksheet.ConditionalFormatting` may be different from the order they were saved in. This is because of how Excel saves the xml and how EPPlus reads it.**
 
@@ -11,12 +10,14 @@ We therefore recommend to not rely on this order when writing code after reading
 
 Here is an example on how you can read a specific type of conditional formats without being dependant on the order.
 
-```C#
+```csharp
 var sheet = pck.Workbook.Worksheets[0];
 var allBeginsWith = sheet.ConditionalFormatting
                         .Where(x => x.Type == eExcelConditionalFormattingRuleType.BeginsWith)
                         .Select(x => x.As.BeginsWith);
 ```
+
 ### See also
-- [Conditional formatting](Conditional-formatting)
-- [Conditional formatting - priority](Conditional-Formatting-‐-Priority)
+
+* [Conditional formatting](https://epplussoftware.com/docs/styling/conditional-formatting/)
+* [Conditional formatting - priority](https://epplussoftware.com/docs/styling/conditional-formatting/priority/)
