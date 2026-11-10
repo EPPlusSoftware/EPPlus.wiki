@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/working-with-filters/](https://epplussoftware.com/docs/formulas-and-filters/working-with-filters/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 EPPlus 5 supports creating and applying filters, either as an autofilter on the worksheet or as a filter in a table.
 EPPlus supports the following filters:
   * Value filters
