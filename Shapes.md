@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/charts-and-drawing-objects/shapes/](https://epplussoftware.com/docs/charts-and-drawing-objects/shapes/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **EPPlus supports adding 187 different types of shapes (defined by the [`eShapeStyle`](https://github.com/EPPlusSoftware/EPPlus/blob/develop7/src/EPPlus/Drawing/Enums/eShapeStyle.cs) enum) with multiple ways of formatting.**
 ### Example 1 - add a textbox
 ```C#
@@ -39,7 +41,7 @@ shape.Text = "Smiley With Pattern Fill";
 ![Shape2](Images/Shapes/Shape2a.PNG)
 
 ### Read existing shapes
-The `Drawings` collection can contain different type of objects (beside Shapes it might also contain [Pictures](Pictures), [Charts](Charts) and [Form Controls](Form-Controls)).Here is how you can filter out the Shapes for a worksheet and cast them to the specialized `ExcelShape` type:
+The `Drawings` collection can contain different type of objects (beside Shapes it might also contain [Pictures](https://epplussoftware.com/docs/charts-and-drawing-objects/pictures/), [Charts](https://epplussoftware.com/docs/charts-and-drawing-objects/charts/) and [Form Controls](https://epplussoftware.com/docs/charts-and-drawing-objects/form-controls/)).Here is how you can filter out the Shapes for a worksheet and cast them to the specialized `ExcelShape` type:
 
 ```C#
 var shapes = worksheet.Drawings.Where(x => x.DrawingType == eDrawingType.Shape).Select(x => x.As.Shape);
