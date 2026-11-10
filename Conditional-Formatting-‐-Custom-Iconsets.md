@@ -1,4 +1,4 @@
-> **This page has moved.** The current version of this page is at [**https://epplussoftware.com/docs/styling/conditional-formatting/conditional-formatting-custom-iconsets/**](https://epplussoftware.com/docs/styling/conditional-formatting/conditional-formatting-custom-iconsets/). The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+> **This page has moved.** The current version of this page is at [**https://epplussoftware.com/docs/styling/conditional-formatting/custom-iconsets/**](https://epplussoftware.com/docs/styling/conditional-formatting/custom-iconsets/). The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
 
 As of EPPlus 7.0 you can create CustomIconSets with EPPlus.
 
