@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/precision-as-displayed/](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/precision-as-displayed/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 From EPPlus version 7.3, _Precision as Displayed_ is supported by setting the property `ExcelWorkbook.FullPrecision` to `false`.  
 When using _Precision as Displayed_, EPPlus rounds all numeric values according to the number format of the cell.  
 This affects both cell values and formula calculation results. 
@@ -22,4 +24,4 @@ using (var p = new ExcelPackage())
 ```
 Using _Precision as Displayed_ will obviously lower the precision, but can be helpful if you want to mimic the results shown in the spreadsheet application or to reduce floating point issues.
 ## See also 
-- [Floating point precision in calculations](Formula-Calculation#floating-point-precision)
+- [Floating point precision in calculations](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/#floating-point-precision)
