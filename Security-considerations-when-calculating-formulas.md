@@ -4,7 +4,7 @@ Calculating formulas is an **active operation** that the host application choose
 
 Because of this, the security implications of formula calculation depend on how much you trust the workbook you are calculating. This page describes the controls EPPlus provides so you can calculate formulas safely at the trust level that applies to your scenario.
 
-For the overall division of responsibility between EPPlus and the host application, see our [[Security Profile](https://epplussoftware.com/en/security/securityprofile)](https://epplussoftware.com/en/security/securityprofile).
+For the overall division of responsibility between EPPlus and the host application, see our [Security Profile](https://epplussoftware.com/en/security/securityprofile).
 
 ## Trust levels
 
