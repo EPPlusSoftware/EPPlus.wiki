@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/worksheet-and-ranges/addressing/dimension-used-range/](https://epplussoftware.com/docs/worksheet-and-ranges/addressing/dimension-used-range/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 The `ExcelWorksheet.Dimension` property exposes an address that indicates the area of the worksheet that contains cell values, formulas or styling. See example below:
 
 ```csharp
