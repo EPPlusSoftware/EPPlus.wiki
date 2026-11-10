@@ -1,8 +1,10 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **EPPlus includes a powerful, built-in formula calculation engine — no Excel installation required. It evaluates formulas entirely in .NET and covers the vast majority of real-world spreadsheet scenarios.**
 
 ### What the engine supports
 
-- **478 built-in functions** — from basic math and text functions to advanced statistical, financial and engineering functions. See the [full list of supported functions](Supported-Functions).
+- **478 built-in functions** — from basic math and text functions to advanced statistical, financial and engineering functions. See the [full list of supported functions](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/supported-functions/).
 - **Dynamic array formulas** — including automatic recalculation of dirty cells, spill ranges and implicit intersection, fully compatible with Excel's modern array behavior.
 - **Legacy array formulas** — the classic Ctrl+Shift+Enter style formulas are fully supported alongside the modern dynamic array model.
 - **LAMBDA and LET** — including recursion, currying and LAMBDAs as defined names, enabling functional programming patterns directly in spreadsheet formulas.
@@ -36,7 +38,7 @@ using (var package = new ExcelPackage(@"c:\temp\MyWorkbook.xlsx"))
 - **Use comma as the argument separator.** Do not use semicolons or other localized separators between function arguments.
 - **Use comma or semicolon as the array separator.** Other characters, such as backslash, are not supported.
 - **Do not include the leading `=` sign.** Write `SUM(A1:A2)`, not `=SUM(A1:A2)`.
-- **Table formulas use OOXML syntax.** EPPlus follows the OOXML specification, not the syntax shown in the Excel UI. See [Referencing tables in formulas](Referencing-tables-in-formulas).
+- **Table formulas use OOXML syntax.** EPPlus follows the OOXML specification, not the syntax shown in the Excel UI. See [Referencing tables in formulas](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/referencing-tables-in-formulas/).
 
 ### Troubleshooting & Logging
 
@@ -60,7 +62,7 @@ using (var package = new ExcelPackage(excelFile))
 }
 ```
 
-A `#NAME` error typically means the formula contains an [unsupported function](Supported-Functions). In versions prior to EPPlus 7 it can also occur due to missing [function prefixes](Function-prefixes).
+A `#NAME` error typically means the formula contains an [unsupported function](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/supported-functions/). In versions prior to EPPlus 7 it can also occur due to missing [function prefixes](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/function-prefixes/).
 
 ### Floating point precision
 
@@ -115,18 +117,18 @@ See [this article](https://learn.microsoft.com/en-us/office/troubleshoot/excel/f
 EPPlus covers the vast majority of Excel's formula functionality, but a few areas are not yet supported:
 
 - **Iterative calculation** — circular references that rely on iterative recalculation are not supported.
-- **Pivot table cell values** — pivot table formulas are calculated but the results are not written back to individual cells. See [Calculating pivot tables](Calculating-Pivot-tables).
+- **Pivot table cell values** — pivot table formulas are calculated but the results are not written back to individual cells. See [Calculating pivot tables](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/calculating-pivot-tables/).
 
 ### See also
 
-- [Circular references](Circular-references)
-- [Referencing tables in formulas](Referencing-tables-in-formulas)
-- [Dynamic array formulas](Dynamic-arrayformulas)
-- [Legacy array formulas](Legacy-arrayformulas)
-- [Using LAMBDA functions](Using-LAMBDA-functions)
-- [Supported functions](Supported-Functions)
-- [Regression analysis functions](Regression-analysis-functions)
-- [Custom functions for calculations](Custom-Functions-For-Calculations)
-- [Function prefixes](Function-prefixes)
+- [Circular references](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/circular-references/)
+- [Referencing tables in formulas](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/referencing-tables-in-formulas/)
+- [Dynamic array formulas](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/dynamic-arrayformulas/)
+- [Legacy array formulas](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/legacy-arrayformulas/)
+- [Using LAMBDA functions](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/using-lambda-functions/)
+- [Supported functions](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/supported-functions/)
+- [Regression analysis functions](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/regression-analysis-functions/)
+- [Custom functions for calculations](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/custom-functions-for-calculations/)
+- [Function prefixes](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/function-prefixes/)
 
 For code samples, see [Sample 6 on GitHub](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/06-Formula%20calculation).
