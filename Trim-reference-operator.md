@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/trim-reference-operator/](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/trim-reference-operator/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 ## Trim reference operator in EPPlus
 
 The trim ref operator can be used in Excel to trim empty rows and columns in a given range. It is available from EPPlus version 8.6 and up.
