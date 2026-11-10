@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **From version 8.5.0 EPPlus supports cancelling a running formula calculation via the standard .NET `CancellationToken` mechanism. This is useful when processing untrusted or complex workbooks where calculation time is unbounded, for example in server-side scenarios where a timeout or resource limit needs to be enforced.**
 
 > **Note:** `CancellationToken` support is available for .NET 4.0 and later. It is not available when targeting .NET 3.5.
@@ -116,4 +118,4 @@ In both cases, if the token is signalled, `OperationCanceledException` is thrown
 
 ## See also
 
-- [Formula Calculation](Formula-Calculation)
+- [Formula Calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)
