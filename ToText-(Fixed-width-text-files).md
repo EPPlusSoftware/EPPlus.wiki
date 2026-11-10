@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/import-export-data/export/totext-fixed-width-text-files/](https://epplussoftware.com/docs/import-export-data/export/totext-fixed-width-text-files/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **As of EPPlus 7.2 it can read and write fixed width text files. It supports two ways of doing it using either start positions of columns or the length of each column.**
 
 ## Basic Usage
@@ -40,12 +42,12 @@ using (var p = new ExcelPackage())
 
 
 ## ExcelOutputTextFormatFixedWidth
- You have the same properties when loading a fixed width text file as when saving, but you also have some extra properties as documented under the [ToText](ToText) article.
+ You have the same properties when loading a fixed width text file as when saving, but you also have some extra properties as documented under the [ToText](https://epplussoftware.com/docs/import-export-data/export/totext/) article.
 
 ### UseTrailingMinus
 You can write fixed width file with trailing minus sign for numerics by setting the property. This will put the minus sign after the number in the column.
 
 ## See Also
-- [Export data](Export-data)
-- [ToText](ToText)
+- [Export data](https://epplussoftware.com/docs/import-export-data/export/)
+- [ToText](https://epplussoftware.com/docs/import-export-data/export/totext/)
 - [Sample 2.3.2-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/02-Import%20and%20export/03-Import%20export%20text%20files/Sample_2_3_2_ImportAndExportFixedWidthFiles.cs)
