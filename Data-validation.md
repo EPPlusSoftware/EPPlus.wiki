@@ -119,7 +119,7 @@ A developer configures the UI-tool(data-validation) using the library. The end-a
 It is likely easier to set some kind of restriction in your own application Before you set a value. 
 
 While not recommended,
-Should you wish to implement your own enforcing rules you may have use of the [Workbook.FormulaParserManager](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/). Since a Data Validation CAN contain some extremely advanced Excel formulas (though they are often simple addresses) that way you can Calculate() the formulas on the data validations.
+Should you wish to implement your own enforcing rules you may have use of the [Workbook.FormulaParserManager](https://epplussoftware.com/docs/api/latest/OfficeOpenXml.ExcelWorkbook/#formulaparsermanager). Since a Data Validation CAN contain some extremely advanced Excel formulas (though they are often simple addresses) that way you can Calculate() the formulas on the data validations.
 
 ### See also
 - [Data validation Examples](https://epplussoftware.com/docs/worksheet-and-ranges/data-validation/examples/)
