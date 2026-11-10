@@ -1,4 +1,4 @@
-> **This page has moved.** The current version of this page is at [**https://epplussoftware.com/docs/import-export-data/import/loadfromtext-fixed-width/**](https://epplussoftware.com/docs/import-export-data/import/loadfromtext-fixed-width/). The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+> **This page has moved.** The current version of this page is at [**https://epplussoftware.com/docs/import-export-data/import/loadfromtext-fixed-width-text-files//**](https://epplussoftware.com/docs/import-export-data/import/loadfromtext-fixed-width-text-files/). The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
 
 As of EPPlus 7.2 it can read and write fixed width text files. EPPlus supports two ways of doing it using either start positions of columns or the length of each column.
 
