@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/worksheet-and-ranges/addressing/cells-and-ranges/](https://epplussoftware.com/docs/worksheet-and-ranges/addressing/cells-and-ranges/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 Cell addressing in EPPlus works pretty much as it works in Excel.   
 Addressing cells is made in the indexer of the ExcelWorksheet.Cells property (the ExcelRange class). 
 Here´s a few examples of how you can address ranges.
@@ -29,4 +31,4 @@ var relRange2 = worksheet.Cells["C3:D4"].Offset(-1, -1); //Returns a relative ra
 var relRange3 = worksheet.Cells["C3:D4"].Offset(1, 1, 1, 1); //Returns a relative range to the range with 1 row and 1 column, but only the first cell, D4;
 ```
 ### See also
-* [Taking and skipping rows/columns from a range](/EPPlusSoftware/EPPlus/wiki/Taking-and-skipping-columns-from-a-range)
+* [Taking and skipping rows/columns from a range](https://epplussoftware.com/docs/worksheet-and-ranges/addressing/taking-and-skipping-columns-from-a-range/)
