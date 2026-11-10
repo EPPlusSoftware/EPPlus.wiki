@@ -1,9 +1,11 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/worksheet-and-ranges/range-operations/fill-ranges/](https://epplussoftware.com/docs/worksheet-and-ranges/range-operations/fill-ranges/)**. The EPPlus documentation is no longer updated in this wiki; please use [[the EPPlus guides](https://epplussoftware.com/docs/)](https://epplussoftware.com/docs/) and update your bookmarks.
+
 EPPlus 5.8 adds three methods to the ExcelRangeBase class to fill values. 
 - `FillNumber`
 - `FillDateTime`
 - `FillList`  
 
-The code below comes from our sample project. See [C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>) / [Visual Basic](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
+The code below comes from our sample project. See [[C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook%20worksheet%20and%20ranges/04-Fill%20copy%20and%20sort%20ranges)](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>) / [[Visual Basic](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook%20worksheet%20and%20ranges/04-Fill%20copy%20and%20sort%20ranges)](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
 ## FillNumber
 `FillNumber` fills a range with numbers. `FillNumber()` (no parameters) will fill the range using the value in the top-left cell as start value and increment it by 1 for each cell in the column. If the range has multiple columns the first value in the column will be used as start value.
 ```C#
@@ -100,4 +102,4 @@ ws.Cells[2,3,primes.Count+1, 3].FillList(primes, x =>
 [[Images/Fill/FillList.PNG]]
 
 ## Samples
- See [Sample 1.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)/[Sample 1.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
+ See [[Sample 1.4-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook%20worksheet%20and%20ranges/04-Fill%20copy%20and%20sort%20ranges)](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)/[[Sample 1.4-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook%20worksheet%20and%20ranges/04-Fill%20copy%20and%20sort%20ranges)](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
