@@ -55,6 +55,6 @@ var table = sheet.Tables.GetFromRange(filledRange);
 
 ### See also
 
-* [LoadFromDataReaderAsync](https://epplussoftware.com/docs/import-export-data/import/loadfromdatareaderasync/)
+* [LoadFromDataReaderAsync](https://epplussoftware.com/docs/LoadFromDataReaderAsync/)
 
 * [Import data](https://epplussoftware.com/docs/import-export-data/import/)
