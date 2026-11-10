@@ -1,4 +1,4 @@
-> **This page has moved.** The current version of this page is at [**https://epplussoftware.com/docs/styling/custom-table-pivot-table-and-slicer-styles/**](https://epplussoftware.com/docs/styling/custom-table-pivot-table-and-slicer-styles/). The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+> **This page has moved.** The current version of this page is at [**https://epplussoftware.com/docs/styling/working-with-custom-named-table-or-slicer-styles/**](https://epplussoftware.com/docs/styling/working-with-custom-named-table-or-slicer-styles/). The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
 
 From EPPlus version 5.6 you can create your own custom named table, pivot table or slicer styles. Custom named styles are created via the `ExcelPackage.Workbook.Styles` property. Custom styles can either be created from scratch or use a built-in or another custom style as a template.
 
@@ -126,6 +126,6 @@ customSlicerStyle.SelectedItemWithData.Style.Border.BorderAround(ExcelBorderStyl
 
 ### See also
 
-* [Sample 7.4-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables%20pivot%20tables%20and%20slicers/04-Custom%20named%20styles) or [Sample 7.4-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/07-Tables%20pivot%20tables%20and%20slicers/04-Custom%20named%20styles)
-* [Tables](https://epplussoftware.com/docs/tables/)
-* [Pivot tables](https://epplussoftware.com/docs/pivot-tables/)
+- [Sample 7.4-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables%20pivot%20tables%20and%20slicers/04-Custom%20named%20styles) or [Sample 7.4-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/07-Tables%20pivot%20tables%20and%20slicers/04-Custom%20named%20styles)
+- [Tables](https://epplussoftware.com/docs/tables/)
+- [Pivot tables](https://epplussoftware.com/docs/pivot-tables/)
