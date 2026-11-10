@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/dynamic-arrayformulas/](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/dynamic-arrayformulas/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 EPPlus supports dynamic array formulas and spill ranges from version 7. A dynamic array formula is a formula that returns multiple values — the results automatically spill into adjacent cells, just as they do in modern Excel.
 
 > **Note:** Dynamic array formulas must be calculated by EPPlus to appear correctly when the file is opened in Excel or other spreadsheet applications.
@@ -67,7 +69,7 @@ chart.StyleManager.SetChartStyle(ePresetChartStyle.ColumnChartStyle9);
 chart.SetPosition(1, 0, 10, 0);
 ```
 
-You can also use `ExcelWorksheet.GetFormulaRange(int row, int col)` as an alternative. The [Take and Skip functions](Taking-and-skipping-columns-from-a-range) are useful when building chart series from spill ranges.
+You can also use `ExcelWorksheet.GetFormulaRange(int row, int col)` as an alternative. The [Take and Skip functions](https://epplussoftware.com/docs/worksheet-and-ranges/addressing/taking-and-skipping-columns-from-a-range/) are useful when building chart series from spill ranges.
 
 ### Implicit intersection
 
@@ -130,5 +132,5 @@ sheet.Calculate();
 
 - [Sample 6.2 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/06-Formula%20calculation/02-Array%20formulas)
 - [Sample 6.2 (VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/06-Formula%20calculation/02-Array%20formulas)
-- [Formula calculation](Formula-Calculation)
-- [Legacy array formulas](Legacy-arrayformulas)
+- [Formula calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)
+- [Legacy array formulas](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/legacy-arrayformulas/)
