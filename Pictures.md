@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/charts-and-drawing-objects/pictures/](https://epplussoftware.com/docs/charts-and-drawing-objects/pictures/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **EPPlus supports adding/modifying/removing pictures on worksheets. Pictures are accessed via `ExcelWorksheet`'s `Drawings` property and you can add them via a file path, a `FileInfo` instance or a `Stream`. You can also add a hyperlink to a picture by supplying an `Uri` or an `ExcelHyperlink` to the `AddPicture` method.** 
 
 ### The AddPicture method
@@ -7,7 +9,7 @@ The `ExcelPicture` class also has an `Image` property that represents the actual
 
 There are async versions of `AddPicture`, these are named `AddPictureAsync`.
 ### Example
-Adding a picture/image to the workbook will work in a very similar way as adding a [Shape](Shapes)
+Adding a picture/image to the workbook will work in a very similar way as adding a [Shape](https://epplussoftware.com/docs/charts-and-drawing-objects/shapes/)
 ```C#
 //Add a jpg image and apply some effects (EPPlus 6+ interface).
 var pic = worksheet.Drawings.AddPicture("Landscape", new FileInfo("c:\\temp\\LandscapeView.jpg"));
