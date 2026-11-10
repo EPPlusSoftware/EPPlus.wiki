@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/working-with-slicers/](https://epplussoftware.com/docs/formulas-and-filters/working-with-slicers/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **EPPlus supports adding, modifying and removing table- and pivot table- slicers from version 5.4. A slicer is a drawing object used for filtering a datasource. In the case of a table, a slicer can be connected to a columns value filter. For a pivot table it can be connected to any data field.**
 
 ## Table slicers
