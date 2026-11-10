@@ -132,5 +132,5 @@ sheet.Cells["C1"].LoadFromText(file, format, TableStyles.Dark1, true);
 ## See also
 
 * [Sample 2.3-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/02-Import%20and%20export/03-Import%20export%20csv%20files) or [Sample 2.3 VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import%20and%20export/03-Import%20export%20csv%20files)
-* [LoadFromTextAsync](https://epplussoftware.com/docs/import-export-data/import/loadfromtextasync/)
+* [LoadFromTextAsync](https://epplussoftware.com/docs/LoadFromTextAsync/)
 * [Import data](https://epplussoftware.com/docs/import-export-data/import/)
