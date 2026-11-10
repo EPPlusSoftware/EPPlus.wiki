@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/output-formats/html/](https://epplussoftware.com/docs/output-formats/html/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **EPPlus 6 introduces the ability to export a table or a range to HTML/CSS.  The best way to get started with this functionality is to have a look at the examples in our [web samples project](https://samples.epplussoftware.com/HtmlExport)**
 
 ## Overview
@@ -177,4 +179,4 @@ Via the exporter's `Settings.Accessibility.TableSettings` property you can set t
 ## See also
 - [Sample 2.5 (C#)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import%20and%20export/05-Export%20to%20html) and [Sample 2.5 (VB.NET)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/02-Import%20and%20export/05-Export%20to%20html)
 - [EPPlus Web samples](https://samples.epplussoftware.com/HtmlExport/)
-- [Export data](Export-data)
+- [Export data](https://epplussoftware.com/docs/import-export-data/export/)
