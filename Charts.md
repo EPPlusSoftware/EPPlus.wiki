@@ -1,4 +1,6 @@
-**You can create/modify/remove all types of Excel charts with EPPlus. It [supports all Excel 2019 chart types](Supported-Charts) with modern chart styling.**
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/charts-and-drawing-objects/charts/](https://epplussoftware.com/docs/charts-and-drawing-objects/charts/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
+**You can create/modify/remove all types of Excel charts with EPPlus. It [supports all Excel 2019 chart types](https://epplussoftware.com/docs/charts-and-drawing-objects/charts/supported-charts/) with modern chart styling.**
 
 ### Example 1 - add a Pie chart
 To add a chart use the `AddChart` method or even better its typed variant (in this case `AddPieChart`).
@@ -81,7 +83,7 @@ var myPic = chart.Drawings.AddPicture("MyPic", "myPicture.jpg");
 ```
 
 ## See also
-- [Styling charts](Styling-charts)
-- [Using chart templates](Using-chart-templates)
-- [Chart samples](Chart-samples)
-- [List of supported charts](Supported-Charts)
+- [Styling charts](https://epplussoftware.com/docs/charts-and-drawing-objects/charts/styling-charts/)
+- [Using chart templates](https://epplussoftware.com/docs/charts-and-drawing-objects/charts/using-chart-templates/)
+- [Chart samples](https://epplussoftware.com/docs/charts-and-drawing-objects/charts/chart-samples/)
+- [List of supported charts](https://epplussoftware.com/docs/charts-and-drawing-objects/charts/supported-charts/)
