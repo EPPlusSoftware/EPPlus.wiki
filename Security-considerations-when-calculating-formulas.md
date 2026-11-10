@@ -1,10 +1,10 @@
-> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/calculation-security/](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/calculation-security/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/security-considerations-when-calculating-formulas/](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/security-considerations-when-calculating-formulas/)**. The EPPlus documentation is no longer updated in this wiki; please use [[the EPPlus guides](https://epplussoftware.com/docs/)](https://epplussoftware.com/docs/) and update your bookmarks.
 
 Calculating formulas is an **active operation** that the host application chooses to perform on a specific workbook. Loading or opening a workbook does not calculate anything and does not, on its own, trigger resource-intensive work or network access — those happen only when your application calls `Calculate()` (on a workbook, worksheet, or range).
 
 Because of this, the security implications of formula calculation depend on how much you trust the workbook you are calculating. This page describes the controls EPPlus provides so you can calculate formulas safely at the trust level that applies to your scenario.
 
-For the overall division of responsibility between EPPlus and the host application, see our [Security Profile](https://epplussoftware.com/en/security/securityprofile).
+For the overall division of responsibility between EPPlus and the host application, see our [[Security Profile](https://epplussoftware.com/en/security/securityprofile)](https://epplussoftware.com/en/security/securityprofile).
 
 ## Trust levels
 
@@ -20,7 +20,7 @@ The controls described here are independent and can be combined. Which ones you 
 
 Formula calculation time is not inherently bounded. A workbook can contain formulas — for example, large or deeply chained array formulas — whose evaluation is expensive by design, and in a server-side context that can amount to a resource-exhaustion (denial-of-service) risk if the input is not trusted.
 
-From version 8.5.0, EPPlus lets you cancel a running calculation through the standard .NET `CancellationToken` mechanism, so you can enforce a timeout or an external cancellation signal. This is the primary control for the resource-consumption dimension of calculating untrusted or complex workbooks. See [Cancelling a calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/) for usage, threading patterns, and the state rules for a cancelled workbook.
+From version 8.5.0, EPPlus lets you cancel a running calculation through the standard .NET `CancellationToken` mechanism, so you can enforce a timeout or an external cancellation signal. This is the primary control for the resource-consumption dimension of calculating untrusted or complex workbooks. See [[Cancelling a calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/) for usage, threading patterns, and the state rules for a cancelled workbook.
 
 ## Network access from the IMAGE function
 
@@ -74,9 +74,9 @@ There is no single setting that makes calculation "safe" in the abstract — the
 - If the concern is calculation time rather than network access, a `CancellationToken` timeout is the relevant control.
 - For fully untrusted input, we recommend avoiding formula calculation altogether where possible; where it is unavoidable, combine the controls above.
 
-These controls address the library-side surface of formula calculation. Process-level concerns — authentication, authorization, resource limits enforced by the runtime, and the decision of whether a given file is trusted in the first place — remain the responsibility of the host application, as described in our [Security Profile](https://epplussoftware.com/en/security/securityprofile).
+These controls address the library-side surface of formula calculation. Process-level concerns — authentication, authorization, resource limits enforced by the runtime, and the decision of whether a given file is trusted in the first place — remain the responsibility of the host application, as described in our [[Security Profile](https://epplussoftware.com/en/security/securityprofile)](https://epplussoftware.com/en/security/securityprofile).
 
 ## See also
 
-- [Cancelling a calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/)
-- [Formula Calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)
+- [[Cancelling a calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/)
+- [[Formula Calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)
