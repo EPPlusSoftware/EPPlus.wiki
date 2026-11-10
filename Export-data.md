@@ -14,7 +14,7 @@
 
 * [`ToJson`](https://epplussoftware.com/docs/import-export-data/export/json-export/) - Exports data from a range to JSON.
 
-* [`CreateHtmlExporter`](https://epplussoftware.com/docs/import-export-data/export/html-export/) - Exports data from a range to HTML/CSS.
+* [`CreateHtmlExporter`](https://epplussoftware.com/docs/output-formats/html/) - Exports data from a range to HTML/CSS.
 
 * `GetValue<T>` - Gets a value, with the option to specify a datatype.
 
