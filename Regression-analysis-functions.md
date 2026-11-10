@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/regression-analysis-functions/](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/regression-analysis-functions/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **On this page we have documented the EPPlus implementations of some of the more complex statistical functions. Note that the below functions in some edge cases might return different results depending on which spreadsheet application (Microsoft Excel, LibreOffice, etc) you are using.**
 
 ### LINEST
@@ -41,11 +43,11 @@ If `const` is set to `false`, the regression line is forced to the origin. If `k
 
 _Added in version 7.2.3_
 
-This function takes four arguments, `knownYs`, `knownXs`, `newXs` and `const`. GROWTH calculates the exponential growth based on the curve that is fitted to `knownYs` and `knownXs`. If `newXs` is given, GROWTH returns the y-values corresponding to those x-values. GROWTH uses [LOGEST](https://github.com/EPPlusSoftware/EPPlus/wiki/Regression-analysis-functions#logest) in order to construct the regression curve and find all necessary coefficients.
+This function takes four arguments, `knownYs`, `knownXs`, `newXs` and `const`. GROWTH calculates the exponential growth based on the curve that is fitted to `knownYs` and `knownXs`. If `newXs` is given, GROWTH returns the y-values corresponding to those x-values. GROWTH uses [LOGEST](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/regression-analysis-functions/#logest) in order to construct the regression curve and find all necessary coefficients.
 
 The dimensions of `newXs` have to correspond to `knownXs` in terms of variables, but can be shorter in terms of amount of observations. For example, if `knownXs` is 4 columns wide and 20 rows long, `newXs` must be 4 columns wide and have any number of rows.
 
 If `const` is set to false, the regression line is forced to the origin. If `knownXs` or `newXs` is omitted, they are assumed to be an array 1, 2, ..., {length of `knownYs`}.
 
 ### See also
-- [Formula calculation](Formula-calculation)
+- [Formula calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)
