@@ -1,4 +1,4 @@
-> **This page has moved.** The current version of this page is at [**https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/lambda-functions/**](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/lambda-functions/). The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+> **This page has moved.** The current version of this page is at [**https://epplussoftware.com/docs/formulas-and-filters/formula-calculation//using-lambda-functions/**](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation//using-lambda-functions/). The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
 
 EPPlus supports LAMBDA functions from version 8.2. LAMBDA lets you define custom, reusable formulas directly in the workbook — without needing VBA or external code. The EPPlus calculation engine supports the full range of LAMBDA capabilities, including defined names, recursion, currying and eta reduction.
 
