@@ -1,9 +1,9 @@
-> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/worksheet-and-ranges/range-operations/copy-ranges-or-entire-worksheets/](https://epplussoftware.com/docs/worksheet-and-ranges/range-operations/copy-ranges-or-entire-worksheets/)**. The EPPlus documentation is no longer updated in this wiki; please use [[the EPPlus guides](https://epplussoftware.com/docs/)](https://epplussoftware.com/docs/) and update your bookmarks.
+> **This page has moved** to the [EPPlus documentation](https://epplussoftware.com/docs/worksheet-and-ranges/range-operations/copy-ranges-or-entire-worksheets/). It is no longer updated here; please update your bookmarks.
 
 ## Copy a range of cells
 To copy a range of cells you use the `ExcelRangeBase.Copy` method.  
 The sample below copies a range from the Sales Report generated in Sample 8 into a new workbook.  
-The code comes from sample 1.4 - [[C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook%20worksheet%20and%20ranges/04-Fill%20copy%20and%20sort%20ranges)](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>) / [[Visual Basic](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook%20worksheet%20and%20ranges/04-Fill%20copy%20and%20sort%20ranges)](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
+The code comes from sample 1.4 - [C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>) / [Visual Basic](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
 ```C#
 //Add a new worksheet
 var ws = p.Workbook.Worksheets.Add("CopyValues");
@@ -99,5 +99,5 @@ This can easily be done by supplying the template worksheet when adding the new 
 p.Workbook.Worksheets.Add("CopySalesReport", sourceWs);
 ```
 ## See also
-- See [[Sample 1.4-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook%20worksheet%20and%20ranges/04-Fill%20copy%20and%20sort%20ranges)](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>) or [[Sample 1.4-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook%20worksheet%20and%20ranges/04-Fill%20copy%20and%20sort%20ranges)](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
-- [[Insert/Delete rows, columns and ranges](https://epplussoftware.com/docs/worksheet-and-ranges/range-operations/insert-and-delete-rows-columns-and-ranges/)](https://epplussoftware.com/docs/worksheet-and-ranges/range-operations/insert-and-delete-rows-columns-and-ranges/)
+- See [Sample 1.4-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>) or [Sample 1.4-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/01-Workbook worksheet and ranges/04-Fill copy and sort ranges>)
+- [Insert/Delete rows, columns and ranges](https://epplussoftware.com/docs/worksheet-and-ranges/range-operations/insert-and-delete-rows-columns-and-ranges/)
