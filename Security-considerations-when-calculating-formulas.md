@@ -78,5 +78,5 @@ These controls address the library-side surface of formula calculation. Process-
 
 ## See also
 
-- [[Cancelling a calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/)
-- [[Formula Calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)
+- [Cancelling a calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/cancelling-a-calculation/)
+- [Formula Calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)
