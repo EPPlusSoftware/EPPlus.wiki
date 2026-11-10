@@ -1,4 +1,6 @@
-**`ToCollection` and `ToCollectionWithMappings` were introduced in EPPlus 6.1. These methods allows you to export data from a spreadsheet into an `IEnumerable<T>` where `T` is a class. If you have used the [LoadFromCollection](LoadFromCollection) method of EPPlus previously this is kind of a reversed version of that method**
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/import-export-data/export/tocollection/](https://epplussoftware.com/docs/import-export-data/export/tocollection/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
+**`ToCollection` and `ToCollectionWithMappings` were introduced in EPPlus 6.1. These methods allows you to export data from a spreadsheet into an `IEnumerable<T>` where `T` is a class. If you have used the [LoadFromCollection](https://epplussoftware.com/docs/import-export-data/import/loadfromcollection/) method of EPPlus previously this is kind of a reversed version of that method**
 
 ## ToCollection&lt;T&gt;
 You can use this method to export data from a spreadshet range into an enumerable of class instances. In this example we will use the class below:
@@ -102,7 +104,7 @@ var exportedPersons = sheet.Cells["A2:E3"].ToCollectionWithMappings(row =>
 ```
 
 ## Usage with attributes
-You can use attributes to map a readable header to the properties of the class. These attributes works the same way as in the [LoadFromCollection](LoadFromCollection) method. These attributes are (in priorityorder from how EPPlus is looking for them): 
+You can use attributes to map a readable header to the properties of the class. These attributes works the same way as in the [LoadFromCollection](https://epplussoftware.com/docs/import-export-data/import/loadfromcollection/) method. These attributes are (in priorityorder from how EPPlus is looking for them): 
 
 1. `OfficeOpenXml.Attributes.EPPlusTableColumnAttribute`
 2. `System.ComponentModel.DescriptionAttribute`
@@ -137,4 +139,4 @@ var exportedPersons = myTable.ToCollection<ToCollectionSamplePerson>();
 
 ## See also
 - [Sample 2.2-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/02-Import and export/02-Export data to collection>) and [Sample 2.2-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master02-Import and export/02-Export data to collection>)
-- [Export data](Export-data)
+- [Export data](https://epplussoftware.com/docs/import-export-data/export/)
