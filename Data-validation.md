@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/worksheet-and-ranges/data-validation/](https://epplussoftware.com/docs/worksheet-and-ranges/data-validation/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **Data validations is accessed via the `DataValidation` property of the ExcelWorksheet class or via the ExcelRange class. The following types of data validations are supported: Integer ("whole" in Excel), Decimal, List, Date, Time, Any and Custom.**
 ### Add Data validations
 Here are some examples on how to add data validation to a worksheet.
@@ -117,7 +119,7 @@ A developer configures the UI-tool(data-validation) using the library. The end-a
 It is likely easier to set some kind of restriction in your own application Before you set a value. 
 
 While not recommended,
-Should you wish to implement your own enforcing rules you may have use of the [Workbook.FormulaParserManager](https://github.com/EPPlusSoftware/EPPlus/wiki/Formula-Calculation#trouble-shootinglogging). Since a Data Validation CAN contain some extremely advanced Excel formulas (though they are often simple addresses) that way you can Calculate() the formulas on the data validations.
+Should you wish to implement your own enforcing rules you may have use of the [Workbook.FormulaParserManager](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/). Since a Data Validation CAN contain some extremely advanced Excel formulas (though they are often simple addresses) that way you can Calculate() the formulas on the data validations.
 
 ### See also
-- [Sample 4.1-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/04-Filters and validations/01-Data validation>) or [sample 4.1-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/04-Filters and validations/01-Data validation>)
+- [Data validation Examples](https://epplussoftware.com/docs/worksheet-and-ranges/data-validation/examples/)
