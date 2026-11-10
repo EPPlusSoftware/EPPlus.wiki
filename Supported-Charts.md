@@ -1,6 +1,8 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/charts-and-drawing-objects/charts/supported-charts/](https://epplussoftware.com/docs/charts-and-drawing-objects/charts/supported-charts/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 EPPlus from version 5.2 supports all Excel 2019 chart types.
 
-See [our charts samples](Chart-samples) for how to add charts to a workbook with EPPlus.
+See [our charts samples](https://epplussoftware.com/docs/charts-and-drawing-objects/charts/chart-samples/) for how to add charts to a workbook with EPPlus.
 
 ### Supported Charts and Styles
 | Chart type          | Chart Style                      | Remark
@@ -78,4 +80,4 @@ See [our charts samples](Chart-samples) for how to add charts to a workbook with
 | **Funnel Chart**|All Excel 2019 chart styles
 | **Region Map Chart**|All Excel 2019 chart styles|EPPlus relies on Excel to create the map data.
 ### See also
-- [Charts start page](Charts)
+- [Charts start page](https://epplussoftware.com/docs/charts-and-drawing-objects/charts/)
