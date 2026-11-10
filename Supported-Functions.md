@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/supported-functions/](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/supported-functions/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 ### The following 478 functions are supported by EPPlus 8.6 when evaluating formulas:
 ## Database
 |Function|Description|From EPPlus version|
