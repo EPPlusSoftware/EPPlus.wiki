@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/referencing-tables-in-formulas/](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/referencing-tables-in-formulas/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **EPPlus / OOXML has a somewhat different way of referencing cells inside tables, than used in the Excel GUI.**  
 **Addresses within tables can be referenced either relative or absolute in a formula.**
 
@@ -22,5 +24,5 @@ tbl.Columns[9].CalculatedColumnFormula = string.Format("MyDataTable[[#Totals],[{
 ```
 
 ### See also
-- [Formula calculation](Formula-Calculation)
-- [Tables](Tables)
+- [Formula calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)
+- [Tables](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/)
