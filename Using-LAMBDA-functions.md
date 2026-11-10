@@ -71,4 +71,4 @@ Both formulas produce the same result. The eta reduced form is more concise and 
 
 ### See also
 
-* [Formula calculation](https://epplussoftware.com/https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)
+* [Formula calculation](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/)
