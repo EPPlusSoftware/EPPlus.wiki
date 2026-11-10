@@ -6,7 +6,7 @@
 
 * [`LoadFromText`](https://epplussoftware.com/docs/import-export-data/import/loadfromtext/) and [`LoadFromTextAsync`](https://epplussoftware.com/docs/LoadFromTextAsync/) - Read a text file (csv, tsv, etc) and load the data into a range on a worksheet.
 
-* [`LoadFromDataReader`](https://epplussoftware.com/docs/import-export-data/import/loadfromdatareader/) and [`LoadFromDataReaderAsync`](https://epplussoftware.com/docs/loadfromdatareaderasync/) - Loads data into a range from an `System.Data.IDataReader`.
+* [`LoadFromDataReader`](https://epplussoftware.com/docs/import-export-data/import/loadfromdatareader/) and [`LoadFromDataReaderAsync`](https://epplussoftware.com/docs/LoadFromDataReaderAsync/) - Loads data into a range from an `System.Data.IDataReader`.
 
 * [`LoadFromDataTable`](https://epplussoftware.com/docs/import-export-data/import/loadfromdatatable/) - Loads data into a range from a `System.Data.DataTable`. Can be used for importing data from a range of sources, like XML (example provided) and databases.
 
