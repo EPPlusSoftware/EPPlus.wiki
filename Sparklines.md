@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/charts-and-drawing-objects/sparklines/](https://epplussoftware.com/docs/charts-and-drawing-objects/sparklines/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 ## Sparklines
 **Sparklines are small in-cell charts rendered in the fill area of a cell and are added in groups via the `ExcelWorksheet.SparklineGroups` collection.**
  
