@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/output-formats/fonts/configure-fonts/](https://epplussoftware.com/docs/output-formats/fonts/configure-fonts/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **When EPPlus renders text to an image-based format it needs to measure and shape the text using real font data. This applies to the HTML/SVG and PDF exports. EPPlus ships with sensible defaults and a built-in fallback chain, so in most cases you don't need to configure anything — but when you do, `Workbook.ConfigureFonts` lets you control where fonts are loaded from and how missing fonts and glyphs are handled.**
 
 Font configuration is applied **per workbook** and must be set **before** you export. It does not affect any other workbook or any global state.
@@ -170,4 +172,4 @@ Other operations, such as saving the workbook as an `.xlsx` file, are not affect
 
 ### See also
 
-- [Autofit columns and text measurement](Autofit-columns)
+- [Autofit columns and text measurement](https://epplussoftware.com/docs/worksheet-and-ranges/rows-and-columns/autofit-columns/)
