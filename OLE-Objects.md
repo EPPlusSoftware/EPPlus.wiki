@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/charts-and-drawing-objects/ole-objects/](https://epplussoftware.com/docs/charts-and-drawing-objects/ole-objects/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **EPPlus supports adding OLE Objects by accessing `ExcelWorksheet`'s  Drawings property. You can add OLE Objects by supplying a file path or a `Stream`.**
 
 ### Example 1 - Adding an Embedded OLE Object
