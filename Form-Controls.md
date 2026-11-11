@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/charts-and-drawing-objects/form-controls/](https://epplussoftware.com/docs/charts-and-drawing-objects/form-controls/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 From EPPlus 5.5 adding, removing and modifying form controls is supported.  
 Supported form controls are:
 * Buttons
@@ -72,4 +74,4 @@ button.AutomaticSize = true;
 ```
 
 ## See also
-For more details have a look at sample 5.5 in the sample project [Sample 5.5-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings charts and themes/05-Form controls>) or [Sample 5.5-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/05-Drawings charts and themes/05-Form controls>). Also see our [wiki page on how to add VBA macros](VBA) with EPPlus.
+For more details have a look at sample 5.5 in the sample project [Sample 5.5-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/05-Drawings charts and themes/05-Form controls>) or [Sample 5.5-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/05-Drawings charts and themes/05-Form controls>). Also see our [wiki page on how to add VBA macros](https://epplussoftware.com/docs/vba-and-protection/vba/) with EPPlus.
