@@ -1,5 +1,7 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/pivot-table-styling-via-pivot-areas/](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/pivot-table-styling-via-pivot-areas/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 Pivot tables can by styled by using special conditions rather than styling via the A1C1 notation.
-As an option to custom styling for individual pivot tables you can create your own custom named table styles as shown [here](https://github.com/EPPlusSoftware/EPPlus/wiki/Working-with-custom-named-table--or-slicer--styles)
+As an option to custom styling for individual pivot tables you can create your own custom named table styles as shown [here](https://epplussoftware.com/docs/styling/working-with-custom-named-table-or-slicer-styles/)
 EPPlus from version 5.6 supports this custom styling. 
 
 ## Samples
@@ -102,4 +104,4 @@ This is the output of the first worksheet in sample 18.
 
 ### See also
 - [Pivot Table Sample 7.2](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables pivot tables and slicers/02-Pivot tables>) or [Pivot Table Sample 7.2-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/07-Tables pivot tables and slicers/02-Pivot tables>)
-- [Pivot tables](Pivot-Tables)
+- [Pivot tables](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/)
