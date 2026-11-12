@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/data-field-showdataas/](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/data-field-showdataas/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **EPPlus from version 5.7 supports setting the ShowDataAs (Show Value As in Excel) property on pivot table data fields. ShowDataAs sets different calculation options on the data field.**
 
 EPPlus supports the follwing options:
@@ -40,4 +42,4 @@ df3.Format = "#,##0";
 
 ### See also
 - [Sample 7.2-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/07-Tables pivot tables and slicers/02-Pivot tables/PivotTablesSample.cs>) or [Sample 7.2-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/07-Tables pivot tables and slicers/02-Pivot tables/PivotTablesSample.vb>)
-- [Pivot tables](Pivot-Tables)
+- [Pivot tables](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/)
