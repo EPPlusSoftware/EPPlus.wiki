@@ -1,5 +1,7 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/tables-and-pivot-tables/tables/built-in-table-styles/](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/built-in-table-styles/)**. The EPPlus documentation is no longer updated in this wiki; please use [[the EPPlus guides](https://epplussoftware.com/docs/)](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **EPPlus provides approximately 60 different built in Table styles.  
-These are defined in the [_OfficeOpenXml.TableStyles_](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src/EPPlus/Table/enums/TableStyles.cs) enum.  
+These are defined in the [_[OfficeOpenXml.TableStyles](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src/EPPlus/Table/enums/TableStyles.cs)_](https://github.com/EPPlusSoftware/EPPlus/blob/develop/src/EPPlus/Table/enums/TableStyles.cs) enum.  
 The table styles defines background colors, borders, etc for the various elements of a table.  
 This program below generates a workbook where you can see all these table styles - run the program once and then you can explore the different table styles in the workbook.**
 
@@ -88,4 +90,4 @@ namespace AllTableStyles
 ```
 
 ### See also
-- [Tables](Tables)
+- [[Tables](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/)](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/)
