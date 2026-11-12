@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/tables-and-pivot-tables/tables/working-with-datarows/](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/working-with-datarows/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **The `DataRows` property of the `ExcelTable` class was introduced in EPPlus 8. This property makes it easier to modify the content of an ExcelTable.**
 
 ## The ExcelTable.DataRows property
@@ -93,4 +95,4 @@ tbl.DataRows.DeleteRows(position, numberOfRowsToDelete );
 ```
 
 ## See also
-- [Tables](Tables)
+- [Tables](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/)
