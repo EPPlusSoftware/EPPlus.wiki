@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/pivot-table-sorting/](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/pivot-table-sorting/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 You can sort pivot tables by setting the PivotTable Field - `Sort` property. 
 ```C#
 rf.Sort = eSortType.Ascending;
@@ -23,4 +25,4 @@ reference.Items.AddByValue("Hardware");
 
 ### See also
 - [Pivot Table Sample 7.2](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/07-Tables pivot tables and slicers/02-Pivot tables>) or [Pivot Table Sample 7.2-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/07-Tables pivot tables and slicers/02-Pivot tables>)
-- [Pivot tables](Pivot-Tables)
+- [Pivot tables](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/)
