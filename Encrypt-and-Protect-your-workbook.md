@@ -1,4 +1,4 @@
-> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/vba-and-protection/encryption-and-protection/](https://epplussoftware.com/docs/vba-and-protection/encryption-and-protection/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/vba-and-protection/encrypt-and-protect-your-workbook/](https://epplussoftware.com/docs/vba-and-protection/encrypt-and-protect-your-workbook/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
 
 EPPlus supports both setting protection and reading and writing encrypted packages.  
 ## Protection
