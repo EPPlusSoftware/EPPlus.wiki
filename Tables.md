@@ -1,4 +1,6 @@
-**Tables can be created via the Tables property in the ExcelWorksheet class. EPPlus has [60 built in table styles](Built-in-Table-styles) to choose from and many parameters to configure the appearence of the table. From EPPlus 5.6 you can also create and modify [custom table styles](Custom-Table-Styles).**
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/tables-and-pivot-tables/tables/](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/)**. The EPPlus documentation is no longer updated in this wiki; please use [[the EPPlus guides](https://epplussoftware.com/docs/)](https://epplussoftware.com/docs/) and update your bookmarks.
+
+**Tables can be created via the Tables property in the ExcelWorksheet class. EPPlus has [[60 built in table styles](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/built-in-table-styles/)](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/built-in-table-styles/) to choose from and many parameters to configure the appearence of the table. From EPPlus 5.6 you can also create and modify [[custom table styles](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/custom-table-styles/)](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/custom-table-styles/).**
 
 ## Add a table to a worksheet
 Here is an example that will help you getting started with Excel Tables.
@@ -50,7 +52,7 @@ using(var package = new ExcelPackage(file))
 ```
 This will result in the following table
 
-![Tables1](Images/Tables1.png)
+![[Tables1](https://claude.ai/chat/Images/Tables1.png)](Images/Tables1.png)
 
 ## Change an existing table
 ```csharp
@@ -68,7 +70,7 @@ using(var package = new ExcelPackage(file))
 ```
 This will result in the following table
 
-![Tables2](Images/Tables2.png)
+![[Tables2](https://claude.ai/chat/Images/Tables2.png)](Images/Tables2.png)
 
 ## Insert rows/cols
 From EPPlus 5 you can add rows/cols to an existing table, references in affected cells will be updated/shifted. Here is an example where we add a row to an existing table.
@@ -82,9 +84,9 @@ sheet.Cells[newRowIx, 3].Formula = $"B{newRowIx} * 0.25";
 sheet.Cells[newRowIx, 4].Formula = $"B{newRowIx} + C{newRowIx}";
 rowRange.Style.Numberformat.Format = "€#,##0.00";
 ```
-From version 8 you can use [DataRows](Tables-‐-working-with-DataRows) property to modify the rows of a table.
+From version 8 you can use [[DataRows](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/working-with-datarows/)](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/working-with-datarows/) property to modify the rows of a table.
 ## Export the table data to a DataTable
-You can export the data in the table range to a `System.Data.DataTable`. See the [ToDataTable](ToDataTable) method to explore the possibilities. 
+You can export the data in the table range to a `System.Data.DataTable`. See the [[ToDataTable](https://epplussoftware.com/docs/import-export-data/export/todatatable/)](https://epplussoftware.com/docs/import-export-data/export/todatatable/) method to explore the possibilities. 
 
 _This method was introduced in EPPlus 5.4.1_.
 ```csharp
@@ -105,12 +107,12 @@ using (var package = new ExcelPackage(file))
 }
 ```
 ## Referencing tables in formulas
-See [this wiki page](Referencing-tables-in-formulas).
+See [[this wiki page](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/referencing-tables-in-formulas/)](https://epplussoftware.com/docs/formulas-and-filters/formula-calculation/referencing-tables-in-formulas/).
 
 ## See also
-See [Table-filters-and-slicers](Table-filters-and-slicers) for more advanced usage and [Built in Table styles](Built-in-Table-styles)/[custom table styles](Custom-Table-Styles) to explore the table styles.
+See [[Table-filters-and-slicers](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/table-filters-and-slicers/)](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/table-filters-and-slicers/) for more advanced usage and [[Built in Table styles](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/built-in-table-styles/)](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/built-in-table-styles/)/[[custom table styles](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/custom-table-styles/)](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/custom-table-styles/) to explore the table styles.
 
-See [Working with DataRows](Tables-‐-working-with-DataRows) (introduced in EPPlus 8) for an easier way of modifying the rows of a table.  
-See [External connections & query tables](External-Connections-&-Query-Tables) (introduced in EPPlus 8.3) for using query table with an external connection as source.
+See [[Working with DataRows](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/working-with-datarows/)](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/working-with-datarows/) (introduced in EPPlus 8) for an easier way of modifying the rows of a table.  
+See [[External connections & query tables](https://epplussoftware.com/docs/import-export-data/external-connections-and-query-tables/)](https://epplussoftware.com/docs/import-export-data/external-connections-and-query-tables/) (introduced in EPPlus 8.3) for using query table with an external connection as source.
 
-See sample 4.1, 7.1 and 7.3 in the sample project [Sample-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp) or [Sample-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB).
+See sample 4.1, 7.1 and 7.3 in the sample project [[Sample-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp)](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp) or [[Sample-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB)](https://github.com/EPPlusSoftware/EPPlus.Samples.VB).
