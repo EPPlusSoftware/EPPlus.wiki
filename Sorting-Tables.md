@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/tables-and-pivot-tables/tables/sorting-tables/](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/sorting-tables/)**. The EPPlus documentation is no longer updated in this wiki; please use [[the EPPlus guides](https://epplussoftware.com/docs/)](https://epplussoftware.com/docs/) and update your bookmarks.
+
 **EPPlus has a new interface for sorting tables from version 5.7. With this interface you can sort a table on one or multiple columns based on cell values in ascending or descending order. You can also use a custom list to define the sort order. EPPlus will also update the table's `SortState` in the Office Open Xml, so the configuration of your last sort operation on a worksheet will be visible in your spreadsheet program.**
 ## The Sort function
 A table (the `ExcelTable` class) in EPPlus has a `Sort` function - this function has different signatures but in this example we will use the variant that takes a lambda (`Action<TableSortOptions>`) as a parameter.
@@ -52,17 +54,17 @@ table.Sort(x => x.SortBy.ColumnNamed("Size").UsingCustomList("S", "M", "L", "XL"
                     .ThenSortBy.ColumnNamed("Price", eSortOrder.Descending)
                     .ThenSortBy.Column(2).UsingCustomList("Blue", "Yellow"));
 ```
-![TableSort_2](Images/TableSort_2.png)
+![[TableSort_2](https://claude.ai/chat/Images/TableSort_2.png)](Images/TableSort_2.png)
 
 _Screenshot from Excel 2019_
 
 If you open the sort configuration in Excel 2019 (right click the table => Sort => Custom sort), the sort set by EPPlus will be filled in.
 
-![TableSort_1](Images/TableSort_1.png)
+![[TableSort_1](https://claude.ai/chat/Images/TableSort_1.png)](Images/TableSort_1.png)
 
 You can read the Sort state via the `ExcelTable.SortState` property. Modifying it will not trigger a new sort by EPPlus.
 
 
 ## See also
-- [Sample 7.1-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/07-Tables pivot tables and slicers/01-Tables/SortingTablesSample.cs>) or [Sample 7.1-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/07-Tables pivot tables and slicers/01-Tables/SortingTablesSample.vb>)
-- [Tables](Tables)
+- [[Sample 7.1-C#](https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/07-Tables%20pivot%20tables%20and%20slicers/01-Tables/SortingTablesSample.cs)](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/blob/master/07-Tables pivot tables and slicers/01-Tables/SortingTablesSample.cs>) or [[Sample 7.1-VB](https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/07-Tables%20pivot%20tables%20and%20slicers/01-Tables/SortingTablesSample.vb)](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/blob/master/07-[Tables](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/) pivot tables and slicers/01-Tables/SortingTablesSample.vb>)
+- [Tables](https://epplussoftware.com/docs/tables-and-pivot-tables/tables/)
