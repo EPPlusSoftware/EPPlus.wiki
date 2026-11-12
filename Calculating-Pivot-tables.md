@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/calculating-pivot-tables/](https://epplussoftware.com/docs/tables-and-pivot-tables/pivot-tables/calculating-pivot-tables/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 ## Pivot Data Calculation
 EPPlus from version 7.2 can calculate pivot tables to extract data from it and also to use the `GetPivotData` function.
 The calculation can use the stored pivot cache records or create the cache from source data within the workbook where the pivot table is created.
