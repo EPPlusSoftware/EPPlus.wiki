@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/about-epplus/branching-strategy-and-ci/](https://epplussoftware.com/docs/about-epplus/branching-strategy-and-ci/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 ## Branching strategy
 
 ### develop[major version]
@@ -28,5 +30,5 @@ There is one release branch created for each [release](https://github.com/EPPlus
 The develop branches are automatically built with Appveyor for every new commit. This build runs all the unit tests and, if successful, deploys the build in our Appveyor Nuget feed for [version 6](https://ci.appveyor.com/nuget/epplus) and [version 7](https://ci.appveyor.com/nuget/epplus-5bts77qk2spj).
 
 ## See also
-- [Using our development nuget feed](Using-our-develop-Nuget-feed)
-- [Releases/versioning](Releases-versioning)
+- [Using our development nuget feed](https://epplussoftware.com/docs/about-epplus/using-our-develop-nuget-feed/)
+- [Releases/versioning](https://epplussoftware.com/docs/versions/releases-versioning/)
