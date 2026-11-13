@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/vba-and-protection/digital-signatures/digital-signature-lines-and-stamps/](https://epplussoftware.com/docs/vba-and-protection/digital-signatures/digital-signature-lines-and-stamps/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 ## Introduction
 
 In addition to [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) EPPlus, from version 8 and up, also supports all types of digital signature lines that Excel supports. Including 'Signature Line Stamps'.
@@ -155,7 +157,7 @@ digitalSignature.SetDigestMethod(DigitalSignatureHashAlgorithm.SHA512);
 ```
 
 ## See also
-- See [Digital Signatures](https://github.com/EPPlusSoftware/EPPlus/wiki/Digital-Signatures) for basic information on how to sign your workbook.
+- See [Digital Signatures](https://epplussoftware.com/docs/vba-and-protection/digital-signatures/) for basic information on how to sign your workbook.
 
 - We have also made a samples that show multiple ways to create digital signatures in EPPlus:
 See [Sample 8.3-C#](<https://github.com/EPPlusSoftware/EPPlus.Samples.CSharp/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>) or [Sample 8.3-VB](<https://github.com/EPPlusSoftware/EPPlus.Samples.VB/tree/master/08-Encryption protection and VBA/03-DigitalSignatures>)
