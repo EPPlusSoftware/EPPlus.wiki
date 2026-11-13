@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/vba-and-protection/working-with-sensibility-labels/](https://epplussoftware.com/docs/vba-and-protection/working-with-sensibility-labels/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 As part of Office 365, you can apply sensibility labels to your documents. A sensibility label is a meta data tag that can be set on a document. The sensibility labels can also enforce encryption, apply watermarks, and add text to headers and footers. To apply sensitivity labels to your documents, you use the [Microsoft Information Protection SDK](https://learn.microsoft.com/en-us/information-protection/develop/). 
 
 ## Our sample project
