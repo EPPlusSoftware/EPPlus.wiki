@@ -1,3 +1,5 @@
+> **This page has moved.** The current version of this page is at **[https://epplussoftware.com/docs/about-epplus/using-our-develop-nuget-feed/](https://epplussoftware.com/docs/about-epplus/using-our-develop-nuget-feed/)**. The EPPlus documentation is no longer updated in this wiki; please use [the EPPlus guides](https://epplussoftware.com/docs/) and update your bookmarks.
+
 Our 'develop' branches are built and published in our Nuget feeds at [AppVeyor](https://www.appveyor.com/).  
 There is one nuget feed per active major version of EPPlus: 
 
@@ -22,7 +24,7 @@ The actual Nuget package can also be downloaded locally to setup a local feed us
 - EPPlus 6: https://ci.appveyor.com/project/EPPlusSoftware/epplus6/build/artifacts  
 
 ### See also
-- [Branching strategy and CI](Branching-strategy-and-CI)
+- [Branching strategy and CI](https://epplussoftware.com/docs/about-epplus/branching-strategy-and-ci/)
 - [Set up a local Nuget feed (Microsoft)](https://learn.microsoft.com/en-us/nuget/hosting-packages/local-feeds)
 
 
